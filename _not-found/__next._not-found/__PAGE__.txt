@@ -1,0 +1,21 @@
+1:"$Sreact.fragment"
+2:I[484,[],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[484,[],"ViewportBoundary"]
+8:I[484,[],"MetadataBoundary"]
+a:I[7121,[],""]
+b:I[4581,[],""]
+:HL["/claude-profile-manager/_next/static/css/34c43559603730ad.css","style"]
+6:X
+d:X
+d:C
+0:{"buildId":"g-0Bl7TZ8WpSykX9Yp9p1","data":[{"rsc":["$","$1","c",{"children":[["$","html",null,{"lang":"en","data-theme":"dark","dir":"ltr","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"color-scheme","content":"dark light"}],["$","link",null,{"rel":"icon","href":"/claude-profile-manager/media/icon.png"}],["$","script",null,{"src":"/claude-profile-manager/controls.js"}]]}],["$","body",null,{"children":["$","main",null,{"className":"wrap","children":[["$","h1",null,{"children":"404"}],["$","a",null,{"href":"/claude-profile-manager/","children":"Profile Manager for Claude"}]]}]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"404 | Profile Manager for Claude"}],["$","meta","1",{"name":"robots","content":"noindex"}]]}]}]}],null]}],"isPartial":"$@9","staleTime":"$6","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"isPartial":"$@c","staleTime":"$6","varyParams":"$d"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/claude-profile-manager/_next/static/css/34c43559603730ad.css","precedence":"next"}]],["$","html",null,{"lang":"en","data-theme":"dark","dir":"ltr","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"color-scheme","content":"dark light"}],["$","link",null,{"rel":"icon","href":"/claude-profile-manager/media/icon.png"}],["$","script",null,{"src":"/claude-profile-manager/controls.js"}]]}],["$","body",null,{"children":["$","main",null,{"className":"wrap","children":[["$","h1",null,{"children":"404"}],["$","a",null,{"href":"/claude-profile-manager/","children":"Profile Manager for Claude"}]]}]}]]}]]}],"isPartial":"$@e","staleTime":"$6","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@f","rootVaryParams":null,"needsRuntimeRequest":"$@10"}
+4:null
+6:300
+10:true
+6:C
+f:0
+9:"$undefined"
+c:"$undefined"
+e:"$undefined"
+5:"$undefined"

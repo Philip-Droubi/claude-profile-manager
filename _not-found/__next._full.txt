@@ -1,0 +1,15 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+4:I[484,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+8:I[484,[],"ViewportBoundary"]
+a:I[484,[],"MetadataBoundary"]
+c:I[7123,[],"default",1]
+:HL["/claude-profile-manager/_next/static/css/34c43559603730ad.css","style"]
+7:X
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"f":[[["",{"children":["/_not-found",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/claude-profile-manager/_next/static/css/34c43559603730ad.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"dark","dir":"ltr","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"color-scheme","content":"dark light"}],["$","link",null,{"rel":"icon","href":"/claude-profile-manager/media/icon.png"}],["$","script",null,{"src":"/claude-profile-manager/controls.js"}]]}],["$","body",null,{"children":["$","main",null,{"className":"wrap","children":[["$","h1",null,{"children":"404"}],["$","a",null,{"href":"/claude-profile-manager/","children":"Profile Manager for Claude"}]]}]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[["$","html",null,{"lang":"en","data-theme":"dark","dir":"ltr","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"color-scheme","content":"dark light"}],["$","link",null,{"rel":"icon","href":"/claude-profile-manager/media/icon.png"}],["$","script",null,{"src":"/claude-profile-manager/controls.js"}]]}],["$","body",null,{"children":["$","main",null,{"className":"wrap","children":[["$","h1",null,{"children":"404"}],["$","a",null,{"href":"/claude-profile-manager/","children":"Profile Manager for Claude"}]]}]}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],{},null,false,null]},null,false,"$7"]},null,false,null],["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L8",null,{"children":"$L9"}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$Lb"}]}]}],null]}],false]],"m":"$undefined","G":["$c",[]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"g-0Bl7TZ8WpSykX9Yp9p1"}
+7:C
+9:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+6:null
+b:[["$","title","0",{"children":"404 | Profile Manager for Claude"}],["$","meta","1",{"name":"robots","content":"noindex"}]]

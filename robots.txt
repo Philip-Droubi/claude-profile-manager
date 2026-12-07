@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://philip-droubi.github.io/claude-profile-manager/sitemap.xml

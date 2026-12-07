@@ -14,6 +14,8 @@ Keep personal, work, and client Claude accounts on the same computer. Each deskt
 
 [Download the English user guide](https://github.com/Philip-Droubi/claude-profile-manager/releases/download/v1.0/README.txt) · [SHA-256 checksums](https://github.com/Philip-Droubi/claude-profile-manager/releases/download/v1.0/SHA256SUMS.txt)
 
+![Profiles screen showing separate Main, Work, and Client accounts with demo data](https://raw.githubusercontent.com/Philip-Droubi/claude-profile-manager/main/docs/images/profiles.png)
+
 ## Start on Windows
 
 1. Install Claude Desktop and open it once, then close it.

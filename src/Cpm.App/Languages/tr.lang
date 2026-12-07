@@ -1,0 +1,2968 @@
+# Profile Manager for Claude - Turkish. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "tr:" line under it is its translation. "=" keeps the English.
+@name = Türkçe
+@rtl = no
+
+en: (untitled)
+tr: (başlıksız)
+
+en: 0 KB
+tr: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+tr: Yedeğinizi Windows’un yüklü olduğu sürücüden farklı bir sürücüde tutarsanız Windows’u yeniden yüklediğinizde yedeğiniz korunur.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+tr: {0} oturumunun bir dosyası yedeklenemedi. Bu nedenle oturum olduğu gibi bırakıldı.
+
+en: A full copy holds your sign-in, so it needs a password.
+tr: Tam kopya oturum açma bilgilerinizi içerdiği için parola gerektirir.
+
+en: A later restore into {0} must be undone first.
+tr: Önce {0} hedefine daha sonra yapılmış olan geri yüklemeyi geri alın.
+
+en: A profile with this name already exists.
+tr: Bu adda bir profil zaten var.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+tr: Yedek açılırken aynı adda bir profil oluşturuldu. Hiçbir şey değiştirilmedi.
+
+en: A restore did not finish
+tr: Bir geri yükleme yarım kaldı
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+tr: {0} hedefine geri yükleme tamamlanmadı. Uygulama yeniden dosya değiştirebildiğinde işlemi tamamlamayı veya geri almayı önerecek. Şu anda neden devam edilemediğini üst çubukta görebilirsiniz.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+tr: {0} hedefine geri yükleme tamamlanmadı. İşlem sürerken uygulama kapatıldı veya bilgisayar kapandı.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+tr: {0} hedefine geri yükleme henüz tamamlanmadı. Önce işlemi tamamlayın veya geri alın.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+tr: Kopyalanacak oturumlardan biri Claude Code içinde açık. Oturumu kapatıp yeniden deneyin.
+
+en: About {0} h {1} min left
+tr: Yaklaşık {0} sa {1} dk kaldı
+
+en: About {0} in {1}.
+tr: {1} içinde yaklaşık {0}.
+
+en: About {0} with everything ticked.
+tr: Tümü seçildiğinde yaklaşık {0}.
+
+en: Activity log
+tr: Etkinlik günlüğü
+
+en: Add a shortcut in the Start menu
+tr: Başlat menüsüne kısayol ekle
+
+en: Add a shortcut on the desktop
+tr: Masaüstüne kısayol ekle
+
+en: Add profile
+tr: Profil ekle
+
+en: Add to a profile on this PC
+tr: Bu bilgisayardaki bir profile ekle
+
+en: All profiles
+tr: Tüm profiller
+
+en: All projects
+tr: Tüm projeler
+
+en: All set
+tr: Her şey hazır
+
+en: All types
+tr: Tüm türler
+
+en: An empty Claude Code folder of a deleted profile.
+tr: Silinmiş bir profile ait boş Claude Code klasörü.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+tr: {0} hedefine yapılan geri yükleme geri alınırken uygulama kapatıldı veya bilgisayar kapandı. Geri alma işlemi yarım kaldı.
+
+en: An unofficial tool. It is not made by Anthropic.
+tr: Bu araç resmî değildir. Anthropic tarafından geliştirilmemiştir.
+
+en: And {0} more.
+tr: Ayrıca {0} tane daha var.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+tr: {0} hedefine yapılan başka bir geri yükleme henüz bitmedi. Önce onu tamamlayın veya geri alın.
+
+en: Another task is running. Wait until it finishes.
+tr: Başka bir görev çalışıyor. Bitmesini bekleyin.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+tr: Bu dosyayı ele geçiren herkes oturumlarınızı, kodunuzu ve ayarlarınızda bulunan API anahtarlarını okuyabilir.
+
+en: App data
+tr: Uygulama verileri
+
+en: Apr
+tr: Nis
+
+en: Archived
+tr: Arşivlendi
+
+en: As a new profile
+tr: Yeni profil olarak
+
+en: Aug
+tr: Ağu
+
+en: Automatic
+tr: Otomatik
+
+en: Automatic backup of {0}
+tr: Otomatik yedek: {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+tr: Son 7 günün otomatik yedekleri. Geri yüklemeyi geri almak için gereklidirler.
+
+en: Back
+tr: Geri
+
+en: Back up
+tr: Yedekle
+
+en: Back up all
+tr: Tümünü yedekle
+
+en: Back up first
+tr: Önce yedekle
+
+en: Back up now
+tr: Şimdi yedekle
+
+en: Back up now keeps your sessions and settings safe in a single file.
+tr: “Şimdi yedekle” seçeneği oturumlarınızı ve ayarlarınızı tek bir dosyada saklar.
+
+en: Back up this session
+tr: Bu oturumu yedekle
+
+en: Back up without them
+tr: Bunlar olmadan yedekle
+
+en: Back up {0}
+tr: Yedekle: {0}
+
+en: Back up {0} into {1}?
+tr: {0} şu konuma yedeklensin mi: {1}?
+
+en: Backed up first, then kept 7 days for undo
+tr: Önce yedeklenir, sonra geri alınabilmesi için 7 gün saklanır
+
+en: Backed up to {0}
+tr: Yedekleme konumu: {0}
+
+en: Backed up {0}: {1}
+tr: {0} yedeklendi: {1}
+
+en: Backing up
+tr: Yedekleniyor
+
+en: Backing up {0}
+tr: Yedekleniyor: {0}
+
+en: Backing up {0}…
+tr: Yedekleniyor: {0}…
+
+en: Backup & move
+tr: Yedekleme ve taşıma
+
+en: Backup folder
+tr: Yedekleme klasörü
+
+en: Backup folders made by the old instructions
+tr: Eski yönergelerle oluşturulan yedekleme klasörleri
+
+en: Backup made and checked.
+tr: Yedek oluşturuldu ve denetlendi.
+
+en: Backup made: {0}
+tr: Yedek oluşturuldu: {0}
+
+en: Backup restored: {0}
+tr: Yedek geri yüklendi: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+tr: Uygulama güvenli moddayken veya Claude içinden açıldığında yedekleme ve geri yükleme devre dışıdır. Nedeni üst çubukta gösterilir.
+
+en: Backups in the backup folder
+tr: Yedekleme klasöründeki yedekler
+
+en: Bring in
+tr: İçe aktar
+
+en: Bring in your profiles
+tr: Profillerinizi içe aktarın
+
+en: Bring in {0}
+tr: İçe aktar: {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+tr: Proje klasörlerinizi de taşıyın veya paketi açarken bu klasörlerin konumlarını seçin.
+
+en: CLAUDE USES
+tr: CLAUDE’UN KULLANDIĞI ALAN
+
+en: CLAUDE_CONFIG_DIR for your user
+tr: Kullanıcınızın CLAUDE_CONFIG_DIR değeri
+
+en: Caches
+tr: Önbellekler
+
+en: Cancel
+tr: İptal
+
+en: Cancel stops the restore and puts everything back as it was.
+tr: İptal ederseniz geri yükleme durur ve her şey önceki durumuna döner.
+
+en: Cancel the backup
+tr: İptal: yedekleme
+
+en: Cancel the restore
+tr: İptal: geri yükleme
+
+en: Cancel the running task
+tr: İptal: çalışan görev
+
+en: Cannot be read now
+tr: Şu anda okunamıyor
+
+en: Change colour
+tr: Rengi değiştir
+
+en: Change colour…
+tr: Rengi değiştir…
+
+en: Change the backup folder
+tr: Yedekleme klasörünü değiştir
+
+en: Changed the colour of {0}.
+tr: {0} profilinin rengi değiştirildi.
+
+en: Change…
+tr: Değiştir…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+tr: Sohbetler bu bilgisayarda değil, çevrimiçi Claude hesabınızda saklanır. Bir kopyasını almak için Claude’un resmî dışa aktarma özelliğini kullanın.
+
+en: Check
+tr: Denetle
+
+en: Check again
+tr: Yeniden denetle
+
+en: Check backup
+tr: Yedeği denetle
+
+en: Check {0}
+tr: Denetle: {0}
+
+en: Checked
+tr: Doğrulandı
+
+en: Checked again: every file is as it was written.
+tr: Yeniden denetlendi. Tüm dosyalar yazıldıkları hâlde duruyor.
+
+en: Checked {0}: every file is as it was written.
+tr: {0} denetlendi. Tüm dosyalar yazıldıkları hâlde duruyor.
+
+en: Checking
+tr: Denetleniyor
+
+en: Checking the backup
+tr: Yedek denetleniyor
+
+en: Checking {0}
+tr: Denetleniyor: {0}
+
+en: Checking…
+tr: Denetleniyor…
+
+en: Choose a backup
+tr: Yedek seç
+
+en: Choose a backup file
+tr: Yedek dosyası seç
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+tr: Profilin avatarı ve kısayol simgesi için bir renk seçin.
+
+en: Choose a file…
+tr: Dosya seç…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+tr: Sürücü harfiyle başlayan bir klasör (örneğin D:\Claude Backups) veya bir ağ paylaşımı (\\server\share) seçin.
+
+en: Choose a row to see what you keep, what you lose and where it is.
+tr: Nelerin korunacağını, nelerin silineceğini ve nerede bulunduklarını görmek için bir satır seçin.
+
+en: Choose at least one profile to restore.
+tr: Geri yüklemek için en az bir profil seçin.
+
+en: Choose the backup folder
+tr: Yedekleme klasörünü seç
+
+en: Choose the backup to restore. Nothing changes until the last step.
+tr: Geri yüklenecek yedeği seçin. Son adıma kadar hiçbir şey değişmez.
+
+en: Choose the folder for {0}
+tr: {0} için klasörü seçin
+
+en: Choose…
+tr: Seç…
+
+en: Chosen backup
+tr: Seçilen yedek
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+tr: Bu oturum, açık olan Claude ({0}) uygulamasına ait. “Claude’da aç” seçeneğini kullanın veya önce Claude’u kapatın.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+tr: Claude ({0}) yedekleme sırasında açıldığı için uygulama verileri yedeğe eklenmedi. Claude Code oturumları yedekte bulunuyor. Kalan verileri eklemek için Claude’u kapatıp yeniden yedekleyin.
+
+en: Claude Code
+tr: =
+
+en: Claude Code data
+tr: Claude Code verileri
+
+en: Claude Code data: found
+tr: Claude Code verileri: bulundu
+
+en: Claude Code data: missing
+tr: Claude Code verileri: eksik
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+tr: Terminaldeki Claude Code bu profildeki Claude’dan farklı bir hesapla oturum açmış.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+tr: Terminaldeki Claude Code için bir kez ayrıca oturum açmanız gerekir. Bu profildeki hesapla giriş yapın: {0}.
+
+en: Claude Code is running in {0}. Close it first.
+tr: Claude Code şu profilde çalışıyor: {0}. Önce kapatın.
+
+en: Claude Code running
+tr: Claude Code çalışıyor
+
+en: Claude Code session (terminal)
+tr: Claude Code oturumu (terminal)
+
+en: Claude Code sessions and settings
+tr: Claude Code oturumları ve ayarları
+
+en: Claude Code settings file
+tr: Claude Code ayar dosyası
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+tr: Claude Code ayarları, CLAUDE.md, beceriler, aracılar ve komutlar
+
+en: Claude Code's MCP logs
+tr: Claude Code MCP günlükleri
+
+en: Claude Code's temporary files
+tr: Claude Code'un geçici dosyaları
+
+en: Claude Desktop
+tr: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+tr: Claude Desktop yüklü değil. claude.ai/download adresinden veya Microsoft Store üzerinden indirip bir kez açın, ardından “Yeniden denetle” düğmesine basın.
+
+en: Claude Desktop isn't installed for this Windows account.
+tr: Claude Desktop bu Windows hesabı için yüklü değil.
+
+en: Claude app data (Code tab, Cowork, settings)
+tr: Claude uygulama verileri (Code sekmesi, Cowork, ayarlar)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+tr: Claude buradan açılamadı. Bunun yerine profilin kısayolunu kullanın.
+
+en: Claude could not be opened: {0}
+tr: Claude açılamadı: {0}
+
+en: Claude data
+tr: Claude verileri
+
+en: Claude data: found
+tr: Claude verileri: bulundu
+
+en: Claude data: missing
+tr: Claude verileri: eksik
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+tr: Claude, 30 gün kullanılmayan Code oturumlarını siler. Gelecek bir sürümde her profil için saklama süresini uzatabileceksiniz:
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+tr: Claude bu bilgisayarda yüklü değil. Claude’u yükleyip yeniden deneyin.
+
+en: Claude is not installed.
+tr: Claude yüklü değil.
+
+en: Claude itself and this app: install them there
+tr: Claude ve bu uygulama: ikisini de yeni bilgisayara yükleyin
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+tr: Bu alanı Claude yönetir. İki temizleme yolu da veri siler. Settings > This computer > System > Storage seçtiğiniz etkin olmayan sohbetleri ve Cowork görevlerini kaldırır. Help > Troubleshooting > Delete Cowork Data and Restart ise tüm yerel Cowork oturumlarını, görevlerini ve belleğini siler. Yerel Cowork geçmişi yalnızca bu bilgisayarda bulunur. Önce yedekleyin.
+
+en: Claude moved its main folder to a place this app does not know yet.
+tr: Claude ana klasörünü bu uygulamanın henüz tanımadığı bir konuma taşıdı.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+tr: Burada Claude’un üçüncü taraf dağıtımı kullanılıyor. Bu uygulama yalnızca verileri okuyabilir.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+tr: Claude, tarayıcıdaki oturum açma işlemini açık olan bir Claude penceresine yönlendirir. Girişin yeni profile ulaşması için önce şunları kapatın:
+
+en: Claude shows these sessions only to {0}.
+tr: Claude bu oturumları yalnızca {0} hesabına gösterir.
+
+en: Claude updates
+tr: Claude güncelleştirmeleri
+
+en: Claude uses this name itself. Choose another one.
+tr: Bu adı Claude kullanıyor. Başka bir ad seçin.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+tr: Yedekleme sırasında Claude açıldığı için bu oturumun kaydı yedekte yok. Claude’u kapatıp yeniden yedekleyin.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+tr: Claude, {0} sürümünden {1} sürümüne güncellendi. Güncelleme sonrasında veriler başka bir yerde tutulabilir. “Düzelt” profilleri yeniden bulur ve bu sürümü kaydeder.
+
+en: Claude {0}, as at the last check.
+tr: Son denetimdeki Claude: {0}.
+
+en: Claude's caches
+tr: Claude önbellekleri
+
+en: Claude's files in the Windows temporary folder
+tr: Windows geçici klasöründeki Claude dosyaları
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+tr: Masaüstündeki Claude-*-OldBackup-* klasörleri. Bunlardan biri silinmiş bir profilin tek kopyası olabilir.
+
+en: Clean
+tr: Temizle
+
+en: Clean selected
+tr: Seçilenleri temizle
+
+en: Clean selected ({0})
+tr: Seçilenleri temizle ({0})
+
+en: Clean up
+tr: Temizlik
+
+en: Clean up: {0}
+tr: Temizlik: {0}
+
+en: Clean {0}
+tr: Temizle: {0}
+
+en: Clean {0} items: {1}.
+tr: {0} öğeyi temizle: {1}.
+
+en: Clean {0} of {1}
+tr: Temizle: {1} profilinde {0}
+
+en: Cleaning up
+tr: Temizleniyor
+
+en: Cleaning…
+tr: Temizleniyor…
+
+en: Close
+tr: Kapat
+
+en: Close Claude
+tr: Claude’u kapat
+
+en: Close Claude ({0})
+tr: Claude’u kapat ({0})
+
+en: Close Claude ({0}) first
+tr: Önce Claude’u kapatın ({0})
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+tr: Yedeğin tüm verileri içermesi için önce Claude’u ({0}) kapatın.
+
+en: Close Claude ({0}) first.
+tr: Önce Claude’u kapatın ({0}).
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+tr: Önce Claude’u ({0}) kapatın. Bu oturumun kaydı uygulama verilerinde bulunuyor.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+tr: Uygulama verilerini yedeklemek için Claude’u ({0}) kapatın veya yalnızca Claude Code oturumlarını yedekleyin.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+tr: Devam etmek için Claude’u ({0}) kapatın. Yazmakta olduklarınızı kaydedip Claude > Quit Claude seçeneğini seçin. Claude kapandığında işlem kendiliğinden devam eder.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+tr: Devam etmek için Claude’u ({0}) kapatın. Yazmakta olduklarınızı kaydedin. Saatin yanındaki Claude simgesine sağ tıklayıp Quit seçeneğini seçin. Claude kapandığında işlem kendiliğinden devam eder.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+tr: Önce {0} profilindeki Claude ve Claude Code uygulamalarını kapatıp yeniden deneyin.
+
+en: Close every Claude window and Claude Code session first
+tr: Önce tüm Claude pencerelerini ve Claude Code oturumlarını kapatın
+
+en: Close the Claude Code sessions of {0} first
+tr: Önce {0} profilinin Claude Code oturumlarını kapatın
+
+en: Close {0}…
+tr: Kapat: {0}…
+
+en: Closed
+tr: Kapalı
+
+en: Code tab
+tr: Code sekmesi
+
+en: Code tab session
+tr: Code sekmesindeki oturum
+
+en: Colour
+tr: Renk
+
+en: Colour {0}
+tr: Renk: {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+tr: Ayarları, CLAUDE.md dosyasını, becerileri, aracıları ve komutları kopyalar. Oturum açma bilgileri, geçmiş ve oturumlar hiçbir zaman kopyalanmaz.
+
+en: Copy Claude Code settings from
+tr: Claude Code ayarlarının kopyalanacağı kaynak
+
+en: Copy report
+tr: Raporu kopyala
+
+en: Copy the backup file to the new PC.
+tr: Yedek dosyasını yeni bilgisayara kopyalayın.
+
+en: Copy the sessions
+tr: Oturumları kopyala
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+tr: Bu oturumlar ait oldukları profilin Claude Code klasörüne kopyalansın mı? Özgün dosyalar yerinde kalır.
+
+en: Could not be read.
+tr: Okunamadı.
+
+en: Could not check whether Claude ({0}) is closed
+tr: Claude’un ({0}) kapalı olup olmadığı denetlenemedi
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+tr: Claude’un ({0}) kapalı olduğu doğrulanamadığı için uygulama verileri dışarıda bırakıldı. Claude Code oturumları yedekte bulunuyor. Kalan verileri de eklemek için yeniden yedekleyin.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+tr: Claude’un ({0}) kapalı olup olmadığı denetlenemedi. Yeniden denetleyin veya uygulama verilerini dışarıda bırakarak yedekleyin.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+tr: Claude’un ({0}) kapalı olup olmadığı denetlenemedi. Biraz sonra yeniden deneyin.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+tr: {0} için kapalı olduğu doğrulanamadı. Yeniden denetleyin veya uygulama verilerini dışarıda bırakarak yedekleyin.
+
+en: Could not open a terminal: {0}
+tr: Terminal açılamadı: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+tr: Uygulama yeniden açılamadı. Kapatıp Başlat menüsünden veya kısayolundan başlatın.
+
+en: Could not start {0}
+tr: {0} başlatılamadı
+
+en: Cowork
+tr: =
+
+en: Cowork VM
+tr: Cowork sanal makinesi
+
+en: Cowork documents
+tr: Cowork belgeleri
+
+en: Cowork files
+tr: Cowork dosyaları
+
+en: Cowork files (shared by all profiles)
+tr: Cowork dosyaları (tüm profiller ortak kullanır)
+
+en: Cowork files · {0}
+tr: Cowork dosyaları · {0}
+
+en: Cowork folder
+tr: Cowork klasörü
+
+en: Cowork session
+tr: Cowork oturumu
+
+en: Cowork skills cache
+tr: Cowork beceri önbelleği
+
+en: Cowork's virtual machine
+tr: Cowork sanal makinesi
+
+en: Create
+tr: Oluştur
+
+en: Customize
+tr: Özelleştir
+
+en: Customize: show what goes in, with sizes
+tr: Özelleştir: içeriği ve boyutları göster
+
+en: DARK MODE
+tr: KOYU MOD
+
+en: Damaged
+tr: Bozuk
+
+en: Damaged files: {0}
+tr: Hasarlı dosyalar: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+tr: Claude içinde çalıştırdığınız programların verileri. Claude’u kaldırırsanız Windows bu verileri siler.
+
+en: Dec
+tr: Ara
+
+en: Delete
+tr: Sil
+
+en: Delete for good
+tr: Kalıcı olarak sil
+
+en: Delete {0}
+tr: Sil: {0}
+
+en: Deleted
+tr: Silindi
+
+en: Deleted for good now
+tr: Hemen kalıcı olarak silinir
+
+en: Deleted items kept for undo
+tr: Geri alınabilen silinmiş öğeler
+
+en: Delete…
+tr: Sil…
+
+en: Demo mode started.
+tr: Demo modu başladı.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+tr: Tanıtım modu: gösterilen veriler kurgusaldır. Bu bilgisayardan hiçbir şey okunmaz veya değiştirilmez.
+
+en: Don't copy
+tr: Kopyalama
+
+en: Don't use a password
+tr: Parola kullanma
+
+en: Done
+tr: Bitti
+
+en: Downloads that stopped halfway.
+tr: Yarıda kalan indirmeler.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+tr: Her profil kendi hesabı, sohbetleri ve ayarları olan ayrı bir Claude uygulamasıdır.
+
+en: Each profile's name and colour
+tr: Her profilin adı ve rengi
+
+en: Enter a name.
+tr: Bir isim girin.
+
+en: Enter the password of {0}.
+tr: {0} için parolayı girin.
+
+en: Every Claude Code that works.
+tr: Çalışan tüm Claude Code kurulumları.
+
+en: Every extra profile has a shortcut.
+tr: Her ekstra profilin bir kısayolu vardır.
+
+en: Every profile you have.
+tr: Sahip olduğunuz her profil.
+
+en: Every profile's launcher works.
+tr: Her profilin başlatıcısı çalışır.
+
+en: Everything looks fine.
+tr: Her şey iyi görünüyor.
+
+en: Everything of the last days.
+tr: Son günlere ait her şey.
+
+en: Everything to move to another PC
+tr: Başka bir bilgisayara taşımak için gereken her şey
+
+en: Extra copies of Claude Code's settings file
+tr: Claude Code ayar dosyasının ek kopyaları
+
+en: Feb
+tr: Şub
+
+en: File {0} of {1}
+tr: Dosya {0}/{1}
+
+en: Find the profiles again
+tr: Profilleri yeniden bul
+
+en: Finding sessions…
+tr: Oturumlar aranıyor…
+
+en: Finding…
+tr: Aranıyor…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+tr: Tamamla seçeneği işlemi kaldığı yerden bitirir. Geri al seçeneği her şeyi geri yüklemeden önceki durumuna döndürür.
+
+en: Finish the restore
+tr: Geri yüklemeyi tamamla
+
+en: Finishing the restore
+tr: Geri yükleme tamamlanıyor
+
+en: Fix
+tr: Düzelt
+
+en: Fixed: {0}
+tr: Düzeltildi: {0}
+
+en: Folder
+tr: Klasör
+
+en: Folder missing
+tr: Klasör bulunamadı
+
+en: Folder name: {0}
+tr: Klasör adı: {0}
+
+en: Folders on this PC
+tr: Bu bilgisayardaki klasörler
+
+en: For example: Work
+tr: Örneğin: İş
+
+en: Force close
+tr: Kapatmaya zorla
+
+en: Found
+tr: Bulundu
+
+en: Free space on the system drive
+tr: Sistem sürücüsündeki boş alan
+
+en: Free space on {0}: unknown
+tr: {0} üzerindeki boş alan: bilinmiyor
+
+en: Freed or kept for undo: {0}.
+tr: Boşaltılan veya geri almak için saklanan alan: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+tr: Yalnızca bu bilgisayar için tam kopya (oturum açma bilgileri dahil)
+
+en: Get started
+tr: Başlayın
+
+en: Getting ready…
+tr: Hazırlanıyor…
+
+en: Half-written temporary copies and older copies.
+tr: Yazımı yarım kalmış geçici kopyalar ve daha eski kopyalar.
+
+en: Health
+tr: Sistem denetimi
+
+en: Hidden (signed in to another account)
+tr: Gizli (başka bir hesapla oturum açılmış)
+
+en: Hint (optional)
+tr: İpucu (isteğe bağlı)
+
+en: Hint: {0}
+tr: İpucu: {0}
+
+en: Hook
+tr: Olay kancası
+
+en: How Claude keeps its files
+tr: Claude dosyalarını nasıl saklar?
+
+en: INFO
+tr: BİLGİ
+
+en: If you forget this password, nobody can open this backup.
+tr: Bu parolayı unutursanız yedeği hiç kimse açamaz.
+
+en: In the Code tab, type /resume to open this session.
+tr: Bu oturumu açmak için Code sekmesinde /resume yazın.
+
+en: Install Claude, open it once, then close it.
+tr: Claude’u yükleyin, bir kez açıp kapatın.
+
+en: Install this app.
+tr: Bu uygulamayı yükleyin.
+
+en: Interrupted Claude Code downloads
+tr: Yarım kalan Claude Code indirmeleri
+
+en: It could not be fixed.
+tr: Sorun düzeltilemedi.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+tr: Kullanıcı hesabınız için {0} olarak ayarlanmış. Bu uygulamanın dışında açılan Claude o klasörü kullanır. Buradan açılan profiller kendi klasörlerini kullanmaya devam eder. Bu uygulama ortam değişkenlerinizi değiştirmez. Bilerek ayarlamadıysanız Ayarlar > Sistem > Hakkında > Gelişmiş sistem ayarları > Ortam Değişkenleri bölümünden kaldırın.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+tr: İşlem, dosyalar yerlerine konmadan durdu. Yalnızca geri alınabilir. Ardından yedeği yeniden geri yükleyin.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+tr: Karantinaya alınan öğelerin kapladığı alan 7 gün sonra boşalır. Alanı hemen boşaltmak için “Geri alınabilen silinmiş öğeler” bölümünü kullanın.
+
+en: Jan
+tr: Oca
+
+en: Jul
+tr: Tem
+
+en: Jun
+tr: Haz
+
+en: Keep Code sessions of {0} longer
+tr: {0} profilinin Code oturumlarını daha uzun sakla
+
+en: Keep both (recommended)
+tr: İkisini de tut (önerilir)
+
+en: Keep longer
+tr: Daha uzun sakla
+
+en: Keep sessions longer (recommended)
+tr: Oturumları daha uzun sakla (önerilir)
+
+en: Keep the one on this PC
+tr: Bu bilgisayardakini tut
+
+en: Keep your work safe
+tr: Çalışmalarınızı koruyun
+
+en: Keep {0}: {1}
+tr: {0} korunsun: {1}
+
+en: Kept 7 days for undo
+tr: Geri almak için 7 gün saklanır
+
+en: Known: {0}
+tr: Bilinen: {0}
+
+en: LAST BACKUP
+tr: SON YEDEK
+
+en: LIGHT MODE
+tr: AÇIK MOD
+
+en: Language
+tr: Dil
+
+en: Last activity
+tr: Son etkinlik
+
+en: Last backup: never
+tr: Son yedek: henüz yok
+
+en: Last backup: {0}
+tr: Son yedekleme: {0}
+
+en: Later
+tr: Daha sonra
+
+en: Leave them as they are
+tr: Olduğu gibi bırak
+
+en: Left out (caches, logs, programs, sign-in)
+tr: Dışarıda bırakılanlar (önbellekler, günlükler, programlar, oturum açma bilgileri)
+
+en: Left out because they could not be read:
+tr: Okunamadığı için dışarıda bırakılanlar:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+tr: Gizli oturum açma bilgileri içerdikleri için şu ayarlar kopyalanmadı: {0}
+
+en: Leftovers of deleted profiles
+tr: Silinmiş profil kalıntıları
+
+en: Less than a minute left
+tr: Bir dakikadan az kaldı
+
+en: Light or dark theme
+tr: Açık veya koyu tema
+
+en: Little memory free
+tr: Boş bellek az
+
+en: Loading the backups
+tr: Yedekler yükleniyor
+
+en: Logs
+tr: Günlükler
+
+en: Logs of MCP servers older than the days you choose.
+tr: Seçtiğiniz gün sayısından eski MCP sunucusu günlükleri.
+
+en: Logs of a deleted profile.
+tr: Silinmiş bir profile ait günlükler.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+tr: Silinen profillerin günlükleri ve artık hiçbir şey açmayan başlatıcılar.
+
+en: Logs older than the days you choose.
+tr: Seçtiğiniz gün sayısından eski günlükler.
+
+en: Looking for Claude
+tr: Claude aranıyor
+
+en: MCP server
+tr: MCP sunucusu
+
+en: Made by a newer version
+tr: Daha yeni bir sürümde oluşturuldu
+
+en: Made on {0} on {1}.
+tr: Oluşturma bilgileri: {0}, {1}.
+
+en: Made the shortcuts of {0} again.
+tr: {0} profilinin kısayolları yeniden oluşturuldu.
+
+en: Main
+tr: Ana
+
+en: Main profile
+tr: Ana profil
+
+en: Make a backup first
+tr: Önce yedek oluştur
+
+en: Make a desktop and Start menu shortcut
+tr: Masaüstüne ve Başlat menüsüne kısayol ekle
+
+en: Make a desktop and Start menu shortcut for {0}
+tr: {0} için masaüstüne ve Başlat menüsüne kısayol ekle
+
+en: Make a new desktop and Start menu shortcut
+tr: Masaüstüne ve Başlat menüsüne yeni kısayol ekle
+
+en: Make the shortcuts again
+tr: Kısayolları yeniden oluştur
+
+en: Make the shortcuts on the desktop and in the Start menu?
+tr: Masaüstünde ve Başlat menüsünde kısayollar oluşturulsun mu?
+
+en: Make your first backup now (recommended).
+tr: İlk yedeğinizi şimdi oluşturun (önerilir).
+
+en: Making the backup first… This can take a few minutes.
+tr: Önce yedek oluşturuluyor… Bu işlem birkaç dakika sürebilir.
+
+en: Making the folders, the icon and the shortcuts…
+tr: Klasörler, simge ve kısayollar oluşturuluyor…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+tr: Claude profillerinizi yönetin, oturumlarınızı yedekleyin, başka bir bilgisayara taşıyın ve disk alanı açın. Siz onaylayana kadar hiçbir şey değişmez.
+
+en: Mar
+tr: =
+
+en: Mark them as used today
+tr: Bugün kullanıldı olarak işaretle
+
+en: Markdown too big to check
+tr: Markdown dosyası denetlenemeyecek kadar büyük
+
+en: May
+tr: =
+
+en: Measure
+tr: Ölç
+
+en: Measure sizes
+tr: Boyutları ölç
+
+en: Measure the size of {0}
+tr: Boyutunu ölç: {0}
+
+en: Measured again in a moment for the new number of days.
+tr: Yeni gün sayısına göre boyutlar birazdan yeniden ölçülecek.
+
+en: Measured. {0} can be freed.
+tr: Ölçüm tamamlandı. {0} alan açılabilir.
+
+en: Measuring sizes
+tr: Boyutlar ölçülüyor
+
+en: Measuring was stopped.
+tr: Ölçüm durduruldu.
+
+en: Measuring…
+tr: Ölçülüyor…
+
+en: Microsoft Store
+tr: =
+
+en: Model
+tr: =
+
+en: More actions
+tr: Diğer işlemler
+
+en: More actions for {0}
+tr: Diğer işlemler: {0}
+
+en: Move to another PC
+tr: Başka bir bilgisayara taşı
+
+en: Moving Cowork sessions is not tested yet.
+tr: Cowork oturumlarının taşınması henüz test edilmedi.
+
+en: Moving to the quarantine…
+tr: Karantinaya taşınıyor…
+
+en: NEEDS ATTENTION
+tr: DİKKAT GEREKİYOR
+
+en: Name
+tr: Ad
+
+en: Name of the new profile for {0}
+tr: {0} için yeni profilin adı
+
+en: Needs attention
+tr: Dikkat gerekiyor
+
+en: Never
+tr: Hiçbir zaman
+
+en: Next
+tr: İleri
+
+en: No backups in this folder yet.
+tr: Bu klasörde henüz yedek yok.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+tr: {0} için kısayol yok. “Düzelt” masaüstünde ve Başlat menüsünde kısayol oluşturur.
+
+en: No sign-in seen yet. Open Claude again to try once more.
+tr: Henüz giriş algılanmadı. Yeniden denemek için Claude’u tekrar açın.
+
+en: No version to compare.
+tr: Karşılaştırılacak sürüm yok.
+
+en: No: the app sees your real files.
+tr: Hayır: uygulama gerçek dosyalarınızı görür.
+
+en: None
+tr: Yok
+
+en: None within the next 7 days.
+tr: Önümüzdeki 7 gün içinde yok.
+
+en: None: every profile is in its own folder.
+tr: Yok. Her profil kendi klasöründe.
+
+en: None: every profile's sessions are in its own folder.
+tr: Yok. Her profilin oturumları kendi klasöründe.
+
+en: Not checked yet
+tr: Henüz denetlenmedi
+
+en: Not cleaned here: shown so you know where the space goes.
+tr: Buradan temizlenmez. Kapladığı alanı görebilmeniz için gösterilir.
+
+en: Not fixed: {0}. {1}
+tr: Düzeltilemedi: {0}. {1}
+
+en: Not found
+tr: Bulunamadı
+
+en: Not set: each profile uses its own Claude Code folder.
+tr: Ayarlanmamış. Her profil kendi Claude Code klasörünü kullanır.
+
+en: Not signed in
+tr: Oturum açılmamış
+
+en: Not used on this PC yet
+tr: Bu PC'de henüz kullanılmadı
+
+en: Notes
+tr: Notlar
+
+en: Notes for {0}, kept only in this app.
+tr: {0} için notlar yalnızca bu uygulamada saklanır.
+
+en: Notes…
+tr: Notlar…
+
+en: Nothing of these items.
+tr: Bu öğelerin hiçbiri yok.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+tr: Önemli bir veri kaybolmaz. Claude bunları yeniden oluşturur veya artık bunlara ihtiyaç duymaz.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+tr: Hiçbir şey kaybolmaz. Claude bunları yeniden oluşturur. İlk açılış biraz daha yavaş olabilir.
+
+en: Nov
+tr: Kas
+
+en: OK
+tr: =
+
+en: ONLY SHOWN
+tr: YALNIZCA GÖSTERİLİR
+
+en: Oct
+tr: Eki
+
+en: Official export
+tr: Resmî dışa aktarma
+
+en: Old Claude Code versions
+tr: Eski Claude Code sürümleri
+
+en: Old automatic backups
+tr: Eski otomatik yedekler
+
+en: Old launcher: found
+tr: Eski başlatıcı: bulundu
+
+en: Old launchers
+tr: Eski başlatıcılar
+
+en: Old launchers replaced by shortcuts
+tr: Yerine kısayol oluşturulmuş eski başlatıcılar
+
+en: Old logs
+tr: Eski günlükler
+
+en: Old session: {0}
+tr: Eski oturum: {0}
+
+en: Old sessions
+tr: Eski oturumlar
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+tr: Claude listelerindeki eski oturumlar. Önce yedeklenir, ardından geri alınabilmeleri için 7 gün saklanır.
+
+en: Old undo history
+tr: Eski geri alma geçmişi
+
+en: Older than
+tr: Şu süreden eski
+
+en: Older than how many days, for {0}
+tr: {0} için kaç günden eski öğeler?
+
+en: Older versions. Claude downloads a version again if it needs one.
+tr: Eski sürümler. Claude bunlardan birine ihtiyaç duyarsa sürümü yeniden indirir.
+
+en: On the new PC
+tr: Yeni PC'de
+
+en: On this PC
+tr: Bu PC'de
+
+en: On this PC:
+tr: Bu PC'de:
+
+en: Only shown
+tr: Yalnızca gösterilir
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+tr: {1} üzerinde yalnızca {0} GB boş. Claude güncellemeleri ve Cowork sanal makinesi alan gerektirir. Nelerin kaldırılabileceğini Temizlik sekmesinde görebilirsiniz.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+tr: Yalnızca {0} MB boş bellek var. Yedekleme ve diğer programlar yavaşlayabilir. Yine de başlatmak için “Yedekle” düğmesine yeniden basın.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+tr: Yalnızca {0} MB boş bellek var. Denetim yavaş olabilir. Yine de başlatmak için “Yeniden denetle” düğmesine bir kez daha basın.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+tr: Yalnızca {0} MB boş bellek var. Hem bu görev hem de diğer programlar yavaşlayabilir.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+tr: Yalnızca {0} MB boş bellek var. Hem bu görev hem de diğer programlar yavaşlayabilir. Yine de başlatılsın mı?
+
+en: Open
+tr: Aç
+
+en: Open Claude
+tr: Claude’u aç
+
+en: Open Claude as {0}
+tr: Claude’u {0} olarak aç
+
+en: Open Claude once, then close it, so it can create its own folder.
+tr: Kendi klasörünü oluşturabilmesi için Claude’u bir kez açıp kapatın.
+
+en: Open Claude once, then look again.
+tr: Claude’u bir kez açın, ardından yeniden bakın.
+
+en: Open Claude {0} and sign in
+tr: Claude {0} uygulamasını açın ve oturum açın
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+tr: Oturumlarınızı görmek için Claude {0} uygulamasını açın ve {1} olarak oturum açın.
+
+en: Open Claude {0} and sign in to see your sessions.
+tr: Oturumlarınızı görmek için Claude {0} uygulamasını açıp giriş yapın.
+
+en: Open Claude {0} to see the restored sessions.
+tr: Geri yüklenen oturumları görmek için Claude {0} uygulamasını açın.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+tr: Geri yüklenen oturumları görmek için Claude {0} uygulamasını açın. Henüz giriş yapılmadıysa {1} olarak oturum açın.
+
+en: Open a terminal
+tr: Terminal aç
+
+en: Open a terminal as this profile
+tr: Bu profille terminal aç
+
+en: Open and sign in
+tr: Aç ve oturum aç
+
+en: Open in Claude
+tr: Claude’da aç
+
+en: Open location
+tr: Konumu aç
+
+en: Open terminal
+tr: Terminal aç
+
+en: Open the backup folder
+tr: Yedekleme klasörünü aç
+
+en: Open the file with this app (Unpack).
+tr: Dosyayı bu uygulamayla açın ve “Paketi aç” seçeneğini kullanın.
+
+en: Open the official Claude export page
+tr: Claude’un resmî dışa aktarma sayfasını aç
+
+en: Open {0}
+tr: Aç: {0}
+
+en: Open {0} of {1}
+tr: Aç: {1} profilinde {0}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+tr: {0} olarak bir terminal açıldı. Giriş yaptıktan sonra hesabı denetlemek için F5’e basın.
+
+en: Opened inside Claude
+tr: Claude içinden açıldı
+
+en: Opened {0}.
+tr: Açıldı: {0}.
+
+en: Other
+tr: Diğer
+
+en: Other programs' data inside Claude
+tr: Claude içindeki diğer programların verileri
+
+en: PROBLEM
+tr: SORUN
+
+en: PROFILES
+tr: PROFİLLER
+
+en: Pack
+tr: Paketle
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+tr: Profilleri tek bir yedek dosyasına paketleyin. Dosyayı taşıyacağınız için parola kullanın.
+
+en: Pack the profiles into a file
+tr: Profilleri tek dosyada paketle
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+tr: Profillerinizi burada tek bir dosyaya paketleyin, ardından paketi diğer bilgisayarda açın.
+
+en: Part
+tr: Bölüm
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+tr: Yedeğin {0} bölümü bozuk veya değiştirilmiş. Bu bölümdeki dosyalara güvenilemez.
+
+en: Password
+tr: Parola
+
+en: Password hint
+tr: Parola ipucu
+
+en: Password of the backup
+tr: Yedek parolası
+
+en: Path
+tr: Yol
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+tr: Claude’un kullandığı alanı ve ne kadar yer açılabileceğini görmek için “Boyutları ölç” düğmesine basın. Öğeleri seçip onaylayana kadar hiçbir şey temizlenmez.
+
+en: Profile
+tr: Profil
+
+en: Profile Manager for Claude
+tr: =
+
+en: Profile name
+tr: Profil adı
+
+en: Profile shortcuts
+tr: Profil kısayolları
+
+en: Profile to restore {0} into
+tr: {0} için geri yükleme hedefi
+
+en: Profiles
+tr: Profiller
+
+en: Profiles inside Claude's package folder
+tr: Claude paket klasöründeki profiller
+
+en: Profiles made with the old scripts
+tr: Eski betiklerle oluşturulan profiller
+
+en: Programs
+tr: Programlar
+
+en: Progress
+tr: İlerleme
+
+en: Project
+tr: Proje
+
+en: Protected with a password
+tr: Parolayla korunuyor
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+tr: Bu profillerin oturum saklama süresi uzatılsın mı? Her profilin hem Claude hem de Claude Code uygulaması kapalı olmalıdır.
+
+en: Refused for safety: {0} ({1})
+tr: Güvenlik nedeniyle reddedildi: {0} ({1})
+
+en: Rename profile
+tr: Profili yeniden adlandır
+
+en: Renamed {0} to {1}.
+tr: Adı değiştirildi: {0} → {1}.
+
+en: Rename…
+tr: Yeniden adlandır…
+
+en: Reopen correctly
+tr: Doğru şekilde yeniden aç
+
+en: Replace a profile on this PC
+tr: Bu bilgisayardaki bir profili değiştir
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+tr: Bu bilgisayardaki bir profili değiştir (otomatik yedeği 7 gün saklanır)
+
+en: Replace the old launchers with the new shortcuts
+tr: Eski başlatıcıların yerine yeni kısayollar oluştur
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+tr: Eski başlatıcıların yerine yeni kısayollar oluştur (Windows VBScript’i kaldırdığında da çalışırlar)
+
+en: Replaced {0} with a backup
+tr: {0} profilinin yerine yedek geri yüklendi
+
+en: Restore
+tr: Geri yükle
+
+en: Restore as
+tr: Geri yükleme biçimi
+
+en: Restore from file
+tr: Dosyadan geri yükle
+
+en: Restore {0}
+tr: Geri yükle: {0}
+
+en: Restored as the new profile {0}
+tr: {0} adlı yeni profil olarak geri yüklendi
+
+en: Restored into {0}
+tr: Geri yükleme hedefi: {0}
+
+en: Restored profile
+tr: Geri yüklenen profil
+
+en: Restores you can undo
+tr: Geri alınabilen geri yüklemeler
+
+en: Restoring
+tr: Geri yükleniyor
+
+en: Restoring files
+tr: Dosyalar geri yükleniyor
+
+en: Resume in terminal
+tr: Terminalde devam et
+
+en: Resumed "{0}" in a terminal.
+tr: “{0}” oturumu terminalde sürdürüldü.
+
+en: Review
+tr: Gözden geçir
+
+en: Review in Clean up
+tr: Temizlik bölümünde incele
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+tr: Seçtiğiniz gün sayısından eski oturumlarda önceki hâle dönme (düzenlemeleri geri alma) olanağı.
+
+en: Running
+tr: Çalışıyor
+
+en: SAFE
+tr: GÜVENLİ
+
+en: Safe to clean
+tr: Güvenle temizlenebilir
+
+en: Save
+tr: Kaydet
+
+en: Save as Markdown
+tr: Markdown olarak kaydet
+
+en: Saved the notes of {0}.
+tr: {0} için notlar kaydedildi.
+
+en: Saved {0}
+tr: Kaydedildi: {0}
+
+en: Search titles and folders
+tr: Başlık ve klasör ara
+
+en: Select a session to see its details.
+tr: Ayrıntıları görmek için bir oturum seçin.
+
+en: Sep
+tr: Eyl
+
+en: Sessions
+tr: Oturumlar
+
+en: Sessions Claude will delete soon
+tr: Claude’un yakında sileceği oturumlar
+
+en: Sessions and settings (recommended)
+tr: Oturumlar ve ayarlar (önerilir)
+
+en: Sessions in the wrong Claude Code folder
+tr: Yanlış Claude Code klasöründeki oturumlar
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+tr: Oturumlar proje klasörlerinde açılır. Her klasörün bu bilgisayardaki konumunu seçin. Bir klasör bulunamazsa geri yükleme başlayamaz.
+
+en: Sessions that already exist
+tr: Zaten var olan oturumlar
+
+en: Sessions used in the last days, and a backup of the old ones.
+tr: Son günlerde kullanılan oturumlar ve eski oturumların bir yedeği.
+
+en: Settings that run programs
+tr: Program çalıştıran ayarlar
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+tr: Kabuk anlık görüntüleri, gönderilmeyi bekleyen telemetri, önbellekler ve sona ermiş oturumların kayıtları.
+
+en: Shortcuts
+tr: Kısayollar
+
+en: Shortcuts and launchers
+tr: Kısayollar ve başlatıcılar
+
+en: Show folder
+tr: Klasörü göster
+
+en: Show in folder
+tr: Klasörde göster
+
+en: Show in folder: {0}
+tr: Klasörde göster: {0}
+
+en: Show or hide {0}
+tr: Göster veya gizle: {0}
+
+en: Show the password
+tr: Parolayı göster
+
+en: Sign in to each profile with the account it used.
+tr: Her profilde daha önce o profilde kullanılan hesapla oturum açın.
+
+en: Signed in as {0}
+tr: Oturum açılan hesap: {0}
+
+en: Size
+tr: Boyut
+
+en: Skipped {0}
+tr: Atlandı: {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+tr: Bu oturumun bazı dosyaları okunamadığından yedeğe eklenmedi. Biraz sonra yeniden deneyin.
+
+en: Something is already at the original place: {0}
+tr: Özgün konumda zaten bir öğe var: {0}
+
+en: Sort by
+tr: Sıralama ölçütü
+
+en: Space needed: {0}
+tr: Gereken alan: {0}
+
+en: Standalone
+tr: Bağımsız sürüm
+
+en: Start anyway
+tr: Yine de başlat
+
+en: Started
+tr: Başlatıldı
+
+en: Status unknown
+tr: Durum bilinmiyor
+
+en: Step 1 of 4: Name and colour
+tr: Adım 1/4: Ad ve renk
+
+en: Step 1 of 6: What to back up
+tr: Adım 1/6: Yedeklenecekler
+
+en: Step 2 of 4: Options
+tr: Adım 2/4: Seçenekler
+
+en: Step 2 of 6: Where to keep it
+tr: Adım 2/6: Saklama konumu
+
+en: Step 3 of 4: Creating the profile
+tr: Adım 3/4: Profil oluşturma
+
+en: Step 3 of 6: Protect it
+tr: Adım 3/6: Yedeği koruma
+
+en: Step 4 of 4: Sign in
+tr: Adım 4/4: Oturum açma
+
+en: Step 4 of 6: Check
+tr: Adım 4/6: Denetim
+
+en: Step 5 of 6: Backing up
+tr: Adım 5/6: Yedekleme
+
+en: Step 6 of 6: Done
+tr: Adım 6/6: Bitti
+
+en: Step {0} of {1}
+tr: Adım {0}/{1}
+
+en: Stop
+tr: Durdur
+
+en: Stop the backup
+tr: Yedeklemeyi durdur
+
+en: Stopped. Nothing was deleted.
+tr: Durduruldu. Hiçbir şey silinmedi.
+
+en: Strength: fair
+tr: Parola gücü: orta
+
+en: Strength: good
+tr: Parola gücü: iyi
+
+en: Strength: strong
+tr: Parola gücü: güçlü
+
+en: Strength: weak
+tr: Parola gücü: zayıf
+
+en: Suggested folders:
+tr: Önerilen klasörler:
+
+en: Temporary files older than the days you choose.
+tr: Seçtiğiniz gün sayısından eski geçici dosyalar.
+
+en: Terminal (CLI)
+tr: =
+
+en: The Claude Code version in use
+tr: Kullanılan Claude Code sürümü
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+tr: Cowork dosya klasörü ({0}) Claude’un kendi verilerini veya yedekleme klasörünü de içerdiğinden yedeğe eklenemez. Cowork dosyalarını dışarıda bırakın veya Claude ayarlarında Cowork için ayrı bir klasör seçin.
+
+en: The app asks again at the next start.
+tr: Uygulama bir sonraki açılışta yeniden soracak.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+tr: Claude’un çalışıp çalışmadığı belirlenemedi. Biraz sonra yeniden deneyin.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+tr: Bu yedeğe {0} profilinin uygulama verileri (Code sekmesi ve Cowork oturumları, masaüstü ayarları) eklenmez. Profilin Claude Code oturumları ve ayarları yedeğe dahildir.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+tr: {0} profilinde Claude açık olduğundan uygulama verileri (Code sekmesi ve Cowork oturumları, masaüstü ayarları) dışarıda bırakıldı. Claude Code oturumları ve ayarları yedekte bulunuyor.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+tr: {0} için Claude açık olduğundan uygulama verileri (Code sekmesi ve Cowork oturumları, masaüstü ayarları) dışarıda bırakıldı. Claude Code oturumları ve ayarları yedekte bulunuyor.
+
+en: The app's record of the profile
+tr: Uygulamadaki profil kaydı
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+tr: {0} için oluşturulan otomatik yedek artık yok. Bu nedenle geri yükleme geri alınamaz. Hiçbir şey değiştirilmedi.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+tr: {0} profilinin otomatik yedeği eksik olduğu için klasörü eski yerine getirilemiyor. Başka hiçbir şey değiştirilmedi.
+
+en: The backup cannot be read: {0}
+tr: Yedek okunamıyor: {0}
+
+en: The backup could not be made, so nothing was deleted.
+tr: Yedek oluşturulamadığı için hiçbir şey silinmedi.
+
+en: The backup could not be made.
+tr: Yedek oluşturulamadı.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+tr: Yedekte manifest.json yok. Yedek bozuk veya bu uygulamayla oluşturulmamış.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+tr: Yedek güvenli olmayan bir dosya adı içeriyor ({0}). Bozuk olduğu veya zarar vermek amacıyla hazırlandığı için açılmayacak.
+
+en: The backup holds no profile named {0}.
+tr: Yedekte {0} adlı bir profil yok.
+
+en: The backup is cut short. It is damaged.
+tr: Yedek dosyası eksik kalmış ve bozuk.
+
+en: The backup is damaged at {0}.
+tr: Yedeğin şu kısmı bozuk: {0}.
+
+en: The backup is missing {0}.
+tr: Yedekte eksik olan öğe: {0}.
+
+en: The backup is too large to protect with a password.
+tr: Yedek, parolayla korunamayacak kadar büyük.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+tr: Önce oluşturulan yedek eksik. Bazı dosyalar okunamadı veya bu sırada Claude açıldı. Hiçbir şey silinmedi. Oluşturulan yedek saklandı.
+
+en: The backup was restored.
+tr: Yedek geri yüklendi.
+
+en: The backup was stopped. Nothing was kept.
+tr: Yedekleme durduruldu. Hiçbir şey saklanmadı.
+
+en: The backup's format version cannot be read. The backup is damaged.
+tr: Yedeğin biçim sürümü okunamıyor. Yedek bozuk.
+
+en: The backup's header is damaged.
+tr: Yedeğin başlığı bozuk.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+tr: Yedekteki manifest.json okunamıyor. Yedek bozuk.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+tr: Yedekteki manifest.json eksik bilgiler içeriyor. Yedek bozuk.
+
+en: The check could not be done.
+tr: Denetim yapılamadı.
+
+en: The check was stopped.
+tr: Denetim durduruldu.
+
+en: The checks could not run: {0}
+tr: Denetimler çalıştırılamadı: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+tr: Seçilen oturum artık bulunamıyor. Güncel oturum listesini görmek için F5’e basın.
+
+en: The clean could not be done.
+tr: Temizlik tamamlanamadı.
+
+en: The clean was stopped.
+tr: Temizlik durduruldu.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+tr: Geri yükleme sırasında değiştirilen profillerin 7 günden eski kopyaları.
+
+en: The file got shorter while it was copied: {0}
+tr: Dosya kopyalanırken boyutu küçüldü: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+tr: {0} üzerindeki boş alan okunamıyor. Yaklaşık {1} boş alan bulunduğundan emin olun.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+tr: İpucu yedek dosyasında korumasız saklanır. Parolanızı ipucuna yazmayın.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+tr: {0} profilinin simgesi veya kısayolları oluşturulamadı: {1}
+
+en: The largest sessions
+tr: En büyük oturumlar
+
+en: The logs of the last days.
+tr: Son günlerin günlükleri.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+tr: Ana profil buradan silinemez. Sıfırlamak için Claude’da Help > Troubleshooting > Reset App Data yolunu kullanın.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+tr: Claude’un ana klasörü hiçbir zaman taşınmamalıdır. Bu yüzden ana profil değiştirilemez. Bunun yerine “Ekle” seçeneğini seçin.
+
+en: The main profile is never deleted.
+tr: Ana profil hiçbir zaman silinmez.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+tr: Yeni yedek denetimi geçemedi ({0}). Yedek saklanmadı.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+tr: Yeni ad kartta ve kısayollarda görünür. Klasör adları değişmez.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+tr: {0} profilinin eski başlatma betiği artık hiçbir şey açmıyor. Temizlik bölümünde silinmiş profil kalıntılarını temizleyerek betiği kaldırabilirsiniz. Çalışan bir kısayol için profil kartında “Kısayolları yeniden oluştur” seçeneğini kullanın.
+
+en: The old scripts that opened the same profiles.
+tr: Aynı profilleri açan eski betikler.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+tr: {0} profilinin eski oturumları {1} konumuna yedeklendi ancak taşınamadı: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+tr: {0} profilinin eski oturumları yedeklenemedi. Hiçbir şey kaldırılmadı: {1}
+
+en: The password has a character that cannot be used. Type it again.
+tr: Parola kullanılamayan bir karakter içeriyor. Yeniden yazın.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+tr: Parola bu yedek için doğru değil. Doğru olduğundan eminseniz yedek dosyası bozuk olabilir.
+
+en: The password starts or ends with a space. That space is part of the password.
+tr: Parolanın başında veya sonunda boşluk var. Bu boşluk da parolaya dahildir.
+
+en: The passwords don't match.
+tr: Parolalar eşleşmiyor.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+tr: Profil hazır. Profili açıp kullanmak istediğiniz hesapla oturum açın.
+
+en: The profile {0} was not found on this PC.
+tr: Bu bilgisayarda {0} adlı profil bulunamadı.
+
+en: The profile {0} was not found. Press F5 and try again.
+tr: {0} adlı profil bulunamadı. F5’e basıp yeniden deneyin.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+tr: Profilin settings.json dosyası okunamadığı için değiştirilmedi.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+tr: Boyutlar ölçüldükten sonra profiller değiştiği için yeniden ölçüm yapıldı. Seçiminizi kontrol edip temizliği başlatın.
+
+en: The profiles could not be found. Press F5 and try again.
+tr: Profiller bulunamadı. F5’e basıp yeniden deneyin.
+
+en: The profiles have not been found yet. Try again in a moment.
+tr: Profiller henüz bulunamadı. Biraz sonra yeniden deneyin.
+
+en: The report could not be copied: {0}
+tr: Rapor kopyalanamadı: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+tr: Rapor panoya kopyalandı. Giriş klasörünüz, e-posta adresleriniz ve kullanıcı adınız rapordan çıkarıldı.
+
+en: The restore cannot start:
+tr: Geri yükleme başlatılamıyor:
+
+en: The restore could not be done. Everything was put back as it was.
+tr: Geri yükleme tamamlanamadı. Her şey önceki durumuna döndürüldü.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+tr: {0} hedefine yapılan geri yükleme geri alınır. Eklediği dosyalar 7 gün karantinada tutulur, değiştirdiği dosyaların önceki hâlleri geri gelir.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+tr: Geri yükleme durdu ancak {0} önceki durumuna getirilemedi: {1} Sorunu çözdükten sonra yedekleme sekmesinden işlemi geri alın.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+tr: Bu yedeği oluşturan geri yükleme artık geri alınamaz. Yedek 7 gün sonra silinir.
+
+en: The restore was cancelled. Nothing was changed.
+tr: Geri yükleme iptal edildi. Hiçbir şey değiştirilmedi.
+
+en: The restore was stopped. Everything was put back as it was.
+tr: Geri yükleme durduruldu. Her şey önceki durumuna getirildi.
+
+en: The restore's journal cannot be read.
+tr: Geri yüklemenin işlem günlüğü okunamıyor.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+tr: Yedekten çıkarılan dosyalar eksik olduğu için geri yükleme devam edemiyor. İşlemi geri alıp yeniden geri yükleyin.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+tr: {0} için saklanan kopya bozuk olduğundan eski yerine konamadı. Başka hiçbir şey değiştirilmedi.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+tr: {0} için saklanan kopya bozuk olduğu için geri yükleme durdu. Her şeyi önceki durumuna döndürmek için işlemi geri alın.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+tr: {0} oturumu Claude Code içinde açık olduğundan olduğu gibi bırakıldı.
+
+en: The settings file and its newest 3 copies.
+tr: Ayar dosyası ve en yeni 3 kopyası.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+tr: Bu uygulama taşındığı için {0} profilinin kısayolları çalışmıyor. “Düzelt” kısayolları yeniden oluşturur.
+
+en: The shortcuts this app made.
+tr: Bu uygulamanın oluşturduğu kısayollar.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+tr: Kısayollar uygulamanın bu kopyasını açar. Dosyayı taşıdıktan sonra da çalışmaları için uygulamayı Hakkında bölümünden bu bilgisayara yükleyin.
+
+en: The sizes could not be measured.
+tr: Boyutlar ölçülemedi.
+
+en: The start-up clean-up could not finish: {0}
+tr: Başlangıç temizliği tamamlanamadı: {0}
+
+en: The task was not started: little memory is free.
+tr: Boş bellek az olduğu için görev başlatılmadı.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+tr: İşaretli bölümler karantinaya alınır. Bu işlemi 7 gün boyunca Hakkında bölümünden geri alabilirsiniz.
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+tr: Silinen profilleri, oturumları ve temizlenen öğeleri geri getirebilmek için saklanan veriler. Şimdi kalıcı olarak silinecekler.
+
+en: The undo was not started.
+tr: Geri alma işlemi başlatılmadı.
+
+en: The undo was stopped.
+tr: Geri alma işlemi durduruldu.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+tr: {0} hedefine yapılan yarım geri yükleme beklemede. Uygulama bir sonraki açılışta yeniden soracak.
+
+en: The unfinished restore into {0} was finished.
+tr: {0} hedefine yapılan yarım geri yükleme tamamlandı.
+
+en: The unfinished restore into {0} was not changed.
+tr: {0} hedefine yapılan yarım geri yükleme olduğu gibi bırakıldı.
+
+en: The unfinished restore into {0} was undone.
+tr: {0} hedefine yapılan yarım geri yükleme geri alındı.
+
+en: The version Claude uses now, and any version a session is pinned to.
+tr: Claude’un şu anda kullandığı sürüm ve oturumların sabitlendiği sürümler.
+
+en: There are no profiles to bring in.
+tr: İçe aktarılacak profil yok.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+tr: “{0}” adlı bir Claude profili yok. Profillerinizi görmek için Profile Manager for Claude uygulamasını açın.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+tr: {0} üzerinde yeterli boş alan yok. Yedek için {1} gerekiyor, kullanılabilir alan {2}.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+tr: Bu profiller eski betiklerle oluşturulmuş. Burada görmek ve yeni kısayollarla açmak için içe aktarın. Hiçbir şey taşınmaz veya silinmez.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+tr: Claude’un bu sürümü verileri uygulamanın henüz tanımadığı bir biçimde saklıyor. Verilerinizi korumak için yedekleme, geri yükleme ve silme devre dışı bırakıldı.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+tr: Bu Claude sürümünün veri saklama biçimi henüz tanınmıyor. Verilerinizi korumak için yedekleme, geri yükleme, temizlik ve silme devre dışı bırakıldı. Bu uygulama için güncelleme olup olmadığını denetleyin.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+tr: Uygulama bu bilgisayarda Claude’un dosya düzenini tanımıyor. Bu nedenle hiçbir şeyi değiştirmiyor.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+tr: Uygulama Claude içinden başlatıldığı için Windows dosyalarınızı uygulamaya farklı gösteriyor.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+tr: Uygulama Claude içinden başlatıldığı için Windows dosyalarınızı uygulamaya farklı gösteriyor. Uygulamayı doğru şekilde yeniden açın.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+tr: Uygulama Claude içinden başlatıldığı için Windows dosyalarınızı uygulamaya farklı gösteriyor. Başlat menüsünden veya kısayolundan yeniden açıp profili tekrar ekleyin.
+
+en: This backup is protected with a password.
+tr: Bu yedek parolayla korunuyor.
+
+en: This backup is protected with a password. Enter its password to open it.
+tr: Bu yedek parolayla korunuyor. Açmak için yedeğin parolasını girin.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+tr: Bu yedeğin parola koruma yöntemi bu sürümde desteklenmiyor. Yedeği açmak için uygulamayı güncelleyin.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+tr: Bu yedek uygulamanın daha yeni bir sürümüyle oluşturulmuş. Yedeği açmak için uygulamayı güncelleyin.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+tr: Bu yedek bu bilgisayarda bu uygulamayla oluşturulmamış. Bu ayarlar bilgisayarınızda program çalıştırabilir. Yalnızca işaretlediğiniz ayarlar geri yüklenir.
+
+en: This check could not run: {0}
+tr: Bu denetim çalıştırılamadı: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+tr: Bu işlem {0} öğesini kalıcı olarak siler. Geri alınamaz.
+
+en: This drive has little free space left.
+tr: Bu sürücüde çok az boş alan kaldı.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+tr: Bu sürücü FAT32 kullanıyor. FAT32, 4 GB üzerindeki dosyaları saklayamaz.
+
+en: This file is not a backup made by this app, or it is damaged.
+tr: Bu dosya bu uygulamayla oluşturulmuş bir yedek değil veya dosya bozuk.
+
+en: This file is not a backup made by this app.
+tr: Bu dosya bu uygulamayla oluşturulmuş bir yedek değil.
+
+en: This file is not a password-protected backup, or its start is damaged.
+tr: Bu dosya parolayla korunan bir yedek değil veya dosyanın başı bozuk.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+tr: Bu klasör Claude verileriyle aynı sürücüde. Sürücü arızalanırsa yedek de kaybolur.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+tr: Bu klasör bulutla eşitleniyor (OneDrive, Dropbox veya Google Drive). Yedek de buluta yüklenecek. Yedeği korumak istiyorsanız parola kullanın.
+
+en: This item is on another drive than the app's data folder: {0}
+tr: Bu öğe, uygulamanın veri klasöründen başka bir sürücüdedir: {0}
+
+en: This password doesn't open the backup.
+tr: Bu parola yedeği açmıyor.
+
+en: This profile has no Claude Code folder.
+tr: Bu profilin Claude Code klasörü yoktur.
+
+en: This profile has no Claude desktop folder.
+tr: Bu profilin Claude masaüstü klasörü yok.
+
+en: This profile name cannot be used. Choose another one.
+tr: Bu profil adı kullanılamaz. Başka bir ad seçin.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+tr: Bu profilde {0} hesabıyla oturum açıldı. Başka bir profil aynı hesabı kullandığı için iki profilde de aynı sohbetler görünür. Claude’dan çıkış yapıp diğer hesapla giriş yapın.
+
+en: This restore has finished. Undo it from the list of finished restores.
+tr: Bu geri yükleme tamamlandı. Tamamlanmış geri yüklemeler listesinden geri alabilirsiniz.
+
+en: This restore has not finished. Finish or undo it first.
+tr: Bu geri yükleme henüz bitmedi. Önce tamamlayın veya geri alın.
+
+en: This session is open in Claude Code right now. Close it there first.
+tr: Bu oturum şu anda Claude Code içinde açık. Önce orada kapatın.
+
+en: Tick at least one part to delete.
+tr: Silinecek en az bir bölümü işaretleyin.
+
+en: Title
+tr: Başlık
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+tr: {0} profilinin kısayollarını eklemek için profil kartında “Kısayolları yeniden oluştur” seçeneğini kullanın.
+
+en: Transcript
+tr: Konuşma kaydı
+
+en: Transcript missing
+tr: Konuşma kaydı eksik
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+tr: Yedekteki iki profilin hedefi de {0}. Birine farklı bir hedef seçin.
+
+en: Type
+tr: Tür
+
+en: Type a full folder path, for example D:\Claude Backups.
+tr: Örneğin D:\Claude Backups gibi tam bir klasör yolu yazın.
+
+en: Type a name for the new profile.
+tr: Yeni profil için bir ad yazın.
+
+en: Type a number of days from 1 to 3650.
+tr: 1 ile 3650 arasında bir gün sayısı yazın.
+
+en: Type the password again
+tr: Parolayı yeniden yazın
+
+en: Type {0} to confirm:
+tr: Onaylamak için {0} yazın:
+
+en: Type {0} to delete them for good.
+tr: Bunları kalıcı olarak silmek için {0} yazın.
+
+en: Undid the restore into {0}.
+tr: {0} hedefine yapılan geri yükleme geri alındı.
+
+en: Undo
+tr: Geri al
+
+en: Undo completes it, so everything is as it was before the restore.
+tr: “Geri al” işlemi tamamlar ve her şeyi geri yüklemeden önceki durumuna döndürür.
+
+en: Undo history
+tr: Geri alma geçmişi
+
+en: Undo history (Claude Code's file history)
+tr: Geri alma geçmişi (Claude Code dosya geçmişi)
+
+en: Undo history (Claude Code's file history) · {0}
+tr: Geri alma geçmişi (Claude Code dosya geçmişi) · {0}
+
+en: Undo history of the last days.
+tr: Son günlerin geri alma geçmişi.
+
+en: Undo restore
+tr: Geri yüklemeyi geri al
+
+en: Undo the restore
+tr: Geri yüklemeyi geri al
+
+en: Undo the restore that made {0}
+tr: {0} yedeğini oluşturan geri yüklemeyi geri al
+
+en: Undo: {0}
+tr: Geri al: {0}
+
+en: Undoing
+tr: Geri alınıyor
+
+en: Undoing the restore
+tr: Geri yükleme geri alınıyor
+
+en: Undoing the restore into {0}
+tr: {0} hedefine yapılan geri yükleme geri alınıyor
+
+en: Undone restore into {0}
+tr: {0} hedefine yapılan geri yükleme geri alındı
+
+en: Unknown profiles
+tr: Bilinmeyen profiller
+
+en: Unpack
+tr: Paketi aç
+
+en: Unpack a file from another PC
+tr: Başka bir bilgisayardan gelen paketi aç
+
+en: Unpack the file, choose where your project folders are, then sign in.
+tr: Paketi açın, proje klasörlerinizin konumlarını seçin ve oturum açın.
+
+en: Unpacking the backup
+tr: Yedek paketi açılıyor
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+tr: Bu profilde gönderilmeyi bekleyen iletiler gönderilmeyecek. Çalışan Code veya Cowork görevleri de duracak.
+
+en: Use a password for backups (recommended)
+tr: Yedekler için parola kullan (önerilir)
+
+en: Use at most 40 characters.
+tr: En fazla 40 karakter kullanın.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+tr: Yalnız harf, rakam, boşluk, - ve _ kullanın. İlk karakter harf veya rakam olmalıdır.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+tr: Birden çok Claude hesabını yan yana kullanın, oturumlarınızı yedekleyin ve taşıyın.
+
+en: Use the one in the backup
+tr: Yedektekini kullan
+
+en: Wait until the running task finishes, then change the language.
+tr: Çalışan görevin bitmesini bekleyip dili değiştirin.
+
+en: Waiting for sign-in…
+tr: Oturum açılması bekleniyor…
+
+en: Was:
+tr: Önceki değer:
+
+en: Welcome
+tr: Hoş geldiniz
+
+en: Welcome to Profile Manager for Claude
+tr: Profile Manager for Claude uygulamasına hoş geldiniz
+
+en: What Claude uses on this PC
+tr: Claude’un bu bilgisayarda kullandığı alan
+
+en: What doesn't move
+tr: Neler taşınmaz
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+tr: Yedeğe girecek öğeler ve boyutları. Önbellekler, programlar ve Cowork sanal makinesi hiçbir zaman eklenmez. Claude bunları yeniden indirir.
+
+en: What moves
+tr: Neler taşınır
+
+en: What to keep
+tr: Neler saklansın
+
+en: What's inside
+tr: İçindekiler
+
+en: Where Claude keeps each profile
+tr: Claude’un profilleri sakladığı konumlar
+
+en: Where is {0} on this PC?
+tr: Bu PC'de {0} nerede?
+
+en: Where it goes
+tr: Nereye gider
+
+en: Where it is
+tr: Konumu
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+tr: Windows, Claude paket klasöründe bu adda bir profil saklıyor. Başka bir ad seçin.
+
+en: Windows keeps this profile inside Claude's package folder
+tr: Windows bu profili Claude paket klasöründe saklıyor
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+tr: Windows, {0} verisini Claude paket klasöründe saklıyor. Claude’u kaldırmak bu veriyi siler. Şimdi yedekleyin. Klasör dışına taşıma desteği sonraki bir sürümde gelecek.
+
+en: YOUR CALL
+tr: SİZ KARAR VERİN
+
+en: You decide: each says what you keep and what you lose.
+tr: Karar sizin. Her öğede nelerin korunacağı ve nelerin kaybedileceği belirtilir.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+tr: Bir profiliniz var. İkinci bir Claude hesabını bununla birlikte kullanmak için yeni bir profil ekleyin.
+
+en: You keep
+tr: Sakladıklarınız
+
+en: You lose
+tr: Kaybedecekleriniz
+
+en: Your Code sessions and their history
+tr: Code oturumlarınız ve geçmişleri
+
+en: Your call
+tr: Siz karar verin
+
+en: Your chats, sessions, settings and sign-in.
+tr: Sohbetleriniz, oturumlarınız, ayarlarınız ve oturum açma bilgileriniz.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+tr: Claude Code oturumlarının saklama süresini kuruluşunuz belirliyor ({0} gün). Bu uygulama süreyi değiştiremez.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+tr: Claude Code oturumlarının saklama süresini kuruluşunuz belirliyor. Bu uygulama süreyi değiştiremez.
+
+en: Your profiles are ready.
+tr: Profilleriniz hazır.
+
+en: Your profiles as they are now.
+tr: Profillerinizin şu anki hâli.
+
+en: Your project folders: copy them yourself
+tr: Proje klasörleriniz: bunları kendiniz kopyalayın
+
+en: Your sessions, settings, skills and sign-in.
+tr: Oturumlarınız, ayarlarınız, becerileriniz ve oturum açma bilgileriniz.
+
+en: Your sign-in: you sign in again on the new PC
+tr: Oturum açma bilgileriniz: yeni bilgisayarda yeniden oturum açarsınız
+
+en: a file that is never cleaned
+tr: Asla temizlenmeyen bir dosya
+
+en: a name Windows cannot use
+tr: Windows’un kullanamadığı bir ad
+
+en: a shortcut that is not ours
+tr: bu uygulamanın oluşturmadığı kısayol
+
+en: a top-level folder
+tr: üst düzey bir klasör
+
+en: an existing transcript is never overwritten
+tr: mevcut bir konuşma kaydının üzerine hiçbir zaman yazılmaz
+
+en: app data skipped
+tr: uygulama verileri atlandı
+
+en: app temp
+tr: geçici uygulama dosyaları
+
+en: browser storage
+tr: tarayıcı depolama alanı
+
+en: build or tool settings in the Cowork folder
+tr: Cowork klasöründeki derleme veya araç ayarları
+
+en: cache
+tr: önbellek
+
+en: caches and logs
+tr: önbellekler ve günlükler
+
+en: credential helper
+tr: kimlik bilgisi yardımcısı
+
+en: days
+tr: gün
+
+en: empty path
+tr: boş yol
+
+en: environment variables
+tr: ortam değişkenleri
+
+en: file of a kind that may run programs, in the Cowork folder
+tr: Cowork klasöründe program çalıştırabilecek türde bir dosya
+
+en: file suggestion
+tr: dosya önerisi
+
+en: files in the Cowork folder are only added, never replaced
+tr: Cowork klasörüne yalnızca yeni dosyalar eklenir, var olanların üzerine yazılmaz
+
+en: folder trust
+tr: klasör güveni
+
+en: global state copies
+tr: genel durum verilerinin kopyaları
+
+en: hidden or settings file in the Cowork folder
+tr: Cowork klasöründe gizli dosya veya ayar dosyası
+
+en: hook
+tr: olay kancası
+
+en: hook file
+tr: olay kancası dosyası
+
+en: identity
+tr: kimlik
+
+en: installer
+tr: kurulum programı
+
+en: invalid path
+tr: geçersiz yol
+
+en: just now
+tr: az önce
+
+en: locks
+tr: kilitler
+
+en: measuring…
+tr: ölçülüyor…
+
+en: missing
+tr: eksik
+
+en: no backup yet
+tr: Henüz yedekleme yok
+
+en: none running
+tr: çalışan yok
+
+en: not a file the app may write
+tr: uygulamanın yazmasına izin verilen bir dosya değil
+
+en: not a new profile's folder
+tr: Yeni bir profilin klasörü değil
+
+en: not a place a restore writes to
+tr: geri yükleme sırasında yazılabilecek bir konum değil
+
+en: not a registered cleanup item
+tr: kayıtlı bir temizlik öğesi değil
+
+en: not in the allow-list
+tr: izin verilenler listesinde yok
+
+en: not one of the chosen sessions
+tr: seçilen oturumlardan biri değil
+
+en: not part of an extra profile
+tr: Ekstra bir profilin parçası değil
+
+en: not the app's install folder
+tr: Uygulamanın yükleme klasörü değil
+
+en: on this PC
+tr: Bu PC'de
+
+en: path contains ..
+tr: yol iki nokta (..) içeriyor
+
+en: permission mode
+tr: İzin modu
+
+en: permission rule
+tr: İzin kuralı
+
+en: plugin
+tr: eklenti
+
+en: plugin file
+tr: eklenti dosyası
+
+en: program files of Windows apps
+tr: Windows uygulamalarının program dosyaları
+
+en: programs and VM
+tr: programlar ve VM
+
+en: reached through a link
+tr: bağlantı üzerinden ulaşıldı
+
+en: refused
+tr: reddedildi
+
+en: scheduled task
+tr: zamanlanmış görev
+
+en: scheduled tasks
+tr: zamanlanmış görevler
+
+en: settings file that cannot be checked
+tr: denetlenemeyen ayar dosyası
+
+en: sign-in
+tr: oturum açma
+
+en: sign-in data is never cleaned
+tr: oturum açma verileri temizlik sırasında hiçbir zaman silinmez
+
+en: skill, agent or command that runs programs
+tr: program çalıştıran beceri, aracı veya komut
+
+en: skill, agent or command with settings beyond name and description
+tr: ad ve açıklama dışında ayarlar içeren beceri, aracı veya komut
+
+en: status line
+tr: durum satırı
+
+en: text in an encoding that was not checked
+tr: karakter kodlaması denetlenmemiş metin
+
+en: the Cowork folder has no place on this PC
+tr: bu bilgisayarda Cowork klasörü için konum belirtilmemiş
+
+en: the main profile
+tr: ana profil
+
+en: the main profile is never deleted
+tr: ana profil hiçbir zaman silinmez
+
+en: the main profile's folder is never moved
+tr: ana profilin klasörü hiçbir zaman taşınmaz
+
+en: the session "{0}"
+tr: “{0}” oturumu
+
+en: too big to read its projects map
+tr: proje konumları okunamayacak kadar büyük
+
+en: two files of the backup go to the same place
+tr: yedekteki iki dosya aynı konuma yazılacak
+
+en: undo history (not ticked)
+tr: geri alma geçmişi (seçilmedi)
+
+en: unknown intent
+tr: bilinmeyen işlem amacı
+
+en: up to {0}
+tr: en fazla {0}
+
+en: use this folder
+tr: bu klasörü kullan
+
+en: version unknown
+tr: sürüm bilinmiyor
+
+en: yesterday
+tr: dün
+
+en: {0} GB
+tr: =
+
+en: {0} GB free on {1}
+tr: {1} üzerinde {0} GB boş
+
+en: {0} KB
+tr: =
+
+en: {0} MB
+tr: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+tr: {0} zaten var ve geri yüklenen dosya değil. Bu nedenle geri yükleme burada durdu.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+tr: {0} okunamıyor. Sürücüyü bağlayın veya başka bir klasör seçin.
+
+en: {0} cannot be read. Is the drive connected?
+tr: {0} okunamıyor. Sürücü bağlı mı?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+tr: {0} proje klasörü olarak kullanılamaz. Bu bilgisayardaki bir sürücüden klasör seçin.
+
+en: {0} could not be removed: {1}
+tr: {0} kaldırılamadı: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+tr: Geri alınabilmesi için saklanan {0} silinmiş öğe var. Bunlar kalıcı olarak silinecek ve artık geri getirilemeyecek. Devam etmek için {0} yazın.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+tr: Yedekteki {0} dosya bozuk olduğu için hiçbir şey geri yüklenmedi.
+
+en: {0} free on {1}
+tr: {1} üzerinde {0} boş
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+tr: {0} geri yükleniyor. Geri yükleme bittikten sonra yeniden açın.
+
+en: {0} is damaged: {1}
+tr: {0} hasarlı: {1}
+
+en: {0} is missing, so the restore cannot go on.
+tr: {0} eksik, bu yüzden geri yükleme devam edemez.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+tr: {0}, uygulama veri klasörüyle aynı sürücüde olmadığı için karantinaya taşınamıyor. Başka hiçbir şey değiştirilmedi.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+tr: {0}, uygulama veri klasörüyle aynı sürücüde olmadığı için karantinaya taşınamıyor. Hiçbir şey değiştirilmedi.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+tr: {0}, uygulama verileriyle aynı sürücüde olmadığı için geri alma amacıyla saklanamıyor. Oturum olduğu gibi bırakıldı.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+tr: {0} açık. Cowork oturumlarının ve ayarlarının da eklenmesi için kapatın.
+
+en: {0} restored
+tr: {0} geri yüklendi
+
+en: {0} running
+tr: {0} çalışıyor
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+tr: {0} oturum Claude’un saklama süresini aşmış. Bu nedenle Claude bunları geri yüklemeden kısa süre sonra siler.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+tr: {1} profiline ait {0} oturum ana Claude Code klasörüne kaydedildiği için profil bunları açamıyor. Bir Claude güncellemesi buna yol açabilir. “Düzelt” oturumları profilin kendi klasörüne kopyalar. Özgün dosyalar yerinde kalır.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+tr: Claude, {1} kapsamındaki {0} oturumu 7 gün içinde silecek. “Daha uzun sakla” seçeneği bu profillerin oturum saklama süresini uzatır.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+tr: {0} oturum veya dosya hem bu bilgisayarda hem de yedekte var, ancak içerikleri farklı.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+tr: {0} oturum 7 gün içinde silinecek. Bunları yedekleyin.
+
+en: {0} skipped.
+tr: {0} atlandı.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+tr: {0} sürücüsü FAT32 kullanıyor ve 4 GB üzerindeki dosyaları saklayamaz. Bu yedek, boyutu {1} değerine ulaşabilecek tek bir dosyadır. NTFS veya exFAT biçiminde bir sürücü seçin.
+
+en: {0} was deleted.
+tr: {0} silindi.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+tr: {0} karantinaya alındı. Bu işlemi 7 gün boyunca Hakkında bölümünden geri alabilirsiniz.
+
+en: {0} · {1}
+tr: =
+
+en: {0} · {1} · {2}
+tr: =
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+tr: {0} · {1}. Komut (uygulama yürütme diğer adı) kapalı olduğu için profiller bunu açamıyor. Ayarlar > Uygulamalar > Gelişmiş uygulama ayarları > Uygulama yürütme diğer adları bölümünde etkinleştirin.
+
+en: {0} → a new profile, {1}
+tr: {0} → yeni profil: {1}
+
+en: {0} → added to {1}
+tr: {0} → eklendiği profil: {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+tr: {0} → {1} profilinin yerini alır ({1} profilinin otomatik yedeği 7 gün saklanır)
+
+en: {0}/s
+tr: =
+
+en: {0}: {1}
+tr: =
+
+en: {0}: {1} sessions in {2} projects
+tr: {0}: {2} projede {1} oturum
+
+en: {0}: {1}.
+tr: =
+
+en: ✓ {0} selected
+tr: ✓ {0} seçildi
+
+en: About {0} minutes left
+tr: Yaklaşık {0} dakika kaldı | Yaklaşık {0} dakika kaldı
+
+en: Claude deletes this in {0} days
+tr: Claude bunu {0} gün içinde silecek | Claude bunu {0} gün içinde silecek
+
+en: Found {0} profiles.
+tr: {0} profil bulundu. | {0} profil bulundu.
+
+en: {0} days ago
+tr: {0} gün önce | {0} gün önce
+
+en: {0} files
+tr: {0} dosya | {0} dosya
+
+en: {0} files changed since the restore go to the quarantine too.
+tr: Geri yüklemeden bu yana değişen {0} dosya da karantinaya alınacak. | Geri yüklemeden bu yana değişen {0} dosya da karantinaya alınacak.
+
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+tr: O zamandan beri {0} dosya değişti. İşlemi geri alırsanız bu dosyalar da diğerleriyle birlikte karantinaya alınır. | O zamandan beri {0} dosya değişti. İşlemi geri alırsanız bu dosyalar da diğerleriyle birlikte karantinaya alınır.
+
+en: {0} folders are left over from deleted profiles.
+tr: Silinen profillerden {0} klasör kaldı. | Silinen profillerden {0} klasör kaldı.
+
+en: {0} hours ago
+tr: {0} saat önce | {0} saat önce
+
+en: {0} minutes ago
+tr: {0} dakika önce | {0} dakika önce
+
+en: {0} sessions
+tr: {0} oturum | {0} oturum
+
+en: {0} things need attention.
+tr: {0} öğe ilginizi gerektiriyor. | {0} öğe ilginizi gerektiriyor.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+tr: Bir geri yükleme yarım kaldı. Uygulamayı açıp geri yüklemeyi tamamlayın veya geri alın. Ardından uygulamayı kaldırın.
+
+en: A task is running. Wait until it finishes, then uninstall.
+tr: Bir görev çalışıyor. Bitmesini bekleyin, ardından uygulamayı kaldırın.
+
+en: Activity history
+tr: Etkinlik geçmişi
+
+en: Brought back: {0}
+tr: Geri getirildi: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+tr: Sohbetler bu bilgisayarda değil, çevrimiçi Claude hesabınızda saklanır. Aynı hesapla oturum açılan tüm profillerde görünürler. Bir kopyasını almak için Claude’un resmî dışa aktarma özelliğini kullanın.
+
+en: Check for updates
+tr: Güncelleştirmeleri denetle
+
+en: Check for updates once a day
+tr: Güncelleştirmeleri günde bir kez denetle
+
+en: Checking for updates…
+tr: Güncelleştirmeler denetleniyor…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+tr: Cowork sanal makinesini Claude yönetir ve ona yeniden ihtiyaç duyabilir. Bu nedenle uygulama sanal makineyi olduğu gibi bırakır.
+
+en: Could not check for updates: {0}
+tr: Güncelleştirmeler denetlenemedi: {0}
+
+en: Delete them
+tr: Bunları sil
+
+en: Delete them for good
+tr: Bunları kalıcı olarak sil
+
+en: Deleted items and automatic backups
+tr: Silinmiş öğeler ve otomatik yedekler
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+tr: Silinen profiller, oturumlar ve temizlikte kaldırılan bazı öğeler burada 7 gün saklanır. Ardından kalıcı olarak silinir.
+
+en: Downloading the update…
+tr: Güncelleştirme indiriliyor…
+
+en: Downloading the update… {0}%
+tr: Güncelleştirme indiriliyor… %{0}
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+tr: Her profilin kendi Claude oturumu vardır. Profilde kullanmak istediğiniz hesapla bir kez giriş yapın. Sonraki açılışlarda oturum açık kalır.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+tr: GNU Genel Kamu Lisansı v3 (yalnızca sürüm 3) ve 7. bölümdeki ek koşullar kapsamında özgür ve açık kaynaklı yazılımdır. “Claude”, Anthropic’in ticari markasıdır.
+
+en: GitHub did not say which release is the latest.
+tr: GitHub en son sürümün hangisi olduğunu bildirmedi.
+
+en: Install on this PC
+tr: Bu bilgisayara yükle
+
+en: Installed for your user in {0}.
+tr: Kullanıcı hesabınız için şu konuma yüklendi: {0}.
+
+en: Installed in {0}.
+tr: Yükleme konumu: {0}.
+
+en: Installing is for Windows only.
+tr: Kurulum yalnızca Windows’ta kullanılabilir.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+tr: Bu durumda yedeği hiç kimse açamaz, bu uygulama bile. Yeni bir yedek oluşturun ve parolasını güvenli bir yerde saklayın.
+
+en: Nothing has happened yet.
+tr: Henüz bir işlem yapılmadı.
+
+en: Nothing is kept for undo.
+tr: Geri almak için saklanan öğe yok.
+
+en: Open the log folder
+tr: Günlük klasörünü aç
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+tr: Profile Manager for Claude hâlâ açık. Kapatın ve kaldırmayı yeniden deneyin.
+
+en: Profile Manager for Claude was removed.
+tr: Profile Manager for Claude kaldırıldı.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+tr: Profile Manager for Claude bu bilgisayardan kaldırılsın mı? Profilleriniz ve Claude verileriniz korunur.
+
+en: Remove them
+tr: Bunları kaldır
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+tr: Çalıştığı konum: {0}. İndirdiğiniz dosyayı taşısanız veya silseniz de kısayolların çalışması için uygulamayı yükleyin.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+tr: Uygulama geri alma için silinmiş öğeleri ({0}) ve otomatik yedekleri ({1}) saklıyor. Bunlar saklansın mı, kalıcı olarak silinsin mi?
+
+en: The download does not match its SHA-256, so it was deleted.
+tr: İndirilen dosya beklenen SHA-256 değeriyle eşleşmediği için silindi.
+
+en: The download is larger than 200 MB.
+tr: İndirilecek dosya 200 MB sınırını aşıyor.
+
+en: The download is not on GitHub.
+tr: İndirilecek dosya GitHub üzerinde değil.
+
+en: The download is smaller than 1 MB.
+tr: İndirilecek dosya 1 MB değerinden küçük.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+tr: {0} sürümünün indirilecek dosyası beklenen boyutta değil. Bu nedenle kullanılmayacak.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+tr: {0} sürümünün indirilecek dosyası GitHub üzerinde olmadığı için kullanılmayacak.
+
+en: The downloaded file is not version {0}, so it was deleted.
+tr: İndirilen dosya {0} sürümü olmadığı için silindi.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+tr: Profil kısayolları (“Claude <name>”) Claude’u bu uygulama aracılığıyla açar. Uygulamayı kaldırırsanız kısayollar çalışmaz. Onlar da kaldırılsın mı?
+
+en: The update could not be downloaded.
+tr: Güncelleştirme indirilemedi.
+
+en: The update could not be downloaded: {0}
+tr: Güncelleştirme indirilemedi: {0}
+
+en: The update could not be installed: {0}
+tr: Güncelleştirme yüklenemedi: {0}
+
+en: The update feed must be an https address or a file on this PC.
+tr: Güncelleştirme kaynağı bir https adresi veya bu bilgisayardaki bir dosya olmalıdır.
+
+en: The update installs when the running task or restore has finished. Try again then.
+tr: Güncelleştirme, çalışan görev veya geri yükleme bittikten sonra yüklenebilir. İşlem bitince yeniden deneyin.
+
+en: This copy was built on this PC, so it does not update itself.
+tr: Bu kopya bu bilgisayarda derlendiği için kendini güncellemez.
+
+en: Type the number shown.
+tr: Gösterilen sayıyı yazın.
+
+en: Uninstall
+tr: Kaldır
+
+en: Uninstall Profile Manager for Claude
+tr: Profile Manager for Claude uygulamasını kaldır
+
+en: Uninstall…
+tr: Kaldır…
+
+en: Unofficial – not made by Anthropic.
+tr: Resmî bir uygulama değildir. Anthropic tarafından geliştirilmemiştir.
+
+en: Update now
+tr: Şimdi güncelle
+
+en: Updated to version {0}.
+tr: {0} sürümüne güncelleştirildi.
+
+en: Updates
+tr: Güncelleştirmeler
+
+en: Version {0}
+tr: Sürüm {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+tr: {0} sürümünün SHA-256 satırı bulunmadığı için bu sürüm kullanılmaz.
+
+en: Version {0} is available.
+tr: {0} sürümü kullanılabilir.
+
+en: What if I forget a backup's password?
+tr: Yedek parolasını unutursam ne olur?
+
+en: Where are my Chat conversations?
+tr: Chat sekmesindeki sohbetlerim nerede?
+
+en: Why can't the Cowork VM be deleted here?
+tr: Cowork sanal makinesi neden buradan silinemiyor?
+
+en: Why do all profiles share one taskbar icon?
+tr: Tüm profiller neden aynı görev çubuğu simgesini kullanıyor?
+
+en: Why must I sign in again in a new profile?
+tr: Neden yeni bir profilde tekrar oturum açmalıyım?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+tr: Windows aynı programın pencerelerini gruplar. Tüm profiller aynı Claude uygulamasını çalıştırdığı için görev çubuğunda tek düğme kullanırlar.
+
+en: You have the latest version.
+tr: En son sürümü kullanıyorsunuz.
+
+en: Your profiles and Claude's data are still there.
+tr: Profilleriniz ve Claude verileriniz korunuyor.
+
+en: {0}  ·  {1}
+tr: =
+
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+tr: {0} öğe kalıcı olarak silinecek ve geri getirilemeyecek. Onaylamak için {0} yazın. | {0} öğe kalıcı olarak silinecek ve geri getirilemeyecek. Onaylamak için {0} yazın.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+tr: Bu yedek oturum açma bilgilerini de saklar. Bu bilgisayara geri yüklediğinizde yeniden oturum açmanız gerekmez. Parola gerektirir ve yalnızca bu bilgisayarda çalışır.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+tr: Yedek dosyası parolayla korunur. Parola olmadan kimse açamaz, bu uygulama bile.
+
+en: About
+tr: Hakkında
+
+en: BACKUP
+tr: YEDEKLEME
+
+en: Back up before big changes
+tr: Büyük değişikliklerden önce yedek alın
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+tr: Bir profili silmeden veya yeni bilgisayara taşınmadan önce Yedekleme ve taşıma sekmesinde yedek oluşturun. Yedeği Windows’un yüklü olduğu sürücüden farklı bir sürücüde saklayın.
+
+en: Can I undo a delete or a clean up?
+tr: Silme veya temizleme işlemini geri alabilir miyim?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+tr: Claude eski yerel oturumları bir süre sonra siler. Oturumlar sekmesi yakında silinecek olanları işaretler. Böylece önceden yedeklerini alabilirsiniz.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+tr: Claude önbellekleri, günlükleri ve eski sürümleri saklar. Temizlik sekmesi bunların boyutunu ölçer ve yalnızca işaretlediklerinizi temizler.
+
+en: Click a question to see the answer.
+tr: Yanıtı görmek için bir soruya tıklayın.
+
+en: Close Claude before you change a profile
+tr: Bir profili değiştirmeden önce Claude’u kapatın
+
+en: Could not open the user guide: {0}
+tr: Kullanıcı kılavuzu açılamadı: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+tr: Silinmiş profiller ve oturumlar “Geri alınabilen silinmiş öğeler” bölümünde 7 gün saklanır. Bu süre içinde geri getirilebilirler.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+tr: Silinen profiller, oturumlar ve temizlenen bazı öğeler Hakkında > Geri alınabilen silinmiş öğeler bölümünde 7 gün saklanır. “Geri al” ile bunları geri getirebilirsiniz. Önbellekler, günlükler ve geçici dosyalar hemen silinir.
+
+en: Does the app read my chats or send my data anywhere?
+tr: Uygulama sohbetlerimi okuyor mu veya verilerimi bir yere gönderiyor mu?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+tr: Her profilin masaüstünde ve Başlat menüsünde “Claude <name>” adlı bir kısayolu vardır. Claude’u başka bir şekilde başlatırsanız ana profil açılır.
+
+en: Free space in Clean up
+tr: Temizlik sekmesinden yer açın
+
+en: Frequently asked questions
+tr: Sık sorulan sorular
+
+en: How Profile Manager for Claude keeps you safe
+tr: Profile Manager for Claude verilerinizi nasıl korur?
+
+en: How do I add a profile?
+tr: Bir profil nasıl ekleyebilirim?
+
+en: How do I continue a session?
+tr: Bir oturuma nasıl devam ederim?
+
+en: How do I find a session?
+tr: Bir oturumu nasıl bulurum?
+
+en: How do I move my profiles to a new PC?
+tr: Profillerimi yeni bir PC'ye nasıl taşıyabilirim?
+
+en: How do I remove the app?
+tr: Uygulamayı nasıl kaldırırım?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+tr: Uygulamayı yüklediyseniz Hakkında bölümündeki “Kaldır…” seçeneğini veya Windows Ayarları > Uygulamalar yolunu kullanın. Yüklemediyseniz indirdiğiniz dosyayı silin. Her iki durumda da profilleriniz ve Claude verileriniz korunur.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+tr: Uygulama ayarları, profil listesi, etkinlik geçmişi ve geri alma için saklanan silinmiş öğeler %LOCALAPPDATA%\ClaudeProfileManager klasöründedir. Yedekler seçtiğiniz klasöre kaydedilir.
+
+en: It does not change a profile's data while its Claude is open.
+tr: Bir profilin Claude uygulaması açıkken o profilin verileri değiştirilmez.
+
+en: It never deletes or moves the main profile's folders.
+tr: Ana profilin klasörlerini hiçbir zaman silmez veya taşımaz.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+tr: Uygulama oturum açma belirteçlerinizi veya parolalarınızı asla okumaz. Oturum açma bilgileri yalnızca parola gerektiren “Bu bilgisayar için tam kopya” seçeneğinde yedeğe eklenir.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+tr: Başlıkları ve boyutları göstermek için bu bilgisayardaki oturum dosyalarını okur. Oturum açma belirteçlerini asla okumaz. Hiçbir yere veri göndermez. Yalnızca yeni sürüm olup olmadığını sorar; bu denetimi kapatabilirsiniz.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+tr: Sizin veya bilgisayarınız hakkında hiçbir bilgi göndermez. Yalnızca GitHub’a yeni bir sürüm olup olmadığını sorar. Bu denetimi Hakkında bölümünden kapatabilirsiniz.
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+tr: Bu profilin Claude uygulamasında henüz bir hesapla oturum açılmamış. Profili kısayolundan açıp giriş yapın.
+
+en: Keep backup passwords safe
+tr: Yedek parolalarını güvenli bir yerde saklayın
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+tr: Profil değişikliklerinin çoğu için önce o profilin Claude uygulamasının kapanması gerekir. Uygulama bunun için “Kapat” düğmesini sunar.
+
+en: No questions match your search.
+tr: Aramanızla eşleşen soru yok.
+
+en: Nothing changes until you confirm.
+tr: Siz onaylayana kadar hiçbir şey değişmez.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+tr: Yedekleme ve taşıma sekmesinde “Başka bir bilgisayara taşı” ve ardından “Paketle” seçeneğini kullanın. Dosyayı yeni bilgisayara kopyalayın. Orada Claude’u ve bu uygulamayı yükleyip “Paketi aç” seçeneğini kullanın. Sonra her profilde yeniden oturum açın.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+tr: Profiller sekmesinde “Profil ekle” düğmesine basın, bir ad verip adımları izleyin. Ardından bu profilde kullanacağınız hesapla giriş yapın. Uygulama masaüstünde ve Başlat menüsünde kısayollar oluşturur.
+
+en: Open each profile from its shortcut
+tr: Her profili kendi kısayolundan açın
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+tr: Oturumlar sekmesini açın. “Başlık ve klasör ara” kutusuna oturum başlığının veya klasör adının bir bölümünü yazın. Yandaki listelerden sonuçları profile, projeye veya oturum türüne göre daraltabilirsiniz.
+
+en: Read the user guide
+tr: Kullanıcı kılavuzunu okuyun
+
+en: SAFETY
+tr: GÜVENLİK
+
+en: SPACE
+tr: ALAN
+
+en: Save sessions before Claude deletes them
+tr: Claude silmeden önce oturumları kaydedin
+
+en: Search the questions
+tr: Sorularda ara
+
+en: Search the questions, for example "backup"
+tr: Sorularda arayın, örneğin “yedek”
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+tr: Oturumlar sekmesinde oturumu seçin. Code sekmesi oturumu için “Claude’da aç” düğmesine, terminalden devam etmek için “Terminalde devam et” düğmesine basın.
+
+en: Simple habits that keep your profiles and sessions safe.
+tr: Profillerinizi ve oturumlarınızı korumaya yardımcı olacak basit alışkanlıklar.
+
+en: Tips
+tr: İpuçları
+
+en: What does "Full copy for this PC" mean?
+tr: “Bu bilgisayar için tam kopya” ne anlama geliyor?
+
+en: Where does the app keep its own files?
+tr: Uygulama kendi dosyalarını nerede tutar?
+
+en: Why does a profile say "Not signed in"?
+tr: Bir profilde neden “Oturum açılmamış” yazıyor?
+
+en: Tips & FAQ
+tr: İpuçları ve SSS
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+tr: Öğe karantinaya alınır. Bu işlemi 7 gün boyunca Hakkında bölümünden geri alabilirsiniz.
+
+en: Close Claude and the Claude Code sessions of {0} first.
+tr: Önce {0} profilinin Claude uygulamasını ve Claude Code oturumlarını kapatın.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+tr: İşlemi geri alırsanız yeni profil kaldırılır ve klasörleri 7 gün karantinada tutulur.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+tr: İşlemi geri alırsanız geçerli profilin klasörleri karantinaya alınır ve otomatik yedek geri yüklenir.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+tr: İşlemi geri alırsanız geri yüklenen ve hâlâ yerinde olan {0} dosya karantinaya alınır, değiştirilen {1} dosya geri getirilir ve ilgili ayar değişiklikleri geri alınır.
+
+en: Last checked: {0}
+tr: Son denetim: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+tr: Uygulama, GitHub Releases üzerinden alınan Windows sürümü güncellemelerinin SHA256 değerini ve sürüm numarasını denetler.
+
+en: Made by Philip Droubi
+tr: Geliştiren: Philip Droubi
+
+en: Portfolio
+tr: Portföy
+
+en: Philip Droubi | Software Engineer
+tr: Philip Droubi | Yazılım Mühendisi
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+tr: Yazılım Mühendisi. LinkedIn'de Philip Droubi ile bağlantı kurun.
+
+en: Open chat folder
+tr: Sohbet klasörünü aç

@@ -1,0 +1,16 @@
+{
+  "coworkUserFilesPath": "C:\\Users\\Alex Smith\\Claude",
+  "preferences": {
+    "sidebarMode": "code"
+  },
+  "mcpServers": {
+    "fs": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\Alex Smith\\mcp\\fs.js",
+        "--root",
+        "C:\\Users\\Alex Smith\\Projects\\shop"
+      ]
+    }
+  }
+}

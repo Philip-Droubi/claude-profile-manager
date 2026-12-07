@@ -1,0 +1,2984 @@
+# Profile Manager for Claude - Russian. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "ru:" line under it is its translation. "=" keeps the English.
+@name = Русский
+@rtl = no
+
+en: (untitled)
+ru: (без названия)
+
+en: 0 KB
+ru: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+ru: На диске, отличном от диска Windows, резервные копии сохранятся, даже если придется переустановить Windows.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+ru: Не удалось создать резервную копию файла сеанса {0}, поэтому сеанс оставлен как есть.
+
+en: A full copy holds your sign-in, so it needs a password.
+ru: Полная копия содержит ваши данные входа, поэтому для нее нужен пароль.
+
+en: A later restore into {0} must be undone first.
+ru: Сначала нужно отменить более позднее восстановление в профиль {0}.
+
+en: A profile with this name already exists.
+ru: Профиль с таким именем уже существует.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+ru: Пока распаковывалась резервная копия, был создан профиль с таким именем. Ничего не изменено.
+
+en: A restore did not finish
+ru: Восстановление не было завершено
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+ru: Восстановление в профиль {0} не завершено. Приложение предложит завершить или отменить его, когда снова сможет изменять файлы; почему сейчас это невозможно, указано на панели вверху.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ru: Восстановление в профиль {0} не завершено: во время его выполнения приложение было закрыто или компьютер выключился.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+ru: Восстановление в профиль {0} не завершено. Сначала завершите или отмените его.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+ru: Сеанс, который нужно скопировать, открыт в Claude Code. Закройте его и повторите попытку.
+
+en: About {0} h {1} min left
+ru: Осталось примерно {0} ч {1} мин
+
+en: About {0} in {1}.
+ru: Примерно {0}, {1}.
+
+en: About {0} with everything ticked.
+ru: Примерно {0}, если отметить все.
+
+en: Activity log
+ru: Журнал действий
+
+en: Add a shortcut in the Start menu
+ru: Добавить ярлык в меню «Пуск»
+
+en: Add a shortcut on the desktop
+ru: Добавить ярлык на рабочий стол
+
+en: Add profile
+ru: Добавить профиль
+
+en: Add to a profile on this PC
+ru: Добавить в профиль на этом компьютере
+
+en: All profiles
+ru: Все профили
+
+en: All projects
+ru: Все проекты
+
+en: All set
+ru: Все готово
+
+en: All types
+ru: Все типы
+
+en: An empty Claude Code folder of a deleted profile.
+ru: Пустая папка Claude Code удаленного профиля.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ru: Отмена восстановления в профиль {0} не завершена: во время ее выполнения приложение было закрыто или компьютер выключился.
+
+en: An unofficial tool. It is not made by Anthropic.
+ru: Неофициальный инструмент. Его разработала не Anthropic.
+
+en: And {0} more.
+ru: И еще {0}.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+ru: Другое восстановление в профиль {0} не завершено. Сначала завершите или отмените его.
+
+en: Another task is running. Wait until it finishes.
+ru: Выполняется другая задача. Дождитесь ее завершения.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+ru: Любой, кто получит этот файл, сможет прочитать ваши сеансы, ваш код и все ключи API в ваших настройках.
+
+en: App data
+ru: Данные приложения
+
+en: Apr
+ru: апр.
+
+en: Archived
+ru: В архиве
+
+en: As a new profile
+ru: Как новый профиль
+
+en: Aug
+ru: авг.
+
+en: Automatic
+ru: Автоматическая
+
+en: Automatic backup of {0}
+ru: Автоматическая копия профиля {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+ru: Автоматические резервные копии за последние 7 дней (они нужны для отмены восстановления).
+
+en: Back
+ru: Назад
+
+en: Back up
+ru: Создать копию
+
+en: Back up all
+ru: Создать копию всех профилей
+
+en: Back up first
+ru: Сначала создать копию
+
+en: Back up now
+ru: Создать копию сейчас
+
+en: Back up now keeps your sessions and settings safe in a single file.
+ru: «Создать копию сейчас» надежно сохраняет ваши сеансы и настройки в одном файле.
+
+en: Back up this session
+ru: Создать копию этого сеанса
+
+en: Back up without them
+ru: Создать копию без них
+
+en: Back up {0}
+ru: Создать копию: {0}
+
+en: Back up {0} into {1}?
+ru: Создать резервную копию {0} в папке {1}?
+
+en: Backed up first, then kept 7 days for undo
+ru: Сначала копируется, затем хранится 7 дней для отмены
+
+en: Backed up to {0}
+ru: Резервная копия сохранена в {0}
+
+en: Backed up {0}: {1}
+ru: Создана резервная копия {0}: {1}
+
+en: Backing up
+ru: Резервное копирование
+
+en: Backing up {0}
+ru: Резервное копирование {0}
+
+en: Backing up {0}…
+ru: Резервное копирование {0}…
+
+en: Backup & move
+ru: Копии и перенос
+
+en: Backup folder
+ru: Папка резервных копий
+
+en: Backup folders made by the old instructions
+ru: Папки резервных копий, созданные по старым инструкциям
+
+en: Backup made and checked.
+ru: Резервная копия создана и проверена.
+
+en: Backup made: {0}
+ru: Резервная копия создана: {0}
+
+en: Backup restored: {0}
+ru: Резервная копия восстановлена: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+ru: Резервное копирование и восстановление отключены, пока приложение работает в безопасном режиме или открыто внутри Claude. Причина указана на панели вверху.
+
+en: Backups in the backup folder
+ru: Резервные копии в папке резервных копий
+
+en: Bring in
+ru: Импортировать
+
+en: Bring in your profiles
+ru: Импортируйте свои профили
+
+en: Bring in {0}
+ru: Импортировать {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+ru: Перенесите папки проектов или укажите при распаковке, где они находятся.
+
+en: CLAUDE USES
+ru: CLAUDE ЗАНИМАЕТ
+
+en: CLAUDE_CONFIG_DIR for your user
+ru: CLAUDE_CONFIG_DIR для вашей учетной записи
+
+en: Caches
+ru: Кэши
+
+en: Cancel
+ru: Отмена
+
+en: Cancel stops the restore and puts everything back as it was.
+ru: «Отмена» останавливает восстановление и возвращает все как было.
+
+en: Cancel the backup
+ru: Отмена резервного копирования
+
+en: Cancel the restore
+ru: Прервать восстановление
+
+en: Cancel the running task
+ru: Прервать текущую задачу
+
+en: Cannot be read now
+ru: Сейчас не удается прочитать
+
+en: Change colour
+ru: Изменить цвет
+
+en: Change colour…
+ru: Изменить цвет…
+
+en: Change the backup folder
+ru: Изменить папку резервных копий
+
+en: Changed the colour of {0}.
+ru: Цвет профиля {0} изменен.
+
+en: Change…
+ru: Изменить…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+ru: Чаты хранятся в вашей учетной записи Claude в интернете, а не на этом компьютере. Чтобы сохранить их копию, используйте официальный экспорт Claude.
+
+en: Check
+ru: Проверить
+
+en: Check again
+ru: Проверить снова
+
+en: Check backup
+ru: Проверить резервную копию
+
+en: Check {0}
+ru: Проверить: {0}
+
+en: Checked
+ru: Проверена
+
+en: Checked again: every file is as it was written.
+ru: Проверено повторно: каждый файл такой, каким был записан.
+
+en: Checked {0}: every file is as it was written.
+ru: Резервная копия {0} проверена: каждый файл такой, каким был записан.
+
+en: Checking
+ru: Проверка
+
+en: Checking the backup
+ru: Проверка резервной копии
+
+en: Checking {0}
+ru: Проверка: {0}
+
+en: Checking…
+ru: Проверка…
+
+en: Choose a backup
+ru: Выберите резервную копию
+
+en: Choose a backup file
+ru: Выбрать файл резервной копии
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+ru: Выберите цвет для аватара профиля и значка ярлыка.
+
+en: Choose a file…
+ru: Выбрать файл…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+ru: Выберите папку на диске с буквой (например, D:\Claude Backups) или в общей сетевой папке (\\server\share).
+
+en: Choose a row to see what you keep, what you lose and where it is.
+ru: Выберите строку, чтобы увидеть, что вы сохраните, что потеряете и где это находится.
+
+en: Choose at least one profile to restore.
+ru: Выберите хотя бы один профиль для восстановления.
+
+en: Choose the backup folder
+ru: Выберите папку резервных копий
+
+en: Choose the backup to restore. Nothing changes until the last step.
+ru: Выберите резервную копию для восстановления. Ничего не изменится до последнего шага.
+
+en: Choose the folder for {0}
+ru: Выбрать папку для {0}
+
+en: Choose…
+ru: Выбрать…
+
+en: Chosen backup
+ru: Выбранная резервная копия
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+ru: Claude ({0}) открыт, и этот сеанс принадлежит ему. Используйте «Открыть в Claude» или сначала закройте Claude.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+ru: Claude ({0}) был открыт во время резервного копирования, поэтому его данные приложения не включены. Сеансы Claude Code есть в резервной копии. Создайте копию снова при закрытом Claude, чтобы включить остальное.
+
+en: Claude Code
+ru: =
+
+en: Claude Code data
+ru: Данные Claude Code
+
+en: Claude Code data: found
+ru: Данные Claude Code: найдены
+
+en: Claude Code data: missing
+ru: Данные Claude Code: отсутствуют
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+ru: В Claude Code в терминале и в Claude этого профиля выполнен вход в разные учетные записи.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+ru: Для Claude Code в терминале нужно один раз войти отдельно. Войдите с той же учетной записью, что и в этом профиле ({0}).
+
+en: Claude Code is running in {0}. Close it first.
+ru: В профиле {0} запущен Claude Code. Сначала закройте его.
+
+en: Claude Code running
+ru: Claude Code запущен
+
+en: Claude Code session (terminal)
+ru: Сеанс Claude Code (терминал)
+
+en: Claude Code sessions and settings
+ru: Сеансы и настройки Claude Code
+
+en: Claude Code settings file
+ru: Файл настроек Claude Code
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+ru: Настройки Claude Code, CLAUDE.md, навыки, агенты и команды
+
+en: Claude Code's MCP logs
+ru: Журналы MCP Claude Code
+
+en: Claude Code's temporary files
+ru: Временные файлы Claude Code
+
+en: Claude Desktop
+ru: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+ru: Claude Desktop не установлен. Скачайте его с claude.ai/download или из Microsoft Store, откройте один раз, затем нажмите «Проверить снова».
+
+en: Claude Desktop isn't installed for this Windows account.
+ru: Claude Desktop не установлен для этой учетной записи Windows.
+
+en: Claude app data (Code tab, Cowork, settings)
+ru: Данные приложения Claude (вкладка Code, Cowork, настройки)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+ru: Не удалось открыть Claude отсюда. Используйте вместо этого ярлык профиля.
+
+en: Claude could not be opened: {0}
+ru: Не удалось открыть Claude: {0}
+
+en: Claude data
+ru: Данные Claude
+
+en: Claude data: found
+ru: Данные Claude: найдены
+
+en: Claude data: missing
+ru: Данные Claude: отсутствуют
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+ru: Claude удаляет сеансы Code после 30 дней без активности. Для каждого профиля их можно хранить дольше (будет доступно в одной из следующих версий):
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+ru: Claude не установлен на этом компьютере. Установите Claude и повторите попытку.
+
+en: Claude is not installed.
+ru: Claude не установлен.
+
+en: Claude itself and this app: install them there
+ru: Сам Claude и это приложение: установите их там
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+ru: Этим управляет Claude. Оба способа освободить место также удаляют данные: Settings > This computer > System > Storage удаляет выбранные вами неактивные чаты и задачи Cowork; Help > Troubleshooting > Delete Cowork Data and Restart удаляет все локальные сеансы, задачи и память Cowork. Локальная история Cowork есть только на этом компьютере, поэтому сначала создайте резервную копию.
+
+en: Claude moved its main folder to a place this app does not know yet.
+ru: Claude переместил свою основную папку в место, которое это приложение еще не знает.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+ru: Здесь Claude работает как стороннее развертывание. Это приложение только читает его.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+ru: Claude передает вход из браузера в уже открытое окно Claude. Сначала закройте эти окна, чтобы вход попал в новый профиль:
+
+en: Claude shows these sessions only to {0}.
+ru: Claude показывает эти сеансы только учетной записи {0}.
+
+en: Claude updates
+ru: Обновления Claude
+
+en: Claude uses this name itself. Choose another one.
+ru: Claude сам использует это имя. Выберите другое.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+ru: Во время резервного копирования был открыт Claude, поэтому запись этого сеанса в копию не попала. Закройте Claude и создайте копию снова.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+ru: Claude обновлен с версии {0} до {1}. Обновление может изменить место, где Claude хранит данные: кнопка «Исправить» заново найдет профили и запомнит эту версию.
+
+en: Claude {0}, as at the last check.
+ru: Claude {0}, как и при последней проверке.
+
+en: Claude's caches
+ru: Кэши Claude
+
+en: Claude's files in the Windows temporary folder
+ru: Файлы Claude во временной папке Windows
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+ru: Папки Claude-*-OldBackup-* на рабочем столе. Одна из них может быть единственной копией удаленного профиля.
+
+en: Clean
+ru: Очистить
+
+en: Clean selected
+ru: Очистить выбранное
+
+en: Clean selected ({0})
+ru: Очистить выбранное ({0})
+
+en: Clean up
+ru: Очистка
+
+en: Clean up: {0}
+ru: Очистка: {0}
+
+en: Clean {0}
+ru: Очистить: {0}
+
+en: Clean {0} items: {1}.
+ru: Будет очищено элементов: {0} ({1}).
+
+en: Clean {0} of {1}
+ru: Очистить: {0} в профиле {1}
+
+en: Cleaning up
+ru: Очистка
+
+en: Cleaning…
+ru: Очистка…
+
+en: Close
+ru: Закрыть
+
+en: Close Claude
+ru: Закрыть Claude
+
+en: Close Claude ({0})
+ru: Закрыть Claude ({0})
+
+en: Close Claude ({0}) first
+ru: Сначала закройте Claude ({0})
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+ru: Сначала закройте Claude ({0}), чтобы в копию попало все.
+
+en: Close Claude ({0}) first.
+ru: Сначала закройте Claude ({0}).
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+ru: Сначала закройте Claude ({0}): запись этого сеанса находится в его данных приложения.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+ru: Закройте Claude ({0}), чтобы включить в копию его данные приложения, или выберите копирование только сеансов Claude Code.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+ru: Чтобы продолжить, закройте Claude ({0}). Сохраните все, что вы вводите, затем выберите Claude > Quit Claude. Работа продолжится сама, когда Claude закроется.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+ru: Чтобы продолжить, закройте Claude ({0}). Сохраните все, что вы вводите, затем щелкните правой кнопкой мыши значок Claude рядом с часами и выберите Quit. Работа продолжится сама, когда Claude закроется.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+ru: Сначала закройте Claude и Claude Code в профиле {0}, затем повторите попытку.
+
+en: Close every Claude window and Claude Code session first
+ru: Сначала закройте все окна Claude и сеансы Claude Code
+
+en: Close the Claude Code sessions of {0} first
+ru: Сначала закройте сеансы Claude Code профиля {0}
+
+en: Close {0}…
+ru: Закрыть {0}…
+
+en: Closed
+ru: Закрыт
+
+en: Code tab
+ru: Вкладка Code
+
+en: Code tab session
+ru: Сеанс на вкладке Code
+
+en: Colour
+ru: Цвет
+
+en: Colour {0}
+ru: Цвет {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+ru: Копирует настройки, CLAUDE.md, навыки, агентов и команды. Данные входа, история и сеансы никогда не копируются.
+
+en: Copy Claude Code settings from
+ru: Откуда копировать настройки Claude Code
+
+en: Copy report
+ru: Копировать отчет
+
+en: Copy the backup file to the new PC.
+ru: Скопируйте файл резервной копии на новый компьютер.
+
+en: Copy the sessions
+ru: Копировать сеансы
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+ru: Скопировать эти сеансы в собственную папку Claude Code их профиля? Исходные файлы останутся на месте.
+
+en: Could not be read.
+ru: Не удалось прочитать.
+
+en: Could not check whether Claude ({0}) is closed
+ru: Не удалось проверить, закрыт ли Claude ({0})
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+ru: Не удалось проверить, закрыт ли Claude ({0}), поэтому его данные приложения не включены. Сеансы Claude Code есть в резервной копии. Создайте копию снова, чтобы включить остальное.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+ru: Не удалось проверить, закрыт ли Claude ({0}). Нажмите «Проверить снова» или создайте копию без его данных приложения.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+ru: Не удалось проверить, закрыт ли Claude ({0}). Повторите попытку чуть позже.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+ru: Не удалось проверить, закрыт ли профиль {0}. Нажмите «Проверить снова» или создайте копию без его данных приложения.
+
+en: Could not open a terminal: {0}
+ru: Не удалось открыть терминал: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+ru: Не удалось перезапустить приложение. Закройте его и запустите из меню «Пуск» или с помощью его ярлыка.
+
+en: Could not start {0}
+ru: Не удалось запустить {0}
+
+en: Cowork
+ru: =
+
+en: Cowork VM
+ru: ВМ Cowork
+
+en: Cowork documents
+ru: Документы Cowork
+
+en: Cowork files
+ru: Файлы Cowork
+
+en: Cowork files (shared by all profiles)
+ru: Файлы Cowork (общие для всех профилей)
+
+en: Cowork files · {0}
+ru: Файлы Cowork · {0}
+
+en: Cowork folder
+ru: папка Cowork
+
+en: Cowork session
+ru: Сеанс Cowork
+
+en: Cowork skills cache
+ru: кэш навыков Cowork
+
+en: Cowork's virtual machine
+ru: Виртуальная машина Cowork
+
+en: Create
+ru: Создать
+
+en: Customize
+ru: Настроить
+
+en: Customize: show what goes in, with sizes
+ru: Настроить: показать содержимое копии и размеры
+
+en: DARK MODE
+ru: ТЕМНЫЙ РЕЖИМ
+
+en: Damaged
+ru: Повреждена
+
+en: Damaged files: {0}
+ru: Поврежденные файлы: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+ru: Данные программ, которые вы запускали внутри Claude. Windows удалит их при удалении Claude.
+
+en: Dec
+ru: дек.
+
+en: Delete
+ru: Удалить
+
+en: Delete for good
+ru: Удалить навсегда
+
+en: Delete {0}
+ru: Удалить {0}
+
+en: Deleted
+ru: Удаляется
+
+en: Deleted for good now
+ru: Сразу удаляется навсегда
+
+en: Deleted items kept for undo
+ru: Удаленные элементы, сохраненные для отмены
+
+en: Delete…
+ru: Удалить…
+
+en: Demo mode started.
+ru: Демонстрационный режим запущен.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+ru: Демонстрационный режим: показанные данные вымышлены. На этом компьютере ничего не читается и не изменяется.
+
+en: Don't copy
+ru: Не копировать
+
+en: Don't use a password
+ru: Не использовать пароль
+
+en: Done
+ru: Готово
+
+en: Downloads that stopped halfway.
+ru: Загрузки, прерванные на полпути.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+ru: Каждый профиль — это отдельный Claude со своей учетной записью, чатами и настройками.
+
+en: Each profile's name and colour
+ru: Имя и цвет каждого профиля
+
+en: Enter a name.
+ru: Введите имя.
+
+en: Enter the password of {0}.
+ru: Введите пароль для {0}.
+
+en: Every Claude Code that works.
+ru: Все рабочие версии Claude Code.
+
+en: Every extra profile has a shortcut.
+ru: У каждого дополнительного профиля есть ярлык.
+
+en: Every profile you have.
+ru: Все ваши профили.
+
+en: Every profile's launcher works.
+ru: Средство запуска каждого профиля работает.
+
+en: Everything looks fine.
+ru: Все в порядке.
+
+en: Everything of the last days.
+ru: Все за последние дни.
+
+en: Everything to move to another PC
+ru: Все для переноса на другой компьютер
+
+en: Extra copies of Claude Code's settings file
+ru: Лишние копии файла настроек Claude Code
+
+en: Feb
+ru: февр.
+
+en: File {0} of {1}
+ru: Файл {0} из {1}
+
+en: Find the profiles again
+ru: Найти профили заново
+
+en: Finding sessions…
+ru: Поиск сеансов…
+
+en: Finding…
+ru: Поиск…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+ru: «Завершить восстановление» продолжит его с места остановки. «Отменить восстановление» вернет все как было до восстановления.
+
+en: Finish the restore
+ru: Завершить восстановление
+
+en: Finishing the restore
+ru: Завершение восстановления
+
+en: Fix
+ru: Исправить
+
+en: Fixed: {0}
+ru: Исправлено: {0}
+
+en: Folder
+ru: Папка
+
+en: Folder missing
+ru: Папка отсутствует
+
+en: Folder name: {0}
+ru: Имя папки: {0}
+
+en: Folders on this PC
+ru: Папки на этом компьютере
+
+en: For example: Work
+ru: Например: Работа
+
+en: Force close
+ru: Закрыть принудительно
+
+en: Found
+ru: Найдено
+
+en: Free space on the system drive
+ru: Свободное место на системном диске
+
+en: Free space on {0}: unknown
+ru: Свободное место на {0}: неизвестно
+
+en: Freed or kept for undo: {0}.
+ru: Освобождено или сохранено для отмены: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+ru: Полная копия только для этого компьютера (с данными входа)
+
+en: Get started
+ru: Начать
+
+en: Getting ready…
+ru: Подготовка…
+
+en: Half-written temporary copies and older copies.
+ru: Недописанные временные копии и более старые копии.
+
+en: Health
+ru: Здоровье
+
+
+en: Hidden (signed in to another account)
+ru: Скрыт (вход в другую учетную запись)
+
+en: Hint (optional)
+ru: Подсказка (необязательно)
+
+en: Hint: {0}
+ru: Подсказка: {0}
+
+en: Hook
+ru: Хук
+
+en: How Claude keeps its files
+ru: Как Claude хранит свои файлы
+
+en: INFO
+ru: СВЕДЕНИЯ
+
+en: If you forget this password, nobody can open this backup.
+ru: Если вы забудете этот пароль, никто не сможет открыть эту резервную копию.
+
+en: In the Code tab, type /resume to open this session.
+ru: На вкладке Code введите /resume, чтобы открыть этот сеанс.
+
+en: Install Claude, open it once, then close it.
+ru: Установите Claude, откройте его один раз, затем закройте.
+
+en: Install this app.
+ru: Установите это приложение.
+
+en: Interrupted Claude Code downloads
+ru: Прерванные загрузки Claude Code
+
+en: It could not be fixed.
+ru: Исправить не удалось.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+ru: Для всей вашей учетной записи эта переменная равна {0}, поэтому Claude, открытый не через это приложение, использует эту папку. Профили, открытые этим приложением, по-прежнему получают свои папки. Это приложение не меняет вашу среду; удалите переменную в разделе Параметры > Система > О системе > Дополнительные параметры системы > Переменные среды, если вы задали ее не намеренно.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+ru: Восстановление остановилось до того, как файлы были перенесены на место, поэтому его можно только отменить. После этого восстановите резервную копию заново.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+ru: Элементы, которые попадают в карантин, освобождают место через 7 дней или сразу с помощью пункта «Удаленные элементы, сохраненные для отмены».
+
+en: Jan
+ru: янв.
+
+en: Jul
+ru: июл.
+
+en: Jun
+ru: июн.
+
+en: Keep Code sessions of {0} longer
+ru: Хранить сеансы Code профиля {0} дольше
+
+en: Keep both (recommended)
+ru: Оставить обе версии (рекомендуется)
+
+en: Keep longer
+ru: Хранить дольше
+
+en: Keep sessions longer (recommended)
+ru: Хранить сеансы дольше (рекомендуется)
+
+en: Keep the one on this PC
+ru: Оставить версию с этого компьютера
+
+en: Keep your work safe
+ru: Защитите свою работу
+
+en: Keep {0}: {1}
+ru: Оставить {0}: {1}
+
+en: Kept 7 days for undo
+ru: Хранится 7 дней для отмены
+
+en: Known: {0}
+ru: Известно: {0}
+
+en: LAST BACKUP
+ru: ПОСЛЕДНЯЯ КОПИЯ
+
+en: LIGHT MODE
+ru: СВЕТЛЫЙ РЕЖИМ
+
+en: Language
+ru: Язык
+
+en: Last activity
+ru: Последняя активность
+
+en: Last backup: never
+ru: Последняя копия: никогда
+
+en: Last backup: {0}
+ru: Последняя копия: {0}
+
+en: Later
+ru: Позже
+
+en: Leave them as they are
+ru: Оставить как есть
+
+en: Left out (caches, logs, programs, sign-in)
+ru: Не включено (кэши, журналы, программы, данные входа)
+
+en: Left out because they could not be read:
+ru: Пропущено, так как не удалось прочитать:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+ru: Не включены в скопированные настройки, так как содержат секретные данные для входа: {0}
+
+en: Leftovers of deleted profiles
+ru: Остатки удаленных профилей
+
+en: Less than a minute left
+ru: Осталось меньше минуты
+
+en: Light or dark theme
+ru: Светлая или темная тема
+
+en: Little memory free
+ru: Мало свободной памяти
+
+en: Loading the backups
+ru: Загрузка резервных копий
+
+en: Logs
+ru: Журналы
+
+en: Logs of MCP servers older than the days you choose.
+ru: Журналы MCP-серверов старше выбранного числа дней.
+
+en: Logs of a deleted profile.
+ru: Журналы удаленного профиля.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+ru: Журналы удаленных профилей и средства запуска, которые ничего не открывают.
+
+en: Logs older than the days you choose.
+ru: Журналы старше выбранного числа дней.
+
+en: Looking for Claude
+ru: Поиск Claude
+
+en: MCP server
+ru: MCP-сервер
+
+en: Made by a newer version
+ru: Создана более новой версией
+
+en: Made on {0} on {1}.
+ru: Создана на компьютере {0}, {1}.
+
+en: Made the shortcuts of {0} again.
+ru: Ярлыки профиля {0} созданы заново.
+
+en: Main
+ru: Основной
+
+en: Main profile
+ru: Основной профиль
+
+en: Make a backup first
+ru: Сначала создать резервную копию
+
+en: Make a desktop and Start menu shortcut
+ru: Создать ярлык на рабочем столе и в меню «Пуск»
+
+en: Make a desktop and Start menu shortcut for {0}
+ru: Создать ярлык для {0} на рабочем столе и в меню «Пуск»
+
+en: Make a new desktop and Start menu shortcut
+ru: Создать новый ярлык на рабочем столе и в меню «Пуск»
+
+en: Make the shortcuts again
+ru: Создать ярлыки заново
+
+en: Make the shortcuts on the desktop and in the Start menu?
+ru: Создать ярлыки на рабочем столе и в меню «Пуск»?
+
+en: Make your first backup now (recommended).
+ru: Создайте первую резервную копию сейчас (рекомендуется).
+
+en: Making the backup first… This can take a few minutes.
+ru: Сначала создается резервная копия… Это может занять несколько минут.
+
+en: Making the folders, the icon and the shortcuts…
+ru: Создание папок, значка и ярлыков…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+ru: Управляйте профилями Claude, создавайте резервные копии сеансов, переносите их на другой компьютер и освобождайте место. Ничего не изменится, пока вы не подтвердите.
+
+en: Mar
+ru: мар.
+
+en: Mark them as used today
+ru: Отметить их как использованные сегодня
+
+en: Markdown too big to check
+ru: файл Markdown, слишком большой для проверки
+
+en: May
+ru: мая
+
+en: Measure
+ru: Измерить
+
+en: Measure sizes
+ru: Измерить размеры
+
+en: Measure the size of {0}
+ru: Измерить размер: {0}
+
+en: Measured again in a moment for the new number of days.
+ru: Скоро размеры будут измерены заново для нового числа дней.
+
+en: Measured. {0} can be freed.
+ru: Измерено. Можно освободить: {0}.
+
+en: Measuring sizes
+ru: Измерение размеров
+
+en: Measuring was stopped.
+ru: Измерение остановлено.
+
+en: Measuring…
+ru: Измерение…
+
+en: Microsoft Store
+ru: =
+
+en: Model
+ru: Модель
+
+en: More actions
+ru: Другие действия
+
+en: More actions for {0}
+ru: Другие действия: {0}
+
+en: Move to another PC
+ru: Перенести на другой компьютер
+
+en: Moving Cowork sessions is not tested yet.
+ru: Перенос сеансов Cowork еще не протестирован.
+
+en: Moving to the quarantine…
+ru: Перемещение в карантин…
+
+en: NEEDS ATTENTION
+ru: ТРЕБУЕТ ВНИМАНИЯ
+
+en: Name
+ru: Имя
+
+en: Name of the new profile for {0}
+ru: Имя нового профиля для {0}
+
+en: Needs attention
+ru: Требует внимания
+
+en: Never
+ru: Никогда
+
+en: Next
+ru: Далее
+
+en: No backups in this folder yet.
+ru: В этой папке пока нет резервных копий.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+ru: Нет ярлыка для {0}. «Исправить» создаст его на рабочем столе и в меню «Пуск».
+
+en: No sign-in seen yet. Open Claude again to try once more.
+ru: Вход пока не обнаружен. Откройте Claude снова, чтобы попробовать еще раз.
+
+en: No version to compare.
+ru: Нет версии для сравнения.
+
+en: No: the app sees your real files.
+ru: Нет: приложение видит ваши настоящие файлы.
+
+en: None
+ru: Нет
+
+en: None within the next 7 days.
+ru: В ближайшие 7 дней таких нет.
+
+en: None: every profile is in its own folder.
+ru: Нет: каждый профиль находится в своей папке.
+
+en: None: every profile's sessions are in its own folder.
+ru: Нет: сеансы каждого профиля находятся в его собственной папке.
+
+en: Not checked yet
+ru: Еще не проверена
+
+en: Not cleaned here: shown so you know where the space goes.
+ru: Здесь не очищается: показано, чтобы вы знали, на что уходит место.
+
+en: Not fixed: {0}. {1}
+ru: Не исправлено: {0}. {1}
+
+en: Not found
+ru: Не найдено
+
+en: Not set: each profile uses its own Claude Code folder.
+ru: Не задано: каждый профиль использует свою папку Claude Code.
+
+en: Not signed in
+ru: Вход не выполнен
+
+en: Not used on this PC yet
+ru: Еще не использовался на этом компьютере
+
+en: Notes
+ru: Заметки
+
+en: Notes for {0}, kept only in this app.
+ru: Заметки для профиля {0}. Хранятся только в этом приложении.
+
+en: Notes…
+ru: Заметки…
+
+en: Nothing of these items.
+ru: Ничего из этих элементов.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+ru: Ничего ценного: Claude создает их заново или они ему больше не нужны.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+ru: Ничего: Claude создаст их заново (один раз он может запуститься немного медленнее).
+
+en: Nov
+ru: нояб.
+
+en: OK
+ru: =
+
+en: ONLY SHOWN
+ru: ТОЛЬКО ПРОСМОТР
+
+en: Oct
+ru: окт.
+
+en: Official export
+ru: Официальный экспорт
+
+en: Old Claude Code versions
+ru: Старые версии Claude Code
+
+en: Old automatic backups
+ru: Старые автоматические копии
+
+en: Old launcher: found
+ru: Старое средство запуска: найдено
+
+en: Old launchers
+ru: Старые средства запуска
+
+en: Old launchers replaced by shortcuts
+ru: Старые средства запуска, замененные ярлыками
+
+en: Old logs
+ru: Старые журналы
+
+en: Old session: {0}
+ru: Старый сеанс: {0}
+
+en: Old sessions
+ru: Старые сеансы
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+ru: Старые сеансы из списков Claude. Сначала для них создается резервная копия, и они хранятся 7 дней для отмены.
+
+en: Old undo history
+ru: Старая история отмены
+
+en: Older than
+ru: Старше
+
+en: Older than how many days, for {0}
+ru: Старше скольких дней: {0}
+
+en: Older versions. Claude downloads a version again if it needs one.
+ru: Более старые версии. Claude снова скачает версию, если она понадобится.
+
+en: On the new PC
+ru: На новом компьютере
+
+en: On this PC
+ru: На этом компьютере
+
+en: On this PC:
+ru: На этом компьютере:
+
+en: Only shown
+ru: Только просмотр
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+ru: На диске {1} свободно только {0} GB. Обновлениям Claude и ВМ Cowork нужно место: на вкладке «Очистка» видно, что можно удалить.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+ru: Свободно только {0} MB памяти. Резервное копирование может идти медленно, и другие программы тоже могут замедлиться. Чтобы все равно начать, нажмите «Создать копию» еще раз.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+ru: Свободно только {0} MB памяти. Проверка может идти медленно. Чтобы все равно начать, нажмите «Проверить снова» еще раз.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+ru: Свободно только {0} MB памяти. Задача может выполняться медленно, и другие программы тоже могут замедлиться.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+ru: Свободно только {0} MB памяти. Задача может выполняться медленно, и другие программы тоже могут замедлиться. Все равно начать?
+
+en: Open
+ru: Открыть
+
+en: Open Claude
+ru: Открыть Claude
+
+en: Open Claude as {0}
+ru: Открыть Claude с профилем {0}
+
+en: Open Claude once, then close it, so it can create its own folder.
+ru: Откройте Claude один раз, затем закройте его, чтобы он создал свою папку.
+
+en: Open Claude once, then look again.
+ru: Откройте Claude один раз, затем проверьте снова.
+
+en: Open Claude {0} and sign in
+ru: Открыть Claude {0} и войти
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+ru: Откройте Claude {0} и войдите как {1}, чтобы увидеть свои сеансы.
+
+en: Open Claude {0} and sign in to see your sessions.
+ru: Откройте Claude {0} и войдите, чтобы увидеть свои сеансы.
+
+en: Open Claude {0} to see the restored sessions.
+ru: Откройте Claude {0}, чтобы увидеть восстановленные сеансы.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+ru: Откройте Claude {0}, чтобы увидеть восстановленные сеансы. Если вход еще не выполнен, войдите как {1}.
+
+en: Open a terminal
+ru: Открыть терминал
+
+en: Open a terminal as this profile
+ru: Открыть терминал от имени этого профиля
+
+en: Open and sign in
+ru: Открыть и войти
+
+
+en: Open in Claude
+ru: Открыть в Claude
+
+en: Open location
+ru: Открыть расположение
+
+en: Open terminal
+ru: Открыть терминал
+
+en: Open the backup folder
+ru: Открыть папку резервных копий
+
+en: Open the file with this app (Unpack).
+ru: Откройте файл в этом приложении («Распаковать»).
+
+en: Open the official Claude export page
+ru: Открыть страницу официального экспорта Claude
+
+en: Open {0}
+ru: Открыть {0}
+
+en: Open {0} of {1}
+ru: Открыть: {0} (профиль {1})
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+ru: Открыт терминал профиля {0}. После входа нажмите F5, чтобы проверить учетную запись.
+
+en: Opened inside Claude
+ru: Открыто внутри Claude
+
+en: Opened {0}.
+ru: Профиль {0} открыт.
+
+en: Other
+ru: Прочее
+
+en: Other programs' data inside Claude
+ru: Данные других программ внутри Claude
+
+en: PROBLEM
+ru: ПРОБЛЕМА
+
+en: PROFILES
+ru: ПРОФИЛИ
+
+en: Pack
+ru: Упаковать
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+ru: Упакуйте профили в файл резервной копии. Используйте пароль: файл будет передаваться.
+
+en: Pack the profiles into a file
+ru: Упаковать профили в файл
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+ru: Упакуйте профили в один файл здесь, а затем распакуйте его на другом компьютере.
+
+en: Part
+ru: Часть
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+ru: Часть {0} резервной копии повреждена или изменена, поэтому файлам в ней нельзя доверять.
+
+en: Password
+ru: Пароль
+
+en: Password hint
+ru: Подсказка к паролю
+
+en: Password of the backup
+ru: Пароль резервной копии
+
+en: Path
+ru: Путь
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+ru: Нажмите «Измерить размеры», чтобы увидеть, что занимает Claude и что можно освободить. Ничего не очищается, пока вы не выберете и не подтвердите.
+
+en: Profile
+ru: Профиль
+
+en: Profile Manager for Claude
+ru: =
+
+en: Profile name
+ru: Имя профиля
+
+en: Profile shortcuts
+ru: Ярлыки профилей
+
+en: Profile to restore {0} into
+ru: Профиль, в который восстановить {0}
+
+en: Profiles
+ru: Профили
+
+en: Profiles inside Claude's package folder
+ru: Профили в папке пакета Claude
+
+en: Profiles made with the old scripts
+ru: Профили, созданные старыми скриптами
+
+en: Programs
+ru: Программы
+
+en: Progress
+ru: Ход выполнения
+
+en: Project
+ru: Проект
+
+en: Protected with a password
+ru: Защищена паролем
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+ru: Увеличить срок, в течение которого Claude хранит сеансы этих профилей? Claude и Claude Code каждого профиля должны быть закрыты.
+
+en: Refused for safety: {0} ({1})
+ru: Отказано из соображений безопасности: {0} ({1})
+
+en: Rename profile
+ru: Переименовать профиль
+
+en: Renamed {0} to {1}.
+ru: Профиль {0} переименован в {1}.
+
+en: Rename…
+ru: Переименовать…
+
+en: Reopen correctly
+ru: Перезапустить правильно
+
+en: Replace a profile on this PC
+ru: Заменить профиль на этом компьютере
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+ru: Заменить профиль на этом компьютере (его автоматическая резервная копия хранится 7 дней)
+
+en: Replace the old launchers with the new shortcuts
+ru: Заменить старые средства запуска новыми ярлыками
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+ru: Заменить старые средства запуска новыми ярлыками (они продолжат работать, когда Windows удалит VBScript)
+
+en: Replaced {0} with a backup
+ru: Профиль {0} заменен резервной копией
+
+en: Restore
+ru: Восстановить
+
+en: Restore as
+ru: Восстановить как
+
+en: Restore from file
+ru: Восстановить из файла
+
+en: Restore {0}
+ru: Восстановить: {0}
+
+en: Restored as the new profile {0}
+ru: Восстановлено как новый профиль {0}
+
+en: Restored into {0}
+ru: Восстановлено в профиль {0}
+
+en: Restored profile
+ru: Восстановленный профиль
+
+en: Restores you can undo
+ru: Восстановления, которые можно отменить
+
+en: Restoring
+ru: Восстановление
+
+en: Restoring files
+ru: Восстановление файлов
+
+en: Resume in terminal
+ru: Продолжить в терминале
+
+en: Resumed "{0}" in a terminal.
+ru: Сеанс «{0}» продолжен в терминале.
+
+en: Review
+ru: Обзор
+
+en: Review in Clean up
+ru: Просмотреть на вкладке «Очистка»
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+ru: Откат (отмена правок) в сеансах старше выбранного числа дней.
+
+en: Running
+ru: Запущен
+
+en: SAFE
+ru: БЕЗОПАСНО
+
+en: Safe to clean
+ru: Безопасная очистка
+
+en: Save
+ru: Сохранить
+
+en: Save as Markdown
+ru: Сохранить как Markdown
+
+en: Saved the notes of {0}.
+ru: Заметки профиля {0} сохранены.
+
+en: Saved {0}
+ru: Сохранено: {0}
+
+en: Search titles and folders
+ru: Поиск: названия и папки
+
+en: Select a session to see its details.
+ru: Выберите сеанс, чтобы увидеть сведения о нем.
+
+en: Sep
+ru: сент.
+
+en: Sessions
+ru: Сеансы
+
+en: Sessions Claude will delete soon
+ru: Сеансы, которые Claude скоро удалит
+
+en: Sessions and settings (recommended)
+ru: Сеансы и настройки (рекомендуется)
+
+en: Sessions in the wrong Claude Code folder
+ru: Сеансы в неправильной папке Claude Code
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+ru: Сеансы открываются в папке своего проекта. Укажите, где находится каждая папка на этом компьютере; ненайденная папка блокирует восстановление.
+
+en: Sessions that already exist
+ru: Уже существующие сеансы
+
+en: Sessions used in the last days, and a backup of the old ones.
+ru: Сеансы, использованные за последние дни, и резервная копия старых.
+
+en: Settings that run programs
+ru: Настройки, запускающие программы
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+ru: Снимки оболочки, телеметрия, ожидающая отправки, кэши и записи завершенных сеансов.
+
+en: Shortcuts
+ru: Ярлыки
+
+en: Shortcuts and launchers
+ru: Ярлыки и средства запуска
+
+en: Show folder
+ru: Показать папку
+
+en: Show in folder
+ru: Показать в папке
+
+en: Show in folder: {0}
+ru: Показать в папке: {0}
+
+en: Show or hide {0}
+ru: Показать или скрыть: {0}
+
+en: Show the password
+ru: Показать пароль
+
+en: Sign in to each profile with the account it used.
+ru: Войдите в каждый профиль с той учетной записью, которая в нем использовалась.
+
+en: Signed in as {0}
+ru: Вход выполнен как {0}
+
+en: Size
+ru: Размер
+
+en: Skipped {0}
+ru: Пропущено: {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+ru: Некоторые файлы этого сеанса не удалось прочитать, поэтому их нет в резервной копии. Повторите попытку чуть позже.
+
+en: Something is already at the original place: {0}
+ru: В исходном месте уже что-то есть: {0}
+
+en: Sort by
+ru: Сортировка
+
+en: Space needed: {0}
+ru: Нужно места: {0}
+
+en: Standalone
+ru: Автономная версия
+
+en: Start anyway
+ru: Все равно начать
+
+en: Started
+ru: Начат
+
+en: Status unknown
+ru: Состояние неизвестно
+
+en: Step 1 of 4: Name and colour
+ru: Шаг 1 из 4: имя и цвет
+
+en: Step 1 of 6: What to back up
+ru: Шаг 1 из 6: что копировать
+
+en: Step 2 of 4: Options
+ru: Шаг 2 из 4: параметры
+
+en: Step 2 of 6: Where to keep it
+ru: Шаг 2 из 6: где хранить
+
+en: Step 3 of 4: Creating the profile
+ru: Шаг 3 из 4: создание профиля
+
+en: Step 3 of 6: Protect it
+ru: Шаг 3 из 6: защита
+
+en: Step 4 of 4: Sign in
+ru: Шаг 4 из 4: вход
+
+en: Step 4 of 6: Check
+ru: Шаг 4 из 6: проверка
+
+en: Step 5 of 6: Backing up
+ru: Шаг 5 из 6: резервное копирование
+
+en: Step 6 of 6: Done
+ru: Шаг 6 из 6: готово
+
+en: Step {0} of {1}
+ru: Шаг {0} из {1}
+
+en: Stop
+ru: Остановить
+
+en: Stop the backup
+ru: Остановить резервное копирование
+
+en: Stopped. Nothing was deleted.
+ru: Остановлено. Ничего не удалено.
+
+en: Strength: fair
+ru: Надежность: средняя
+
+en: Strength: good
+ru: Надежность: хорошая
+
+en: Strength: strong
+ru: Надежность: высокая
+
+en: Strength: weak
+ru: Надежность: низкая
+
+en: Suggested folders:
+ru: Предлагаемые папки:
+
+en: Temporary files older than the days you choose.
+ru: Временные файлы старше выбранного числа дней.
+
+en: Terminal (CLI)
+ru: Терминал (CLI)
+
+en: The Claude Code version in use
+ru: Используемая версия Claude Code
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+ru: Папка файлов Cowork ({0}) содержит также собственные данные Claude или папку резервных копий, поэтому ее нельзя включить в резервную копию. Не включайте файлы Cowork или выделите для Cowork отдельную папку в настройках Claude.
+
+en: The app asks again at the next start.
+ru: Приложение спросит снова при следующем запуске.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+ru: Приложению не удается определить, запущен ли Claude. Повторите попытку чуть позже.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+ru: Данные приложения профиля {0} (сеансы вкладки Code и Cowork, настройки настольного приложения) не включены в эту резервную копию. Сеансы и настройки Claude Code в ней есть.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+ru: Данные приложения профиля {0} (сеансы вкладки Code и Cowork, настройки настольного приложения) не включены, так как его Claude открыт. Его сеансы и настройки Claude Code есть в резервной копии.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+ru: Данные приложения профилей {0} (сеансы вкладки Code и Cowork, настройки настольного приложения) не включены, так как их Claude открыт. Их сеансы и настройки Claude Code есть в резервной копии.
+
+en: The app's record of the profile
+ru: Запись о профиле в этом приложении
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+ru: Автоматической резервной копии профиля {0} больше нет, поэтому это восстановление уже нельзя отменить. Ничего не изменено.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+ru: Автоматическая резервная копия папки {0} отсутствует, поэтому эту папку нельзя вернуть на место. Больше ничего не изменено.
+
+en: The backup cannot be read: {0}
+ru: Не удается прочитать резервную копию: {0}
+
+en: The backup could not be made, so nothing was deleted.
+ru: Не удалось создать резервную копию, поэтому ничего не удалено.
+
+en: The backup could not be made.
+ru: Не удалось создать резервную копию.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+ru: В резервной копии нет файла manifest.json. Она повреждена или создана не этим приложением.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+ru: В резервной копии есть небезопасное имя файла ({0}). Она повреждена или создана, чтобы причинить вред, поэтому не открывается.
+
+en: The backup holds no profile named {0}.
+ru: В резервной копии нет профиля с именем {0}.
+
+en: The backup is cut short. It is damaged.
+ru: Резервная копия обрезана. Она повреждена.
+
+en: The backup is damaged at {0}.
+ru: Резервная копия повреждена: {0}.
+
+en: The backup is missing {0}.
+ru: В резервной копии отсутствует {0}.
+
+en: The backup is too large to protect with a password.
+ru: Резервная копия слишком велика для защиты паролем.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+ru: Предварительная резервная копия неполная: некоторые файлы не удалось прочитать или за это время был открыт Claude. Ничего не удалено; резервная копия сохранена.
+
+en: The backup was restored.
+ru: Резервная копия восстановлена.
+
+en: The backup was stopped. Nothing was kept.
+ru: Резервное копирование остановлено. Ничего не сохранено.
+
+en: The backup's format version cannot be read. The backup is damaged.
+ru: Не удается прочитать версию формата резервной копии. Резервная копия повреждена.
+
+en: The backup's header is damaged.
+ru: Заголовок резервной копии поврежден.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+ru: Не удается прочитать файл manifest.json резервной копии. Резервная копия повреждена.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+ru: Файл manifest.json резервной копии неполный. Резервная копия повреждена.
+
+en: The check could not be done.
+ru: Не удалось выполнить проверку.
+
+en: The check was stopped.
+ru: Проверка остановлена.
+
+en: The checks could not run: {0}
+ru: Не удалось выполнить проверки: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+ru: Выбранный сеанс больше не найден. Нажмите F5, чтобы увидеть актуальный список сеансов.
+
+en: The clean could not be done.
+ru: Не удалось выполнить очистку.
+
+en: The clean was stopped.
+ru: Очистка остановлена.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+ru: Копии профилей, замененных при восстановлении, старше 7 дней.
+
+en: The file got shorter while it was copied: {0}
+ru: Файл стал короче во время копирования: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+ru: Не удается узнать объем свободного места на {0}. Убедитесь, что там есть около {1}.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+ru: Подсказка хранится в файле резервной копии без защиты. Не указывайте в ней пароль.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+ru: Не удалось создать значок или ярлыки профиля {0}: {1}
+
+en: The largest sessions
+ru: Самые большие сеансы
+
+en: The logs of the last days.
+ru: Журналы за последние дни.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+ru: Основной профиль нельзя удалить здесь. Чтобы начать его заново, используйте в Claude Help > Troubleshooting > Reset App Data.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+ru: Основной профиль нельзя заменить, потому что основную папку Claude никогда нельзя перемещать. Выберите вместо этого «Добавить в профиль».
+
+en: The main profile is never deleted.
+ru: Основной профиль никогда не удаляется.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+ru: Новая резервная копия не прошла проверку ({0}). Она не сохранена.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+ru: Новое имя отображается на карточке и в ярлыках. Имена папок не меняются.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+ru: Старый скрипт запуска профиля {0} ничего не открывает. «Очистка» удаляет его («Остатки удаленных профилей»); «Создать ярлыки заново» на карточке профиля создаст для него рабочий ярлык.
+
+en: The old scripts that opened the same profiles.
+ru: Старые скрипты, которые открывали те же профили.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+ru: Для старых сеансов профиля {0} создана резервная копия {1}, но они не перемещены: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+ru: Для старых сеансов профиля {0} не создана резервная копия, поэтому ничего не удалено: {1}
+
+en: The password has a character that cannot be used. Type it again.
+ru: Пароль содержит недопустимый символ. Введите его снова.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+ru: Пароль не подходит для этой резервной копии. Если вы уверены, что он верный, файл резервной копии может быть поврежден.
+
+en: The password starts or ends with a space. That space is part of the password.
+ru: Пароль начинается или заканчивается пробелом. Этот пробел — часть пароля.
+
+en: The passwords don't match.
+ru: Пароли не совпадают.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+ru: Профиль готов. Откройте его и войдите с учетной записью, которую он должен использовать.
+
+en: The profile {0} was not found on this PC.
+ru: Профиль {0} не найден на этом компьютере.
+
+en: The profile {0} was not found. Press F5 and try again.
+ru: Профиль {0} не найден. Нажмите F5 и повторите попытку.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+ru: Не удается прочитать файл settings.json профиля, поэтому он не изменен.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+ru: Профили изменились после измерения размеров. Размеры измерены заново: проверьте выбор, затем запустите очистку.
+
+en: The profiles could not be found. Press F5 and try again.
+ru: Не удалось найти профили. Нажмите F5 и повторите попытку.
+
+en: The profiles have not been found yet. Try again in a moment.
+ru: Профили еще не найдены. Повторите попытку чуть позже.
+
+en: The report could not be copied: {0}
+ru: Не удалось скопировать отчет: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+ru: Отчет скопирован в буфер обмена. Ваша домашняя папка, адреса электронной почты и имя пользователя в нем скрыты везде, где встречаются.
+
+en: The restore cannot start:
+ru: Восстановление не может начаться:
+
+en: The restore could not be done. Everything was put back as it was.
+ru: Не удалось выполнить восстановление. Все возвращено как было.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+ru: Восстановление в профиль {0} будет отменено: то, что оно добавило, переместится в карантин (хранится 7 дней), а то, что оно заменило, вернется.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+ru: Восстановление остановлено, но {0} не удалось вернуть как было: {1} Когда это будет исправлено, отмените восстановление на вкладке «Копии и перенос».
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+ru: Восстановление, создавшее эту копию, больше нельзя отменить. Копия будет удалена через 7 дней.
+
+en: The restore was cancelled. Nothing was changed.
+ru: Восстановление отменено. Ничего не изменено.
+
+en: The restore was stopped. Everything was put back as it was.
+ru: Восстановление остановлено. Все возвращено как было.
+
+en: The restore's journal cannot be read.
+ru: Не удается прочитать журнал восстановления.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+ru: Распакованные файлы восстановления отсутствуют, поэтому его нельзя продолжить. Отмените его и выполните восстановление снова.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+ru: Сохраненная копия {0} повреждена, поэтому она не возвращена на место. Больше ничего не изменено.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+ru: Сохраненная копия {0} повреждена, поэтому восстановление остановлено. Отмените его, чтобы вернуть все как было.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+ru: Сеанс {0} открыт в Claude Code, поэтому он оставлен как есть.
+
+en: The settings file and its newest 3 copies.
+ru: Файл настроек и 3 его самые новые копии.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+ru: Ярлыки профиля {0} ничего не открывают (это приложение было перемещено). Кнопка «Исправить» создаст их заново.
+
+en: The shortcuts this app made.
+ru: Ярлыки, созданные этим приложением.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+ru: Ярлыки будут открывать эту копию приложения. Установите приложение на этот компьютер («О программе»), чтобы ярлыки работали и после перемещения этого файла.
+
+en: The sizes could not be measured.
+ru: Не удалось измерить размеры.
+
+en: The start-up clean-up could not finish: {0}
+ru: Не удалось завершить очистку при запуске: {0}
+
+en: The task was not started: little memory is free.
+ru: Задача не запущена: мало свободной памяти.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+ru: Отмеченные части будут перемещены в карантин. Это можно отменить в течение 7 дней на вкладке «О программе».
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+ru: Возможность отменить удаление профилей, сеансов и очищенных элементов: теперь они удаляются навсегда.
+
+en: The undo was not started.
+ru: Отмена изменений не запущена.
+
+en: The undo was stopped.
+ru: Отмена изменений остановлена.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+ru: Незавершенное восстановление в профиль {0} ожидает. Приложение спросит снова при следующем запуске.
+
+en: The unfinished restore into {0} was finished.
+ru: Незавершенное восстановление в профиль {0} завершено.
+
+en: The unfinished restore into {0} was not changed.
+ru: Незавершенное восстановление в профиль {0} оставлено без изменений.
+
+en: The unfinished restore into {0} was undone.
+ru: Незавершенное восстановление в профиль {0} отменено.
+
+en: The version Claude uses now, and any version a session is pinned to.
+ru: Версия, которую Claude использует сейчас, и любая версия, к которой привязан сеанс.
+
+en: There are no profiles to bring in.
+ru: Нет профилей для импорта.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+ru: Профиля Claude с именем «{0}» нет. Откройте Profile Manager for Claude, чтобы увидеть свои профили.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+ru: На {0} недостаточно свободного места. Резервной копии нужно {1}, а свободно {2}.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+ru: Эти профили созданы старыми скриптами. Импортируйте их, чтобы видеть их здесь и открывать новыми ярлыками. Ничего не перемещается и не удаляется.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+ru: Эта версия Claude хранит данные способом, который это приложение еще не знает. Резервное копирование, восстановление и удаление отключены, чтобы защитить ваши данные.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+ru: Эта версия Claude хранит данные способом, который это приложение еще не знает. Резервное копирование, восстановление, очистка и удаление отключены, чтобы сохранить ваши данные. Проверьте, нет ли обновления этого приложения.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+ru: Это приложение не знает, как Claude хранит свои файлы на этом компьютере, поэтому ничего не меняет.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+ru: Это приложение открыто изнутри Claude, поэтому Windows показывает ему другое представление ваших файлов.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+ru: Это приложение открыто изнутри Claude, поэтому Windows показывает ему другое представление ваших файлов. Перезапустите его правильно.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+ru: Это приложение открыто изнутри Claude, поэтому Windows показывает ему другое представление ваших файлов. Откройте его снова из меню «Пуск» или с помощью его ярлыка, затем добавьте профиль еще раз.
+
+en: This backup is protected with a password.
+ru: Эта резервная копия защищена паролем.
+
+en: This backup is protected with a password. Enter its password to open it.
+ru: Эта резервная копия защищена паролем. Введите ее пароль, чтобы открыть ее.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+ru: Эта резервная копия использует способ защиты паролем, который неизвестен этой версии. Обновите приложение, чтобы открыть ее.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+ru: Эта резервная копия создана более новой версией приложения. Обновите приложение, чтобы открыть ее.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+ru: Эта резервная копия создана не этим приложением на этом компьютере. Эти настройки запускают программы на вашем компьютере, поэтому ни одна из них не восстанавливается, если вы ее не отметите.
+
+en: This check could not run: {0}
+ru: Не удалось выполнить эту проверку: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+ru: Профиль {0} будет удален навсегда. Это нельзя отменить.
+
+en: This drive has little free space left.
+ru: На этом диске осталось мало свободного места.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+ru: На этом диске используется FAT32, которая не может хранить файлы больше 4 GB.
+
+en: This file is not a backup made by this app, or it is damaged.
+ru: Этот файл не является резервной копией, созданной этим приложением, или он поврежден.
+
+en: This file is not a backup made by this app.
+ru: Этот файл не является резервной копией, созданной этим приложением.
+
+en: This file is not a password-protected backup, or its start is damaged.
+ru: Этот файл не является резервной копией с паролем, или его начало повреждено.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+ru: Эта папка находится на том же диске, что и данные Claude. Если этот диск выйдет из строя, резервная копия будет потеряна вместе с ним.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+ru: Эта папка синхронизируется с облаком (OneDrive, Dropbox или Google Drive). Резервная копия тоже будет туда загружена; если это важно, используйте пароль.
+
+en: This item is on another drive than the app's data folder: {0}
+ru: Этот элемент находится не на том диске, где папка данных этого приложения: {0}
+
+en: This password doesn't open the backup.
+ru: Этот пароль не подходит к резервной копии.
+
+en: This profile has no Claude Code folder.
+ru: У этого профиля нет папки Claude Code.
+
+en: This profile has no Claude desktop folder.
+ru: У этого профиля нет папки Claude Desktop.
+
+en: This profile name cannot be used. Choose another one.
+ru: Это имя профиля использовать нельзя. Выберите другое.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+ru: В этом профиле выполнен вход как {0}, но эта учетная запись уже используется в другом профиле, поэтому оба профиля показывали бы одни и те же чаты. Выйдите из учетной записи в Claude, а затем войдите с другой учетной записью.
+
+en: This restore has finished. Undo it from the list of finished restores.
+ru: Это восстановление завершено. Отмените его из списка завершенных восстановлений.
+
+en: This restore has not finished. Finish or undo it first.
+ru: Это восстановление не завершено. Сначала завершите или отмените его.
+
+en: This session is open in Claude Code right now. Close it there first.
+ru: Этот сеанс сейчас открыт в Claude Code. Сначала закройте его там.
+
+en: Tick at least one part to delete.
+ru: Отметьте хотя бы одну часть для удаления.
+
+en: Title
+ru: Название
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+ru: Чтобы добавить ярлыки профиля {0}, нажмите «Создать ярлыки заново» на его карточке.
+
+en: Transcript
+ru: Транскрипт
+
+en: Transcript missing
+ru: Транскрипт отсутствует
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+ru: Два профиля из резервной копии попали бы в профиль {0}. Выберите другое место назначения для одного из них.
+
+en: Type
+ru: Тип
+
+en: Type a full folder path, for example D:\Claude Backups.
+ru: Введите полный путь к папке, например D:\Claude Backups.
+
+en: Type a name for the new profile.
+ru: Введите имя нового профиля.
+
+en: Type a number of days from 1 to 3650.
+ru: Введите число дней от 1 до 3650.
+
+en: Type the password again
+ru: Повторите пароль
+
+en: Type {0} to confirm:
+ru: Для подтверждения введите {0}:
+
+en: Type {0} to delete them for good.
+ru: Введите {0}, чтобы удалить их навсегда.
+
+en: Undid the restore into {0}.
+ru: Восстановление в профиль {0} отменено.
+
+en: Undo
+ru: Отменить
+
+en: Undo completes it, so everything is as it was before the restore.
+ru: «Отменить восстановление» доведет отмену до конца, и все станет как было до восстановления.
+
+en: Undo history
+ru: История отмены
+
+en: Undo history (Claude Code's file history)
+ru: История отмены (история файлов Claude Code)
+
+en: Undo history (Claude Code's file history) · {0}
+ru: История отмены (история файлов Claude Code) · {0}
+
+en: Undo history of the last days.
+ru: История отмены за последние дни.
+
+en: Undo restore
+ru: Отменить восстановление
+
+en: Undo the restore
+ru: Отменить восстановление
+
+en: Undo the restore that made {0}
+ru: Отменить восстановление, создавшее {0}
+
+en: Undo: {0}
+ru: Отменить: {0}
+
+en: Undoing
+ru: Отмена изменений
+
+en: Undoing the restore
+ru: Отмена восстановления
+
+en: Undoing the restore into {0}
+ru: Отмена восстановления в профиль {0}
+
+en: Undone restore into {0}
+ru: Отменено восстановление в профиль {0}
+
+en: Unknown profiles
+ru: Неизвестные профили
+
+en: Unpack
+ru: Распаковать
+
+en: Unpack a file from another PC
+ru: Распаковать файл с другого компьютера
+
+en: Unpack the file, choose where your project folders are, then sign in.
+ru: Распакуйте файл, укажите, где находятся папки ваших проектов, затем выполните вход.
+
+en: Unpacking the backup
+ru: Распаковка резервной копии
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+ru: Неотправленные сообщения и запущенные задачи Code или Cowork в этом профиле будут прерваны.
+
+en: Use a password for backups (recommended)
+ru: Использовать пароль для резервных копий (рекомендуется)
+
+en: Use at most 40 characters.
+ru: Используйте не более 40 символов.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+ru: Используйте только буквы, цифры, пробелы, - и _ и начинайте имя с буквы или цифры.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+ru: Используйте несколько учетных записей Claude параллельно, создавайте резервные копии сеансов и переносите их.
+
+en: Use the one in the backup
+ru: Использовать версию из резервной копии
+
+en: Wait until the running task finishes, then change the language.
+ru: Дождитесь завершения текущей задачи, затем смените язык.
+
+en: Waiting for sign-in…
+ru: Ожидание входа…
+
+en: Was:
+ru: Было:
+
+en: Welcome
+ru: Добро пожаловать
+
+en: Welcome to Profile Manager for Claude
+ru: Добро пожаловать в Profile Manager for Claude
+
+en: What Claude uses on this PC
+ru: Что занимает Claude на этом компьютере
+
+en: What doesn't move
+ru: Что не переносится
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+ru: Что войдет в резервную копию, с размерами. Кэши, программы и виртуальная машина Cowork никогда не включаются: Claude скачивает их заново.
+
+en: What moves
+ru: Что переносится
+
+en: What to keep
+ru: Что сохранить
+
+en: What's inside
+ru: Содержимое
+
+en: Where Claude keeps each profile
+ru: Где Claude хранит каждый профиль
+
+en: Where is {0} on this PC?
+ru: Где находится {0} на этом компьютере?
+
+en: Where it goes
+ru: Что произойдет
+
+en: Where it is
+ru: Где находится
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+ru: Windows хранит профиль с таким именем в собственной папке пакета Claude. Выберите другое имя.
+
+en: Windows keeps this profile inside Claude's package folder
+ru: Windows хранит этот профиль в папке пакета Claude
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+ru: Windows хранит профиль {0} в папке пакета Claude: при удалении Claude он будет удален. Создайте его резервную копию сейчас; перенести его оттуда можно будет в одной из следующих версий.
+
+en: YOUR CALL
+ru: РЕШАТЬ ВАМ
+
+en: You decide: each says what you keep and what you lose.
+ru: Решаете вы: у каждого элемента указано, что вы сохраните и что потеряете.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+ru: У вас один профиль. Добавьте еще один, чтобы параллельно использовать вторую учетную запись Claude.
+
+en: You keep
+ru: Вы сохраните
+
+en: You lose
+ru: Вы потеряете
+
+en: Your Code sessions and their history
+ru: Ваши сеансы Code и их история
+
+en: Your call
+ru: Решать вам
+
+en: Your chats, sessions, settings and sign-in.
+ru: Ваши чаты, сеансы, настройки и данные входа.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+ru: Срок хранения сеансов в Claude Code задает ваша организация (дней: {0}). Это приложение не может его изменить.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+ru: Срок хранения сеансов в Claude Code задает ваша организация. Это приложение не может его изменить.
+
+en: Your profiles are ready.
+ru: Ваши профили готовы.
+
+en: Your profiles as they are now.
+ru: Ваши профили в их текущем виде.
+
+en: Your project folders: copy them yourself
+ru: Ваши папки проектов: скопируйте их сами
+
+en: Your sessions, settings, skills and sign-in.
+ru: Ваши сеансы, настройки, навыки и данные входа.
+
+en: Your sign-in: you sign in again on the new PC
+ru: Ваш вход: на новом компьютере нужно войти снова
+
+en: a file that is never cleaned
+ru: файл, который никогда не очищается
+
+en: a name Windows cannot use
+ru: имя, недопустимое в Windows
+
+en: a shortcut that is not ours
+ru: ярлык, созданный не этим приложением
+
+en: a top-level folder
+ru: папка верхнего уровня
+
+en: an existing transcript is never overwritten
+ru: существующий транскрипт никогда не перезаписывается
+
+en: app data skipped
+ru: пропущенные данные приложения
+
+en: app temp
+ru: временные файлы приложения
+
+en: browser storage
+ru: хранилище браузера
+
+en: build or tool settings in the Cowork folder
+ru: настройки сборки или инструментов в папке Cowork
+
+en: cache
+ru: кэш
+
+en: caches and logs
+ru: кэши и журналы
+
+en: credential helper
+ru: помощник учетных данных
+
+en: days
+ru: дн.
+
+en: empty path
+ru: пустой путь
+
+en: environment variables
+ru: переменные среды
+
+en: file of a kind that may run programs, in the Cowork folder
+ru: файл типа, который может запускать программы, в папке Cowork
+
+en: file suggestion
+ru: подсказка файлов
+
+en: files in the Cowork folder are only added, never replaced
+ru: файлы в папке Cowork только добавляются и никогда не заменяются
+
+en: folder trust
+ru: доверие к папке
+
+en: global state copies
+ru: копии глобального состояния
+
+en: hidden or settings file in the Cowork folder
+ru: скрытый файл или файл настроек в папке Cowork
+
+en: hook
+ru: хук
+
+en: hook file
+ru: файл хука
+
+en: identity
+ru: идентификаторы
+
+en: installer
+ru: установщик
+
+en: invalid path
+ru: недопустимый путь
+
+en: just now
+ru: только что
+
+en: locks
+ru: файлы блокировки
+
+en: measuring…
+ru: измерение…
+
+en: missing
+ru: отсутствует
+
+en: no backup yet
+ru: копий еще нет
+
+en: none running
+ru: ни один не запущен
+
+en: not a file the app may write
+ru: файл, в который приложению нельзя записывать
+
+en: not a new profile's folder
+ru: не папка нового профиля
+
+en: not a place a restore writes to
+ru: не место, куда записывает восстановление
+
+en: not a registered cleanup item
+ru: не зарегистрированный элемент очистки
+
+en: not in the allow-list
+ru: нет в списке разрешенных
+
+en: not one of the chosen sessions
+ru: не входит в выбранные сеансы
+
+en: not part of an extra profile
+ru: не относится к дополнительному профилю
+
+en: not the app's install folder
+ru: не папка установки приложения
+
+en: on this PC
+ru: на этом компьютере
+
+en: path contains ..
+ru: путь содержит ..
+
+en: permission mode
+ru: режим разрешений
+
+en: permission rule
+ru: правило разрешений
+
+en: plugin
+ru: плагин
+
+en: plugin file
+ru: файл плагина
+
+en: program files of Windows apps
+ru: программные файлы приложений Windows
+
+en: programs and VM
+ru: программы и ВМ
+
+en: reached through a link
+ru: путь проходит через ссылку
+
+en: refused
+ru: отказано
+
+en: scheduled task
+ru: запланированная задача
+
+en: scheduled tasks
+ru: запланированные задачи
+
+en: settings file that cannot be checked
+ru: файл настроек, который нельзя проверить
+
+en: sign-in
+ru: данные входа
+
+en: sign-in data is never cleaned
+ru: данные входа никогда не очищаются
+
+en: skill, agent or command that runs programs
+ru: навык, агент или команда, которые запускают программы
+
+en: skill, agent or command with settings beyond name and description
+ru: навык, агент или команда с настройками помимо имени и описания
+
+en: status line
+ru: строка состояния
+
+en: text in an encoding that was not checked
+ru: текст в кодировке, которая не проверялась
+
+en: the Cowork folder has no place on this PC
+ru: у папки Cowork нет расположения на этом компьютере
+
+en: the main profile
+ru: основной профиль
+
+en: the main profile is never deleted
+ru: основной профиль никогда не удаляется
+
+en: the main profile's folder is never moved
+ru: папка основного профиля никогда не перемещается
+
+en: the session "{0}"
+ru: сеанса «{0}»
+
+en: too big to read its projects map
+ru: слишком большой, чтобы прочитать его карту проектов
+
+en: two files of the backup go to the same place
+ru: два файла резервной копии попадают в одно и то же место
+
+en: undo history (not ticked)
+ru: история отмены (не отмечена)
+
+en: unknown intent
+ru: неизвестное действие
+
+en: up to {0}
+ru: до {0}
+
+en: use this folder
+ru: использовать эту папку
+
+en: version unknown
+ru: версия неизвестна
+
+en: yesterday
+ru: вчера
+
+en: {0} GB
+ru: {0} GB
+
+en: {0} GB free on {1}
+ru: Свободно {0} GB на диске {1}
+
+en: {0} KB
+ru: {0} KB
+
+en: {0} MB
+ru: {0} MB
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+ru: {0} уже существует и не является восстановленным файлом, поэтому восстановление остановлено на нем.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+ru: Не удается прочитать {0}. Подключите диск или выберите другую папку.
+
+en: {0} cannot be read. Is the drive connected?
+ru: Не удается прочитать {0}. Диск подключен?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+ru: {0} нельзя использовать как папку проекта. Выберите папку на диске этого компьютера.
+
+en: {0} could not be removed: {1}
+ru: Не удалось удалить {0}: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+ru: Удаленных элементов, сохраненных для отмены: {0}. Они будут удалены навсегда, и вернуть их будет невозможно. Чтобы продолжить, введите {0}.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+ru: Поврежденных файлов в резервной копии: {0}, поэтому ничего не восстановлено.
+
+en: {0} free on {1}
+ru: Свободно {0} на {1}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+ru: Профиль {0} восстанавливается. Дождитесь окончания восстановления, затем откройте его снова.
+
+en: {0} is damaged: {1}
+ru: Резервная копия {0} повреждена: {1}
+
+en: {0} is missing, so the restore cannot go on.
+ru: {0} отсутствует, поэтому восстановление нельзя продолжить.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+ru: {0} находится не на том диске, где папка данных этого приложения, поэтому его нельзя переместить в карантин. Больше ничего не изменено.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+ru: {0} находится не на том диске, где папка данных этого приложения, поэтому его нельзя переместить в карантин. Ничего не изменено.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+ru: {0} находится не на том диске, где данные этого приложения, поэтому его нельзя сохранить для отмены. Этот сеанс оставлен как есть.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+ru: Профиль {0} открыт. Закройте его, чтобы включить в копию его сеансы Cowork и настройки.
+
+en: {0} restored
+ru: {0} из копии
+
+en: {0} running
+ru: Запущено: {0}
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+ru: Сеансов старше срока, в течение которого Claude хранит сеансы: {0}. Claude удалит их вскоре после восстановления.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+ru: В основной папке Claude Code сохранено сеансов для {1}: {0} (так может сделать обновление Claude), поэтому профиль не может их открыть. Кнопка «Исправить» копирует их в собственную папку профиля и сохраняет оригиналы.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+ru: Сеансов для {1}, которые Claude удалит в течение 7 дней: {0}. «Хранить дольше» увеличивает срок, в течение которого Claude хранит сеансы этих профилей.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+ru: Сеансов или файлов, которые есть и на этом компьютере, и в резервной копии, но с разным содержимым: {0}.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+ru: Сеансов, которые будут удалены в течение 7 дней: {0}. Создайте их резервную копию.
+
+en: {0} skipped.
+ru: Пропущено: {0}.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+ru: {0} использует FAT32, где файл не может быть больше 4 GB, а эта резервная копия — один файл размером до {1}. Выберите диск в формате NTFS или exFAT.
+
+en: {0} was deleted.
+ru: Профиль {0} удален.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+ru: Профиль {0} перемещен в карантин. Это можно отменить в течение 7 дней на вкладке «О программе».
+
+en: {0} · {1}
+ru: {0} · {1}
+
+en: {0} · {1} · {2}
+ru: {0} · {1} · {2}
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+ru: {0} · {1}. Команда Claude (псевдоним выполнения приложения) отключена, поэтому профили не могут открыть Claude. Включите ее в разделе Параметры > Приложения > Дополнительные параметры приложений > Псевдонимы выполнения приложений.
+
+en: {0} → a new profile, {1}
+ru: {0} → новый профиль {1}
+
+en: {0} → added to {1}
+ru: {0} → добавляется в {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+ru: {0} → заменяет {1} (автоматическая резервная копия {1} хранится 7 дней)
+
+en: {0}/s
+ru: {0}/s
+
+en: {0}: {1}
+ru: {0}: {1}
+
+en: {0}: {1} sessions in {2} projects
+ru: {0}: сеансов — {1}, проектов — {2}
+
+en: {0}: {1}.
+ru: {0}: {1}.
+
+en: ✓ {0} selected
+ru: ✓ Выбрано: {0}
+
+# plural (one: About {0} minute left)
+en: About {0} minutes left
+ru: Осталась примерно {0} минута | Осталось примерно {0} минуты | Осталось примерно {0} минут
+
+# plural (one: Claude deletes this in {0} day)
+en: Claude deletes this in {0} days
+ru: Claude удалит его через {0} день | Claude удалит его через {0} дня | Claude удалит его через {0} дней
+
+# plural (one: Found {0} profile.)
+en: Found {0} profiles.
+ru: Найден {0} профиль. | Найдено {0} профиля. | Найдено {0} профилей.
+
+# plural (one: {0} day ago)
+en: {0} days ago
+ru: {0} день назад | {0} дня назад | {0} дней назад
+
+# plural (one: {0} file)
+en: {0} files
+ru: {0} файл | {0} файла | {0} файлов
+
+# plural (one: {0} file changed since the restore goes to the quarantine too.)
+en: {0} files changed since the restore go to the quarantine too.
+ru: {0} файл, измененный после восстановления, тоже переместится в карантин. | {0} файла, измененных после восстановления, тоже переместятся в карантин. | {0} файлов, измененных после восстановления, тоже переместятся в карантин.
+
+# plural (one: {0} file changed since then. Undo moves it to the quarantine with the rest.)
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+ru: С тех пор изменен {0} файл. «Отменить» переместит его в карантин вместе с остальным. | С тех пор изменено {0} файла. «Отменить» переместит их в карантин вместе с остальным. | С тех пор изменено {0} файлов. «Отменить» переместит их в карантин вместе с остальным.
+
+# plural (one: {0} folder is left over from a deleted profile.)
+en: {0} folders are left over from deleted profiles.
+ru: {0} папка осталась от удаленного профиля. | {0} папки остались от удаленных профилей. | {0} папок осталось от удаленных профилей.
+
+# plural (one: {0} hour ago)
+en: {0} hours ago
+ru: {0} час назад | {0} часа назад | {0} часов назад
+
+# plural (one: {0} minute ago)
+en: {0} minutes ago
+ru: {0} минуту назад | {0} минуты назад | {0} минут назад
+
+# plural (one: {0} session)
+en: {0} sessions
+ru: {0} сеанс | {0} сеанса | {0} сеансов
+
+# plural (one: {0} thing needs attention.)
+en: {0} things need attention.
+ru: {0} пункт требует внимания. | {0} пункта требуют внимания. | {0} пунктов требуют внимания.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+ru: Восстановление не завершено. Откройте приложение, завершите или отмените восстановление, а затем выполните удаление.
+
+en: A task is running. Wait until it finishes, then uninstall.
+ru: Выполняется задача. Дождитесь ее завершения, а затем выполните удаление.
+
+en: Activity history
+ru: История действий
+
+en: Brought back: {0}
+ru: Возвращено: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+ru: Чаты хранятся в вашей учетной записи Claude в интернете, а не на этом компьютере. Они отображаются в каждом профиле, в котором выполнен вход в эту учетную запись. Чтобы сохранить их копию, используйте официальный экспорт Claude.
+
+en: Check for updates
+ru: Проверить обновления
+
+en: Check for updates once a day
+ru: Проверять обновления раз в день
+
+en: Checking for updates…
+ru: Проверка обновлений…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+ru: Claude сам управляет виртуальной машиной Cowork, и она может ему снова понадобиться, поэтому это приложение ее не трогает.
+
+en: Could not check for updates: {0}
+ru: Не удалось проверить обновления: {0}
+
+en: Delete them
+ru: Удалить их
+
+en: Delete them for good
+ru: Удалить их навсегда
+
+en: Deleted items and automatic backups
+ru: Удаленные элементы и автоматические резервные копии
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+ru: Удаленные профили, сеансы и некоторые очищенные элементы хранятся здесь 7 дней, а затем удаляются навсегда.
+
+en: Downloading the update…
+ru: Скачивание обновления…
+
+en: Downloading the update… {0}%
+ru: Скачивание обновления… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+ru: Каждый профиль — это отдельный Claude, и вход в него выполняется отдельно. Войдите один раз с учетной записью, которую должен использовать этот профиль; после этого вход сохранится.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+ru: Свободное приложение с открытым исходным кодом по лицензии GNU General Public License v3 (только версия 3), с дополнительными условиями (раздел 7). «Claude» — товарный знак Anthropic.
+
+en: GitHub did not say which release is the latest.
+ru: GitHub не сообщил, какой выпуск последний.
+
+en: Install on this PC
+ru: Установить на компьютер
+
+en: Installed for your user in {0}.
+ru: Установлено для вашей учетной записи Windows в папку {0}.
+
+en: Installed in {0}.
+ru: Установлено в папку {0}.
+
+en: Installing is for Windows only.
+ru: Установка доступна только в Windows.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+ru: Тогда никто не сможет открыть эту резервную копию, даже это приложение. Создайте новую резервную копию и храните ее пароль в надежном месте.
+
+en: Nothing has happened yet.
+ru: Пока ничего не происходило.
+
+en: Nothing is kept for undo.
+ru: Для отмены ничего не сохранено.
+
+en: Open the log folder
+ru: Открыть папку журналов
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+ru: Profile Manager for Claude все еще открыт. Закройте его, а затем повторите удаление.
+
+en: Profile Manager for Claude was removed.
+ru: Profile Manager for Claude удален.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+ru: Удалить Profile Manager for Claude с этого компьютера? Ваши профили и данные Claude останутся.
+
+en: Remove them
+ru: Удалить их
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+ru: Приложение запущено из {0}. Установите его, чтобы ярлыки продолжали работать, если вы переместите или удалите скачанный файл.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+ru: Приложение хранит {0} удаленных элементов (для отмены) и {1} автоматических резервных копий. Оставить их или удалить навсегда?
+
+en: The download does not match its SHA-256, so it was deleted.
+ru: Контрольная сумма SHA-256 скачанного файла не совпадает, поэтому файл удален.
+
+en: The download is larger than 200 MB.
+ru: Скачиваемый файл больше 200 MB.
+
+en: The download is not on GitHub.
+ru: Файл для скачивания находится не на GitHub.
+
+en: The download is smaller than 1 MB.
+ru: Скачиваемый файл меньше 1 MB.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+ru: Файл для скачивания версии {0} имеет неожиданный размер, поэтому он не используется.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+ru: Файл для скачивания версии {0} находится не на GitHub, поэтому он не используется.
+
+en: The downloaded file is not version {0}, so it was deleted.
+ru: Скачанный файл не является версией {0}, поэтому он удален.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+ru: Ярлыки профилей («Claude <имя>») открывают Claude через это приложение, поэтому без него они перестанут работать. Удалить их тоже?
+
+en: The update could not be downloaded.
+ru: Не удалось скачать обновление.
+
+en: The update could not be downloaded: {0}
+ru: Не удалось скачать обновление: {0}
+
+en: The update could not be installed: {0}
+ru: Не удалось установить обновление: {0}
+
+en: The update feed must be an https address or a file on this PC.
+ru: Источник обновлений должен быть адресом https или файлом на этом компьютере.
+
+en: The update installs when the running task or restore has finished. Try again then.
+ru: Обновление установится, когда завершится выполняемая задача или восстановление. Повторите попытку после этого.
+
+en: This copy was built on this PC, so it does not update itself.
+ru: Эта копия собрана на этом компьютере, поэтому она сама не обновляется.
+
+en: Type the number shown.
+ru: Введите показанное число.
+
+en: Uninstall
+ru: Удалить
+
+en: Uninstall Profile Manager for Claude
+ru: Удалить Profile Manager for Claude
+
+en: Uninstall…
+ru: Удалить…
+
+en: Unofficial – not made by Anthropic.
+ru: Неофициальное приложение — его разработала не Anthropic.
+
+en: Update now
+ru: Обновить сейчас
+
+en: Updated to version {0}.
+ru: Обновлено до версии {0}.
+
+en: Updates
+ru: Обновления
+
+en: Version {0}
+ru: Версия {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+ru: У версии {0} нет строки SHA-256, поэтому она не используется.
+
+en: Version {0} is available.
+ru: Доступна версия {0}.
+
+en: What if I forget a backup's password?
+ru: Что будет, если я забуду пароль резервной копии?
+
+en: Where are my Chat conversations?
+ru: Где хранятся мои чаты?
+
+en: Why can't the Cowork VM be deleted here?
+ru: Почему здесь нельзя удалить ВМ Cowork?
+
+en: Why do all profiles share one taskbar icon?
+ru: Почему у всех профилей один значок на панели задач?
+
+en: Why must I sign in again in a new profile?
+ru: Почему в новом профиле нужно входить заново?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+ru: Windows группирует окна одной и той же программы. Во всех профилях запускается один и тот же Claude, поэтому у них общая кнопка на панели задач.
+
+en: You have the latest version.
+ru: У вас последняя версия.
+
+en: Your profiles and Claude's data are still there.
+ru: Ваши профили и данные Claude остались на месте.
+
+en: {0}  ·  {1}
+ru: {0}  ·  {1}
+
+# plural (one: 1 item is deleted for good and cannot be brought back. Type 1 to confirm.)
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+ru: {0} элемент будет удален навсегда, и вернуть его будет невозможно. Для подтверждения введите {0}. | {0} элемента будут удалены навсегда, и вернуть их будет невозможно. Для подтверждения введите {0}. | {0} элементов будут удалены навсегда, и вернуть их будет невозможно. Для подтверждения введите {0}.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+ru: Резервная копия, в которой сохраняются и данные входа, поэтому после восстановления на этом компьютере входить заново не нужно. Для нее нужен пароль, и она работает только на этом компьютере.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+ru: Пароль защищает файл резервной копии. Без пароля никто не сможет его открыть, даже это приложение.
+
+en: About
+ru: О программе
+
+en: BACKUP
+ru: КОПИИ
+
+en: Back up before big changes
+ru: Создавайте резервную копию перед большими изменениями
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+ru: Прежде чем удалить профиль или перейти на новый компьютер, создайте резервную копию на вкладке «Копии и перенос». Храните ее на другом диске, а не на том, где установлена Windows.
+
+en: Can I undo a delete or a clean up?
+ru: Можно ли отменить удаление или очистку?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+ru: Через некоторое время Claude удаляет старые локальные сеансы. На вкладке «Сеансы» отмечены те, которые он скоро удалит, чтобы вы успели заранее создать их резервную копию.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+ru: Claude хранит кэши, журналы и старые версии. Вкладка «Очистка» измеряет их и освобождает только то, что вы отметите.
+
+en: Click a question to see the answer.
+ru: Щелкните вопрос, чтобы увидеть ответ.
+
+en: Close Claude before you change a profile
+ru: Закрывайте Claude, прежде чем изменять профиль
+
+en: Could not open the user guide: {0}
+ru: Не удалось открыть руководство пользователя: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+ru: Удаленные профили и сеансы 7 дней хранятся в разделе «Удаленные элементы, сохраненные для отмены», чтобы их можно было вернуть.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+ru: Удаленные профили и сеансы, а также некоторые очищенные элементы 7 дней хранятся в разделе «Удаленные элементы, сохраненные для отмены» на странице «О программе», где их возвращает кнопка «Отменить». Кэши, журналы и временные файлы удаляются сразу.
+
+en: Does the app read my chats or send my data anywhere?
+ru: Читает ли приложение мои чаты и отправляет ли оно куда-нибудь мои данные?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+ru: У каждого профиля есть ярлык «Claude <имя>» на рабочем столе и в меню «Пуск». Если открыть Claude любым другим способом, откроется основной профиль.
+
+en: Free space in Clean up
+ru: Освобождайте место на вкладке «Очистка»
+
+en: Frequently asked questions
+ru: Часто задаваемые вопросы
+
+
+en: How Profile Manager for Claude keeps you safe
+ru: Как Profile Manager for Claude обеспечивает вашу безопасность
+
+en: How do I add a profile?
+ru: Как добавить профиль?
+
+en: How do I continue a session?
+ru: Как продолжить сеанс?
+
+en: How do I find a session?
+ru: Как найти сеанс?
+
+en: How do I move my profiles to a new PC?
+ru: Как перенести профили на новый компьютер?
+
+en: How do I remove the app?
+ru: Как удалить приложение?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+ru: Если вы его устанавливали, нажмите «Удалить…» на странице «О программе» или воспользуйтесь разделом Параметры Windows > Приложения. Если нет, удалите скачанный файл. В любом случае ваши профили и данные Claude останутся.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+ru: В папке %LOCALAPPDATA%\ClaudeProfileManager: настройки приложения, список профилей, история действий и удаленные элементы, сохраненные для отмены. Резервные копии сохраняются в папку, которую вы выберете.
+
+en: It does not change a profile's data while its Claude is open.
+ru: Приложение не изменяет данные профиля, пока открыт Claude этого профиля.
+
+en: It never deletes or moves the main profile's folders.
+ru: Приложение никогда не удаляет и не перемещает папки основного профиля.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+ru: Приложение никогда не читает ваши токены входа и пароли. Данные входа никогда не попадают в резервную копию, кроме варианта «Полная копия только для этого компьютера», для которого нужен пароль.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+ru: Приложение читает файлы сеансов на этом компьютере, чтобы показать их названия и размеры, и никогда не читает токены входа. Оно ничего никуда не отправляет: только проверяет, есть ли новая версия, и эту проверку можно отключить.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+ru: Приложение не отправляет никаких данных о вас или вашем компьютере. Оно только проверяет на GitHub, есть ли новая версия, и эту проверку можно отключить на странице «О программе».
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+ru: В Claude этого профиля еще не выполнен вход ни в одну учетную запись. Откройте профиль с помощью его ярлыка и войдите.
+
+en: Keep backup passwords safe
+ru: Храните пароли резервных копий в надежном месте
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+ru: Большинство изменений профиля выполняется только после того, как Claude этого профиля будет закрыт. Приложение предлагает для этого кнопку «Закрыть».
+
+en: No questions match your search.
+ru: Нет вопросов, соответствующих запросу.
+
+en: Nothing changes until you confirm.
+ru: Ничего не изменится, пока вы не подтвердите.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+ru: На вкладке «Копии и перенос» нажмите «Перенести на другой компьютер», а затем «Упаковать». Скопируйте файл на новый компьютер, установите там Claude и это приложение и нажмите «Распаковать». Затем снова войдите в каждый профиль.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+ru: На вкладке «Профили» нажмите «Добавить профиль», задайте ему имя и выполните указанные шаги. Затем войдите с учетной записью, которую должен использовать этот профиль. Приложение создаст для него ярлыки на рабочем столе и в меню «Пуск».
+
+en: Open each profile from its shortcut
+ru: Открывайте каждый профиль с помощью его ярлыка
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+ru: Откройте вкладку «Сеансы» и введите часть названия сеанса или имени его папки в поле «Поиск: названия и папки». С помощью списков рядом с ним можно показать только один профиль, один проект или один тип сеансов.
+
+en: Read the user guide
+ru: Открыть руководство пользователя
+
+en: SAFETY
+ru: БЕЗОПАСНОСТЬ
+
+en: SPACE
+ru: МЕСТО
+
+en: Save sessions before Claude deletes them
+ru: Сохраняйте сеансы, пока Claude их не удалил
+
+en: Search the questions
+ru: Поиск по вопросам
+
+en: Search the questions, for example "backup"
+ru: Поиск по вопросам, например «резервная копия»
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+ru: Выберите сеанс на вкладке «Сеансы», затем нажмите «Открыть в Claude», если это сеанс на вкладке Code, или «Продолжить в терминале».
+
+en: Simple habits that keep your profiles and sessions safe.
+ru: Простые привычки, которые помогают сохранить ваши профили и сеансы в безопасности.
+
+en: Tips
+ru: Советы
+
+en: What does "Full copy for this PC" mean?
+ru: Что означает «Полная копия только для этого компьютера»?
+
+en: Where does the app keep its own files?
+ru: Где приложение хранит свои файлы?
+
+en: Why does a profile say "Not signed in"?
+ru: Почему у профиля отображается «Вход не выполнен»?
+
+en: Tips & FAQ
+ru: Советы и вопросы
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+ru: Элемент будет помещён в карантин. В течение 7 дней его можно вернуть на вкладке «О программе».
+
+en: Close Claude and the Claude Code sessions of {0} first.
+ru: Сначала закройте Claude и сеансы Claude Code профиля {0}.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+ru: При отмене новый профиль удаляется, а его папки сохраняются в карантине на 7 дней.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+ru: При отмене текущие папки профиля перемещаются в карантин, а автоматическая копия восстанавливается.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+ru: При отмене оставшиеся восстановленные файлы ({0}) перемещаются в карантин, заменённые файлы ({1}) возвращаются и применимые изменения настроек отменяются.
+
+en: Last checked: {0}
+ru: Последняя проверка: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+ru: Для обновлений Windows из GitHub Releases проверяются SHA256 и номер версии.
+
+en: Made by Philip Droubi
+ru: Разработчик — Philip Droubi
+
+en: Portfolio
+ru: Портфолио
+
+en: Philip Droubi | Software Engineer
+ru: Philip Droubi | Инженер-программист
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+ru: Инженер-программист. Свяжитесь с Philip Droubi в LinkedIn.
+
+en: Open chat folder
+ru: Открыть папку чата

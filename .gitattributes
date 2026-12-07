@@ -1,0 +1,16 @@
+# Text files are stored with LF and checked out with Windows line endings where Windows needs them.
+* text=auto
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.cs text eol=crlf
+*.axaml text eol=crlf
+*.lang text eol=crlf
+*.txt text eol=crlf
+*.sh text eol=lf
+*.png binary
+*.ico binary
+*.icns binary
+*.jpg binary
+*.cpm binary
+# test fixtures keep their exact bytes (CRLF, BOM): never normalised
+tests/Cpm.Tests/TestSupport/Fixtures/** binary

@@ -1,0 +1,2985 @@
+# Profile Manager for Claude - Simplified Chinese. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "zh-Hans:" line under it is its translation. "=" keeps the English.
+@name = 简体中文
+@rtl = no
+@font = Segoe UI, Microsoft YaHei UI
+
+en: (untitled)
+zh-Hans: （无标题）
+
+en: 0 KB
+zh-Hans: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+zh-Hans: 如果需要重装 Windows，Windows 驱动器以外的驱动器可以保证备份安全。
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+zh-Hans: 会话 {0} 的一个文件无法备份，因此该会话保持原样。
+
+en: A full copy holds your sign-in, so it needs a password.
+zh-Hans: 完整副本包含你的登录信息，因此需要密码。
+
+en: A later restore into {0} must be undone first.
+zh-Hans: 必须先撤销之后对 {0} 进行的还原。
+
+en: A profile with this name already exists.
+zh-Hans: 已存在同名的配置文件。
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+zh-Hans: 在解包备份期间，有一个同名的配置文件被创建。未做任何更改。
+
+en: A restore did not finish
+zh-Hans: 有一次还原未完成
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+zh-Hans: 对 {0} 的还原未完成。本应用可以再次更改文件后，会提供完成或撤销该还原的选项；顶部的提示栏会说明现在为什么不能更改。
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+zh-Hans: 对 {0} 的还原未完成：运行期间本应用被关闭，或电脑已关机。
+
+en: A restore into {0} has not finished. Finish or undo it first.
+zh-Hans: 还原到 {0} 的操作尚未完成。请先完成或撤销它。
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+zh-Hans: 要复制的会话正在 Claude Code 中打开。请将其关闭，然后重试。
+
+en: About {0} h {1} min left
+zh-Hans: 大约还剩 {0} 小时 {1} 分钟
+
+en: About {0} in {1}.
+zh-Hans: 约 {0}，共 {1}。
+
+en: About {0} with everything ticked.
+zh-Hans: 全部勾选时约 {0}。
+
+en: Activity log
+zh-Hans: 活动日志
+
+en: Add a shortcut in the Start menu
+zh-Hans: 在“开始”菜单中添加快捷方式
+
+en: Add a shortcut on the desktop
+zh-Hans: 在桌面上添加快捷方式
+
+en: Add profile
+zh-Hans: 添加配置文件
+
+en: Add to a profile on this PC
+zh-Hans: 添加到这台电脑上的配置文件
+
+en: All profiles
+zh-Hans: 所有配置文件
+
+en: All projects
+zh-Hans: 所有项目
+
+en: All set
+zh-Hans: 一切就绪
+
+en: All types
+zh-Hans: 所有类型
+
+en: An empty Claude Code folder of a deleted profile.
+zh-Hans: 已删除配置文件的空 Claude Code 文件夹。
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+zh-Hans: 撤销对 {0} 的还原的操作未完成：运行期间本应用被关闭，或电脑已关机。
+
+en: An unofficial tool. It is not made by Anthropic.
+zh-Hans: 这是一款非官方工具，并非由 Anthropic 制作。
+
+en: And {0} more.
+zh-Hans: 另外还有 {0} 个。
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+zh-Hans: 另一个还原到 {0} 的操作尚未完成。请先完成或撤销它。
+
+en: Another task is running. Wait until it finishes.
+zh-Hans: 另一个任务正在运行。请等待它完成。
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+zh-Hans: 任何拿到此文件的人都可以读取你的会话、你的代码，以及你设置中的所有 API 密钥。
+
+en: App data
+zh-Hans: 应用数据
+
+en: Apr
+zh-Hans: 4月
+
+en: Archived
+zh-Hans: 已归档
+
+en: As a new profile
+zh-Hans: 作为新配置文件
+
+en: Aug
+zh-Hans: 8月
+
+en: Automatic
+zh-Hans: 自动
+
+en: Automatic backup of {0}
+zh-Hans: {0} 的自动备份
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+zh-Hans: 最近 7 天的自动备份（撤销还原需要它们）。
+
+en: Back
+zh-Hans: 上一步
+
+en: Back up
+zh-Hans: 备份
+
+en: Back up all
+zh-Hans: 全部备份
+
+en: Back up first
+zh-Hans: 先备份
+
+en: Back up now
+zh-Hans: 立即备份
+
+en: Back up now keeps your sessions and settings safe in a single file.
+zh-Hans: “立即备份”会把你的会话和设置安全地保存在一个文件中。
+
+en: Back up this session
+zh-Hans: 备份此会话
+
+en: Back up without them
+zh-Hans: 备份但不含它们
+
+en: Back up {0}
+zh-Hans: 备份 {0}
+
+en: Back up {0} into {1}?
+zh-Hans: 要将 {0} 备份到 {1} 吗？
+
+en: Backed up first, then kept 7 days for undo
+zh-Hans: 先备份，然后保留 7 天以便撤销
+
+en: Backed up to {0}
+zh-Hans: 已备份到 {0}
+
+en: Backed up {0}: {1}
+zh-Hans: 已备份 {0}：{1}
+
+en: Backing up
+zh-Hans: 正在备份
+
+en: Backing up {0}
+zh-Hans: 正在备份 {0}
+
+en: Backing up {0}…
+zh-Hans: 正在备份 {0}…
+
+en: Backup & move
+zh-Hans: 备份和迁移
+
+en: Backup folder
+zh-Hans: 备份文件夹
+
+en: Backup folders made by the old instructions
+zh-Hans: 按旧说明创建的备份文件夹
+
+en: Backup made and checked.
+zh-Hans: 备份已创建并已检查。
+
+en: Backup made: {0}
+zh-Hans: 已创建备份：{0}
+
+en: Backup restored: {0}
+zh-Hans: 已还原备份：{0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+zh-Hans: 本应用处于安全模式或是在 Claude 内部打开时，备份和还原功能会关闭。顶部的提示栏会说明原因。
+
+en: Backups in the backup folder
+zh-Hans: 备份文件夹中的备份
+
+en: Bring in
+zh-Hans: 导入
+
+en: Bring in your profiles
+zh-Hans: 导入你的配置文件
+
+en: Bring in {0}
+zh-Hans: 导入 {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+zh-Hans: 请带上你的项目文件夹，或在解包时选择它们所在的位置。
+
+en: CLAUDE USES
+zh-Hans: Claude 占用
+
+en: CLAUDE_CONFIG_DIR for your user
+zh-Hans: 你的用户变量 CLAUDE_CONFIG_DIR
+
+en: Caches
+zh-Hans: 缓存
+
+en: Cancel
+zh-Hans: 取消
+
+en: Cancel stops the restore and puts everything back as it was.
+zh-Hans: “取消”会停止还原，并将一切恢复原样。
+
+en: Cancel the backup
+zh-Hans: 取消备份
+
+en: Cancel the restore
+zh-Hans: 取消还原
+
+en: Cancel the running task
+zh-Hans: 取消正在运行的任务
+
+en: Cannot be read now
+zh-Hans: 当前无法读取
+
+en: Change colour
+zh-Hans: 更改颜色
+
+en: Change colour…
+zh-Hans: 更改颜色…
+
+en: Change the backup folder
+zh-Hans: 更改备份文件夹
+
+en: Changed the colour of {0}.
+zh-Hans: 已更改 {0} 的颜色。
+
+en: Change…
+zh-Hans: 更改…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+zh-Hans: 聊天对话保存在你的在线 Claude 帐户中，而不是在这台电脑上。要保留它们的副本，请使用 Claude 官方导出。
+
+en: Check
+zh-Hans: 检查
+
+en: Check again
+zh-Hans: 重新检查
+
+en: Check backup
+zh-Hans: 检查备份
+
+en: Check {0}
+zh-Hans: 检查 {0}
+
+en: Checked
+zh-Hans: 已检查
+
+en: Checked again: every file is as it was written.
+zh-Hans: 已重新检查：每个文件都与写入时一致。
+
+en: Checked {0}: every file is as it was written.
+zh-Hans: 已检查 {0}：每个文件都与写入时一致。
+
+en: Checking
+zh-Hans: 正在检查
+
+en: Checking the backup
+zh-Hans: 正在检查备份
+
+en: Checking {0}
+zh-Hans: 正在检查 {0}
+
+en: Checking…
+zh-Hans: 正在检查…
+
+en: Choose a backup
+zh-Hans: 选择备份
+
+en: Choose a backup file
+zh-Hans: 选择备份文件
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+zh-Hans: 为配置文件的头像和快捷方式图标选择一种颜色。
+
+en: Choose a file…
+zh-Hans: 选择文件…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+zh-Hans: 请选择带盘符的驱动器上的文件夹（例如 D:\Claude Backups），或网络共享上的文件夹（\\server\share）。
+
+en: Choose a row to see what you keep, what you lose and where it is.
+zh-Hans: 选择一行，即可查看你会保留什么、会失去什么，以及它的位置。
+
+en: Choose at least one profile to restore.
+zh-Hans: 请至少选择一个要还原的配置文件。
+
+en: Choose the backup folder
+zh-Hans: 选择备份文件夹
+
+en: Choose the backup to restore. Nothing changes until the last step.
+zh-Hans: 选择要还原的备份。在最后一步之前，不会做任何更改。
+
+en: Choose the folder for {0}
+zh-Hans: 为 {0} 选择文件夹
+
+en: Choose…
+zh-Hans: 选择…
+
+en: Chosen backup
+zh-Hans: 所选备份
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+zh-Hans: Claude（{0}）已打开，并且占用着此会话。请使用“在 Claude 中打开”，或先关闭 Claude。
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+zh-Hans: 备份期间打开了 Claude（{0}），因此未包含其应用数据。Claude Code 会话已在备份中。请在关闭 Claude 后重新备份，以包含其余内容。
+
+en: Claude Code
+zh-Hans: =
+
+en: Claude Code data
+zh-Hans: Claude Code 数据
+
+en: Claude Code data: found
+zh-Hans: Claude Code 数据：已找到
+
+en: Claude Code data: missing
+zh-Hans: Claude Code 数据：缺失
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+zh-Hans: 终端中的 Claude Code 登录的帐户与此配置文件中的 Claude 不同。
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+zh-Hans: 终端中的 Claude Code 需要单独登录一次。请使用与此配置文件相同的帐户（{0}）登录。
+
+en: Claude Code is running in {0}. Close it first.
+zh-Hans: Claude Code 正在 {0} 中运行。请先将其关闭。
+
+en: Claude Code running
+zh-Hans: Claude Code 运行中
+
+en: Claude Code session (terminal)
+zh-Hans: Claude Code 会话（终端）
+
+en: Claude Code sessions and settings
+zh-Hans: Claude Code 会话和设置
+
+en: Claude Code settings file
+zh-Hans: Claude Code 设置文件
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+zh-Hans: Claude Code 设置、CLAUDE.md、技能、代理和命令
+
+en: Claude Code's MCP logs
+zh-Hans: Claude Code 的 MCP 日志
+
+en: Claude Code's temporary files
+zh-Hans: Claude Code 的临时文件
+
+en: Claude Desktop
+zh-Hans: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+zh-Hans: 未安装 Claude Desktop。请从 claude.ai/download 或 Microsoft Store 获取它，打开一次，然后单击“重新检查”。
+
+en: Claude Desktop isn't installed for this Windows account.
+zh-Hans: 此 Windows 帐户未安装 Claude Desktop。
+
+en: Claude app data (Code tab, Cowork, settings)
+zh-Hans: Claude 应用数据（Code 选项卡、Cowork、设置）
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+zh-Hans: 无法从这里打开 Claude。请改用该配置文件的快捷方式。
+
+en: Claude could not be opened: {0}
+zh-Hans: 无法打开 Claude：{0}
+
+en: Claude data
+zh-Hans: Claude 数据
+
+en: Claude data: found
+zh-Hans: Claude 数据：已找到
+
+en: Claude data: missing
+zh-Hans: Claude 数据：缺失
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+zh-Hans: Claude 会删除 30 天没有活动的 Code 会话。你可以为每个配置文件延长保留时间（将在以后的版本中提供）：
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+zh-Hans: 这台电脑上未安装 Claude。请安装 Claude，然后重试。
+
+en: Claude is not installed.
+zh-Hans: 未安装 Claude。
+
+en: Claude itself and this app: install them there
+zh-Hans: Claude 本身和本应用：请在新电脑上安装它们
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+zh-Hans: 此项由 Claude 管理。两种释放方式都会同时删除一些内容：“Settings > This computer > System > Storage”会删除你选择的非活动聊天和 Cowork 任务；“Help > Troubleshooting > Delete Cowork Data and Restart”会删除所有本地 Cowork 会话、任务和记忆。本地 Cowork 历史记录只存在于这台电脑上，因此请先备份。
+
+en: Claude moved its main folder to a place this app does not know yet.
+zh-Hans: Claude 已将其主文件夹移到本应用尚不了解的位置。
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+zh-Hans: 此处的 Claude 以第三方部署方式运行。本应用只读取它。
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+zh-Hans: Claude 会把浏览器中的登录发送到已经打开的 Claude 窗口。请先关闭以下窗口，让登录进入新的配置文件：
+
+en: Claude shows these sessions only to {0}.
+zh-Hans: Claude 只会向 {0} 显示这些会话。
+
+en: Claude updates
+zh-Hans: Claude 更新
+
+en: Claude uses this name itself. Choose another one.
+zh-Hans: Claude 自身使用此名称。请选择其他名称。
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+zh-Hans: 备份期间打开了 Claude，因此备份中不包含此会话的记录。请关闭 Claude，然后重新备份。
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+zh-Hans: Claude 已从 {0} 更新到 {1}。更新可能会改变 Claude 存放内容的位置：“修复”会重新查找配置文件，并记住此版本。
+
+en: Claude {0}, as at the last check.
+zh-Hans: Claude {0}，与上次检查时相同。
+
+en: Claude's caches
+zh-Hans: Claude 的缓存
+
+en: Claude's files in the Windows temporary folder
+zh-Hans: Claude 在 Windows 临时文件夹中的文件
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+zh-Hans: 桌面上的 Claude-*-OldBackup-* 文件夹。其中某个文件夹可能是已删除配置文件的唯一副本。
+
+en: Clean
+zh-Hans: 清理
+
+en: Clean selected
+zh-Hans: 清理所选项
+
+en: Clean selected ({0})
+zh-Hans: 清理所选项（{0}）
+
+en: Clean up
+zh-Hans: 清理
+
+en: Clean up: {0}
+zh-Hans: 清理：{0}
+
+en: Clean {0}
+zh-Hans: 清理 {0}
+
+en: Clean {0} items: {1}.
+zh-Hans: 清理 {0} 个项目：{1}。
+
+en: Clean {0} of {1}
+zh-Hans: 清理 {1} 的 {0}
+
+en: Cleaning up
+zh-Hans: 正在清理
+
+en: Cleaning…
+zh-Hans: 正在清理…
+
+en: Close
+zh-Hans: 关闭
+
+en: Close Claude
+zh-Hans: 关闭 Claude
+
+en: Close Claude ({0})
+zh-Hans: 关闭 Claude（{0}）
+
+en: Close Claude ({0}) first
+zh-Hans: 请先关闭 Claude（{0}）
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+zh-Hans: 请先关闭 Claude（{0}），这样备份才能包含全部内容。
+
+en: Close Claude ({0}) first.
+zh-Hans: 请先关闭 Claude（{0}）。
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+zh-Hans: 请先关闭 Claude（{0}）：此会话的记录在其应用数据中。
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+zh-Hans: 请关闭 Claude（{0}）以备份其应用数据，或选择只备份 Claude Code 会话。
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+zh-Hans: 请关闭 Claude（{0}）以继续。请保存你正在输入的内容，然后选择 Claude > Quit Claude。Claude 关闭后会自动继续。
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+zh-Hans: 请关闭 Claude（{0}）以继续。请保存你正在输入的内容，然后右键单击时钟附近的 Claude 图标并选择 Quit。Claude 关闭后会自动继续。
+
+en: Close Claude and Claude Code in {0} first, then try again.
+zh-Hans: 请先关闭 {0} 中的 Claude 和 Claude Code，然后重试。
+
+en: Close every Claude window and Claude Code session first
+zh-Hans: 请先关闭所有 Claude 窗口和 Claude Code 会话
+
+en: Close the Claude Code sessions of {0} first
+zh-Hans: 请先关闭 {0} 的 Claude Code 会话
+
+en: Close {0}…
+zh-Hans: 关闭 {0}…
+
+en: Closed
+zh-Hans: 已关闭
+
+en: Code tab
+zh-Hans: Code 选项卡
+
+en: Code tab session
+zh-Hans: Code 选项卡会话
+
+en: Colour
+zh-Hans: 颜色
+
+en: Colour {0}
+zh-Hans: 颜色 {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+zh-Hans: 复制设置、CLAUDE.md、技能、代理和命令。登录信息、历史记录和会话永远不会被复制。
+
+en: Copy Claude Code settings from
+zh-Hans: Claude Code 设置的复制来源
+
+en: Copy report
+zh-Hans: 复制报告
+
+en: Copy the backup file to the new PC.
+zh-Hans: 将备份文件复制到新电脑。
+
+en: Copy the sessions
+zh-Hans: 复制会话
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+zh-Hans: 要将这些会话复制到其所属配置文件自己的 Claude Code 文件夹中吗？原始文件会保留在原处。
+
+en: Could not be read.
+zh-Hans: 无法读取。
+
+en: Could not check whether Claude ({0}) is closed
+zh-Hans: 无法检查 Claude（{0}）是否已关闭
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+zh-Hans: 无法检查 Claude（{0}）是否已关闭，因此未包含其应用数据。Claude Code 会话已在备份中。请重新备份，以包含其余内容。
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+zh-Hans: 无法检查 Claude（{0}）是否已关闭。请重新检查，或在不包含其应用数据的情况下备份。
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+zh-Hans: 无法检查 Claude（{0}）是否已关闭。请稍后重试。
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+zh-Hans: 无法检查 {0} 是否已关闭。请重新检查，或者在不包含其应用数据的情况下备份。
+
+en: Could not open a terminal: {0}
+zh-Hans: 无法打开终端：{0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+zh-Hans: 无法重新打开本应用。请将其关闭，然后从“开始”菜单或其快捷方式启动它。
+
+en: Could not start {0}
+zh-Hans: 无法启动 {0}
+
+en: Cowork
+zh-Hans: =
+
+en: Cowork VM
+zh-Hans: Cowork 虚拟机
+
+en: Cowork documents
+zh-Hans: Cowork 文档
+
+en: Cowork files
+zh-Hans: Cowork 文件
+
+en: Cowork files (shared by all profiles)
+zh-Hans: Cowork 文件（所有配置文件共用）
+
+en: Cowork files · {0}
+zh-Hans: Cowork 文件 · {0}
+
+en: Cowork folder
+zh-Hans: Cowork 文件夹
+
+en: Cowork session
+zh-Hans: Cowork 会话
+
+en: Cowork skills cache
+zh-Hans: Cowork 技能缓存
+
+en: Cowork's virtual machine
+zh-Hans: Cowork 的虚拟机
+
+en: Create
+zh-Hans: 创建
+
+en: Customize
+zh-Hans: 自定义
+
+en: Customize: show what goes in, with sizes
+zh-Hans: 自定义：显示备份内容及其大小
+
+en: DARK MODE
+zh-Hans: 深色模式
+
+en: Damaged
+zh-Hans: 已损坏
+
+en: Damaged files: {0}
+zh-Hans: 已损坏的文件：{0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+zh-Hans: 你在 Claude 内运行的程序的数据。如果卸载 Claude，Windows 会将其删除。
+
+en: Dec
+zh-Hans: 12月
+
+en: Delete
+zh-Hans: 删除
+
+en: Delete for good
+zh-Hans: 永久删除
+
+en: Delete {0}
+zh-Hans: 删除 {0}
+
+en: Deleted
+zh-Hans: 直接删除
+
+en: Deleted for good now
+zh-Hans: 立即永久删除
+
+en: Deleted items kept for undo
+zh-Hans: 为撤销而保留的已删除项目
+
+en: Delete…
+zh-Hans: 删除…
+
+en: Demo mode started.
+zh-Hans: 已启动演示模式。
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+zh-Hans: 演示模式：显示的数据是虚构的。不会读取或更改这台电脑上的任何内容。
+
+en: Don't copy
+zh-Hans: 不复制
+
+en: Don't use a password
+zh-Hans: 不使用密码
+
+en: Done
+zh-Hans: 完成
+
+en: Downloads that stopped halfway.
+zh-Hans: 中途停止的下载。
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+zh-Hans: 每个配置文件都是一个独立的 Claude，拥有自己的帐户、聊天和设置。
+
+en: Each profile's name and colour
+zh-Hans: 每个配置文件的名称和颜色
+
+en: Enter a name.
+zh-Hans: 请输入名称。
+
+en: Enter the password of {0}.
+zh-Hans: 请输入 {0} 的密码。
+
+en: Every Claude Code that works.
+zh-Hans: 所有能正常使用的 Claude Code。
+
+en: Every extra profile has a shortcut.
+zh-Hans: 每个额外的配置文件都有快捷方式。
+
+en: Every profile you have.
+zh-Hans: 你的所有配置文件。
+
+en: Every profile's launcher works.
+zh-Hans: 每个配置文件的启动器都能正常工作。
+
+en: Everything looks fine.
+zh-Hans: 一切正常。
+
+en: Everything of the last days.
+zh-Hans: 最近几天的所有内容。
+
+en: Everything to move to another PC
+zh-Hans: 迁移到另一台电脑所需的全部内容
+
+en: Extra copies of Claude Code's settings file
+zh-Hans: Claude Code 设置文件的多余副本
+
+en: Feb
+zh-Hans: 2月
+
+en: File {0} of {1}
+zh-Hans: 第 {0} 个文件，共 {1} 个
+
+en: Find the profiles again
+zh-Hans: 重新查找配置文件
+
+en: Finding sessions…
+zh-Hans: 正在查找会话…
+
+en: Finding…
+zh-Hans: 正在查找…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+zh-Hans: “完成还原”会从中断处继续完成还原。“撤销还原”会将一切恢复到还原之前的状态。
+
+en: Finish the restore
+zh-Hans: 完成还原
+
+en: Finishing the restore
+zh-Hans: 正在完成还原
+
+en: Fix
+zh-Hans: 修复
+
+en: Fixed: {0}
+zh-Hans: 已修复：{0}
+
+en: Folder
+zh-Hans: 文件夹
+
+en: Folder missing
+zh-Hans: 文件夹缺失
+
+en: Folder name: {0}
+zh-Hans: 文件夹名称：{0}
+
+en: Folders on this PC
+zh-Hans: 这台电脑上的文件夹
+
+en: For example: Work
+zh-Hans: 例如：工作
+
+en: Force close
+zh-Hans: 强制关闭
+
+en: Found
+zh-Hans: 已找到
+
+en: Free space on the system drive
+zh-Hans: 系统驱动器上的可用空间
+
+en: Free space on {0}: unknown
+zh-Hans: {0} 上的可用空间：未知
+
+en: Freed or kept for undo: {0}.
+zh-Hans: 已释放或为撤销而保留：{0}。
+
+en: Full copy for this PC only (includes sign-in)
+zh-Hans: 完整副本，仅限这台电脑（包括登录信息）
+
+en: Get started
+zh-Hans: 开始使用
+
+en: Getting ready…
+zh-Hans: 正在准备…
+
+en: Half-written temporary copies and older copies.
+zh-Hans: 写了一半的临时副本和较旧的副本。
+
+en: Health
+zh-Hans: 健康状况
+
+
+en: Hidden (signed in to another account)
+zh-Hans: 已隐藏（已登录其他帐户）
+
+en: Hint (optional)
+zh-Hans: 提示（可选）
+
+en: Hint: {0}
+zh-Hans: 提示：{0}
+
+en: Hook
+zh-Hans: 钩子
+
+en: How Claude keeps its files
+zh-Hans: Claude 存放文件的方式
+
+en: INFO
+zh-Hans: 信息
+
+en: If you forget this password, nobody can open this backup.
+zh-Hans: 如果你忘记此密码，任何人都无法打开此备份。
+
+en: In the Code tab, type /resume to open this session.
+zh-Hans: 在 Code 选项卡中输入 /resume 即可打开此会话。
+
+en: Install Claude, open it once, then close it.
+zh-Hans: 安装 Claude，打开一次，然后将其关闭。
+
+en: Install this app.
+zh-Hans: 安装本应用。
+
+en: Interrupted Claude Code downloads
+zh-Hans: 中断的 Claude Code 下载
+
+en: It could not be fixed.
+zh-Hans: 无法修复。
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+zh-Hans: 它已为你的整个用户帐户设置为 {0}，因此在本应用之外打开的 Claude 会使用该文件夹。由本应用打开的配置文件仍会使用各自的文件夹。本应用不会更改你的环境；如果这不是你有意设置的，请在“设置 > 系统 > 系统信息 > 高级系统设置 > 环境变量”中将其删除。
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+zh-Hans: 它在文件放置到位之前就停止了，因此只能撤销。撤销后，请重新还原该备份。
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+zh-Hans: 移到隔离区的项目会在 7 天后释放空间；也可以通过“为撤销保留的已删除项目”立即释放。
+
+en: Jan
+zh-Hans: 1月
+
+en: Jul
+zh-Hans: 7月
+
+en: Jun
+zh-Hans: 6月
+
+en: Keep Code sessions of {0} longer
+zh-Hans: 延长 {0} 的 Code 会话保留时间
+
+en: Keep both (recommended)
+zh-Hans: 保留两者（推荐）
+
+en: Keep longer
+zh-Hans: 延长保留
+
+en: Keep sessions longer (recommended)
+zh-Hans: 延长会话保留时间（推荐）
+
+en: Keep the one on this PC
+zh-Hans: 保留这台电脑上的版本
+
+en: Keep your work safe
+zh-Hans: 保护好你的工作
+
+en: Keep {0}: {1}
+zh-Hans: 保留 {0}：{1}
+
+en: Kept 7 days for undo
+zh-Hans: 保留 7 天以便撤销
+
+en: Known: {0}
+zh-Hans: 已识别：{0}
+
+en: LAST BACKUP
+zh-Hans: 上次备份
+
+en: LIGHT MODE
+zh-Hans: 浅色模式
+
+en: Language
+zh-Hans: 语言
+
+en: Last activity
+zh-Hans: 上次活动
+
+en: Last backup: never
+zh-Hans: 上次备份：从未
+
+en: Last backup: {0}
+zh-Hans: 上次备份：{0}
+
+en: Later
+zh-Hans: 稍后
+
+en: Leave them as they are
+zh-Hans: 保持原样
+
+en: Left out (caches, logs, programs, sign-in)
+zh-Hans: 不包含（缓存、日志、程序、登录信息）
+
+en: Left out because they could not be read:
+zh-Hans: 因无法读取而未包含：
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+zh-Hans: 已从复制的设置中排除以下内容，因为它们包含登录机密：{0}
+
+en: Leftovers of deleted profiles
+zh-Hans: 已删除配置文件的残留
+
+en: Less than a minute left
+zh-Hans: 剩余不到一分钟
+
+en: Light or dark theme
+zh-Hans: 浅色或深色主题
+
+en: Little memory free
+zh-Hans: 可用内存不足
+
+en: Loading the backups
+zh-Hans: 正在加载备份
+
+en: Logs
+zh-Hans: 日志
+
+en: Logs of MCP servers older than the days you choose.
+zh-Hans: 超过你所选天数的 MCP 服务器日志。
+
+en: Logs of a deleted profile.
+zh-Hans: 已删除配置文件的日志。
+
+en: Logs of deleted profiles, and launchers that open nothing.
+zh-Hans: 已删除配置文件的日志，以及打不开任何内容的启动器。
+
+en: Logs older than the days you choose.
+zh-Hans: 超过你所选天数的日志。
+
+en: Looking for Claude
+zh-Hans: 查找 Claude
+
+en: MCP server
+zh-Hans: MCP 服务器
+
+en: Made by a newer version
+zh-Hans: 由较新版本创建
+
+en: Made on {0} on {1}.
+zh-Hans: 于 {1} 在 {0} 上创建。
+
+en: Made the shortcuts of {0} again.
+zh-Hans: 已重新创建 {0} 的快捷方式。
+
+en: Main
+zh-Hans: 主
+
+en: Main profile
+zh-Hans: 主配置文件
+
+en: Make a backup first
+zh-Hans: 先创建备份
+
+en: Make a desktop and Start menu shortcut
+zh-Hans: 创建桌面和“开始”菜单快捷方式
+
+en: Make a desktop and Start menu shortcut for {0}
+zh-Hans: 为 {0} 创建桌面和“开始”菜单快捷方式
+
+en: Make a new desktop and Start menu shortcut
+zh-Hans: 创建新的桌面和“开始”菜单快捷方式
+
+en: Make the shortcuts again
+zh-Hans: 重新创建快捷方式
+
+en: Make the shortcuts on the desktop and in the Start menu?
+zh-Hans: 要在桌面和“开始”菜单中创建快捷方式吗？
+
+en: Make your first backup now (recommended).
+zh-Hans: 立即创建你的第一个备份（推荐）。
+
+en: Making the backup first… This can take a few minutes.
+zh-Hans: 正在先创建备份…这可能需要几分钟。
+
+en: Making the folders, the icon and the shortcuts…
+zh-Hans: 正在创建文件夹、图标和快捷方式…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+zh-Hans: 管理你的 Claude 配置文件，备份你的会话，将其迁移到另一台电脑，并释放空间。在你确认之前，不会做任何更改。
+
+en: Mar
+zh-Hans: 3月
+
+en: Mark them as used today
+zh-Hans: 将它们标记为今天使用过
+
+en: Markdown too big to check
+zh-Hans: 太大而无法检查的 Markdown 文件
+
+en: May
+zh-Hans: 5月
+
+en: Measure
+zh-Hans: 计算大小
+
+en: Measure sizes
+zh-Hans: 计算大小
+
+en: Measure the size of {0}
+zh-Hans: 计算 {0} 的大小
+
+en: Measured again in a moment for the new number of days.
+zh-Hans: 稍后将按新的天数重新计算。
+
+en: Measured. {0} can be freed.
+zh-Hans: 计算完成。可以释放 {0}。
+
+en: Measuring sizes
+zh-Hans: 正在计算大小
+
+en: Measuring was stopped.
+zh-Hans: 计算已停止。
+
+en: Measuring…
+zh-Hans: 正在计算…
+
+en: Microsoft Store
+zh-Hans: =
+
+en: Model
+zh-Hans: 模型
+
+en: More actions
+zh-Hans: 更多操作
+
+en: More actions for {0}
+zh-Hans: {0} 的更多操作
+
+en: Move to another PC
+zh-Hans: 迁移到另一台电脑
+
+en: Moving Cowork sessions is not tested yet.
+zh-Hans: 迁移 Cowork 会话的功能尚未经过测试。
+
+en: Moving to the quarantine…
+zh-Hans: 正在移到隔离区…
+
+en: NEEDS ATTENTION
+zh-Hans: 需要注意
+
+en: Name
+zh-Hans: 名称
+
+en: Name of the new profile for {0}
+zh-Hans: {0} 的新配置文件名称
+
+en: Needs attention
+zh-Hans: 需要注意
+
+en: Never
+zh-Hans: 从未
+
+en: Next
+zh-Hans: 下一步
+
+en: No backups in this folder yet.
+zh-Hans: 此文件夹中还没有备份。
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+zh-Hans: {0} 没有快捷方式。“修复”会在桌面和“开始”菜单中创建一个。
+
+en: No sign-in seen yet. Open Claude again to try once more.
+zh-Hans: 尚未检测到登录。请再次打开 Claude 重试。
+
+en: No version to compare.
+zh-Hans: 没有可比较的版本。
+
+en: No: the app sees your real files.
+zh-Hans: 否：本应用看到的是你的真实文件。
+
+en: None
+zh-Hans: 无
+
+en: None within the next 7 days.
+zh-Hans: 未来 7 天内没有。
+
+en: None: every profile is in its own folder.
+zh-Hans: 无：每个配置文件都在其自己的文件夹中。
+
+en: None: every profile's sessions are in its own folder.
+zh-Hans: 无：每个配置文件的会话都在其自己的文件夹中。
+
+en: Not checked yet
+zh-Hans: 尚未检查
+
+en: Not cleaned here: shown so you know where the space goes.
+zh-Hans: 不在这里清理：显示出来是为了让你知道空间用在了哪里。
+
+en: Not fixed: {0}. {1}
+zh-Hans: 未修复：{0}。{1}
+
+en: Not found
+zh-Hans: 未找到
+
+en: Not set: each profile uses its own Claude Code folder.
+zh-Hans: 未设置：每个配置文件都使用自己的 Claude Code 文件夹。
+
+en: Not signed in
+zh-Hans: 未登录
+
+en: Not used on this PC yet
+zh-Hans: 尚未在这台电脑上使用
+
+en: Notes
+zh-Hans: 备注
+
+en: Notes for {0}, kept only in this app.
+zh-Hans: {0} 的备注，仅保存在本应用中。
+
+en: Notes…
+zh-Hans: 备注…
+
+en: Nothing of these items.
+zh-Hans: 这些项目都不会保留。
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+zh-Hans: 没有有价值的内容：Claude 会重新生成这些内容，或已不再需要它们。
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+zh-Hans: 无：Claude 会重新创建它们（可能会有一次启动稍慢）。
+
+en: Nov
+zh-Hans: 11月
+
+en: OK
+zh-Hans: 正常
+
+en: ONLY SHOWN
+zh-Hans: 仅显示
+
+en: Oct
+zh-Hans: 10月
+
+en: Official export
+zh-Hans: 官方导出
+
+en: Old Claude Code versions
+zh-Hans: 旧版 Claude Code
+
+en: Old automatic backups
+zh-Hans: 旧的自动备份
+
+en: Old launcher: found
+zh-Hans: 旧启动器：已找到
+
+en: Old launchers
+zh-Hans: 旧启动器
+
+en: Old launchers replaced by shortcuts
+zh-Hans: 已被快捷方式取代的旧启动器
+
+en: Old logs
+zh-Hans: 旧日志
+
+en: Old session: {0}
+zh-Hans: 旧会话：{0}
+
+en: Old sessions
+zh-Hans: 旧会话
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+zh-Hans: Claude 列表中的旧会话。它们会先被备份，并保留 7 天以便撤销。
+
+en: Old undo history
+zh-Hans: 旧的撤销历史记录
+
+en: Older than
+zh-Hans: 超过
+
+en: Older than how many days, for {0}
+zh-Hans: {0}：超过多少天
+
+en: Older versions. Claude downloads a version again if it needs one.
+zh-Hans: 较旧的版本。如果 Claude 需要某个版本，会重新下载。
+
+en: On the new PC
+zh-Hans: 在新电脑上
+
+en: On this PC
+zh-Hans: 在这台电脑上
+
+en: On this PC:
+zh-Hans: 在这台电脑上：
+
+en: Only shown
+zh-Hans: 仅显示
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+zh-Hans: {1} 上只剩 {0} GB 可用空间。Claude 的更新和 Cowork 虚拟机需要空间：“清理”选项卡会显示可以清理的内容。
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+zh-Hans: 可用内存只有 {0} MB。备份可能会很慢，其他程序也可能变慢。如仍要开始，请再按一次“备份”。
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+zh-Hans: 可用内存只有 {0} MB。检查可能会很慢。如仍要开始，请再按一次“重新检查”。
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+zh-Hans: 可用内存只有 {0} MB。任务可能会很慢，其他程序也可能变慢。
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+zh-Hans: 可用内存只有 {0} MB。任务可能会很慢，其他程序也可能变慢。仍要开始吗？
+
+en: Open
+zh-Hans: 打开
+
+en: Open Claude
+zh-Hans: 打开 Claude
+
+en: Open Claude as {0}
+zh-Hans: 以 {0} 打开 Claude
+
+en: Open Claude once, then close it, so it can create its own folder.
+zh-Hans: 请打开 Claude 一次，然后将其关闭，以便它创建自己的文件夹。
+
+en: Open Claude once, then look again.
+zh-Hans: 请打开一次 Claude，然后重新查找。
+
+en: Open Claude {0} and sign in
+zh-Hans: 打开 Claude {0} 并登录
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+zh-Hans: 打开 Claude {0} 并以 {1} 身份登录，即可看到你的会话。
+
+en: Open Claude {0} and sign in to see your sessions.
+zh-Hans: 打开 Claude {0} 并登录，即可看到你的会话。
+
+en: Open Claude {0} to see the restored sessions.
+zh-Hans: 打开 Claude {0} 即可看到还原的会话。
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+zh-Hans: 打开 Claude {0} 即可看到还原的会话。如果尚未登录，请以 {1} 身份登录。
+
+en: Open a terminal
+zh-Hans: 打开终端
+
+en: Open a terminal as this profile
+zh-Hans: 以此配置文件打开终端
+
+en: Open and sign in
+zh-Hans: 打开并登录
+
+
+en: Open in Claude
+zh-Hans: 在 Claude 中打开
+
+en: Open location
+zh-Hans: 打开位置
+
+en: Open terminal
+zh-Hans: 打开终端
+
+en: Open the backup folder
+zh-Hans: 打开备份文件夹
+
+en: Open the file with this app (Unpack).
+zh-Hans: 用本应用打开该文件（“解包”）。
+
+en: Open the official Claude export page
+zh-Hans: 打开 Claude 官方导出页面
+
+en: Open {0}
+zh-Hans: 打开 {0}
+
+en: Open {0} of {1}
+zh-Hans: 打开 {1} 的 {0}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+zh-Hans: 已以 {0} 的身份打开终端。登录后请按 F5 检查帐户。
+
+en: Opened inside Claude
+zh-Hans: 从 Claude 内部打开
+
+en: Opened {0}.
+zh-Hans: 已打开 {0}。
+
+en: Other
+zh-Hans: 其他
+
+en: Other programs' data inside Claude
+zh-Hans: Claude 内其他程序的数据
+
+en: PROBLEM
+zh-Hans: 问题
+
+en: PROFILES
+zh-Hans: 配置文件
+
+en: Pack
+zh-Hans: 打包
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+zh-Hans: 将配置文件打包成一个备份文件。请使用密码：这个文件会被带到别处。
+
+en: Pack the profiles into a file
+zh-Hans: 将配置文件打包成一个文件
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+zh-Hans: 在这里将你的配置文件打包成一个文件，然后在另一台电脑上解包。
+
+en: Part
+zh-Hans: 部分
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+zh-Hans: 备份的第 {0} 部分已损坏或被更改，因此其中的文件不可信。
+
+en: Password
+zh-Hans: 密码
+
+en: Password hint
+zh-Hans: 密码提示
+
+en: Password of the backup
+zh-Hans: 备份的密码
+
+en: Path
+zh-Hans: 路径
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+zh-Hans: 单击“计算大小”，查看 Claude 占用的空间和可以释放的空间。在你选择并确认之前，不会清理任何内容。
+
+en: Profile
+zh-Hans: 配置文件
+
+en: Profile Manager for Claude
+zh-Hans: =
+
+en: Profile name
+zh-Hans: 配置文件名称
+
+en: Profile shortcuts
+zh-Hans: 配置文件快捷方式
+
+en: Profile to restore {0} into
+zh-Hans: 要将 {0} 还原到的配置文件
+
+en: Profiles
+zh-Hans: 配置文件
+
+en: Profiles inside Claude's package folder
+zh-Hans: 位于 Claude 包文件夹中的配置文件
+
+en: Profiles made with the old scripts
+zh-Hans: 用旧脚本创建的配置文件
+
+en: Programs
+zh-Hans: 程序
+
+en: Progress
+zh-Hans: 进度
+
+en: Project
+zh-Hans: 项目
+
+en: Protected with a password
+zh-Hans: 受密码保护
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+zh-Hans: 要延长 Claude 为这些配置文件保留会话的时间吗？必须关闭每个配置文件的 Claude 和 Claude Code。
+
+en: Refused for safety: {0} ({1})
+zh-Hans: 出于安全考虑已拒绝：{0}（{1}）
+
+en: Rename profile
+zh-Hans: 重命名配置文件
+
+en: Renamed {0} to {1}.
+zh-Hans: 已将 {0} 重命名为 {1}。
+
+en: Rename…
+zh-Hans: 重命名…
+
+en: Reopen correctly
+zh-Hans: 正确重新打开
+
+en: Replace a profile on this PC
+zh-Hans: 替换这台电脑上的配置文件
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+zh-Hans: 替换这台电脑上的配置文件（会自动备份它并保留 7 天）
+
+en: Replace the old launchers with the new shortcuts
+zh-Hans: 用新的快捷方式替换旧启动器
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+zh-Hans: 用新的快捷方式替换旧启动器（在 Windows 移除 VBScript 后仍可使用）
+
+en: Replaced {0} with a backup
+zh-Hans: 已用备份替换 {0}
+
+en: Restore
+zh-Hans: 还原
+
+en: Restore as
+zh-Hans: 还原为
+
+en: Restore from file
+zh-Hans: 从文件还原
+
+en: Restore {0}
+zh-Hans: 还原 {0}
+
+en: Restored as the new profile {0}
+zh-Hans: 已还原为新配置文件 {0}
+
+en: Restored into {0}
+zh-Hans: 已还原到 {0}
+
+en: Restored profile
+zh-Hans: 还原的配置文件
+
+en: Restores you can undo
+zh-Hans: 可撤销的还原
+
+en: Restoring
+zh-Hans: 正在还原
+
+en: Restoring files
+zh-Hans: 正在还原文件
+
+en: Resume in terminal
+zh-Hans: 在终端中继续
+
+en: Resumed "{0}" in a terminal.
+zh-Hans: 已在终端中继续“{0}”。
+
+en: Review
+zh-Hans: 确认
+
+en: Review in Clean up
+zh-Hans: 在“清理”中查看
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+zh-Hans: 在超过你所选天数的会话中回退（撤销编辑）的功能。
+
+en: Running
+zh-Hans: 运行中
+
+en: SAFE
+zh-Hans: 安全
+
+en: Safe to clean
+zh-Hans: 可安全清理
+
+en: Save
+zh-Hans: 保存
+
+en: Save as Markdown
+zh-Hans: 另存为 Markdown
+
+en: Saved the notes of {0}.
+zh-Hans: 已保存 {0} 的备注。
+
+en: Saved {0}
+zh-Hans: 已保存 {0}
+
+en: Search titles and folders
+zh-Hans: 搜索标题和文件夹
+
+en: Select a session to see its details.
+zh-Hans: 选择一个会话以查看其详细信息。
+
+en: Sep
+zh-Hans: 9月
+
+en: Sessions
+zh-Hans: 会话
+
+en: Sessions Claude will delete soon
+zh-Hans: Claude 即将删除的会话
+
+en: Sessions and settings (recommended)
+zh-Hans: 会话和设置（推荐）
+
+en: Sessions in the wrong Claude Code folder
+zh-Hans: 位于错误 Claude Code 文件夹中的会话
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+zh-Hans: 会话会在其项目文件夹中打开。请选择每个文件夹在这台电脑上的位置；找不到的文件夹会阻止还原。
+
+en: Sessions that already exist
+zh-Hans: 已存在的会话
+
+en: Sessions used in the last days, and a backup of the old ones.
+zh-Hans: 最近几天使用过的会话，以及旧会话的备份。
+
+en: Settings that run programs
+zh-Hans: 会运行程序的设置
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+zh-Hans: Shell 快照、等待发送的遥测数据、缓存以及已结束会话的记录。
+
+en: Shortcuts
+zh-Hans: 快捷方式
+
+en: Shortcuts and launchers
+zh-Hans: 快捷方式和启动器
+
+en: Show folder
+zh-Hans: 显示文件夹
+
+en: Show in folder
+zh-Hans: 在文件夹中显示
+
+en: Show in folder: {0}
+zh-Hans: 在文件夹中显示：{0}
+
+en: Show or hide {0}
+zh-Hans: 显示或隐藏 {0}
+
+en: Show the password
+zh-Hans: 显示密码
+
+en: Sign in to each profile with the account it used.
+zh-Hans: 使用每个配置文件原先使用的帐户分别登录它们。
+
+en: Signed in as {0}
+zh-Hans: 已以 {0} 身份登录
+
+en: Size
+zh-Hans: 大小
+
+en: Skipped {0}
+zh-Hans: 已跳过 {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+zh-Hans: 此会话的部分文件无法读取，因此不在备份中。请稍后重试。
+
+en: Something is already at the original place: {0}
+zh-Hans: 原位置已有内容：{0}
+
+en: Sort by
+zh-Hans: 排序方式
+
+en: Space needed: {0}
+zh-Hans: 所需空间：{0}
+
+en: Standalone
+zh-Hans: 独立版
+
+en: Start anyway
+zh-Hans: 仍然开始
+
+en: Started
+zh-Hans: 开始时间
+
+en: Status unknown
+zh-Hans: 状态未知
+
+en: Step 1 of 4: Name and colour
+zh-Hans: 第 1 步，共 4 步：名称和颜色
+
+en: Step 1 of 6: What to back up
+zh-Hans: 第 1 步，共 6 步：要备份的内容
+
+en: Step 2 of 4: Options
+zh-Hans: 第 2 步，共 4 步：选项
+
+en: Step 2 of 6: Where to keep it
+zh-Hans: 第 2 步，共 6 步：保存位置
+
+en: Step 3 of 4: Creating the profile
+zh-Hans: 第 3 步，共 4 步：正在创建配置文件
+
+en: Step 3 of 6: Protect it
+zh-Hans: 第 3 步，共 6 步：保护备份
+
+en: Step 4 of 4: Sign in
+zh-Hans: 第 4 步，共 4 步：登录
+
+en: Step 4 of 6: Check
+zh-Hans: 第 4 步，共 6 步：检查
+
+en: Step 5 of 6: Backing up
+zh-Hans: 第 5 步，共 6 步：正在备份
+
+en: Step 6 of 6: Done
+zh-Hans: 第 6 步，共 6 步：完成
+
+en: Step {0} of {1}
+zh-Hans: 第 {0} 步，共 {1} 步
+
+en: Stop
+zh-Hans: 停止
+
+en: Stop the backup
+zh-Hans: 停止备份
+
+en: Stopped. Nothing was deleted.
+zh-Hans: 已停止。没有删除任何内容。
+
+en: Strength: fair
+zh-Hans: 强度：一般
+
+en: Strength: good
+zh-Hans: 强度：良好
+
+en: Strength: strong
+zh-Hans: 强度：强
+
+en: Strength: weak
+zh-Hans: 强度：弱
+
+en: Suggested folders:
+zh-Hans: 建议的文件夹：
+
+en: Temporary files older than the days you choose.
+zh-Hans: 超过你所选天数的临时文件。
+
+en: Terminal (CLI)
+zh-Hans: 终端（CLI）
+
+en: The Claude Code version in use
+zh-Hans: 正在使用的 Claude Code 版本
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+zh-Hans: Cowork 文件所在的文件夹（{0}）中还包含 Claude 自身的数据或备份文件夹，因此不能放入备份。请将 Cowork 文件排除在外，或在 Claude 的设置中为 Cowork 指定一个单独的文件夹。
+
+en: The app asks again at the next start.
+zh-Hans: 本应用会在下次启动时再次询问。
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+zh-Hans: 本应用无法判断 Claude 是否正在运行。请稍后重试。
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+zh-Hans: 此备份不包含 {0} 的应用数据（Code 选项卡和 Cowork 会话、桌面应用设置）。其 Claude Code 会话和设置已包含在内。
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+zh-Hans: {0} 的应用数据（Code 选项卡和 Cowork 会话、桌面应用设置）未包含在内，因为其 Claude 处于打开状态。其 Claude Code 会话和设置已在备份中。
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+zh-Hans: {0} 的应用数据（Code 选项卡和 Cowork 会话、桌面应用设置）未包含在内，因为它们的 Claude 处于打开状态。它们的 Claude Code 会话和设置已在备份中。
+
+en: The app's record of the profile
+zh-Hans: 本应用中该配置文件的记录
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+zh-Hans: {0} 的自动备份已不存在，因此此还原已无法撤销。未做任何更改。
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+zh-Hans: {0} 的自动备份缺失，因此无法将其文件夹放回原处。没有再做其他更改。
+
+en: The backup cannot be read: {0}
+zh-Hans: 无法读取备份：{0}
+
+en: The backup could not be made, so nothing was deleted.
+zh-Hans: 无法创建备份，因此没有删除任何内容。
+
+en: The backup could not be made.
+zh-Hans: 无法创建备份。
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+zh-Hans: 此备份没有 manifest.json。它已损坏，或不是由本应用创建的。
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+zh-Hans: 此备份包含不安全的文件名（{0}）。它已损坏，或是被蓄意制作来造成危害的，因此不会打开它。
+
+en: The backup holds no profile named {0}.
+zh-Hans: 此备份中没有名为 {0} 的配置文件。
+
+en: The backup is cut short. It is damaged.
+zh-Hans: 此备份被截断了。它已损坏。
+
+en: The backup is damaged at {0}.
+zh-Hans: 备份在 {0} 处已损坏。
+
+en: The backup is missing {0}.
+zh-Hans: 此备份缺少 {0}。
+
+en: The backup is too large to protect with a password.
+zh-Hans: 此备份太大，无法用密码保护。
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+zh-Hans: 先创建的备份不完整：部分文件无法读取，或者期间打开了 Claude。没有删除任何内容；该备份已保留。
+
+en: The backup was restored.
+zh-Hans: 备份已还原。
+
+en: The backup was stopped. Nothing was kept.
+zh-Hans: 备份已停止。未保留任何内容。
+
+en: The backup's format version cannot be read. The backup is damaged.
+zh-Hans: 无法读取此备份的格式版本。备份已损坏。
+
+en: The backup's header is damaged.
+zh-Hans: 此备份的文件头已损坏。
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+zh-Hans: 无法读取此备份的 manifest.json。备份已损坏。
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+zh-Hans: 此备份的 manifest.json 不完整。备份已损坏。
+
+en: The check could not be done.
+zh-Hans: 无法完成检查。
+
+en: The check was stopped.
+zh-Hans: 检查已停止。
+
+en: The checks could not run: {0}
+zh-Hans: 无法运行检查：{0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+zh-Hans: 已找不到所选会话。请按 F5 查看当前的会话。
+
+en: The clean could not be done.
+zh-Hans: 无法完成清理。
+
+en: The clean was stopped.
+zh-Hans: 清理已停止。
+
+en: The copies of profiles a restore replaced, older than 7 days.
+zh-Hans: 超过 7 天的、还原时被替换的配置文件副本。
+
+en: The file got shorter while it was copied: {0}
+zh-Hans: 文件在复制过程中变短了：{0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+zh-Hans: 无法读取 {0} 的可用空间。请确保它有大约 {1} 的空间。
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+zh-Hans: 提示以不受保护的形式存储在备份文件中。请勿在提示中写入密码。
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+zh-Hans: 无法创建 {0} 的图标或快捷方式：{1}
+
+en: The largest sessions
+zh-Hans: 最大的会话
+
+en: The logs of the last days.
+zh-Hans: 最近几天的日志。
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+zh-Hans: 无法在这里删除主配置文件。如需让它从头开始，请使用 Claude 的 Help > Troubleshooting > Reset App Data。
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+zh-Hans: 无法替换主配置文件，因为 Claude 的主文件夹绝不能被移动。请改为选择“添加到”。
+
+en: The main profile is never deleted.
+zh-Hans: 主配置文件永远不会被删除。
+
+en: The new backup did not pass its check ({0}). It was not kept.
+zh-Hans: 新备份未通过检查（{0}）。该备份未被保留。
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+zh-Hans: 新名称会显示在卡片和快捷方式上。文件夹会保留原来的名称。
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+zh-Hans: {0} 的旧启动器脚本打不开任何内容。“清理”会将其删除（“已删除配置文件的残留”）；配置文件卡片上的“重新创建快捷方式”会为它创建可用的快捷方式。
+
+en: The old scripts that opened the same profiles.
+zh-Hans: 打开相同配置文件的旧脚本。
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+zh-Hans: {0} 的旧会话已备份到 {1}，但未被移走：{2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+zh-Hans: {0} 的旧会话未能备份，因此未移除任何内容：{1}
+
+en: The password has a character that cannot be used. Type it again.
+zh-Hans: 密码中含有无法使用的字符。请重新输入。
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+zh-Hans: 此备份的密码不正确。如果你确定密码正确，则备份文件可能已损坏。
+
+en: The password starts or ends with a space. That space is part of the password.
+zh-Hans: 密码以空格开头或结尾。该空格也是密码的一部分。
+
+en: The passwords don't match.
+zh-Hans: 两次输入的密码不一致。
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+zh-Hans: 配置文件已就绪。请打开它，并用你希望它使用的帐户登录。
+
+en: The profile {0} was not found on this PC.
+zh-Hans: 在这台电脑上找不到配置文件 {0}。
+
+en: The profile {0} was not found. Press F5 and try again.
+zh-Hans: 未找到配置文件 {0}。请按 F5，然后重试。
+
+en: The profile's settings.json cannot be read, so it was not changed.
+zh-Hans: 无法读取该配置文件的 settings.json，因此未对其进行更改。
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+zh-Hans: 计算大小之后，配置文件发生了变化。已重新计算：请检查所选内容，然后再清理。
+
+en: The profiles could not be found. Press F5 and try again.
+zh-Hans: 无法找到配置文件。请按 F5，然后重试。
+
+en: The profiles have not been found yet. Try again in a moment.
+zh-Hans: 尚未找到配置文件。请稍后重试。
+
+en: The report could not be copied: {0}
+zh-Hans: 无法复制报告：{0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+zh-Hans: 报告已复制到剪贴板。其中出现的你的用户文件夹、电子邮件地址和用户名均已略去。
+
+en: The restore cannot start:
+zh-Hans: 无法开始还原：
+
+en: The restore could not be done. Everything was put back as it was.
+zh-Hans: 无法完成还原。一切都已恢复原样。
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+zh-Hans: 将撤销对 {0} 的还原：还原带来的内容会移到隔离区（保留 7 天），被它替换的内容会恢复。
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+zh-Hans: 还原已停止，但无法将 {0} 恢复原样：{1} 问题解决后，请在“备份和迁移”选项卡中撤销此还原。
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+zh-Hans: 创建此备份的还原已无法撤销。此备份会在 7 天后删除。
+
+en: The restore was cancelled. Nothing was changed.
+zh-Hans: 还原已取消。未做任何更改。
+
+en: The restore was stopped. Everything was put back as it was.
+zh-Hans: 还原已停止。一切都已恢复原样。
+
+en: The restore's journal cannot be read.
+zh-Hans: 无法读取此次还原的记录。
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+zh-Hans: 此次还原已解包的文件缺失，因此无法继续。请撤销它，然后重新还原。
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+zh-Hans: {0} 的已保存副本已损坏，因此未将其放回。没有再做其他更改。
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+zh-Hans: {0} 的已保存副本已损坏，因此还原已停止。请撤销它，将一切恢复原样。
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+zh-Hans: 会话 {0} 正在 Claude Code 中打开，因此该会话保持原样。
+
+en: The settings file and its newest 3 copies.
+zh-Hans: 设置文件及其最新的 3 个副本。
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+zh-Hans: {0} 的快捷方式打不开任何内容（本应用已被移动）。“修复”会重新创建它们。
+
+en: The shortcuts this app made.
+zh-Hans: 本应用创建的快捷方式。
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+zh-Hans: 这些快捷方式会打开本应用的此副本。请将本应用安装到这台电脑上（“关于”），这样即使此文件被移动，快捷方式也能继续使用。
+
+en: The sizes could not be measured.
+zh-Hans: 无法计算大小。
+
+en: The start-up clean-up could not finish: {0}
+zh-Hans: 启动时的清理未能完成：{0}
+
+en: The task was not started: little memory is free.
+zh-Hans: 任务未开始：可用内存不足。
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+zh-Hans: 勾选的部分会移到隔离区。你可以在 7 天内通过“关于”撤销此操作。
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+zh-Hans: 撤销已删除的配置文件、会话和已清理项目的能力：它们会立即被永久删除。
+
+en: The undo was not started.
+zh-Hans: 撤销未开始。
+
+en: The undo was stopped.
+zh-Hans: 撤销已停止。
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+zh-Hans: 对 {0} 的未完成还原将继续等待。本应用会在下次启动时再次询问。
+
+en: The unfinished restore into {0} was finished.
+zh-Hans: 对 {0} 的未完成还原已完成。
+
+en: The unfinished restore into {0} was not changed.
+zh-Hans: 对 {0} 的未完成还原保持不变。
+
+en: The unfinished restore into {0} was undone.
+zh-Hans: 对 {0} 的未完成还原已撤销。
+
+en: The version Claude uses now, and any version a session is pinned to.
+zh-Hans: Claude 当前使用的版本，以及任何会话固定使用的版本。
+
+en: There are no profiles to bring in.
+zh-Hans: 没有可导入的配置文件。
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+zh-Hans: 没有名为“{0}”的 Claude 配置文件。请打开 Profile Manager for Claude 查看你的配置文件。
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+zh-Hans: {0} 上的可用空间不足。备份需要 {1}，而可用空间只有 {2}。
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+zh-Hans: 这些配置文件是用旧脚本创建的。导入后，即可在这里看到它们，并用新的快捷方式打开。不会移动或删除任何内容。
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+zh-Hans: 此 Claude 版本存储数据的方式本应用尚不了解。为保护你的数据安全，备份、还原和删除功能已关闭。
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+zh-Hans: 本应用尚不了解此 Claude 版本存储数据的方式。为保护你的数据安全，备份、还原、清理和删除功能已关闭。请查看本应用是否有更新。
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+zh-Hans: 本应用不了解 Claude 在这台电脑上如何存放其文件，因此不会做任何更改。
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+zh-Hans: 本应用是从 Claude 内部打开的，因此 Windows 向它显示的是你文件的另一种视图。
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+zh-Hans: 本应用是从 Claude 内部打开的，因此 Windows 向它显示的是你文件的另一种视图。请正确重新打开本应用。
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+zh-Hans: 本应用是从 Claude 内部打开的，因此 Windows 向它显示的是你文件的另一种视图。请从“开始”菜单或其快捷方式重新打开本应用，然后再次添加配置文件。
+
+en: This backup is protected with a password.
+zh-Hans: 此备份受密码保护。
+
+en: This backup is protected with a password. Enter its password to open it.
+zh-Hans: 此备份受密码保护。请输入它的密码以打开它。
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+zh-Hans: 此备份使用了此版本无法识别的密码保护方式。请更新本应用以打开它。
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+zh-Hans: 此备份由较新版本的本应用创建。请更新本应用以打开此备份。
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+zh-Hans: 此备份不是由本应用在这台电脑上创建的。这些设置会在你的电脑上启动程序，因此除非你勾选，否则其中任何一项都不会被还原。
+
+en: This check could not run: {0}
+zh-Hans: 无法运行此检查：{0}
+
+en: This deletes {0} for good. It cannot be undone.
+zh-Hans: 这会永久删除 {0}。此操作无法撤销。
+
+en: This drive has little free space left.
+zh-Hans: 此驱动器剩余的可用空间不多。
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+zh-Hans: 此驱动器使用 FAT32，无法存放超过 4 GB 的文件。
+
+en: This file is not a backup made by this app, or it is damaged.
+zh-Hans: 此文件不是由本应用创建的备份，或者已损坏。
+
+en: This file is not a backup made by this app.
+zh-Hans: 此文件不是由本应用创建的备份。
+
+en: This file is not a password-protected backup, or its start is damaged.
+zh-Hans: 此文件不是受密码保护的备份，或其开头部分已损坏。
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+zh-Hans: 此文件夹与 Claude 的数据位于同一驱动器。如果该驱动器出现故障，备份也会随之丢失。
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+zh-Hans: 此文件夹会同步到云端（OneDrive、Dropbox 或 Google Drive）。备份也会上传到那里；如果这对你很重要，请使用密码。
+
+en: This item is on another drive than the app's data folder: {0}
+zh-Hans: 此项目与本应用的数据文件夹不在同一个驱动器上：{0}
+
+en: This password doesn't open the backup.
+zh-Hans: 此密码无法打开该备份。
+
+en: This profile has no Claude Code folder.
+zh-Hans: 此配置文件没有 Claude Code 文件夹。
+
+en: This profile has no Claude desktop folder.
+zh-Hans: 此配置文件没有 Claude 桌面应用的文件夹。
+
+en: This profile name cannot be used. Choose another one.
+zh-Hans: 无法使用此配置文件名称。请选择其他名称。
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+zh-Hans: 此配置文件以 {0} 登录，但另一个配置文件已在使用该帐户，因此两者会显示相同的聊天。请在 Claude 中退出登录，然后用另一个帐户登录。
+
+en: This restore has finished. Undo it from the list of finished restores.
+zh-Hans: 此还原已完成。请从已完成的还原列表中撤销它。
+
+en: This restore has not finished. Finish or undo it first.
+zh-Hans: 此还原尚未完成。请先完成或撤销它。
+
+en: This session is open in Claude Code right now. Close it there first.
+zh-Hans: 此会话当前正在 Claude Code 中打开。请先在那里将其关闭。
+
+en: Tick at least one part to delete.
+zh-Hans: 请至少勾选一个要删除的部分。
+
+en: Title
+zh-Hans: 标题
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+zh-Hans: 要添加 {0} 的快捷方式，请在其卡片上使用“重新创建快捷方式”。
+
+en: Transcript
+zh-Hans: 会话记录
+
+en: Transcript missing
+zh-Hans: 会话记录缺失
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+zh-Hans: 备份中的两个配置文件会进入 {0}。请为其中一个选择其他目标。
+
+en: Type
+zh-Hans: 类型
+
+en: Type a full folder path, for example D:\Claude Backups.
+zh-Hans: 请输入完整的文件夹路径，例如 D:\Claude Backups。
+
+en: Type a name for the new profile.
+zh-Hans: 请输入新配置文件的名称。
+
+en: Type a number of days from 1 to 3650.
+zh-Hans: 请输入 1 到 3650 之间的天数。
+
+en: Type the password again
+zh-Hans: 再次输入密码
+
+en: Type {0} to confirm:
+zh-Hans: 输入 {0} 以确认：
+
+en: Type {0} to delete them for good.
+zh-Hans: 输入 {0} 以永久删除它们。
+
+en: Undid the restore into {0}.
+zh-Hans: 已撤销对 {0} 的还原。
+
+en: Undo
+zh-Hans: 撤销
+
+en: Undo completes it, so everything is as it was before the restore.
+zh-Hans: “撤销还原”会完成撤销，使一切恢复到还原之前的状态。
+
+en: Undo history
+zh-Hans: 撤销历史记录
+
+en: Undo history (Claude Code's file history)
+zh-Hans: 撤销历史记录（Claude Code 的文件历史记录）
+
+en: Undo history (Claude Code's file history) · {0}
+zh-Hans: 撤销历史记录（Claude Code 的文件历史记录）· {0}
+
+en: Undo history of the last days.
+zh-Hans: 最近几天的撤销历史记录。
+
+en: Undo restore
+zh-Hans: 撤销还原
+
+en: Undo the restore
+zh-Hans: 撤销还原
+
+en: Undo the restore that made {0}
+zh-Hans: 撤销创建 {0} 的还原
+
+en: Undo: {0}
+zh-Hans: 撤销：{0}
+
+en: Undoing
+zh-Hans: 正在撤销
+
+en: Undoing the restore
+zh-Hans: 正在撤销还原
+
+en: Undoing the restore into {0}
+zh-Hans: 正在撤销对 {0} 的还原
+
+en: Undone restore into {0}
+zh-Hans: 已撤销对 {0} 的还原
+
+en: Unknown profiles
+zh-Hans: 未知配置文件
+
+en: Unpack
+zh-Hans: 解包
+
+en: Unpack a file from another PC
+zh-Hans: 解包来自另一台电脑的文件
+
+en: Unpack the file, choose where your project folders are, then sign in.
+zh-Hans: 解包文件，选择你的项目文件夹所在的位置，然后登录。
+
+en: Unpacking the backup
+zh-Hans: 正在解包备份
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+zh-Hans: 此配置文件中未发送的消息以及正在运行的 Code 或 Cowork 任务将会中断。
+
+en: Use a password for backups (recommended)
+zh-Hans: 为备份使用密码（推荐）
+
+en: Use at most 40 characters.
+zh-Hans: 最多使用 40 个字符。
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+zh-Hans: 只能使用字母、数字、空格、- 和 _，并且必须以字母或数字开头。
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+zh-Hans: 同时使用多个 Claude 帐户，并备份和迁移你的会话。
+
+en: Use the one in the backup
+zh-Hans: 使用备份中的版本
+
+en: Wait until the running task finishes, then change the language.
+zh-Hans: 请等正在运行的任务完成后，再更改语言。
+
+en: Waiting for sign-in…
+zh-Hans: 正在等待登录…
+
+en: Was:
+zh-Hans: 原为：
+
+en: Welcome
+zh-Hans: 欢迎
+
+en: Welcome to Profile Manager for Claude
+zh-Hans: 欢迎使用 Profile Manager for Claude
+
+en: What Claude uses on this PC
+zh-Hans: Claude 在这台电脑上占用的空间
+
+en: What doesn't move
+zh-Hans: 不迁移的内容
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+zh-Hans: 备份包含的内容及其大小。缓存、程序和 Cowork 虚拟机永远不会放入备份：Claude 会重新下载它们。
+
+en: What moves
+zh-Hans: 迁移的内容
+
+en: What to keep
+zh-Hans: 要保留的内容
+
+en: What's inside
+zh-Hans: 包含的内容
+
+en: Where Claude keeps each profile
+zh-Hans: Claude 存放每个配置文件的位置
+
+en: Where is {0} on this PC?
+zh-Hans: {0} 在这台电脑上的什么位置？
+
+en: Where it goes
+zh-Hans: 去向
+
+en: Where it is
+zh-Hans: 位置
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+zh-Hans: Windows 在 Claude 自己的包文件夹中保存着一个同名的配置文件。请选择其他名称。
+
+en: Windows keeps this profile inside Claude's package folder
+zh-Hans: Windows 将此配置文件保存在 Claude 的包文件夹中
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+zh-Hans: Windows 将 {0} 保存在 Claude 的包文件夹中：卸载 Claude 会将其删除。请立即备份；将其移出的功能将在以后的版本中提供。
+
+en: YOUR CALL
+zh-Hans: 由你决定
+
+en: You decide: each says what you keep and what you lose.
+zh-Hans: 由你决定：每一项都会说明你会保留什么、会失去什么。
+
+en: You have one profile. Add another to use a second Claude account side by side.
+zh-Hans: 你有一个配置文件。再添加一个，即可同时使用第二个 Claude 帐户。
+
+en: You keep
+zh-Hans: 你会保留
+
+en: You lose
+zh-Hans: 你会失去
+
+en: Your Code sessions and their history
+zh-Hans: 你的 Code 会话及其历史记录
+
+en: Your call
+zh-Hans: 由你决定
+
+en: Your chats, sessions, settings and sign-in.
+zh-Hans: 你的聊天、会话、设置和登录信息。
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+zh-Hans: 你的组织设置了 Claude Code 保留会话的时长（{0} 天）。本应用无法更改。
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+zh-Hans: 你的组织设置了 Claude Code 保留会话的时长。本应用无法更改。
+
+en: Your profiles are ready.
+zh-Hans: 你的配置文件已就绪。
+
+en: Your profiles as they are now.
+zh-Hans: 你现在的配置文件。
+
+en: Your project folders: copy them yourself
+zh-Hans: 你的项目文件夹：请自行复制
+
+en: Your sessions, settings, skills and sign-in.
+zh-Hans: 你的会话、设置、技能和登录信息。
+
+en: Your sign-in: you sign in again on the new PC
+zh-Hans: 你的登录信息：需要在新电脑上重新登录
+
+en: a file that is never cleaned
+zh-Hans: 从不清理的文件
+
+en: a name Windows cannot use
+zh-Hans: Windows 无法使用的名称
+
+en: a shortcut that is not ours
+zh-Hans: 不是本应用创建的快捷方式
+
+en: a top-level folder
+zh-Hans: 顶层文件夹
+
+en: an existing transcript is never overwritten
+zh-Hans: 现有的会话记录永远不会被覆盖
+
+en: app data skipped
+zh-Hans: 已跳过的应用数据
+
+en: app temp
+zh-Hans: 应用临时文件
+
+en: browser storage
+zh-Hans: 浏览器存储
+
+en: build or tool settings in the Cowork folder
+zh-Hans: Cowork 文件夹中的构建或工具设置
+
+en: cache
+zh-Hans: 缓存
+
+en: caches and logs
+zh-Hans: 缓存和日志
+
+en: credential helper
+zh-Hans: 凭据帮助程序
+
+en: days
+zh-Hans: 天
+
+en: empty path
+zh-Hans: 空路径
+
+en: environment variables
+zh-Hans: 环境变量
+
+en: file of a kind that may run programs, in the Cowork folder
+zh-Hans: Cowork 文件夹中可能会运行程序的某类文件
+
+en: file suggestion
+zh-Hans: 文件建议
+
+en: files in the Cowork folder are only added, never replaced
+zh-Hans: Cowork 文件夹中的文件只会添加，永不替换
+
+en: folder trust
+zh-Hans: 文件夹信任
+
+en: global state copies
+zh-Hans: 全局状态副本
+
+en: hidden or settings file in the Cowork folder
+zh-Hans: Cowork 文件夹中的隐藏文件或设置文件
+
+en: hook
+zh-Hans: 钩子
+
+en: hook file
+zh-Hans: 钩子文件
+
+en: identity
+zh-Hans: 身份信息
+
+en: installer
+zh-Hans: 安装程序
+
+en: invalid path
+zh-Hans: 无效路径
+
+en: just now
+zh-Hans: 刚刚
+
+en: locks
+zh-Hans: 锁文件
+
+en: measuring…
+zh-Hans: 正在计算…
+
+en: missing
+zh-Hans: 缺失
+
+en: no backup yet
+zh-Hans: 尚无备份
+
+en: none running
+zh-Hans: 均未运行
+
+en: not a file the app may write
+zh-Hans: 不是本应用可以写入的文件
+
+en: not a new profile's folder
+zh-Hans: 不是新配置文件的文件夹
+
+en: not a place a restore writes to
+zh-Hans: 不是还原会写入的位置
+
+en: not a registered cleanup item
+zh-Hans: 不是已登记的清理项目
+
+en: not in the allow-list
+zh-Hans: 不在允许列表中
+
+en: not one of the chosen sessions
+zh-Hans: 不是所选会话之一
+
+en: not part of an extra profile
+zh-Hans: 不属于额外的配置文件
+
+en: not the app's install folder
+zh-Hans: 不是本应用的安装文件夹
+
+en: on this PC
+zh-Hans: 在这台电脑上
+
+en: path contains ..
+zh-Hans: 路径包含 ..
+
+en: permission mode
+zh-Hans: 权限模式
+
+en: permission rule
+zh-Hans: 权限规则
+
+en: plugin
+zh-Hans: 插件
+
+en: plugin file
+zh-Hans: 插件文件
+
+en: program files of Windows apps
+zh-Hans: Windows 应用的程序文件
+
+en: programs and VM
+zh-Hans: 程序和虚拟机
+
+en: reached through a link
+zh-Hans: 经由链接访问
+
+en: refused
+zh-Hans: 已拒绝
+
+en: scheduled task
+zh-Hans: 计划任务
+
+en: scheduled tasks
+zh-Hans: 计划任务
+
+en: settings file that cannot be checked
+zh-Hans: 无法检查的设置文件
+
+en: sign-in
+zh-Hans: 登录信息
+
+en: sign-in data is never cleaned
+zh-Hans: 登录数据永远不会被清理
+
+en: skill, agent or command that runs programs
+zh-Hans: 会运行程序的技能、代理或命令
+
+en: skill, agent or command with settings beyond name and description
+zh-Hans: 除名称和描述外还有其他设置的技能、代理或命令
+
+en: status line
+zh-Hans: 状态栏
+
+en: text in an encoding that was not checked
+zh-Hans: 使用未经检查的编码的文本
+
+en: the Cowork folder has no place on this PC
+zh-Hans: Cowork 文件夹在这台电脑上没有对应位置
+
+en: the main profile
+zh-Hans: 主配置文件
+
+en: the main profile is never deleted
+zh-Hans: 主配置文件永远不会被删除
+
+en: the main profile's folder is never moved
+zh-Hans: 主配置文件的文件夹永远不会被移动
+
+en: the session "{0}"
+zh-Hans: 会话“{0}”
+
+en: too big to read its projects map
+zh-Hans: 太大，无法读取其项目映射
+
+en: two files of the backup go to the same place
+zh-Hans: 备份中的两个文件会写入同一位置
+
+en: undo history (not ticked)
+zh-Hans: 撤销历史记录（未勾选）
+
+en: unknown intent
+zh-Hans: 未知操作
+
+en: up to {0}
+zh-Hans: 最多 {0}
+
+en: use this folder
+zh-Hans: 使用此文件夹
+
+en: version unknown
+zh-Hans: 版本未知
+
+en: yesterday
+zh-Hans: 昨天
+
+en: {0} GB
+zh-Hans: =
+
+en: {0} GB free on {1}
+zh-Hans: {1} 上可用 {0} GB
+
+en: {0} KB
+zh-Hans: =
+
+en: {0} MB
+zh-Hans: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+zh-Hans: {0} 已存在，且不是还原的文件，因此还原在此处停止。
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+zh-Hans: 无法读取 {0}。请连接该驱动器，或选择其他文件夹。
+
+en: {0} cannot be read. Is the drive connected?
+zh-Hans: 无法读取 {0}。驱动器是否已连接？
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+zh-Hans: {0} 不能用作项目文件夹。请选择这台电脑某个驱动器上的文件夹。
+
+en: {0} could not be removed: {1}
+zh-Hans: 无法删除 {0}：{1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+zh-Hans: 为撤销而保留了 {0} 个已删除项目。它们将被永久删除，并且无法恢复。输入 {0} 以继续。
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+zh-Hans: 备份中有 {0} 个文件已损坏，因此未还原任何内容。
+
+en: {0} free on {1}
+zh-Hans: {1} 上可用 {0}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+zh-Hans: {0} 正在还原。请等待还原完成，然后再重新打开它。
+
+en: {0} is damaged: {1}
+zh-Hans: {0} 已损坏：{1}
+
+en: {0} is missing, so the restore cannot go on.
+zh-Hans: {0} 缺失，因此还原无法继续。
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+zh-Hans: {0} 与本应用的数据文件夹不在同一个驱动器上，因此无法移到隔离区。没有再做其他更改。
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+zh-Hans: {0} 与本应用的数据文件夹不在同一个驱动器上，因此无法移到隔离区。未做任何更改。
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+zh-Hans: {0} 与本应用的数据不在同一个驱动器上，因此无法为撤销而保留。该会话保持原样。
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+zh-Hans: {0} 处于打开状态。要包含其 Cowork 会话和设置，请将其关闭。
+
+en: {0} restored
+zh-Hans: {0} 已还原
+
+en: {0} running
+zh-Hans: {0} 个正在运行
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+zh-Hans: 有 {0} 个会话已超过 Claude 保留会话的期限，因此还原后 Claude 很快就会删除它们。
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+zh-Hans: {1} 的 {0} 个会话保存在了主 Claude Code 文件夹中（Claude 更新可能导致这种情况），因此该配置文件无法打开它们。“修复”会将它们复制到该配置文件自己的文件夹中，并保留原始文件。
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+zh-Hans: Claude 将在 7 天内删除 {1} 的 {0} 个会话。“延长保留”会延长 Claude 为这些配置文件保留会话的时间。
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+zh-Hans: 有 {0} 个会话或文件同时存在于这台电脑和备份中，但内容不同。
+
+en: {0} sessions will be deleted within 7 days: back them up.
+zh-Hans: {0} 个会话将在 7 天内被删除：请备份它们。
+
+en: {0} skipped.
+zh-Hans: 已跳过 {0} 个。
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+zh-Hans: {0} 使用 FAT32，无法存放超过 4 GB 的文件，而此备份是一个最大可达 {1} 的文件。请选择格式化为 NTFS 或 exFAT 的驱动器。
+
+en: {0} was deleted.
+zh-Hans: 已删除 {0}。
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+zh-Hans: {0} 已移到隔离区。你可以在 7 天内通过“关于”撤销此操作。
+
+en: {0} · {1}
+zh-Hans: =
+
+en: {0} · {1} · {2}
+zh-Hans: =
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+zh-Hans: {0} · {1}。它的命令（应用执行别名）已关闭，因此配置文件无法打开它。请在“设置 > 应用 > 高级应用设置 > 应用执行别名”中将其打开。
+
+en: {0} → a new profile, {1}
+zh-Hans: {0} → 新配置文件 {1}
+
+en: {0} → added to {1}
+zh-Hans: {0} → 添加到 {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+zh-Hans: {0} → 替换 {1}（{1} 的自动备份会保留 7 天）
+
+en: {0}/s
+zh-Hans: =
+
+en: {0}: {1}
+zh-Hans: {0}：{1}
+
+en: {0}: {1} sessions in {2} projects
+zh-Hans: {0}：{2} 个项目中的 {1} 个会话
+
+en: {0}: {1}.
+zh-Hans: {0}：{1}。
+
+en: ✓ {0} selected
+zh-Hans: ✓ 已选 {0} 项
+
+# plural (one: About {0} minute left)
+en: About {0} minutes left
+zh-Hans: 大约还剩 {0} 分钟 | 大约还剩 {0} 分钟
+
+# plural (one: Claude deletes this in {0} day)
+en: Claude deletes this in {0} days
+zh-Hans: Claude 将在 {0} 天后删除它 | Claude 将在 {0} 天后删除它
+
+# plural (one: Found {0} profile.)
+en: Found {0} profiles.
+zh-Hans: 已找到 {0} 个配置文件。 | 已找到 {0} 个配置文件。
+
+# plural (one: {0} day ago)
+en: {0} days ago
+zh-Hans: {0} 天前 | {0} 天前
+
+# plural (one: {0} file)
+en: {0} files
+zh-Hans: {0} 个文件 | {0} 个文件
+
+# plural (one: {0} file changed since the restore goes to the quarantine too.)
+en: {0} files changed since the restore go to the quarantine too.
+zh-Hans: 还原后更改过的 {0} 个文件也会移到隔离区。 | 还原后更改过的 {0} 个文件也会移到隔离区。
+
+# plural (one: {0} file changed since then. Undo moves it to the quarantine with the rest.)
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+zh-Hans: 此后有 {0} 个文件被更改过。“撤销”会将它与其余内容一起移到隔离区。 | 此后有 {0} 个文件被更改过。“撤销”会将它们与其余内容一起移到隔离区。
+
+# plural (one: {0} folder is left over from a deleted profile.)
+en: {0} folders are left over from deleted profiles.
+zh-Hans: 有 {0} 个文件夹是已删除配置文件的残留。 | 有 {0} 个文件夹是已删除配置文件的残留。
+
+# plural (one: {0} hour ago)
+en: {0} hours ago
+zh-Hans: {0} 小时前 | {0} 小时前
+
+# plural (one: {0} minute ago)
+en: {0} minutes ago
+zh-Hans: {0} 分钟前 | {0} 分钟前
+
+# plural (one: {0} session)
+en: {0} sessions
+zh-Hans: {0} 个会话 | {0} 个会话
+
+# plural (one: {0} thing needs attention.)
+en: {0} things need attention.
+zh-Hans: 有 {0} 项需要注意。 | 有 {0} 项需要注意。
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+zh-Hans: 有一个还原未完成。请打开本应用，完成或撤销该还原，然后再卸载。
+
+en: A task is running. Wait until it finishes, then uninstall.
+zh-Hans: 有一个任务正在运行。请等待它完成，然后再卸载。
+
+en: Activity history
+zh-Hans: 活动历史记录
+
+en: Brought back: {0}
+zh-Hans: 已恢复：{0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+zh-Hans: 聊天对话保存在你的在线 Claude 帐户中，而不是在这台电脑上。它们会显示在登录该帐户的每个配置文件中。要保留副本，请使用 Claude 官方导出。
+
+en: Check for updates
+zh-Hans: 检查更新
+
+en: Check for updates once a day
+zh-Hans: 每天检查一次更新
+
+en: Checking for updates…
+zh-Hans: 正在检查更新…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+zh-Hans: Claude 自己管理 Cowork 虚拟机，并且可能还会再次需要它，因此本应用不会动它。
+
+en: Could not check for updates: {0}
+zh-Hans: 无法检查更新：{0}
+
+en: Delete them
+zh-Hans: 删除它们
+
+en: Delete them for good
+zh-Hans: 永久删除它们
+
+en: Deleted items and automatic backups
+zh-Hans: 已删除项目和自动备份
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+zh-Hans: 已删除的配置文件、会话和部分已清理项目会在这里保留 7 天，之后会被永久删除。
+
+en: Downloading the update…
+zh-Hans: 正在下载更新…
+
+en: Downloading the update… {0}%
+zh-Hans: 正在下载更新… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+zh-Hans: 每个配置文件都是一个独立的 Claude，拥有自己的登录信息。请用该配置文件应使用的帐户登录一次；之后它会保持登录状态。
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+zh-Hans: 免费开源，采用 GNU General Public License v3（仅限版本 3）许可，并带有附加条款（第 7 节）。“Claude”是 Anthropic 的商标。
+
+en: GitHub did not say which release is the latest.
+zh-Hans: GitHub 没有说明哪个发行版是最新的。
+
+en: Install on this PC
+zh-Hans: 安装到这台电脑
+
+en: Installed for your user in {0}.
+zh-Hans: 已为你的用户帐户安装在 {0}。
+
+en: Installed in {0}.
+zh-Hans: 已安装在 {0}。
+
+en: Installing is for Windows only.
+zh-Hans: 安装功能仅适用于 Windows。
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+zh-Hans: 那样的话，任何人都无法打开该备份，连本应用也不能。请创建一个新备份，并将其密码保存在安全的地方。
+
+en: Nothing has happened yet.
+zh-Hans: 目前还没有任何活动。
+
+en: Nothing is kept for undo.
+zh-Hans: 没有为撤销而保留的内容。
+
+en: Open the log folder
+zh-Hans: 打开日志文件夹
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+zh-Hans: Profile Manager for Claude 仍处于打开状态。请将其关闭，然后重新卸载。
+
+en: Profile Manager for Claude was removed.
+zh-Hans: Profile Manager for Claude 已删除。
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+zh-Hans: 要从这台电脑中删除 Profile Manager for Claude 吗？你的配置文件和 Claude 的数据会保留。
+
+en: Remove them
+zh-Hans: 删除它们
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+zh-Hans: 正在从 {0} 运行。请安装本应用，这样即使你移动或删除下载的文件，快捷方式也能继续使用。
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+zh-Hans: 本应用保留着 {0} 的已删除项目（以便撤销）和 {1} 的自动备份。要保留它们，还是永久删除它们？
+
+en: The download does not match its SHA-256, so it was deleted.
+zh-Hans: 下载的文件与其 SHA-256 不匹配，因此已将其删除。
+
+en: The download is larger than 200 MB.
+zh-Hans: 下载的文件大于 200 MB。
+
+en: The download is not on GitHub.
+zh-Hans: 下载的文件不在 GitHub 上。
+
+en: The download is smaller than 1 MB.
+zh-Hans: 下载的文件小于 1 MB。
+
+en: The download of version {0} has an unexpected size, so it is not used.
+zh-Hans: 版本 {0} 的下载文件大小异常，因此不会使用它。
+
+en: The download of version {0} is not on GitHub, so it is not used.
+zh-Hans: 版本 {0} 的下载文件不在 GitHub 上，因此不会使用它。
+
+en: The downloaded file is not version {0}, so it was deleted.
+zh-Hans: 下载的文件不是版本 {0}，因此已将其删除。
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+zh-Hans: 配置文件快捷方式（“Claude <名称>”）通过本应用打开 Claude，因此没有本应用，它们就会停止工作。也要删除它们吗？
+
+en: The update could not be downloaded.
+zh-Hans: 无法下载更新。
+
+en: The update could not be downloaded: {0}
+zh-Hans: 无法下载更新：{0}
+
+en: The update could not be installed: {0}
+zh-Hans: 无法安装更新：{0}
+
+en: The update feed must be an https address or a file on this PC.
+zh-Hans: 更新源必须是 https 地址或这台电脑上的文件。
+
+en: The update installs when the running task or restore has finished. Try again then.
+zh-Hans: 更新会在正在运行的任务或还原完成后安装。届时请重试。
+
+en: This copy was built on this PC, so it does not update itself.
+zh-Hans: 此副本是在这台电脑上构建的，因此不会自动更新。
+
+en: Type the number shown.
+zh-Hans: 请输入显示的数字。
+
+en: Uninstall
+zh-Hans: 卸载
+
+en: Uninstall Profile Manager for Claude
+zh-Hans: 卸载 Profile Manager for Claude
+
+en: Uninstall…
+zh-Hans: 卸载…
+
+en: Unofficial – not made by Anthropic.
+zh-Hans: 非官方——并非由 Anthropic 制作。
+
+en: Update now
+zh-Hans: 立即更新
+
+en: Updated to version {0}.
+zh-Hans: 已更新到版本 {0}。
+
+en: Updates
+zh-Hans: 更新
+
+en: Version {0}
+zh-Hans: 版本 {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+zh-Hans: 版本 {0} 没有 SHA-256 行，因此不会使用它。
+
+en: Version {0} is available.
+zh-Hans: 版本 {0} 现已可用。
+
+en: What if I forget a backup's password?
+zh-Hans: 如果忘记了备份的密码怎么办？
+
+en: Where are my Chat conversations?
+zh-Hans: 我的聊天对话在哪里？
+
+en: Why can't the Cowork VM be deleted here?
+zh-Hans: 为什么不能在这里删除 Cowork 虚拟机？
+
+en: Why do all profiles share one taskbar icon?
+zh-Hans: 为什么所有配置文件共用一个任务栏图标？
+
+en: Why must I sign in again in a new profile?
+zh-Hans: 为什么在新配置文件中必须重新登录？
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+zh-Hans: Windows 会将同一程序的窗口合并在一起。每个配置文件运行的都是同一个 Claude，因此它们共用它的任务栏按钮。
+
+en: You have the latest version.
+zh-Hans: 你使用的已是最新版本。
+
+en: Your profiles and Claude's data are still there.
+zh-Hans: 你的配置文件和 Claude 的数据都还在。
+
+en: {0}  ·  {1}
+zh-Hans: {0}  ·  {1}
+
+# plural (one: 1 item is deleted for good and cannot be brought back. Type 1 to confirm.)
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+zh-Hans: 1 个项目将被永久删除，并且无法恢复。输入 1 以确认。 | {0} 个项目将被永久删除，并且无法恢复。输入 {0} 以确认。
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+zh-Hans: 这种备份同时保留登录信息，因此在这台电脑上还原后无需重新登录。它需要密码，并且只能在这台电脑上使用。
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+zh-Hans: 密码会保护备份文件。没有密码，任何人都无法打开它，连本应用也不能。
+
+en: About
+zh-Hans: 关于
+
+en: BACKUP
+zh-Hans: 备份
+
+en: Back up before big changes
+zh-Hans: 重大更改前先备份
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+zh-Hans: 在删除配置文件或迁移到新电脑之前，请先在“备份和迁移”选项卡中进行备份。请将备份保存在 Windows 驱动器以外的驱动器上。
+
+en: Can I undo a delete or a clean up?
+zh-Hans: 可以撤销删除或清理吗？
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+zh-Hans: Claude 会在一段时间后删除旧的本地会话。“会话”选项卡会标出它即将删除的会话，以便你先将其备份。
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+zh-Hans: Claude 会保留缓存、日志和旧版本。“清理”选项卡会计算它们的大小，并且只释放你勾选的项目所占的空间。
+
+en: Click a question to see the answer.
+zh-Hans: 单击问题查看答案。
+
+en: Close Claude before you change a profile
+zh-Hans: 更改配置文件前先关闭 Claude
+
+en: Could not open the user guide: {0}
+zh-Hans: 无法打开用户指南：{0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+zh-Hans: 已删除的配置文件和会话会在“为撤销而保留的已删除项目”中保留 7 天，以便恢复。
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+zh-Hans: 已删除的配置文件和会话，以及部分已清理的项目，会在“关于”中的“为撤销而保留的已删除项目”里保留 7 天，在那里可以用“撤销”将其恢复。缓存、日志和临时文件会立即删除。
+
+en: Does the app read my chats or send my data anywhere?
+zh-Hans: 本应用会读取我的聊天或把我的数据发送到任何地方吗？
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+zh-Hans: 每个配置文件都有名为“Claude <名称>”的桌面快捷方式和“开始”菜单快捷方式。用其他任何方式打开 Claude，打开的都是主配置文件。
+
+en: Free space in Clean up
+zh-Hans: 在“清理”中释放空间
+
+en: Frequently asked questions
+zh-Hans: 常见问题
+
+
+en: How Profile Manager for Claude keeps you safe
+zh-Hans: Profile Manager for Claude 如何保障你的安全
+
+en: How do I add a profile?
+zh-Hans: 如何添加配置文件？
+
+en: How do I continue a session?
+zh-Hans: 如何继续会话？
+
+en: How do I find a session?
+zh-Hans: 如何查找会话？
+
+en: How do I move my profiles to a new PC?
+zh-Hans: 如何将我的配置文件迁移到新电脑？
+
+en: How do I remove the app?
+zh-Hans: 如何删除本应用？
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+zh-Hans: 如果你安装了本应用，请使用“关于”中的“卸载…”，或 Windows 的“设置 > 应用”。如果没有安装，删除下载的文件即可。无论哪种情况，你的配置文件和 Claude 的数据都会保留。
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+zh-Hans: 保存在 %LOCALAPPDATA%\ClaudeProfileManager 中：包括它的设置、配置文件列表、活动历史记录，以及为撤销而保留的已删除项目。备份则保存在你选择的文件夹中。
+
+en: It does not change a profile's data while its Claude is open.
+zh-Hans: 当配置文件的 Claude 处于打开状态时，它不会更改该配置文件的数据。
+
+en: It never deletes or moves the main profile's folders.
+zh-Hans: 它绝不会删除或移动主配置文件的文件夹。
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+zh-Hans: 它绝不会读取你的登录令牌或密码。登录数据绝不会放入备份，只有“完整副本，仅限这台电脑”例外，该选项需要密码。
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+zh-Hans: 它会读取这台电脑上的会话文件，以显示会话的标题和大小，但绝不会读取登录令牌。它不会向任何地方发送任何内容：它只会查询是否有新版本，而且你可以关闭此功能。
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+zh-Hans: 它不会发送任何有关你或你的电脑的信息。它只会向 GitHub 查询是否有新版本，而且你可以在“关于”中关闭此功能。
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+zh-Hans: 该配置文件的 Claude 还没有登录任何帐户。请从它的快捷方式打开它，然后登录。
+
+en: Keep backup passwords safe
+zh-Hans: 妥善保管备份密码
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+zh-Hans: 对配置文件的大多数更改都要等到其 Claude 关闭后才会进行。本应用会提供“关闭”按钮。
+
+en: No questions match your search.
+zh-Hans: 没有与你的搜索匹配的问题。
+
+en: Nothing changes until you confirm.
+zh-Hans: 在你确认之前，不会做任何更改。
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+zh-Hans: 在“备份和迁移”选项卡中，单击“迁移到另一台电脑”，然后单击“打包”。将文件复制到新电脑，在新电脑上安装 Claude 和本应用，然后单击“解包”。之后重新登录每个配置文件。
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+zh-Hans: 在“配置文件”选项卡中，单击“添加配置文件”，为它命名，然后按照步骤操作。接着用该配置文件应使用的帐户登录。本应用会为它创建桌面和“开始”菜单快捷方式。
+
+en: Open each profile from its shortcut
+zh-Hans: 用各自的快捷方式打开配置文件
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+zh-Hans: 打开“会话”选项卡，在“搜索标题和文件夹”框中输入会话标题或文件夹名称的一部分。旁边的列表可以只显示一个配置文件、一个项目或一种类型的会话。
+
+en: Read the user guide
+zh-Hans: 阅读用户指南
+
+en: SAFETY
+zh-Hans: 安全保障
+
+en: SPACE
+zh-Hans: 空间
+
+en: Save sessions before Claude deletes them
+zh-Hans: 在 Claude 删除会话之前保存它们
+
+en: Search the questions
+zh-Hans: 搜索问题
+
+en: Search the questions, for example "backup"
+zh-Hans: 搜索问题，例如“备份”
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+zh-Hans: 在“会话”选项卡中选中该会话，然后单击“在 Claude 中打开”（适用于 Code 选项卡会话），或单击“在终端中继续”。
+
+en: Simple habits that keep your profiles and sessions safe.
+zh-Hans: 一些简单的习惯，让你的配置文件和会话保持安全。
+
+en: Tips
+zh-Hans: 提示
+
+en: What does "Full copy for this PC" mean?
+zh-Hans: “完整副本，仅限这台电脑”是什么意思？
+
+en: Where does the app keep its own files?
+zh-Hans: 本应用将自己的文件存放在哪里？
+
+en: Why does a profile say "Not signed in"?
+zh-Hans: 为什么配置文件显示“未登录”？
+
+en: Tips & FAQ
+zh-Hans: 提示与常见问题
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+zh-Hans: 此项目将移至隔离区。7 天内可在“关于”中撤销。
+
+en: Close Claude and the Claude Code sessions of {0} first.
+zh-Hans: 请先关闭 Claude 和 {0} 的 Claude Code 会话。
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+zh-Hans: 撤销将移除新配置文件，其文件夹将在隔离区保留 7 天。
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+zh-Hans: 撤销会将当前配置文件的文件夹移至隔离区，并还原自动备份。
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+zh-Hans: 撤销会将剩余的 {0} 个已还原文件移至隔离区，放回 {1} 个被替换的文件，并撤销仍适用的设置更改。
+
+en: Last checked: {0}
+zh-Hans: 上次检查：{0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+zh-Hans: 来自 GitHub Releases 的 Windows 更新会校验 SHA256 和版本号。
+
+en: Made by Philip Droubi
+zh-Hans: 开发者：Philip Droubi
+
+en: Portfolio
+zh-Hans: 作品集
+
+en: Philip Droubi | Software Engineer
+zh-Hans: Philip Droubi | 软件工程师
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+zh-Hans: 软件工程师。在 LinkedIn 上与 Philip Droubi 联系。
+
+en: Open chat folder
+zh-Hans: 打开聊天文件夹

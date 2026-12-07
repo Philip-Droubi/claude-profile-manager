@@ -1,0 +1,273 @@
+<!--
+  Profile Manager for Claude - Copyright (C) 2026 Philip Droubi - https://github.com/Philip-Droubi
+  Free software under the GNU GPL v3 with additional terms (section 7): see LICENSE and NOTICE.
+
+  Restore: file → password → what's inside → restore as → folders on this PC → settings that run programs →
+  sessions that already exist → review → progress → done.
+-->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Cpm.App.ViewModels"
+        xmlns:views="using:Cpm.App.Views"
+        xmlns:l="using:Cpm.App.Localization"
+        x:Class="Cpm.App.Views.RestoreWizard"
+        x:DataType="vm:RestoreWizardViewModel"
+        Title="{l:T 'Restore'}"
+        Width="700" Height="660" MinWidth="580" MinHeight="520"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
+        Icon="avares://ClaudeProfileManager/Assets/app.ico">
+  <Grid RowDefinitions="Auto,*,Auto">
+
+    <Border Grid.Row="0" Background="{DynamicResource HeaderBg}" Padding="22,14">
+      <StackPanel Spacing="2">
+        <TextBlock Text="{l:T 'Restore'}" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource HeaderText}"/>
+        <TextBlock Text="{Binding StepTitle}" Foreground="{DynamicResource HeaderLabel}" TextWrapping="Wrap"/>
+      </StackPanel>
+    </Border>
+
+    <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled" Padding="22,16">
+      <StackPanel Spacing="12">
+        <Panel>
+
+          <!-- 1. Pick a backup -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsPickStep}">
+            <TextBlock Classes="body2" TextWrapping="Wrap" Text="{l:T 'Choose the backup to restore. Nothing changes until the last step.'}"/>
+            <ListBox x:Name="FileList" ItemsSource="{Binding Files}" SelectedItem="{Binding SelectedFile}" MaxHeight="260"
+                     IsVisible="{Binding HasFiles}" IsEnabled="{Binding !IsBusy}" AutomationProperties.Name="{l:T 'Backups in the backup folder'}">
+              <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:RestoreFileViewModel">
+                  <StackPanel Spacing="2" Margin="0,2">
+                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                    <TextBlock Classes="muted" Text="{Binding Details}" TextWrapping="Wrap"/>
+                  </StackPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+            <Button x:Name="ChooseFileButton" Content="{l:T 'Choose a file…'}" Command="{Binding ChooseFileCommand}" HorizontalAlignment="Left"
+                    AutomationProperties.Name="{l:T 'Choose a backup file'}"/>
+            <StackPanel Spacing="2" IsVisible="{Binding HasArchivePath}">
+              <TextBlock Text="{l:T 'Chosen backup'}" FontWeight="SemiBold"/>
+              <TextBlock Classes="muted" Text="{Binding ArchivePathText}" TextWrapping="Wrap"/>
+            </StackPanel>
+          </StackPanel>
+
+          <!-- 2. Password -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsPasswordStep}">
+            <TextBlock Classes="body2" TextWrapping="Wrap" Text="{l:T 'This backup is protected with a password.'}"/>
+            <TextBlock Text="{l:T 'Password'}" FontWeight="SemiBold"/>
+            <TextBox x:Name="PasswordBox" Text="{Binding PasswordText}" PasswordChar="•" RevealPassword="False"
+                     AutomationProperties.Name="{l:T 'Password of the backup'}"/>
+            <StackPanel Spacing="2" IsVisible="{Binding HasHint}">
+              <TextBlock Text="{l:T 'Password hint'}" FontWeight="SemiBold"/>
+              <TextBlock Classes="muted" Text="{Binding HintText}" TextWrapping="Wrap"/>
+            </StackPanel>
+          </StackPanel>
+
+          <!-- 3. What's inside -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsInsideStep}">
+            <TextBlock Classes="body2" Text="{Binding SourceText}" TextWrapping="Wrap"/>
+            <ItemsControl ItemsSource="{Binding InsideRows}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <TextBlock Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+
+          <!-- 4. Restore as -->
+          <StackPanel Spacing="12" IsVisible="{Binding IsRestoreAsStep}">
+            <ItemsControl ItemsSource="{Binding Targets}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:RestoreTargetRowViewModel">
+                  <Border Classes="card" Padding="14,10" Margin="0,0,0,10">
+                    <StackPanel Spacing="8">
+                      <CheckBox IsChecked="{Binding IsIncluded}" AutomationProperties.Name="{Binding IncludeName}">
+                        <TextBlock Text="{Binding BackupName}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                      </CheckBox>
+                      <TextBlock Classes="muted" Text="{Binding AccountText}" IsVisible="{Binding HasAccount}" TextWrapping="Wrap"/>
+                      <StackPanel Spacing="6" IsEnabled="{Binding IsIncluded}">
+                        <RadioButton IsChecked="{Binding IsNew}" AutomationProperties.Name="{l:T 'As a new profile'}">
+                          <TextBlock Text="{l:T 'As a new profile'}" TextWrapping="Wrap"/>
+                        </RadioButton>
+                        <RadioButton IsChecked="{Binding IsAddTo}" IsEnabled="{Binding CanAddTo}" AutomationProperties.Name="{l:T 'Add to a profile on this PC'}">
+                          <TextBlock Text="{l:T 'Add to a profile on this PC'}" TextWrapping="Wrap"/>
+                        </RadioButton>
+                        <RadioButton IsChecked="{Binding IsReplace}" IsEnabled="{Binding CanReplace}" AutomationProperties.Name="{l:T 'Replace a profile on this PC'}">
+                          <TextBlock Text="{l:T 'Replace a profile on this PC (an automatic backup of it is kept for 7 days)'}" TextWrapping="Wrap"/>
+                        </RadioButton>
+                      </StackPanel>
+                      <StackPanel Spacing="6" IsVisible="{Binding IsNew}" IsEnabled="{Binding IsIncluded}">
+                        <TextBox Text="{Binding NewName}" MaxLength="40" AutomationProperties.Name="{Binding NewNameLabel}"/>
+                        <TextBlock Classes="error" Text="{Binding NameError}" TextWrapping="Wrap"
+                                   IsVisible="{Binding NameError, Converter={x:Static ObjectConverters.IsNotNull}}"/>
+                        <CheckBox IsChecked="{Binding MakeShortcuts}" AutomationProperties.Name="{l:T 'Make a desktop and Start menu shortcut'}">
+                          <TextBlock Text="{l:T 'Make a desktop and Start menu shortcut'}" TextWrapping="Wrap"/>
+                        </CheckBox>
+                      </StackPanel>
+                      <ComboBox ItemsSource="{Binding ExistingChoices}" SelectedItem="{Binding SelectedExisting}" MinWidth="260"
+                                IsVisible="{Binding ShowExisting}" IsEnabled="{Binding IsIncluded}"
+                                AutomationProperties.Name="{Binding ExistingLabel}">
+                        <ComboBox.ItemTemplate>
+                          <DataTemplate x:DataType="vm:RestoreProfileTarget">
+                            <TextBlock Text="{Binding Name}"/>
+                          </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                      </ComboBox>
+                    </StackPanel>
+                  </Border>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+
+          <!-- 5. Folders on this PC -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsFoldersStep}">
+            <TextBlock Classes="body2" TextWrapping="Wrap"
+                       Text="{l:T 'Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.'}"/>
+            <ItemsControl ItemsSource="{Binding FolderRows}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:RestoreFolderRowViewModel">
+                  <Border Classes="card" Padding="12,8" Margin="0,0,0,8">
+                    <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto">
+                      <TextBlock Grid.ColumnSpan="2" Classes="muted" TextWrapping="Wrap">
+                        <Run Text="{l:T 'Was:'}"/>
+                        <Run Text="{Binding OriginalText}"/>
+                      </TextBlock>
+                      <TextBlock Grid.Row="1" TextWrapping="Wrap" VerticalAlignment="Center">
+                        <Run Text="{l:T 'On this PC:'}"/>
+                        <Run Text="{Binding OnThisPcText}"/>
+                      </TextBlock>
+                      <Button Grid.Row="1" Grid.Column="1" Content="{l:T 'Choose…'}" Command="{Binding ChooseCommand}" Margin="12,0,0,0"
+                              AutomationProperties.Name="{Binding ChooseName}"/>
+                      <Border Grid.Row="2" Classes="chip" Classes.running="{Binding Found}" Classes.warn="{Binding !Found}"
+                              HorizontalAlignment="Left" Margin="0,6,0,0">
+                        <TextBlock Text="{Binding StatusText}"/>
+                      </Border>
+                    </Grid>
+                  </Border>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+
+          <!-- 6. Settings that run programs -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsSettingsStep}">
+            <TextBlock Classes="body2" TextWrapping="Wrap"
+                       Text="{l:T 'This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.'}"/>
+            <ItemsControl ItemsSource="{Binding RunningSettings}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:RunningSettingRowViewModel">
+                  <CheckBox IsChecked="{Binding IsChecked}" AutomationProperties.Name="{Binding Name}" Margin="0,2">
+                    <StackPanel Spacing="2">
+                      <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                      <TextBlock Classes="muted" Text="{Binding CommandText}" TextWrapping="Wrap" FontFamily="Consolas,Menlo,monospace"/>
+                    </StackPanel>
+                  </CheckBox>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+
+          <!-- 7. Sessions that already exist -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsConflictsStep}">
+            <TextBlock Classes="body2" Text="{Binding ConflictsText}" TextWrapping="Wrap"/>
+            <ItemsControl ItemsSource="{Binding ConflictFiles}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <TextBlock Classes="muted" Text="{Binding}" TextWrapping="Wrap" Margin="0,1"/>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <TextBlock Classes="muted" Text="{Binding MoreConflictsText}" IsVisible="{Binding HasMoreConflicts}" TextWrapping="Wrap"/>
+            <RadioButton GroupName="conflicts" IsChecked="{Binding KeepBoth}" AutomationProperties.Name="{l:T 'Keep both (recommended)'}">
+              <TextBlock Text="{l:T 'Keep both (recommended)'}" TextWrapping="Wrap"/>
+            </RadioButton>
+            <RadioButton GroupName="conflicts" IsChecked="{Binding KeepThisPc}" AutomationProperties.Name="{l:T 'Keep the one on this PC'}">
+              <TextBlock Text="{l:T 'Keep the one on this PC'}" TextWrapping="Wrap"/>
+            </RadioButton>
+            <RadioButton GroupName="conflicts" IsChecked="{Binding UseBackup}" AutomationProperties.Name="{l:T 'Use the one in the backup'}">
+              <TextBlock Text="{l:T 'Use the one in the backup'}" TextWrapping="Wrap"/>
+            </RadioButton>
+          </StackPanel>
+
+          <!-- 8. Review -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsReviewStep}">
+            <ItemsControl ItemsSource="{Binding ReviewRows}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <TextBlock Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <StackPanel Spacing="6" IsVisible="{Binding ShowRetention}">
+              <TextBlock Classes="body2" Text="{Binding RetentionText}" TextWrapping="Wrap"/>
+              <RadioButton GroupName="retention" IsChecked="{Binding KeepLonger}" AutomationProperties.Name="{l:T 'Keep sessions longer (recommended)'}">
+                <TextBlock Text="{l:T 'Keep sessions longer (recommended)'}" TextWrapping="Wrap"/>
+              </RadioButton>
+              <RadioButton GroupName="retention" IsChecked="{Binding MarkAsNew}" AutomationProperties.Name="{l:T 'Mark them as used today'}">
+                <TextBlock Text="{l:T 'Mark them as used today'}" TextWrapping="Wrap"/>
+              </RadioButton>
+              <RadioButton GroupName="retention" IsChecked="{Binding LeaveAsIs}" AutomationProperties.Name="{l:T 'Leave them as they are'}">
+                <TextBlock Text="{l:T 'Leave them as they are'}" TextWrapping="Wrap"/>
+              </RadioButton>
+            </StackPanel>
+            <StackPanel Spacing="4" IsVisible="{Binding HasBlockers}">
+              <TextBlock Text="{l:T 'The restore cannot start:'}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+              <ItemsControl ItemsSource="{Binding Blockers}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="x:String">
+                    <TextBlock Classes="error" Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+          </StackPanel>
+
+          <!-- 9. Progress -->
+          <StackPanel Spacing="10" IsVisible="{Binding IsProgressStep}">
+            <TextBlock Classes="body2" TextWrapping="Wrap" Text="{l:T 'Cancel stops the restore and puts everything back as it was.'}"/>
+            <views:JobPanel x:Name="JobPanelView" DataContext="{Binding Job}"/>
+          </StackPanel>
+
+          <!-- 10. Done -->
+          <StackPanel Spacing="12" IsVisible="{Binding IsDoneStep}">
+            <TextBlock Text="{Binding DoneText}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+            <ItemsControl ItemsSource="{Binding DoneWarnings}" IsVisible="{Binding HasDoneWarnings}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <TextBlock Classes="error" Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <ItemsControl ItemsSource="{Binding DoneProfiles}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:RestoredProfileViewModel">
+                  <Border Classes="card" Padding="14,10" Margin="0,0,0,10">
+                    <StackPanel Spacing="8">
+                      <TextBlock Classes="body2" Text="{Binding Text}" TextWrapping="Wrap"/>
+                      <views:SignInStepView DataContext="{Binding SignIn}"/>
+                    </StackPanel>
+                  </Border>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+        </Panel>
+
+        <TextBlock Classes="error" Text="{Binding Error}" TextWrapping="Wrap" IsVisible="{Binding HasError}"/>
+      </StackPanel>
+    </ScrollViewer>
+
+    <Border Grid.Row="2" Background="{DynamicResource T_F8FAFC}" BorderBrush="{DynamicResource T_E2E8F0}" BorderThickness="0,1,0,0" Padding="22,12">
+      <Grid ColumnDefinitions="Auto,*,Auto,Auto">
+        <Button Content="{l:T 'Back'}" Command="{Binding BackCommand}" IsVisible="{Binding ShowBack}"
+                AutomationProperties.Name="{l:T 'Back'}"/>
+        <Button x:Name="CancelButton" Grid.Column="2" Content="{l:T 'Cancel'}" IsCancel="True" Margin="0,0,8,0" IsVisible="{Binding ShowCancel}"
+                AutomationProperties.Name="{l:T 'Cancel'}"/>
+        <Button x:Name="NextButton" Grid.Column="3" Classes="primary" Content="{Binding NextText}" Command="{Binding NextCommand}" IsDefault="True"
+                IsVisible="{Binding ShowNext}" AutomationProperties.Name="{Binding NextText}"/>
+      </Grid>
+    </Border>
+  </Grid>
+</Window>

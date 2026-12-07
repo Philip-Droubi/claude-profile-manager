@@ -1,0 +1,223 @@
+<!--
+  Profile Manager for Claude - Copyright (C) 2026 Philip Droubi - https://github.com/Philip-Droubi
+  Free software under the GNU GPL v3 with additional terms (section 7): see LICENSE and NOTICE.
+
+  Help & About, as two pages like Disk Cleanup Helper's Help and About tabs.
+  Help: tips (coloured tags), how the app keeps you safe, the questions (open on a click, with a search), the user guide.
+  About: the app, its version and license, updates, install and uninstall, the activity history, deleted items.
+-->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Cpm.App.ViewModels"
+             xmlns:l="using:Cpm.App.Localization"
+             x:Class="Cpm.App.Views.HelpAboutView"
+             x:DataType="vm:HelpAboutViewModel">
+  <DockPanel>
+    <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+      <Panel Margin="0,0,14,0">
+
+        <!-- ================= Help ================= -->
+        <StackPanel Spacing="10" IsVisible="{Binding IsHelp}">
+          <StackPanel Spacing="2">
+            <TextBlock Classes="h1" Text="{l:T 'Tips'}" TextWrapping="Wrap"/>
+            <TextBlock Classes="muted" Text="{l:T 'Simple habits that keep your profiles and sessions safe.'}" TextWrapping="Wrap"/>
+          </StackPanel>
+          <ItemsControl ItemsSource="{Binding Tips}">
+            <ItemsControl.ItemsPanel>
+              <ItemsPanelTemplate>
+                <UniformGrid Columns="2"/>
+              </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:TipViewModel">
+                <Border Classes="card" Padding="16,12" Margin="0,0,10,10">
+                  <StackPanel Spacing="6">
+                    <Border Classes="tag" Classes.profiles="{Binding IsProfiles}" Classes.backup="{Binding IsBackup}"
+                            Classes.space="{Binding IsSpace}" Classes.safety="{Binding IsSafety}" HorizontalAlignment="Left">
+                      <TextBlock Text="{Binding TagText}"/>
+                    </Border>
+                    <TextBlock Text="{Binding Title}" FontWeight="SemiBold" FontSize="14" TextWrapping="Wrap"/>
+                    <TextBlock Classes="body2" Text="{Binding Text}" TextWrapping="Wrap"/>
+                  </StackPanel>
+                </Border>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+
+          <TextBlock Classes="h1" Text="{l:T 'How Profile Manager for Claude keeps you safe'}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+          <Border Classes="card" Padding="18,14,18,8" Margin="0,0,10,8">
+            <ItemsControl ItemsSource="{Binding Safety}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <Grid ColumnDefinitions="24,*" Margin="0,0,0,6">
+                    <TextBlock Text="✓" FontWeight="SemiBold" FontSize="14" Foreground="{DynamicResource T_16A34A}"/>
+                    <TextBlock Grid.Column="1" Classes="body2" Text="{Binding}" TextWrapping="Wrap"/>
+                  </Grid>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </Border>
+
+          <StackPanel Spacing="2" Margin="0,6,0,0">
+            <TextBlock Classes="h1" Text="{l:T 'Frequently asked questions'}" TextWrapping="Wrap"/>
+            <TextBlock Classes="muted" Text="{l:T 'Click a question to see the answer.'}" TextWrapping="Wrap"/>
+          </StackPanel>
+          <TextBox Text="{Binding FaqSearch}" Watermark="{Binding FaqSearchHint}" MaxWidth="440"
+                   HorizontalAlignment="Left" Width="440" AutomationProperties.Name="{l:T 'Search the questions'}"/>
+          <ItemsControl ItemsSource="{Binding Faqs}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:FaqViewModel">
+                <Button Classes="faq" Command="{Binding ToggleCommand}" IsVisible="{Binding IsShown}" Margin="0,0,10,8"
+                        AutomationProperties.Name="{Binding Question}">
+                  <StackPanel>
+                    <Grid ColumnDefinitions="*,Auto">
+                      <TextBlock Text="{Binding Question}" FontWeight="SemiBold" FontSize="13.5" TextWrapping="Wrap"/>
+                      <TextBlock Grid.Column="1" Text="{Binding Sign}" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource T_2563EB}"
+                                 Margin="12,-4,0,0"/>
+                    </Grid>
+                    <TextBlock Classes="body2" Text="{Binding Answer}" TextWrapping="Wrap" IsVisible="{Binding IsOpen}" Margin="0,8,24,2"/>
+                  </StackPanel>
+                </Button>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+          <TextBlock Classes="muted" Text="{l:T 'No questions match your search.'}" IsVisible="{Binding NoFaqMatch}" TextWrapping="Wrap"/>
+          <Button Content="{l:T 'Read the user guide'}" Command="{Binding OpenGuideCommand}" HorizontalAlignment="Left" Margin="0,4,0,8"
+                  AutomationProperties.Name="{l:T 'Read the user guide'}"/>
+        </StackPanel>
+
+        <!-- ================= About ================= -->
+        <StackPanel Spacing="10" MaxWidth="820" HorizontalAlignment="Left" Width="{Binding Bounds.Width, RelativeSource={RelativeSource AncestorType=Panel}}" IsVisible="{Binding IsAbout}">
+          <Border Classes="card" Padding="16,12">
+            <StackPanel Spacing="6">
+              <WrapPanel Orientation="Horizontal">
+                <TextBlock Classes="h2" Text="Profile Manager for Claude" Margin="0,0,8,0"/>
+                <TextBlock Classes="h2" Text="{Binding VersionText}"/>
+              </WrapPanel>
+              <TextBlock Classes="body2" Text="{l:T 'Use several Claude accounts side by side, and back up and move your sessions.'}" TextWrapping="Wrap"/>
+              <TextBlock FontWeight="SemiBold" Text="{Binding UnofficialText}" TextWrapping="Wrap"/>
+              <WrapPanel Orientation="Horizontal">
+                <Button Classes="primary" Content="{l:T 'Install on this PC'}" Command="{Binding InstallCommand}" IsVisible="{Binding CanInstall}" Margin="0,0,8,6"
+                        AutomationProperties.Name="{l:T 'Install on this PC'}"/>
+                <Button Content="{l:T 'Uninstall…'}" Command="{Binding UninstallCommand}" IsVisible="{Binding IsInstalled}" Margin="0,0,8,6"
+                        AutomationProperties.Name="{l:T 'Uninstall…'}"/>
+                <Button Content="{l:T 'Activity history'}" Click="ShowHistory" Margin="0,0,8,6"/>
+                <Button Content="{l:T 'Read the user guide'}" Command="{Binding OpenGuideCommand}" HorizontalAlignment="Left"/>
+              </WrapPanel>
+              <TextBlock Classes="muted" Text="{Binding InstallText}" TextWrapping="Wrap"/>
+            </StackPanel>
+          </Border>
+
+          <Border Classes="card" Padding="16,12">
+            <StackPanel Spacing="8">
+              <TextBlock Classes="h2" Text="{l:T 'Updates'}" TextWrapping="Wrap"/>
+              <TextBlock Classes="muted" Text="{Binding UpdateStatus}" IsVisible="{Binding UpdateStatus, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" TextWrapping="Wrap"/>
+              <TextBlock Classes="muted" Text="{Binding LastChecked}" IsVisible="{Binding LastChecked, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" TextWrapping="Wrap"/>
+              <WrapPanel Orientation="Horizontal">
+                <Button Content="{l:T 'Check for updates'}" Command="{Binding CheckForUpdatesCommand}" Margin="0,0,8,6"
+                        AutomationProperties.Name="{l:T 'Check for updates'}"/>
+                <Button Classes="primary" Content="{l:T 'Update now'}" Command="{Binding UpdateNowCommand}" IsVisible="{Binding HasUpdate}" Margin="0,0,8,6"
+                        AutomationProperties.Name="{l:T 'Update now'}"/>
+              </WrapPanel>
+              <CheckBox IsChecked="{Binding AutoUpdate}" AutomationProperties.Name="{l:T 'Check for updates once a day'}">
+                <TextBlock Text="{l:T 'Check for updates once a day'}" TextWrapping="Wrap"/>
+              </CheckBox>
+              <TextBlock Classes="muted" Text="{l:T 'Windows updates from GitHub Releases are checked against their SHA256 and version number.'}" TextWrapping="Wrap"/>
+            </StackPanel>
+          </Border>
+
+          <TextBlock Classes="h1" Text="{l:T 'Made by Philip Droubi'}" TextWrapping="Wrap" Margin="2,4,0,0"/>
+          <Button Command="{Binding OpenPortfolioCommand}" AutomationProperties.Name="{l:T 'Philip Droubi | Software Engineer'}" Padding="0" CornerRadius="10" ClipToBounds="True"
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+            <Grid ColumnDefinitions="200,*" MinHeight="104">
+              <Border ClipToBounds="True" FlowDirection="LeftToRight"><Image Source="avares://ClaudeProfileManager/Assets/portfolio-og.jpg" Stretch="UniformToFill"/></Border>
+              <Grid Grid.Column="1" ColumnDefinitions="*,Auto" Margin="16,10">
+                <StackPanel Spacing="4" VerticalAlignment="Center">
+                  <TextBlock FontWeight="SemiBold" Text="{l:T 'Philip Droubi | Software Engineer'}" TextWrapping="Wrap"/>
+                  <TextBlock Classes="body2" Text="{l:T 'Portfolio'}" TextWrapping="Wrap"/>
+                  <TextBlock Text="philip-droubi.github.io" Foreground="{DynamicResource T_2563EB}" TextWrapping="Wrap" FlowDirection="LeftToRight" HorizontalAlignment="Left"/>
+                </StackPanel>
+                <TextBlock Grid.Column="1" Text="↗" Foreground="{DynamicResource T_2563EB}" VerticalAlignment="Center" Margin="10,0,0,0"/>
+              </Grid>
+            </Grid>
+          </Button>
+          <Button Command="{Binding OpenLinkedInCommand}" AutomationProperties.Name="Philip Droubi | LinkedIn" Padding="0" CornerRadius="10" ClipToBounds="True"
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+            <Grid ColumnDefinitions="200,*" MinHeight="104">
+              <Border ClipToBounds="True" FlowDirection="LeftToRight"><Border Background="{DynamicResource LinkedInBrand}"><Border Background="{DynamicResource OnFill}" Width="50" Height="50" CornerRadius="8"><TextBlock Text="in" FontWeight="Bold" FontSize="34" Foreground="{DynamicResource LinkedInBrand}" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border></Border></Border>
+              <Grid Grid.Column="1" ColumnDefinitions="*,Auto" Margin="16,10">
+                <StackPanel Spacing="4" VerticalAlignment="Center">
+                  <TextBlock FontWeight="SemiBold" Text="Philip Droubi | LinkedIn" TextWrapping="Wrap"/>
+                  <TextBlock Classes="body2" Text="{l:T 'Software Engineer. Connect with Philip Droubi on LinkedIn.'}" TextWrapping="Wrap"/>
+                  <TextBlock Text="linkedin.com/in/philip-droubi" Foreground="{DynamicResource T_2563EB}" TextWrapping="Wrap" FlowDirection="LeftToRight" HorizontalAlignment="Left"/>
+                </StackPanel>
+                <TextBlock Grid.Column="1" Text="↗" Foreground="{DynamicResource T_2563EB}" VerticalAlignment="Center" Margin="10,0,0,0"/>
+              </Grid>
+            </Grid>
+          </Button>
+          <Button Command="{Binding OpenGitHubCommand}" AutomationProperties.Name="Philip Droubi | GitHub" Padding="0" CornerRadius="10" ClipToBounds="True"
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+            <Grid ColumnDefinitions="200,*" MinHeight="104">
+              <Border ClipToBounds="True" FlowDirection="LeftToRight"><Border Background="{DynamicResource GitHubBrand}"><PathIcon Width="48" Height="48" Foreground="{DynamicResource OnFill}" Data="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></Border></Border>
+              <Grid Grid.Column="1" ColumnDefinitions="*,Auto" Margin="16,10">
+                <StackPanel Spacing="4" VerticalAlignment="Center">
+                  <TextBlock FontWeight="SemiBold" Text="Philip Droubi | GitHub" TextWrapping="Wrap"/>
+                  <TextBlock Text="github.com/Philip-Droubi" Foreground="{DynamicResource T_2563EB}" TextWrapping="Wrap" FlowDirection="LeftToRight" HorizontalAlignment="Left"/>
+                </StackPanel>
+                <TextBlock Grid.Column="1" Text="↗" Foreground="{DynamicResource T_2563EB}" VerticalAlignment="Center" Margin="10,0,0,0"/>
+              </Grid>
+            </Grid>
+          </Button>
+
+          <Border Classes="card" Padding="16,12">
+            <StackPanel Spacing="8">
+              <TextBlock Classes="h2" Text="{l:T 'Deleted items kept for undo'}" TextWrapping="Wrap"/>
+              <TextBlock Classes="muted" Text="{l:T 'Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.'}" TextWrapping="Wrap"/>
+              <TextBlock Classes="muted" Text="{l:T 'Nothing is kept for undo.'}" IsVisible="{Binding !HasQuarantine}" TextWrapping="Wrap"/>
+              <ItemsControl ItemsSource="{Binding Quarantined}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="vm:QuarantineRowViewModel">
+                    <Border BorderBrush="{DynamicResource T_E2E8F0}" BorderThickness="0,0,0,1" Padding="2,6">
+                      <Grid ColumnDefinitions="*,Auto">
+                        <StackPanel Spacing="2">
+                          <TextBlock Text="{Binding Label}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                          <TextBlock Classes="muted" Text="{Binding Detail}" TextWrapping="Wrap"/>
+                        </StackPanel>
+                        <Button Grid.Column="1" Content="{l:T 'Undo'}" Command="{Binding UndoCommand}" VerticalAlignment="Center" Margin="10,0,0,0"
+                                AutomationProperties.Name="{Binding UndoName}"/>
+                      </Grid>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+              <Button Content="{l:T 'Delete for good'}" Command="{Binding DeleteQuarantineCommand}" IsVisible="{Binding HasQuarantine}" HorizontalAlignment="Left"
+                      AutomationProperties.Name="{l:T 'Delete for good'}"/>
+            </StackPanel>
+          </Border>
+
+          <Border Classes="card" Padding="16,12">
+            <StackPanel Spacing="8">
+              <TextBlock x:Name="HistoryHeading" Focusable="True" Classes="h2" Text="{l:T 'Activity history'}" TextWrapping="Wrap"/>
+              <TextBlock Classes="muted" Text="{l:T 'Nothing has happened yet.'}" IsVisible="{Binding NoHistory}" TextWrapping="Wrap"/>
+              <ItemsControl ItemsSource="{Binding History}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="x:String">
+                    <TextBlock Classes="muted" Text="{Binding}" TextWrapping="Wrap" Margin="0,1"/>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+              <Button Content="{l:T 'Open the log folder'}" Command="{Binding OpenLogFolderCommand}" HorizontalAlignment="Left"
+                      AutomationProperties.Name="{l:T 'Open the log folder'}"/>
+            </StackPanel>
+          </Border>
+          <TextBlock Classes="muted" Text="{Binding LicenseText}" TextWrapping="Wrap"/>
+          <WrapPanel Orientation="Horizontal" IsVisible="{Binding HasLicenseFiles}">
+            <Button Content="LICENSE.txt" Command="{Binding OpenLicenseCommand}" Margin="0,0,8,0" AutomationProperties.Name="LICENSE.txt"/>
+            <Button Content="NOTICE.txt" Command="{Binding OpenNoticeCommand}" AutomationProperties.Name="NOTICE.txt"/>
+          </WrapPanel>
+        </StackPanel>
+
+      </Panel>
+    </ScrollViewer>
+  </DockPanel>
+</UserControl>

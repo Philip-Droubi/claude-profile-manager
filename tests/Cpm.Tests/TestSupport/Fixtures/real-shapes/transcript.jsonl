@@ -1,0 +1,10 @@
+﻿{"parentUuid":null,"isSidechain":false,"type":"user","cwd":"C:\\Users\\Alex Smith\\Projects\\shop","sessionId":"s1","entrypoint":"claude-desktop","timestamp":"2026-11-01T10:00:00Z","message":{"role":"user","content":"Fix C:\\Users\\Alex Smith\\Projects\\shop\\src\\a.ts please, see /c/Users/Alex Smith/Projects/shop/README.md"}}
+{"type":"assistant","cwd":"C:\\Users\\Alex Smith\\Projects\\shop","sessionId":"s1","message":{"role":"assistant","content":[{"type":"text","text":"Looking at C:/Users/Alex Smith/Projects/shop/src now."},{"type":"tool_use","id":"t1","name":"Edit","input":{"file_path":"C:\\Users\\Alex Smith\\Projects\\shop\\src\\a.ts","old_string":"a","new_string":"b"}},{"type":"tool_use","id":"t2","name":"Bash","input":{"command":"cd \"/c/Users/Alex Smith/Projects/shop\" && npm test"}}]},"wireToolInputs":{"t1":{"file_path":"C:\\Users\\Alex Smith\\Projects\\shop\\src\\a.ts"}}}
+{"type":"relocated","sessionId":"s1","relocatedCwd":"C:\\Users\\Alex Smith\\Projects\\shop"}
+{"type":"file-history-delta","messageId":"m1","trackingPath":"C:/Users/Alex Smith/Projects/shop/src/a.ts","backup":{"realParentDir":"C:\\Users\\Alex Smith\\Projects\\shop\\src"}}
+{"type":"attachment","cwd":"C:\\Users\\Alex Smith\\Projects\\shop","attachment":{"type":"files","files":[{"path":"C:\\Users\\Alex Smith\\Projects\\shop\\notes.md"}]},"wireIngestContext":{"k1":{"cwd":"/c/Users/Alex Smith/Projects/shop"},"k2":{"cwd":"C:\\Users\\Alex Smith\\Projects\\shop"}}}
+{"type":"user","cwd":"C:\\Users\\Alex Smith\\Projects\\caf\u00e9","message":{"content":"\u0645\u0631\u062d\u0628\u0627 C:\\Users\\Alex Smith\\Projects\\caf\u00e9"}}
+{"type":"user","toolUseResult":{"transcriptDir":"C:\\Users\\Alex Smith\\.claude\\projects\\C--Users-Alex-Smith-Projects-shop\\s1\\subagents","filePath":"C:\\Users\\Alex Smith\\Projects\\shop\\src\\a.ts","stdout":"ok C:\\Users\\Alex Smith\\Projects\\shop"}}
+{"type":"user","cwd":"C:\\Users\\Alex Smithson\\elsewhere","message":{"content":"not under the mapped home"}}
+
+{"type":"last-prompt","lastPrompt":"open C:\\Users\\Alex Smith\\Projects\\shop"}

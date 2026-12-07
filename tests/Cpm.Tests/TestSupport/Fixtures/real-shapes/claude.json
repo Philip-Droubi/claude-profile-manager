@@ -1,0 +1,23 @@
+{
+  "numStartups": 5,
+  "projects": {
+    "C:/Users/Alex Smith/Projects/shop": {
+      "allowedTools": [],
+      "history": [
+        {
+          "display": "fix C:\\Users\\Alex Smith\\Projects\\shop"
+        }
+      ]
+    },
+    "C:/Users/Alex Smith/Projects/other": {
+      "hasTrustDialogAccepted": true
+    },
+    "D:/Elsewhere/x": {}
+  },
+  "tipsHistory": {
+    "x": 1
+  },
+  "oauthAccount": {
+    "emailAddress": "alex@example.com"
+  }
+}

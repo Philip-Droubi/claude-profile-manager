@@ -1,0 +1,106 @@
+<!--
+  Profile Manager for Claude - Copyright (C) 2026 Philip Droubi - https://github.com/Philip-Droubi
+  Free software under the GNU GPL v3 with additional terms (section 7): see LICENSE and NOTICE.
+
+  Backup & move: the backup folder and its free space, the actions, the restores that can be undone, the backups.
+  The whole tab scrolls as one, so the backups stay reachable however much the undo list and the task bar take.
+-->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Cpm.App.ViewModels"
+             xmlns:l="using:Cpm.App.Localization"
+             x:Class="Cpm.App.Views.BackupView"
+             x:DataType="vm:BackupViewModel">
+  <ScrollViewer x:Name="TabScroll" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel>
+
+      <Border Classes="card" Padding="14,10">
+        <Grid ColumnDefinitions="*,Auto">
+          <StackPanel Spacing="2" VerticalAlignment="Center">
+            <TextBlock Classes="muted" Text="{l:T 'Backup folder'}"/>
+            <TextBlock Text="{Binding FolderText}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+            <TextBlock Classes="muted" Text="{Binding FreeText}" TextWrapping="Wrap"/>
+          </StackPanel>
+          <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center" Margin="12,0,0,0">
+            <Button x:Name="ChangeFolderButton" Content="{l:T 'Change…'}" Command="{Binding ChangeFolderCommand}" AutomationProperties.Name="{l:T 'Change the backup folder'}"/>
+            <Button Content="{l:T 'Open'}" Command="{Binding OpenFolderCommand}" AutomationProperties.Name="{l:T 'Open the backup folder'}"/>
+          </StackPanel>
+        </Grid>
+      </Border>
+
+      <WrapPanel Orientation="Horizontal" Margin="0,10,0,4">
+        <Button x:Name="BackUpNowButton" Classes="go" Content="{l:T 'Back up now'}" Command="{Binding BackUpNowCommand}" Margin="0,0,8,6"
+                AutomationProperties.Name="{l:T 'Back up now'}"/>
+        <Button Content="{l:T 'Restore from file'}" Command="{Binding RestoreFromFileCommand}" Margin="0,0,8,6"
+                AutomationProperties.Name="{l:T 'Restore from file'}"/>
+        <Button Content="{l:T 'Move to another PC'}" Command="{Binding MoveCommand}" Margin="0,0,8,6"
+                AutomationProperties.Name="{l:T 'Move to another PC'}"/>
+      </WrapPanel>
+
+      <Border Classes="note" IsVisible="{Binding HasUndoable}" Margin="0,0,0,8">
+        <StackPanel Spacing="6">
+          <TextBlock Text="{l:T 'Restores you can undo'}" FontWeight="SemiBold"/>
+          <ItemsControl ItemsSource="{Binding Undoable}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:UndoableRestoreViewModel">
+                <Grid ColumnDefinitions="*,Auto" Margin="0,2">
+                  <StackPanel Spacing="2" VerticalAlignment="Center">
+                    <TextBlock Classes="body2" Text="{Binding Text}" TextWrapping="Wrap"/>
+                    <TextBlock Classes="muted" Text="{Binding ChangedText}" TextWrapping="Wrap" IsVisible="{Binding HasChanged}"/>
+                  </StackPanel>
+                  <Button Grid.Column="1" Content="{l:T 'Undo'}" Command="{Binding UndoCommand}" Padding="12,4" Margin="12,0,0,0"
+                          AutomationProperties.Name="{Binding UndoName}"/>
+                </Grid>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </StackPanel>
+      </Border>
+
+      <Border Classes="card" Padding="0">
+        <Panel>
+          <ItemsControl x:Name="EntryList" ItemsSource="{Binding Entries}" Margin="12,6" IsVisible="{Binding HasEntries}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:BackupEntryViewModel">
+                <Grid ColumnDefinitions="*,Auto" Margin="0,6">
+                  <StackPanel Spacing="3">
+                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                    <TextBlock Classes="muted" Text="{Binding SubLine}" TextWrapping="Wrap"/>
+                    <WrapPanel Orientation="Horizontal">
+                      <Border Classes="chip" IsVisible="{Binding IsLocked}" Margin="0,2,6,0">
+                        <TextBlock Text="{Binding LockText}" TextWrapping="Wrap"/>
+                      </Border>
+                      <Border Classes="chip" Classes.warn="{Binding IsDamaged}" Classes.code="{Binding IsAutomatic}" Margin="0,2,6,0">
+                        <TextBlock Text="{Binding StatusText}" TextWrapping="Wrap"/>
+                      </Border>
+                    </WrapPanel>
+                    <TextBlock Classes="muted" Text="{Binding UndoTip}" TextWrapping="Wrap"
+                               IsVisible="{Binding UndoTip, Converter={x:Static ObjectConverters.IsNotNull}}"/>
+                  </StackPanel>
+                  <WrapPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,0,0">
+                    <Button Content="{l:T 'Restore'}" Command="{Binding RestoreCommand}" IsVisible="{Binding NotAutomatic}" Margin="0,0,6,0"
+                            AutomationProperties.Name="{Binding RestoreName}"/>
+                    <Button Content="{l:T 'Check'}" Command="{Binding CheckCommand}" IsVisible="{Binding NotAutomatic}" Margin="0,0,6,0"
+                            AutomationProperties.Name="{Binding CheckName}"/>
+                    <Button Content="{l:T 'Undo'}" Command="{Binding UndoCommand}" IsVisible="{Binding IsAutomatic}" Margin="0,0,6,0"
+                            AutomationProperties.Name="{Binding UndoName}"/>
+                    <Button Content="{l:T 'Delete'}" Command="{Binding DeleteCommand}" IsVisible="{Binding NotAutomatic}" Margin="0,0,6,0" AutomationProperties.Name="{l:T 'Delete'}"/>
+                    <Button Content="{l:T 'Show in folder'}" Command="{Binding ShowInFolderCommand}"
+                            AutomationProperties.Name="{Binding ShowName}"/>
+                  </WrapPanel>
+                </Grid>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+          <StackPanel Spacing="6" Margin="20" IsVisible="{Binding IsEmpty}" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Classes="body2" Text="{l:T 'No backups in this folder yet.'}" TextWrapping="Wrap" HorizontalAlignment="Center"/>
+            <TextBlock Classes="muted" Text="{l:T 'Back up now keeps your sessions and settings safe in a single file.'}" TextWrapping="Wrap"
+                       HorizontalAlignment="Center"/>
+          </StackPanel>
+          <ProgressBar IsIndeterminate="True" Height="4" VerticalAlignment="Top" IsVisible="{Binding IsLoading}"
+                       AutomationProperties.Name="{l:T 'Loading the backups'}"/>
+        </Panel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

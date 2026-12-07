@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Cpm.App</RootNamespace>
+    <AssemblyName>ClaudeProfileManager</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <!-- drawn by TestHooks/AppIcon.cs: run the app with "make-icon" and the Assets folder to redraw it -->
+    <ApplicationIcon>Assets/app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Headless" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="$(MvvmVersion)" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cpm.Core\Cpm.Core.csproj" />
+    <InternalsVisibleTo Include="Cpm.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- language files, read with AppLanguages.Open("<code>.lang") -->
+    <EmbeddedResource Include="Languages\*.lang" LogicalName="lang/%(Filename)%(Extension)" />
+    <!-- the user guides, opened from Help (written to the data folder first) -->
+    <EmbeddedResource Include="ReadMe\README*.txt" WithCulture="false" LogicalName="readme/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\LICENSE" LogicalName="legal/LICENSE.txt" />
+    <EmbeddedResource Include="..\..\NOTICE" LogicalName="legal/NOTICE.txt" />
+    <AvaloniaResource Include="Assets/app.ico" />
+    <AvaloniaResource Include="Assets/portfolio-og.jpg" />
+  </ItemGroup>
+</Project>

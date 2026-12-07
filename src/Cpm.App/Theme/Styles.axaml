@@ -1,0 +1,295 @@
+<!--
+  Profile Manager for Claude - Copyright (C) 2026 Philip Droubi - https://github.com/Philip-Droubi
+  Free software under the GNU GPL v3 with additional terms (section 7): see LICENSE and NOTICE.
+
+  The Disk Cleanup Helper look: navy header with tiles, underline tabs, white cards, Slate/Blue palette.
+-->
+<Styles xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+  <Style Selector="Window">
+    <Setter Property="FontFamily" Value="Segoe UI, $Default"/>
+    <Setter Property="FontSize" Value="13"/>
+    <Setter Property="Background" Value="{DynamicResource AppBg}"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_0F172A}"/>
+  </Style>
+
+  <!-- text -->
+  <Style Selector="TextBlock.h1"><Setter Property="FontSize" Value="17"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+  <Style Selector="TextBlock.h2"><Setter Property="FontSize" Value="15"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+  <Style Selector="TextBlock.muted"><Setter Property="FontSize" Value="12"/><Setter Property="Foreground" Value="{DynamicResource T_64748B}"/></Style>
+  <Style Selector="TextBlock.body2"><Setter Property="Foreground" Value="{DynamicResource T_475569}"/></Style>
+
+  <!-- cards -->
+  <Style Selector="Border.card">
+    <Setter Property="Background" Value="{DynamicResource T_FFFFFF}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_E2E8F0}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="CornerRadius" Value="10"/>
+    <Setter Property="Padding" Value="16"/>
+  </Style>
+
+  <!-- pills -->
+  <Style Selector="Border.pill">
+    <Setter Property="CornerRadius" Value="9"/>
+    <Setter Property="Padding" Value="8,2"/>
+  </Style>
+  <Style Selector="Border.pill > TextBlock"><Setter Property="FontSize" Value="10.5"/><Setter Property="FontWeight" Value="Bold"/></Style>
+  <!-- the Clean up groups: SAFE green, YOUR CALL amber, ONLY SHOWN grey -->
+  <Style Selector="Border.pill.safe"><Setter Property="Background" Value="{DynamicResource T_DCFCE7}"/></Style>
+  <Style Selector="Border.pill.safe > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_15803D}"/></Style>
+  <Style Selector="Border.pill.call"><Setter Property="Background" Value="{DynamicResource T_FEF3C7}"/></Style>
+  <Style Selector="Border.pill.call > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_B45309}"/></Style>
+  <Style Selector="Border.pill.problem"><Setter Property="Background" Value="{DynamicResource T_FEE2E2}"/></Style>
+  <Style Selector="Border.pill.problem > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_B91C1C}"/></Style>
+  <Style Selector="Border.pill.shown"><Setter Property="Background" Value="{DynamicResource T_F1F5F9}"/></Style>
+  <Style Selector="Border.pill.shown > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_475569}"/></Style>
+
+  <!-- header -->
+  <Style Selector="Border.tile">
+    <Setter Property="Background" Value="{DynamicResource HeaderTile}"/>
+    <Setter Property="CornerRadius" Value="10"/>
+    <Setter Property="Padding" Value="16,8"/>
+    <Setter Property="MinWidth" Value="140"/>
+  </Style>
+  <Style Selector="Border.tile TextBlock.label"><Setter Property="FontSize" Value="11"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Foreground" Value="{DynamicResource HeaderLabel}"/></Style>
+  <Style Selector="Border.tile TextBlock.value"><Setter Property="FontSize" Value="22"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Foreground" Value="{DynamicResource HeaderText}"/></Style>
+  <Style Selector="Border.tile TextBlock.sub"><Setter Property="FontSize" Value="11"/><Setter Property="Foreground" Value="{DynamicResource HeaderLabel}"/></Style>
+
+  <Style Selector="Button.header">
+    <Setter Property="Background" Value="{DynamicResource HeaderTile}"/>
+    <Setter Property="Foreground" Value="{DynamicResource HeaderText}"/>
+    <Setter Property="CornerRadius" Value="10"/>
+    <Setter Property="Padding" Value="12,8"/>
+    <Setter Property="MinWidth" Value="88"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+    <Setter Property="VerticalAlignment" Value="Stretch"/>
+    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+    <Setter Property="VerticalContentAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="Button.header TextBlock"><Setter Property="FontSize" Value="11"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Foreground" Value="{DynamicResource HeaderLabel}"/></Style>
+
+  <!-- buttons -->
+  <Style Selector="Button">
+    <Setter Property="CornerRadius" Value="7"/>
+    <Setter Property="Padding" Value="14,7"/>
+    <Setter Property="Background" Value="{DynamicResource T_FFFFFF}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_CBD5E1}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_0F172A}"/>
+  </Style>
+  <Style Selector="Button:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource T_F1F5F9}"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_0F172A}"/>
+  </Style>
+  <Style Selector="Button:disabled"><Setter Property="Opacity" Value="0.45"/></Style>
+  <!-- the header buttons keep the header's navy: after the generic hover above, so they win in both themes -->
+  <Style Selector="Button.header:pointerover /template/ ContentPresenter#PART_ContentPresenter, Button.header:pressed /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource HeaderTileHover}"/>
+    <Setter Property="Foreground" Value="{DynamicResource HeaderText}"/>
+  </Style>
+  <Style Selector="Button.primary">
+    <Setter Property="Background" Value="{DynamicResource PrimaryFill}"/>
+    <Setter Property="Foreground" Value="{DynamicResource OnFill}"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style Selector="Button.primary:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PrimaryFillHover}"/>
+    <Setter Property="Foreground" Value="{DynamicResource OnFill}"/>
+  </Style>
+  <Style Selector="Button.go">
+    <Setter Property="Background" Value="{DynamicResource GoFill}"/>
+    <Setter Property="Foreground" Value="{DynamicResource OnFill}"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style Selector="Button.go:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource GoFillHover}"/>
+    <Setter Property="Foreground" Value="{DynamicResource OnFill}"/>
+  </Style>
+  <Style Selector="Button.danger">
+    <Setter Property="Foreground" Value="{DynamicResource T_B91C1C}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_FCA5A5}"/>
+  </Style>
+  <Style Selector="Button.danger:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource T_FEF2F2}"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_B91C1C}"/>
+  </Style>
+
+  <!-- underline tabs -->
+  <Style Selector="Button.tab">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="Padding" Value="14,9,14,0"/>
+    <Setter Property="CornerRadius" Value="0"/>
+  </Style>
+  <Style Selector="Button.tab:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="Transparent"/>
+  </Style>
+  <Style Selector="Button.tab TextBlock">
+    <Setter Property="FontSize" Value="14"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_64748B}"/>
+  </Style>
+  <Style Selector="Button.tab:pointerover TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_0F172A}"/></Style>
+  <Style Selector="Button.tab.selected TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_0F172A}"/></Style>
+  <Style Selector="Button.tab Border.underline"><Setter Property="Background" Value="Transparent"/></Style>
+  <Style Selector="Button.tab.selected Border.underline"><Setter Property="Background" Value="{DynamicResource T_2563EB}"/></Style>
+  <!-- Help: the tips' tags, in Disk Cleanup Helper's colours -->
+  <Style Selector="Border.tag"><Setter Property="CornerRadius" Value="9"/><Setter Property="Padding" Value="8,2"/></Style>
+  <Style Selector="Border.tag > TextBlock"><Setter Property="FontSize" Value="10.5"/><Setter Property="FontWeight" Value="Bold"/></Style>
+  <Style Selector="Border.tag.profiles"><Setter Property="Background" Value="{DynamicResource T_DBEAFE}"/></Style>
+  <Style Selector="Border.tag.profiles > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_1D4ED8}"/></Style>
+  <Style Selector="Border.tag.backup"><Setter Property="Background" Value="{DynamicResource T_EDE9FE}"/></Style>
+  <Style Selector="Border.tag.backup > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_6D28D9}"/></Style>
+  <Style Selector="Border.tag.space"><Setter Property="Background" Value="{DynamicResource T_DCFCE7}"/></Style>
+  <Style Selector="Border.tag.space > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_15803D}"/></Style>
+  <Style Selector="Border.tag.safety"><Setter Property="Background" Value="{DynamicResource T_FEF3C7}"/></Style>
+  <Style Selector="Border.tag.safety > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_B45309}"/></Style>
+
+  <!-- Help: a question card that opens on a click -->
+  <Style Selector="Button.faq">
+    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+    <Setter Property="Padding" Value="18,12"/>
+    <Setter Property="CornerRadius" Value="10"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_E2E8F0}"/>
+  </Style>
+
+  <!-- Help | About: two joined buttons, the chosen one filled -->
+  <Style Selector="Button.segment">
+    <Setter Property="Padding" Value="20,6"/>
+    <Setter Property="MinWidth" Value="100"/>
+    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="Button.segment.first"><Setter Property="CornerRadius" Value="7,0,0,7"/></Style>
+  <Style Selector="Button.segment.last"><Setter Property="CornerRadius" Value="0,7,7,0"/><Setter Property="Margin" Value="-1,0,0,0"/></Style>
+  <Style Selector="Button.segment.selected">
+    <Setter Property="Background" Value="{DynamicResource PrimaryFill}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource PrimaryFill}"/>
+    <Setter Property="Foreground" Value="{DynamicResource OnFill}"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style Selector="Button.segment.selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PrimaryFillHover}"/>
+    <Setter Property="Foreground" Value="{DynamicResource OnFill}"/>
+  </Style>
+
+  <!-- a column of actions (the session details): full-width buttons with leading icons -->
+  <Style Selector="StackPanel.actions > Button">
+    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+    <Setter Property="HorizontalContentAlignment" Value="Left"/>
+    <Setter Property="MinHeight" Value="34"/>
+  </Style>
+
+  <!-- everything that can be clicked shows the hand -->
+  <Style Selector=":is(Button), ComboBox, MenuItem, ToggleSwitch"><Setter Property="Cursor" Value="Hand"/></Style>
+  <Style Selector=":is(Button):disabled, ComboBox:disabled, MenuItem:disabled"><Setter Property="Cursor" Value="Arrow"/></Style>
+
+  <!-- info bars -->
+  <Style Selector="Border.infobar">
+    <Setter Property="Background" Value="{DynamicResource T_EFF6FF}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_BFDBFE}"/>
+    <Setter Property="BorderThickness" Value="0,0,0,1"/>
+    <Setter Property="Padding" Value="22,6"/>
+  </Style>
+  <Style Selector="Border.infobar TextBlock">
+    <Setter Property="Foreground" Value="{DynamicResource T_1E3A8A}"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+
+  <!-- the log strip -->
+  <Style Selector="ListBox.log">
+    <Setter Property="Background" Value="{DynamicResource T_FFFFFF}"/>
+    <Setter Property="FontFamily" Value="Cascadia Mono, Consolas, $Default"/>
+    <Setter Property="FontSize" Value="12"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_334155}"/>
+  </Style>
+  <Style Selector="ListBox.log ListBoxItem"><Setter Property="Padding" Value="18,1"/><Setter Property="MinHeight" Value="0"/></Style>
+  <!-- a quiet strip inside a tab (leftovers bar) -->
+  <Style Selector="Border.note">
+    <Setter Property="Background" Value="{DynamicResource T_F8FAFC}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_E2E8F0}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="Padding" Value="14,8"/>
+  </Style>
+
+  <!-- status chips: text always says the status; the colour only repeats it -->
+  <Style Selector="Border.chip">
+    <Setter Property="CornerRadius" Value="10"/>
+    <Setter Property="Padding" Value="9,3"/>
+    <Setter Property="Background" Value="{DynamicResource T_F1F5F9}"/>
+  </Style>
+  <Style Selector="Border.chip TextBlock"><Setter Property="FontSize" Value="11.5"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Foreground" Value="{DynamicResource T_475569}"/></Style>
+  <Style Selector="Border.chip Ellipse"><Setter Property="Fill" Value="{DynamicResource T_94A3B8}"/></Style>
+  <Style Selector="Border.chip.running"><Setter Property="Background" Value="{DynamicResource T_DCFCE7}"/></Style>
+  <Style Selector="Border.chip.running TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_15803D}"/></Style>
+  <Style Selector="Border.chip.running Ellipse"><Setter Property="Fill" Value="{DynamicResource T_16A34A}"/></Style>
+  <Style Selector="Border.chip.code"><Setter Property="Background" Value="{DynamicResource T_DBEAFE}"/></Style>
+  <Style Selector="Border.chip.code TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_1D4ED8}"/></Style>
+  <Style Selector="Border.chip.code Ellipse"><Setter Property="Fill" Value="{DynamicResource T_2563EB}"/></Style>
+  <Style Selector="Border.chip.warn"><Setter Property="Background" Value="{DynamicResource T_FEF3C7}"/></Style>
+  <Style Selector="Border.chip.warn TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_B45309}"/></Style>
+  <Style Selector="Border.chip.warn Ellipse"><Setter Property="Fill" Value="{DynamicResource T_D97706}"/></Style>
+
+  <Style Selector="Border.mainpill"><Setter Property="Background" Value="{DynamicResource T_DBEAFE}"/></Style>
+  <Style Selector="Border.mainpill > TextBlock"><Setter Property="Foreground" Value="{DynamicResource T_1D4ED8}"/></Style>
+
+  <!-- skeleton placeholders while profiles load -->
+  <Style Selector="Border.bone">
+    <Setter Property="Background" Value="{DynamicResource T_E2E8F0}"/>
+    <Setter Property="CornerRadius" Value="4"/>
+    <Setter Property="HorizontalAlignment" Value="Left"/>
+  </Style>
+
+  <!-- the "+ Add profile" tile -->
+  <Style Selector="Button.addtile">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_CBD5E1}"/>
+    <Setter Property="BorderThickness" Value="1.5"/>
+    <Setter Property="CornerRadius" Value="10"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_475569}"/>
+    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+    <Setter Property="VerticalContentAlignment" Value="Center"/>
+    <Setter Property="Cursor" Value="Hand"/>
+  </Style>
+  <Style Selector="Button.addtile:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource T_EFF6FF}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_2563EB}"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_1D4ED8}"/>
+  </Style>
+
+  <!-- a button that reads as a link -->
+  <Style Selector="Button.link">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="Padding" Value="0"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_1D4ED8}"/>
+    <Setter Property="Cursor" Value="Hand"/>
+  </Style>
+  <Style Selector="Button.link:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="Foreground" Value="{DynamicResource T_1E3A8A}"/>
+  </Style>
+  <!-- colour swatches in the add-profile wizard -->
+  <Style Selector="Button.swatch">
+    <Setter Property="Padding" Value="3"/>
+    <Setter Property="CornerRadius" Value="17"/>
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="BorderThickness" Value="2"/>
+    <Setter Property="BorderBrush" Value="Transparent"/>
+    <Setter Property="Cursor" Value="Hand"/>
+  </Style>
+  <Style Selector="Button.swatch.selected"><Setter Property="BorderBrush" Value="{DynamicResource T_0F172A}"/></Style>
+  <Style Selector="Button.swatch:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource T_94A3B8}"/>
+  </Style>
+  <Style Selector="Button.swatch.selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="BorderBrush" Value="{DynamicResource T_0F172A}"/>
+  </Style>
+
+  <Style Selector="TextBlock.error"><Setter Property="Foreground" Value="{DynamicResource T_B91C1C}"/><Setter Property="FontSize" Value="12"/></Style>
+</Styles>

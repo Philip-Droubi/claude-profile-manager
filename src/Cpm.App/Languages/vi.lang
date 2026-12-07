@@ -1,0 +1,2968 @@
+# Profile Manager for Claude - Vietnamese. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "vi:" line under it is its translation. "=" keeps the English.
+@name = Tiếng Việt
+@rtl = no
+
+en: (untitled)
+vi: (không tên)
+
+en: 0 KB
+vi: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+vi: Một ổ đĩa khác ngoài ổ đĩa Windows giữ an toàn các bản sao lưu nếu cần cài đặt lại Windows.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+vi: Không sao lưu được một tệp của phiên {0}, nên ứng dụng giữ nguyên phiên đó.
+
+en: A full copy holds your sign-in, so it needs a password.
+vi: Bản sao đầy đủ chứa thông tin đăng nhập nên phải có mật khẩu.
+
+en: A later restore into {0} must be undone first.
+vi: Trước tiên, hãy hoàn tác lần khôi phục gần đây hơn vào {0}.
+
+en: A profile with this name already exists.
+vi: Một hồ sơ với tên này đã có.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+vi: Một hồ sơ với tên này đã được tạo trong khi bản sao lưu đang được giải nén. Không có gì thay đổi cả.
+
+en: A restore did not finish
+vi: Một lần khôi phục chưa hoàn tất
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+vi: Lần khôi phục vào {0} chưa hoàn tất. Khi có thể sửa tệp trở lại, ứng dụng sẽ đề nghị hoàn tất hoặc hoàn tác. Thanh thông báo phía trên cho biết vì sao hiện chưa thể sửa tệp.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+vi: Quá trình khôi phục vào {0} bị gián đoạn vì ứng dụng đã đóng hoặc máy đã tắt.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+vi: Chưa khôi phục xong vào {0}. Hãy hoàn tất hoặc hoàn tác trước.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+vi: Một phiên cần sao chép đang mở trong Claude Code. Hãy đóng phiên đó rồi thử lại.
+
+en: About {0} h {1} min left
+vi: Còn khoảng {0} giờ {1} phút
+
+en: About {0} in {1}.
+vi: Khoảng {0} trong {1}.
+
+en: About {0} with everything ticked.
+vi: Khoảng {0} nếu chọn tất cả.
+
+en: Activity log
+vi: Nhật ký hoạt động
+
+en: Add a shortcut in the Start menu
+vi: Thêm lối tắt vào menu Bắt đầu
+
+en: Add a shortcut on the desktop
+vi: Thêm lối tắt trên màn hình nền
+
+en: Add profile
+vi: Thêm hồ sơ
+
+en: Add to a profile on this PC
+vi: Thêm vào một hồ sơ trên máy này
+
+en: All profiles
+vi: Mọi hồ sơ
+
+en: All projects
+vi: Mọi dự án
+
+en: All set
+vi: Đã sẵn sàng
+
+en: All types
+vi: Mọi loại
+
+en: An empty Claude Code folder of a deleted profile.
+vi: Thư mục Claude Code trống của một hồ sơ đã xóa.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+vi: Việc hoàn tác lần khôi phục vào {0} chưa hoàn tất vì ứng dụng đã đóng hoặc máy tính đã tắt trong quá trình này.
+
+en: An unofficial tool. It is not made by Anthropic.
+vi: Một công cụ không chính thức. Nó không được tạo ra bởi Anthropic.
+
+en: And {0} more.
+vi: Và {0} nữa.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+vi: Một lần khôi phục khác vào {0} chưa hoàn tất. Hãy hoàn tất hoặc hoàn tác lần đó trước.
+
+en: Another task is running. Wait until it finishes.
+vi: Một nhiệm vụ khác đang được thực hiện. Chờ cho đến khi nó kết thúc.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+vi: Bất kỳ ai có tệp này đều có thể đọc các phiên, mã nguồn và mọi khóa API trong phần cài đặt của bạn.
+
+en: App data
+vi: Dữ liệu ứng dụng
+
+en: Apr
+vi: Th4
+
+en: Archived
+vi: Đã lưu trữ
+
+en: As a new profile
+vi: Dưới dạng hồ sơ mới
+
+en: Aug
+vi: Th8
+
+en: Automatic
+vi: Tự động
+
+en: Automatic backup of {0}
+vi: Bản sao lưu tự động của {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+vi: Bản sao lưu tự động trong 7 ngày qua. Bạn cần các bản này để hoàn tác việc khôi phục.
+
+en: Back
+vi: Quay lại
+
+en: Back up
+vi: Sao lưu
+
+en: Back up all
+vi: Sao lưu tất cả
+
+en: Back up first
+vi: Sao lưu trước
+
+en: Back up now
+vi: Sao lưu ngay
+
+en: Back up now keeps your sessions and settings safe in a single file.
+vi: Sao lưu ngay để bảo vệ các phiên và cài đặt trong một tệp duy nhất.
+
+en: Back up this session
+vi: Sao lưu phiên này
+
+en: Back up without them
+vi: Sao lưu mà bỏ qua các mục này
+
+en: Back up {0}
+vi: Sao lưu {0}
+
+en: Back up {0} into {1}?
+vi: Sao lưu {0} vào {1}?
+
+en: Backed up first, then kept 7 days for undo
+vi: Sao lưu trước, sau đó giữ 7 ngày để có thể hoàn tác
+
+en: Backed up to {0}
+vi: Đã lưu bản sao lưu vào {0}
+
+en: Backed up {0}: {1}
+vi: Đã sao lưu {0}: {1}
+
+en: Backing up
+vi: Đang sao lưu
+
+en: Backing up {0}
+vi: Đang sao lưu {0}
+
+en: Backing up {0}…
+vi: Đang sao lưu {0}…
+
+en: Backup & move
+vi: Sao lưu và chuyển
+
+en: Backup folder
+vi: Thư mục sao lưu
+
+en: Backup folders made by the old instructions
+vi: Thư mục sao lưu được tạo bởi các hướng dẫn cũ
+
+en: Backup made and checked.
+vi: Đã sao lưu và kiểm tra.
+
+en: Backup made: {0}
+vi: Đã tạo bản sao lưu: {0}
+
+en: Backup restored: {0}
+vi: Đã phục hồi: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+vi: Ứng dụng tắt chức năng sao lưu và khôi phục khi ở chế độ an toàn hoặc khi được mở từ bên trong Claude. Thanh thông báo phía trên cho biết lý do.
+
+en: Backups in the backup folder
+vi: Các bản sao lưu trong thư mục sao lưu
+
+en: Bring in
+vi: Nhập
+
+en: Bring in your profiles
+vi: Nhập hồ sơ của bạn
+
+en: Bring in {0}
+vi: Nhập {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+vi: Hãy chuyển cả các thư mục dự án hoặc chỉ định vị trí của chúng khi giải nén.
+
+en: CLAUDE USES
+vi: DUNG LƯỢNG CLAUDE DÙNG
+
+en: CLAUDE_CONFIG_DIR for your user
+vi: CLAUDE_CONFIG_DIR của tài khoản người dùng
+
+en: Caches
+vi: Bộ nhớ đệm
+
+en: Cancel
+vi: Hủy
+
+en: Cancel stops the restore and puts everything back as it was.
+vi: Nút Hủy dừng quá trình khôi phục và đưa mọi thứ về trạng thái ban đầu.
+
+en: Cancel the backup
+vi: Hủy sao lưu
+
+en: Cancel the restore
+vi: Hủy khôi phục
+
+en: Cancel the running task
+vi: Hủy tác vụ đang chạy
+
+en: Cannot be read now
+vi: Bây giờ không thể đọc được.
+
+en: Change colour
+vi: Đổi màu
+
+en: Change colour…
+vi: Đổi màu…
+
+en: Change the backup folder
+vi: Thay đổi thư mục sao lưu
+
+en: Changed the colour of {0}.
+vi: Đổi màu {0}.
+
+en: Change…
+vi: Đổi…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+vi: Các cuộc trò chuyện được lưu trực tuyến trong tài khoản Claude. Để giữ bản sao trên máy này, hãy dùng chức năng xuất chính thức của Claude.
+
+en: Check
+vi: Kiểm tra
+
+en: Check again
+vi: Kiểm tra lại
+
+en: Check backup
+vi: Kiểm tra bản sao lưu
+
+en: Check {0}
+vi: Kiểm tra {0}
+
+en: Checked
+vi: Đã kiểm tra
+
+en: Checked again: every file is as it was written.
+vi: Kiểm tra lại: mọi tập tin đều như đã được ghi.
+
+en: Checked {0}: every file is as it was written.
+vi: Kiểm tra {0}: mọi tập tin đều như đã được ghi.
+
+en: Checking
+vi: Đang kiểm tra
+
+en: Checking the backup
+vi: Kiểm tra bản sao lưu
+
+en: Checking {0}
+vi: Đang kiểm tra {0}
+
+en: Checking…
+vi: Đang kiểm tra…
+
+en: Choose a backup
+vi: Chọn bản sao lưu
+
+en: Choose a backup file
+vi: Chọn tập tin sao lưu
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+vi: Chọn màu cho ảnh đại diện và biểu tượng lối tắt của hồ sơ.
+
+en: Choose a file…
+vi: Chọn một tập tin…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+vi: Chọn thư mục trên ổ đĩa có ký tự ổ đĩa (ví dụ D:\Claude Backups) hoặc trên thư mục mạng dùng chung (\\server\share).
+
+en: Choose a row to see what you keep, what you lose and where it is.
+vi: Chọn một hàng để xem bạn giữ gì, bạn mất gì và nó ở đâu.
+
+en: Choose at least one profile to restore.
+vi: Chọn ít nhất một hồ sơ cần phục hồi.
+
+en: Choose the backup folder
+vi: Chọn thư mục sao lưu
+
+en: Choose the backup to restore. Nothing changes until the last step.
+vi: Chọn bản sao lưu cần khôi phục. Dữ liệu chỉ thay đổi ở bước cuối.
+
+en: Choose the folder for {0}
+vi: Chọn thư mục cho {0}
+
+en: Choose…
+vi: Chọn…
+
+en: Chosen backup
+vi: Bản sao lưu đã chọn
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+vi: Claude ({0}) đang mở và quản lý phiên này. Hãy chọn “Mở trong Claude” hoặc đóng Claude trước.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+vi: Claude ({0}) đã được mở trong lúc sao lưu nên dữ liệu ứng dụng của hồ sơ này không được đưa vào bản sao lưu. Các phiên Claude Code đã được sao lưu. Hãy đóng Claude rồi sao lưu lại để bổ sung phần còn lại.
+
+en: Claude Code
+vi: =
+
+en: Claude Code data
+vi: Dữ liệu Claude Code
+
+en: Claude Code data: found
+vi: Dữ liệu Claude Code: đã tìm thấy
+
+en: Claude Code data: missing
+vi: Dữ liệu Claude Code: không tìm thấy
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+vi: Claude Code trong cửa sổ dòng lệnh đang đăng nhập bằng tài khoản khác với Claude của hồ sơ này.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+vi: Bạn cần đăng nhập riêng một lần vào Claude Code trong cửa sổ dòng lệnh. Hãy dùng cùng tài khoản với hồ sơ này ({0}).
+
+en: Claude Code is running in {0}. Close it first.
+vi: Claude Code đang chạy trong {0}. Hãy đóng trước.
+
+en: Claude Code running
+vi: Claude Code đang chạy
+
+en: Claude Code session (terminal)
+vi: Phiên Claude Code (dòng lệnh)
+
+en: Claude Code sessions and settings
+vi: Các phiên và cài đặt của Claude Code
+
+en: Claude Code settings file
+vi: Tệp cài đặt của Claude Code
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+vi: Cài đặt Claude Code, CLAUDE.md, kỹ năng, tác tử và lệnh
+
+en: Claude Code's MCP logs
+vi: Nhật ký MCP của Claude Code
+
+en: Claude Code's temporary files
+vi: Tập tin tạm thời của Claude Code
+
+en: Claude Desktop
+vi: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+vi: Claude Desktop chưa được cài đặt. Hãy tải từ claude.ai/download hoặc Microsoft Store, mở một lần rồi chọn Kiểm tra lại.
+
+en: Claude Desktop isn't installed for this Windows account.
+vi: Claude Desktop không được cài đặt cho tài khoản Windows này.
+
+en: Claude app data (Code tab, Cowork, settings)
+vi: Dữ liệu ứng dụng Claude (thẻ Code, Cowork, cài đặt)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+vi: Không thể mở Claude từ đây. Hãy dùng lối tắt của hồ sơ.
+
+en: Claude could not be opened: {0}
+vi: Không thể mở Claude: {0}
+
+en: Claude data
+vi: Dữ liệu Claude
+
+en: Claude data: found
+vi: Dữ liệu Claude: đã tìm thấy
+
+en: Claude data: missing
+vi: Dữ liệu Claude: Thiếu
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+vi: Claude xóa các phiên Code sau 30 ngày không hoạt động. Một phiên bản sau sẽ cho phép tăng thời hạn lưu cho từng hồ sơ:
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+vi: Claude chưa được cài đặt trên máy tính này. Cài Claude, sau đó thử lại.
+
+en: Claude is not installed.
+vi: Claude chưa được cài đặt.
+
+en: Claude itself and this app: install them there
+vi: Claude và ứng dụng này: hãy cài cả hai trên máy mới
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+vi: Claude quản lý dữ liệu này. Cả hai cách giải phóng dung lượng đều xóa dữ liệu: Cài đặt > Máy tính này > Hệ thống > Lưu trữ xóa các cuộc trò chuyện không hoạt động và các tác vụ Cowork bạn chọn. Trợ giúp > Khắc phục sự cố > Xóa dữ liệu Cowork và khởi động lại sẽ xóa toàn bộ phiên, tác vụ và bộ nhớ Cowork cục bộ. Lịch sử Cowork cục bộ chỉ có trên máy này. Hãy sao lưu trước.
+
+en: Claude moved its main folder to a place this app does not know yet.
+vi: Claude đã chuyển thư mục chính của nó tới một nơi mà ứng dụng này chưa biết.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+vi: Claude đang dùng bản triển khai của bên thứ ba. Ứng dụng này chỉ đọc dữ liệu.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+vi: Claude chuyển yêu cầu đăng nhập từ trình duyệt đến một cửa sổ Claude đang mở. Hãy đóng các cửa sổ sau trước để yêu cầu đến được hồ sơ mới:
+
+en: Claude shows these sessions only to {0}.
+vi: Claude chỉ hiển thị các phiên này cho {0}.
+
+en: Claude updates
+vi: Cập nhật Claude
+
+en: Claude uses this name itself. Choose another one.
+vi: Claude dùng tên này. Chọn cái khác đi.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+vi: Claude đã được mở trong lúc sao lưu nên bản ghi của phiên này không có trong bản sao lưu. Hãy đóng Claude rồi sao lưu lại.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+vi: Claude đã được cập nhật từ {0} lên {1}. Bản cập nhật có thể thay đổi vị trí lưu dữ liệu. Nút Sửa tìm lại các hồ sơ và ghi nhận phiên bản này.
+
+en: Claude {0}, as at the last check.
+vi: Phiên bản Claude ở lần kiểm tra gần nhất: {0}.
+
+en: Claude's caches
+vi: Bộ nhớ đệm của Claude
+
+en: Claude's files in the Windows temporary folder
+vi: Các tệp của Claude trong thư mục tạm của Windows
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+vi: Các thư mục Claude-*-OldBackup-* trên màn hình nền. Một thư mục có thể là bản sao duy nhất của hồ sơ đã xóa.
+
+en: Clean
+vi: Dọn dẹp
+
+en: Clean selected
+vi: Dọn mục đã chọn
+
+en: Clean selected ({0})
+vi: Dọn mục đã chọn ({0})
+
+en: Clean up
+vi: Dọn dẹp
+
+en: Clean up: {0}
+vi: Dọn dẹp: {0}
+
+en: Clean {0}
+vi: Dọn dẹp {0}
+
+en: Clean {0} items: {1}.
+vi: Dọn {0} mục: {1}.
+
+en: Clean {0} of {1}
+vi: Dọn {0} trong số {1}
+
+en: Cleaning up
+vi: Đang dọn dẹp
+
+en: Cleaning…
+vi: Đang dọn…
+
+en: Close
+vi: Đóng
+
+en: Close Claude
+vi: Đóng Claude
+
+en: Close Claude ({0})
+vi: Đóng Claude ({0})
+
+en: Close Claude ({0}) first
+vi: Đóng Claude ({0}) trước
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+vi: Hãy đóng Claude ({0}) trước để sao lưu đầy đủ dữ liệu.
+
+en: Close Claude ({0}) first.
+vi: Hãy đóng Claude ({0}) trước.
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+vi: Hãy đóng Claude ({0}) trước. Bản ghi của phiên này nằm trong dữ liệu ứng dụng của hồ sơ.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+vi: Hãy đóng Claude ({0}) để sao lưu cả dữ liệu ứng dụng, hoặc chọn chỉ sao lưu các phiên Claude Code.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+vi: Để tiếp tục, hãy đóng Claude ({0}). Lưu nội dung đang nhập rồi chọn Claude > Thoát Claude. Quá trình sẽ tự tiếp tục khi Claude đã đóng.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+vi: Để tiếp tục, hãy đóng Claude ({0}). Lưu nội dung đang nhập, nhấp chuột phải vào biểu tượng Claude cạnh đồng hồ rồi chọn Thoát. Quá trình sẽ tự tiếp tục khi Claude đã đóng.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+vi: Hãy đóng Claude và Claude Code trong {0} trước rồi thử lại.
+
+en: Close every Claude window and Claude Code session first
+vi: Đóng tất cả cửa sổ Claude và các phiên Claude Code trước
+
+en: Close the Claude Code sessions of {0} first
+vi: Đóng các phiên Claude Code của {0} trước
+
+en: Close {0}…
+vi: Đóng {0}…
+
+en: Closed
+vi: Đã đóng
+
+en: Code tab
+vi: Thẻ Code
+
+en: Code tab session
+vi: Phiên trong thẻ Code
+
+en: Colour
+vi: Màu
+
+en: Colour {0}
+vi: Màu {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+vi: Sao chép cài đặt, CLAUDE.md, kỹ năng, tác nhân và lệnh. Không bao giờ sao chép thông tin đăng nhập, lịch sử hoặc phiên.
+
+en: Copy Claude Code settings from
+vi: Sao chép cài đặt Claude Code từ
+
+en: Copy report
+vi: Sao chép báo cáo
+
+en: Copy the backup file to the new PC.
+vi: Sao chép tập tin sao lưu vào máy tính mới.
+
+en: Copy the sessions
+vi: Sao chép các phiên
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+vi: Sao chép các phiên này vào thư mục Claude Code riêng của hồ sơ tương ứng? Bản gốc vẫn ở vị trí cũ.
+
+en: Could not be read.
+vi: Không thể đọc được.
+
+en: Could not check whether Claude ({0}) is closed
+vi: Không thể kiểm tra nếu Claude ({0}) đã đóng chưa
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+vi: Không thể xác định Claude ({0}) đã đóng hay chưa nên dữ liệu ứng dụng của hồ sơ này không được sao lưu. Các phiên Claude Code đã được sao lưu. Hãy sao lưu lại để bổ sung phần còn lại.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+vi: Không thể xác định Claude ({0}) đã đóng hay chưa. Hãy kiểm tra lại hoặc sao lưu mà không kèm dữ liệu ứng dụng của hồ sơ.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+vi: Không thể kiểm tra xem Claude ({0}) đã đóng chưa. Hãy thử lại lần nữa trong giây lát.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+vi: Không thể xác định {0} đã đóng hay chưa. Hãy kiểm tra lại hoặc sao lưu mà không kèm dữ liệu ứng dụng.
+
+en: Could not open a terminal: {0}
+vi: Không thể mở cửa sổ dòng lệnh: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+vi: Không thể mở lại ứng dụng. Hãy đóng, rồi mở lại từ menu Bắt đầu hoặc bằng lối tắt.
+
+en: Could not start {0}
+vi: Không thể khởi chạy {0}
+
+en: Cowork
+vi: =
+
+en: Cowork VM
+vi: Máy ảo Cowork
+
+en: Cowork documents
+vi: Tài liệu Cowork
+
+en: Cowork files
+vi: Tệp Cowork
+
+en: Cowork files (shared by all profiles)
+vi: Tệp Cowork (dùng chung cho mọi hồ sơ)
+
+en: Cowork files · {0}
+vi: Tệp Cowork · {0}
+
+en: Cowork folder
+vi: Thư mục Cowork
+
+en: Cowork session
+vi: Phiên Cowork
+
+en: Cowork skills cache
+vi: Bộ nhớ đệm kỹ năng Cowork
+
+en: Cowork's virtual machine
+vi: Máy ảo của Cowork
+
+en: Create
+vi: Tạo
+
+en: Customize
+vi: Tùy chỉnh
+
+en: Customize: show what goes in, with sizes
+vi: Tùy chỉnh: xem các mục được đưa vào và kích thước
+
+en: DARK MODE
+vi: CHẾ ĐỘ TỐI
+
+en: Damaged
+vi: Bị hỏng
+
+en: Damaged files: {0}
+vi: Tập tin bị hư hại: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+vi: Dữ liệu của các chương trình bạn đã chạy bên trong Claude. Windows sẽ xóa dữ liệu này nếu bạn gỡ cài đặt Claude.
+
+en: Dec
+vi: Th12
+
+en: Delete
+vi: Xóa
+
+en: Delete for good
+vi: Xóa vĩnh viễn
+
+en: Delete {0}
+vi: Xóa {0}
+
+en: Deleted
+vi: Đã xóa
+
+en: Deleted for good now
+vi: Xóa vĩnh viễn ngay
+
+en: Deleted items kept for undo
+vi: Mục đã xóa còn có thể hoàn tác
+
+en: Delete…
+vi: Xóa…
+
+en: Demo mode started.
+vi: Đã bắt đầu chế độ minh họa.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+vi: Chế độ minh họa dùng dữ liệu giả lập. Ứng dụng không đọc hoặc thay đổi bất kỳ dữ liệu nào trên máy này.
+
+en: Don't copy
+vi: Bỏ qua sao chép
+
+en: Don't use a password
+vi: Không dùng mật khẩu
+
+en: Done
+vi: Xong
+
+en: Downloads that stopped halfway.
+vi: Việc tải về đã dừng lại nửa đường.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+vi: Mỗi hồ sơ chạy Claude riêng, với tài khoản, cuộc trò chuyện và cài đặt riêng.
+
+en: Each profile's name and colour
+vi: Tên và màu của mỗi hồ sơ
+
+en: Enter a name.
+vi: Nhập tên.
+
+en: Enter the password of {0}.
+vi: Nhập mật khẩu {0}.
+
+en: Every Claude Code that works.
+vi: Tất cả bản Claude Code hoạt động được.
+
+en: Every extra profile has a shortcut.
+vi: Mọi hồ sơ bổ sung đều có lối tắt.
+
+en: Every profile you have.
+vi: Tất cả hồ sơ của bạn.
+
+en: Every profile's launcher works.
+vi: Trình khởi chạy của mọi hồ sơ đều hoạt động.
+
+en: Everything looks fine.
+vi: Mọi thứ đều ổn.
+
+en: Everything of the last days.
+vi: Tất cả dữ liệu trong những ngày gần đây.
+
+en: Everything to move to another PC
+vi: Mọi thứ cần chuyển sang máy tính khác
+
+en: Extra copies of Claude Code's settings file
+vi: Các bản sao bổ sung của tệp cài đặt Claude Code
+
+en: Feb
+vi: Th2
+
+en: File {0} of {1}
+vi: Tập tin {0} trong {1}
+
+en: Find the profiles again
+vi: Tìm lại hồ sơ
+
+en: Finding sessions…
+vi: Đang tìm phiên…
+
+en: Finding…
+vi: Đang tìm…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+vi: Chọn Hoàn tất để tiếp tục từ chỗ đã dừng. Chọn Hoàn tác để đưa mọi thứ về trạng thái trước khi khôi phục.
+
+en: Finish the restore
+vi: Hoàn tất việc phục hồi
+
+en: Finishing the restore
+vi: Đang hoàn tất việc phục hồi
+
+en: Fix
+vi: Sửa
+
+en: Fixed: {0}
+vi: Đã sửa: {0}
+
+en: Folder
+vi: Thư mục
+
+en: Folder missing
+vi: Thiếu thư mục
+
+en: Folder name: {0}
+vi: Tên thư mục: {0}
+
+en: Folders on this PC
+vi: Thư mục trên máy tính này
+
+en: For example: Work
+vi: Chẳng hạn: Làm việc
+
+en: Force close
+vi: Buộc đóng
+
+en: Found
+vi: Tìm thấy
+
+en: Free space on the system drive
+vi: Không gian trống trên ổ đĩa hệ thống
+
+en: Free space on {0}: unknown
+vi: Không gian rảnh trên {0}: không rõ
+
+en: Freed or kept for undo: {0}.
+vi: Đã giải phóng hoặc giữ lại để hoàn tác: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+vi: Bản sao đầy đủ chỉ dùng trên máy này (gồm dữ liệu đăng nhập)
+
+en: Get started
+vi: Bắt đầu
+
+en: Getting ready…
+vi: Chuẩn bị…
+
+en: Half-written temporary copies and older copies.
+vi: Bản sao tạm chưa ghi xong và các bản sao cũ.
+
+en: Health
+vi: Tình trạng hệ thống
+
+en: Hidden (signed in to another account)
+vi: Đã ẩn (đang đăng nhập bằng tài khoản khác)
+
+en: Hint (optional)
+vi: Gợi ý (không bắt buộc)
+
+en: Hint: {0}
+vi: Gợi ý: {0}
+
+en: Hook
+vi: =
+
+en: How Claude keeps its files
+vi: Cách Claude lưu tệp
+
+en: INFO
+vi: THÔNG TIN
+
+en: If you forget this password, nobody can open this backup.
+vi: Nếu bạn quên mật khẩu này, sẽ không ai mở được bản sao lưu.
+
+en: In the Code tab, type /resume to open this session.
+vi: Trong thẻ Code, gõ /resume để mở phiên chạy này.
+
+en: Install Claude, open it once, then close it.
+vi: Cài Claude, mở nó ra một lần, rồi đóng lại.
+
+en: Install this app.
+vi: Cài đặt ứng dụng này.
+
+en: Interrupted Claude Code downloads
+vi: Lượt tải Claude Code bị gián đoạn
+
+en: It could not be fixed.
+vi: Nó không thể được sửa chữa.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+vi: Biến này được đặt thành {0} cho toàn bộ tài khoản người dùng. Khi mở bên ngoài ứng dụng này, Claude dùng thư mục đó. Các hồ sơ mở bằng ứng dụng này vẫn dùng thư mục riêng. Ứng dụng không thay đổi môi trường của bạn. Nếu bạn không chủ ý đặt biến này, hãy xóa nó trong Cài đặt > Hệ thống > Giới thiệu > Cài đặt hệ thống nâng cao > Biến môi trường.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+vi: Quá trình đã dừng trước khi các tệp được đưa vào vị trí. Bạn chỉ có thể hoàn tác. Sau đó, hãy khôi phục lại từ bản sao lưu.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+vi: Các mục trong khu cách ly sẽ giải phóng dung lượng sau 7 ngày. Để giải phóng ngay, hãy chọn các mục đã xóa được giữ lại để hoàn tác.
+
+en: Jan
+vi: Th1
+
+en: Jul
+vi: Th7
+
+en: Jun
+vi: Th6
+
+en: Keep Code sessions of {0} longer
+vi: Giữ các phiên Code của {0} lâu hơn
+
+en: Keep both (recommended)
+vi: Giữ cả hai (nên dùng)
+
+en: Keep longer
+vi: Giữ lâu hơn
+
+en: Keep sessions longer (recommended)
+vi: Giữ phiên lâu hơn (khuyên dùng)
+
+en: Keep the one on this PC
+vi: Giữ bản trên máy này
+
+en: Keep your work safe
+vi: Giữ công việc của bạn an toàn
+
+en: Keep {0}: {1}
+vi: Giữ {0}: {1}
+
+en: Kept 7 days for undo
+vi: Giữ 7 ngày để có thể hoàn tác
+
+en: Known: {0}
+vi: Biết: {0}
+
+en: LAST BACKUP
+vi: SAO LƯU GẦN NHẤT
+
+en: LIGHT MODE
+vi: CHẾ ĐỘ SÁNG
+
+en: Language
+vi: Ngôn ngữ
+
+en: Last activity
+vi: Hoạt động gần nhất
+
+en: Last backup: never
+vi: Lần sao lưu gần nhất: chưa từng sao lưu
+
+en: Last backup: {0}
+vi: Lần sao lưu cuối: {0}
+
+en: Later
+vi: Để sau
+
+en: Leave them as they are
+vi: Cứ để nguyên như vậy.
+
+en: Left out (caches, logs, programs, sign-in)
+vi: Không bao gồm (bộ nhớ đệm, nhật ký, chương trình, dữ liệu đăng nhập)
+
+en: Left out because they could not be read:
+vi: Bị bỏ ra ngoài vì không thể đọc được:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+vi: Không sao chép các cài đặt sau vì chúng chứa thông tin đăng nhập bí mật: {0}
+
+en: Leftovers of deleted profiles
+vi: Phần còn lại của hồ sơ đã xoá
+
+en: Less than a minute left
+vi: Còn lại chưa đầy một phút
+
+en: Light or dark theme
+vi: Giao diện sáng hoặc tối
+
+en: Little memory free
+vi: Bộ nhớ trống còn ít
+
+en: Loading the backups
+vi: Đang nạp các bản sao lưu
+
+en: Logs
+vi: Nhật ký
+
+en: Logs of MCP servers older than the days you choose.
+vi: Nhật ký máy chủ MCP cũ hơn số ngày bạn chọn.
+
+en: Logs of a deleted profile.
+vi: Bản ghi của một hồ sơ đã bị xóa.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+vi: Nhật ký của hồ sơ đã xóa và trình khởi chạy không còn mở được hồ sơ nào.
+
+en: Logs older than the days you choose.
+vi: Nhật ký cũ hơn số ngày bạn chọn.
+
+en: Looking for Claude
+vi: Tìm Claude
+
+en: MCP server
+vi: Máy chủ MCP
+
+en: Made by a newer version
+vi: Được tạo bởi phiên bản mới hơn
+
+en: Made on {0} on {1}.
+vi: Đã tạo trên {0} vào {1}.
+
+en: Made the shortcuts of {0} again.
+vi: Đã tạo lại các lối tắt của {0}.
+
+en: Main
+vi: Chính
+
+en: Main profile
+vi: Hồ sơ chính
+
+en: Make a backup first
+vi: Tạo bản sao lưu trước
+
+en: Make a desktop and Start menu shortcut
+vi: Tạo lối tắt trên màn hình nền và trong menu Bắt đầu
+
+en: Make a desktop and Start menu shortcut for {0}
+vi: Tạo lối tắt cho {0} trên màn hình nền và trong menu Bắt đầu
+
+en: Make a new desktop and Start menu shortcut
+vi: Tạo lối tắt mới trên màn hình nền và trong menu Bắt đầu
+
+en: Make the shortcuts again
+vi: Tạo lại các lối tắt
+
+en: Make the shortcuts on the desktop and in the Start menu?
+vi: Tạo lối tắt trên màn hình nền và trong menu Bắt đầu?
+
+en: Make your first backup now (recommended).
+vi: Tạo bản sao lưu đầu tiên ngay bây giờ (khuyên dùng).
+
+en: Making the backup first… This can take a few minutes.
+vi: Đang tạo bản sao lưu trước… Có thể mất vài phút.
+
+en: Making the folders, the icon and the shortcuts…
+vi: Tạo thư mục, biểu tượng và đường tắt…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+vi: Quản lý hồ sơ Claude, sao lưu các phiên, chuyển chúng sang máy khác và giải phóng dung lượng. Ứng dụng chỉ thay đổi dữ liệu sau khi bạn xác nhận.
+
+en: Mar
+vi: Th3
+
+en: Mark them as used today
+vi: Đánh dấu là đã sử dụng hôm nay
+
+en: Markdown too big to check
+vi: Tệp Markdown quá lớn để kiểm tra
+
+en: May
+vi: Th5
+
+en: Measure
+vi: Đo dung lượng
+
+en: Measure sizes
+vi: Đo dung lượng
+
+en: Measure the size of {0}
+vi: Đo cỡ {0}
+
+en: Measured again in a moment for the new number of days.
+vi: Ứng dụng sẽ đo lại sau giây lát theo số ngày mới.
+
+en: Measured. {0} can be freed.
+vi: Đã đo xong. Có thể giải phóng {0}.
+
+en: Measuring sizes
+vi: Đang đo dung lượng
+
+en: Measuring was stopped.
+vi: Đã dừng đo dung lượng.
+
+en: Measuring…
+vi: Đang đo…
+
+en: Microsoft Store
+vi: =
+
+en: Model
+vi: Mô hình
+
+en: More actions
+vi: Thao tác khác
+
+en: More actions for {0}
+vi: Thêm hành động cho {0}
+
+en: Move to another PC
+vi: Chuyển sang máy khác
+
+en: Moving Cowork sessions is not tested yet.
+vi: Việc chuyển các phiên Cowork chưa được kiểm thử.
+
+en: Moving to the quarantine…
+vi: Đang đưa vào khu cách ly…
+
+en: NEEDS ATTENTION
+vi: CẦN KIỂM TRA
+
+en: Name
+vi: Tên
+
+en: Name of the new profile for {0}
+vi: Tên của hồ sơ mới cho {0}
+
+en: Needs attention
+vi: Cần kiểm tra
+
+en: Never
+vi: Không bao giờ
+
+en: Next
+vi: Tiếp theo
+
+en: No backups in this folder yet.
+vi: Chưa có bản sao lưu nào trong thư mục này.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+vi: Không có lối tắt cho {0}. Nút Sửa tạo lối tắt trên màn hình nền và trong menu Bắt đầu.
+
+en: No sign-in seen yet. Open Claude again to try once more.
+vi: Chưa phát hiện lần đăng nhập nào. Hãy mở lại Claude để thử lại.
+
+en: No version to compare.
+vi: Không có phiên bản nào để so sánh.
+
+en: No: the app sees your real files.
+vi: Không: ứng dụng thấy tập tin thật của bạn.
+
+en: None
+vi: Không có
+
+en: None within the next 7 days.
+vi: Trong vòng 7 ngày tới thì không có cái nào.
+
+en: None: every profile is in its own folder.
+vi: Không: mọi hồ sơ đều nằm trong thư mục riêng của nó.
+
+en: None: every profile's sessions are in its own folder.
+vi: Không có: các phiên của mỗi hồ sơ đều nằm trong thư mục riêng của hồ sơ đó.
+
+en: Not checked yet
+vi: Chưa kiểm tra
+
+en: Not cleaned here: shown so you know where the space goes.
+vi: Mục này chỉ hiển thị để bạn biết dung lượng đã dùng. Ứng dụng không dọn mục này.
+
+en: Not fixed: {0}. {1}
+vi: Chưa sửa chữa: {0}. {1}
+
+en: Not found
+vi: Không tìm thấy
+
+en: Not set: each profile uses its own Claude Code folder.
+vi: Chưa đặt: mỗi hồ sơ dùng thư mục Claude Code riêng.
+
+en: Not signed in
+vi: Chưa đăng nhập
+
+en: Not used on this PC yet
+vi: Chưa dùng trên máy tính này
+
+en: Notes
+vi: Ghi chú
+
+en: Notes for {0}, kept only in this app.
+vi: Ghi chú {0}, chỉ lưu trong ứng dụng này.
+
+en: Notes…
+vi: Ghi chú…
+
+en: Nothing of these items.
+vi: Không giữ mục nào trong số này.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+vi: Không có gì có giá trị: Claude làm những thứ này một lần nữa hoặc không cần đến chúng nữa.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+vi: Không có gì: Claude làm lại chúng (có thể bắt đầu chậm hơn một lần).
+
+en: Nov
+vi: Th11
+
+en: OK
+vi: =
+
+en: ONLY SHOWN
+vi: CHỈ HIỂN THỊ
+
+en: Oct
+vi: Th10
+
+en: Official export
+vi: Xuất chính thức
+
+en: Old Claude Code versions
+vi: Phiên bản Claude Code cũ
+
+en: Old automatic backups
+vi: Các bản sao lưu tự động cũ
+
+en: Old launcher: found
+vi: Trình khởi chạy cũ: đã tìm thấy
+
+en: Old launchers
+vi: Trình khởi chạy cũ
+
+en: Old launchers replaced by shortcuts
+vi: Trình khởi chạy cũ được thay bằng lối tắt
+
+en: Old logs
+vi: Bản ghi cũ
+
+en: Old session: {0}
+vi: Phiên chạy cũ: {0}
+
+en: Old sessions
+vi: Phiên chạy cũ
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+vi: Các phiên cũ trong danh sách của Claude. Ứng dụng sao lưu trước rồi giữ 7 ngày để có thể khôi phục.
+
+en: Old undo history
+vi: Lịch sử hoàn tác cũ
+
+en: Older than
+vi: Cũ hơn
+
+en: Older than how many days, for {0}
+vi: Với {0}, chỉ chọn mục cũ hơn bao nhiêu ngày?
+
+en: Older versions. Claude downloads a version again if it needs one.
+vi: Phiên bản cũ hơn. Claude lại tải về một phiên bản nếu nó cần.
+
+en: On the new PC
+vi: Trên máy tính mới
+
+en: On this PC
+vi: Trên máy tính này
+
+en: On this PC:
+vi: Trên máy tính này:
+
+en: Only shown
+vi: Chỉ hiển thị
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+vi: {1} chỉ còn trống {0} GB. Bản cập nhật Claude và máy ảo Cowork cần dung lượng. Thẻ Dọn dẹp cho biết có thể xóa những gì.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+vi: Chỉ còn trống {0} MB bộ nhớ. Việc sao lưu và các chương trình khác có thể chạy chậm. Nếu vẫn muốn bắt đầu, hãy nhấn Sao lưu lần nữa.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+vi: Chỉ còn trống {0} MB bộ nhớ. Việc kiểm tra có thể chậm. Nếu vẫn muốn bắt đầu, hãy nhấn Kiểm tra lại lần nữa.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+vi: Chỉ còn trống {0} MB bộ nhớ. Tác vụ này và các chương trình khác có thể chạy chậm.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+vi: Chỉ còn trống {0} MB bộ nhớ. Tác vụ này và các chương trình khác có thể chạy chậm. Vẫn bắt đầu?
+
+en: Open
+vi: Mở
+
+en: Open Claude
+vi: Mở Claude
+
+en: Open Claude as {0}
+vi: Mở Claude bằng hồ sơ {0}
+
+en: Open Claude once, then close it, so it can create its own folder.
+vi: Mở Claude một lần, rồi đóng nó lại, để nó có thể tự tạo thư mục.
+
+en: Open Claude once, then look again.
+vi: Hãy mở Claude một lần rồi tìm lại.
+
+en: Open Claude {0} and sign in
+vi: Mở Claude {0} và đăng nhập
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+vi: Mở Claude {0} rồi đăng nhập bằng tài khoản {1} để xem các phiên.
+
+en: Open Claude {0} and sign in to see your sessions.
+vi: Mở Claude {0} rồi đăng nhập để xem các phiên.
+
+en: Open Claude {0} to see the restored sessions.
+vi: Mở Claude {0} để xem các phiên đã khôi phục.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+vi: Mở Claude {0} để xem các phiên đã khôi phục. Nếu chưa đăng nhập, hãy dùng tài khoản {1}.
+
+en: Open a terminal
+vi: Mở cửa sổ dòng lệnh
+
+en: Open a terminal as this profile
+vi: Mở cửa sổ dòng lệnh bằng hồ sơ này
+
+en: Open and sign in
+vi: Mở và đăng nhập
+
+en: Open in Claude
+vi: Mở trong Claude
+
+en: Open location
+vi: Mở vị trí
+
+en: Open terminal
+vi: Mở cửa sổ dòng lệnh
+
+en: Open the backup folder
+vi: Mở thư mục sao lưu
+
+en: Open the file with this app (Unpack).
+vi: Mở tệp bằng ứng dụng này (Giải nén).
+
+en: Open the official Claude export page
+vi: Mở trang xuất dữ liệu chính thức của Claude
+
+en: Open {0}
+vi: Mở {0}
+
+en: Open {0} of {1}
+vi: Mở {0} của {1}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+vi: Đã mở cửa sổ dòng lệnh bằng hồ sơ {0}. Sau khi đăng nhập, nhấn F5 để kiểm tra tài khoản.
+
+en: Opened inside Claude
+vi: Mở ra bên trong Claude
+
+en: Opened {0}.
+vi: Mở ra {0}.
+
+en: Other
+vi: Khác
+
+en: Other programs' data inside Claude
+vi: Dữ liệu của chương trình khác bên trong Claude
+
+en: PROBLEM
+vi: SỰ CỐ
+
+en: PROFILES
+vi: HỒ SƠ
+
+en: Pack
+vi: Đóng gói
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+vi: Đóng gói các hồ sơ vào tệp sao lưu. Hãy đặt mật khẩu vì bạn sẽ chuyển tệp sang máy khác.
+
+en: Pack the profiles into a file
+vi: Gói hồ sơ vào tập tin
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+vi: Gói hồ sơ của bạn vào một tập tin ở đây, sau đó giải nén nó trên máy tính khác.
+
+en: Part
+vi: Thành phần
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+vi: Phần {0} của bản sao lưu bị hư hại hoặc đã thay đổi, vì vậy không thể tin tưởng các tập tin trong đó.
+
+en: Password
+vi: Mật khẩu
+
+en: Password hint
+vi: Gợi ý mật khẩu
+
+en: Password of the backup
+vi: Mật khẩu của bản sao lưu
+
+en: Path
+vi: Đường dẫn
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+vi: Nhấn Đo dung lượng để xem Claude đang dùng bao nhiêu dung lượng và có thể giải phóng bao nhiêu. Ứng dụng chỉ dọn sau khi bạn chọn và xác nhận.
+
+en: Profile
+vi: Hồ sơ
+
+en: Profile Manager for Claude
+vi: =
+
+en: Profile name
+vi: Tên hồ sơ
+
+en: Profile shortcuts
+vi: Lối tắt hồ sơ
+
+en: Profile to restore {0} into
+vi: Hồ sơ để khôi phục {0} vào
+
+en: Profiles
+vi: Hồ sơ
+
+en: Profiles inside Claude's package folder
+vi: Hồ sơ bên trong thư mục gói của Claude
+
+en: Profiles made with the old scripts
+vi: Các hồ sơ được tạo bằng tập lệnh cũ
+
+en: Programs
+vi: Chương trình
+
+en: Progress
+vi: Tiến độ
+
+en: Project
+vi: Dự án
+
+en: Protected with a password
+vi: Được bảo vệ bằng mật khẩu
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+vi: Tăng thời hạn Claude lưu các phiên của những hồ sơ này? Bạn phải đóng Claude và Claude Code của từng hồ sơ trước.
+
+en: Refused for safety: {0} ({1})
+vi: Từ chối cho an toàn: {0} ({1})
+
+en: Rename profile
+vi: Thay tên hồ sơ
+
+en: Renamed {0} to {1}.
+vi: Đã đổi tên {0} thành {1}.
+
+en: Rename…
+vi: Thay tên…
+
+en: Reopen correctly
+vi: Mở lại chính xác
+
+en: Replace a profile on this PC
+vi: Thay thế hồ sơ trên máy này
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+vi: Thay thế một hồ sơ trên máy tính này (một bản sao lưu tự động của nó được giữ trong 7 ngày)
+
+en: Replace the old launchers with the new shortcuts
+vi: Thay các trình khởi chạy cũ bằng lối tắt mới
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+vi: Thay các trình khởi chạy cũ bằng lối tắt mới (vẫn hoạt động khi Windows loại bỏ VBScript)
+
+en: Replaced {0} with a backup
+vi: Thay thế {0} bằng một bản sao lưu
+
+en: Restore
+vi: Khôi phục
+
+en: Restore as
+vi: Khôi phục dưới dạng
+
+en: Restore from file
+vi: Khôi phục từ tệp
+
+en: Restore {0}
+vi: Khôi phục {0}
+
+en: Restored as the new profile {0}
+vi: Đã phục hồi dạng hồ sơ mới {0}
+
+en: Restored into {0}
+vi: Phục hồi lại {0}
+
+en: Restored profile
+vi: Hồ sơ đã phục hồi
+
+en: Restores you can undo
+vi: Các lần khôi phục có thể hoàn tác
+
+en: Restoring
+vi: Đang khôi phục
+
+en: Restoring files
+vi: Đang khôi phục tập tin
+
+en: Resume in terminal
+vi: Tiếp tục trong terminal
+
+en: Resumed "{0}" in a terminal.
+vi: Đã tiếp tục phiên “{0}” trong cửa sổ dòng lệnh.
+
+en: Review
+vi: Xem lại
+
+en: Review in Clean up
+vi: Xem lại trong Dọn dẹp
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+vi: Khả năng hoàn tác chỉnh sửa trong các phiên cũ hơn số ngày bạn chọn.
+
+en: Running
+vi: Đang chạy
+
+en: SAFE
+vi: AN TOÀN
+
+en: Safe to clean
+vi: An toàn để dọn
+
+en: Save
+vi: Lưu
+
+en: Save as Markdown
+vi: Lưu dưới dạng Markdown
+
+en: Saved the notes of {0}.
+vi: Đã lưu giữ các ghi chú của {0}.
+
+en: Saved {0}
+vi: Đã lưu {0}
+
+en: Search titles and folders
+vi: Tìm kiếm tựa đề và thư mục
+
+en: Select a session to see its details.
+vi: Chọn một phiên chạy để xem chi tiết.
+
+en: Sep
+vi: Th9
+
+en: Sessions
+vi: Phiên
+
+en: Sessions Claude will delete soon
+vi: Các phiên Claude sắp xóa
+
+en: Sessions and settings (recommended)
+vi: Phiên chạy và thiết lập (nên dùng)
+
+en: Sessions in the wrong Claude Code folder
+vi: Các phiên lưu nhầm thư mục Claude Code
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+vi: Các phiên mở trong thư mục dự án tương ứng. Hãy chỉ định vị trí từng thư mục trên máy này. Nếu thiếu bất kỳ thư mục nào, bạn sẽ không thể khôi phục.
+
+en: Sessions that already exist
+vi: Phiên chạy đã có
+
+en: Sessions used in the last days, and a backup of the old ones.
+vi: Các phiên dùng trong những ngày gần đây và một bản sao lưu của các phiên cũ.
+
+en: Settings that run programs
+vi: Thiết lập chạy chương trình
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+vi: Ảnh chụp trạng thái môi trường dòng lệnh, dữ liệu chẩn đoán chờ gửi, bộ nhớ đệm và bản ghi của các phiên đã kết thúc.
+
+en: Shortcuts
+vi: Lối tắt
+
+en: Shortcuts and launchers
+vi: Lối tắt và trình khởi chạy
+
+en: Show folder
+vi: Hiện thư mục
+
+en: Show in folder
+vi: Hiện trong thư mục
+
+en: Show in folder: {0}
+vi: Hiện trong thư mục: {0}
+
+en: Show or hide {0}
+vi: Hiển thị hay ẩn {0}
+
+en: Show the password
+vi: Hiển thị mật khẩu
+
+en: Sign in to each profile with the account it used.
+vi: Đăng nhập vào từng hồ sơ bằng tài khoản đã dùng cho hồ sơ đó.
+
+en: Signed in as {0}
+vi: Đã đăng nhập bằng {0}
+
+en: Size
+vi: Kích thước
+
+en: Skipped {0}
+vi: Đã bỏ qua {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+vi: Không thể đọc một số tập tin của phiên chạy này, vì vậy chúng không có trong bản dự phòng. Hãy thử lại lần nữa trong giây lát.
+
+en: Something is already at the original place: {0}
+vi: Có cái gì đó đã ở vị trí ban đầu: {0}
+
+en: Sort by
+vi: Sắp xếp theo
+
+en: Space needed: {0}
+vi: Dung lượng cần có: {0}
+
+en: Standalone
+vi: Bản cài độc lập
+
+en: Start anyway
+vi: Vẫn bắt đầu
+
+en: Started
+vi: Bắt đầu
+
+en: Status unknown
+vi: Trạng thái không rõ
+
+en: Step 1 of 4: Name and colour
+vi: Bước 1/4: Tên và màu
+
+en: Step 1 of 6: What to back up
+vi: Bước 1/6: Chọn dữ liệu sao lưu
+
+en: Step 2 of 4: Options
+vi: Bước 2/4: Tùy chọn
+
+en: Step 2 of 6: Where to keep it
+vi: Bước 2/6: Nơi lưu bản sao
+
+en: Step 3 of 4: Creating the profile
+vi: Bước 3/4: Tạo hồ sơ
+
+en: Step 3 of 6: Protect it
+vi: Bước 3/6: Bảo vệ bản sao lưu
+
+en: Step 4 of 4: Sign in
+vi: Bước 4/4: Đăng nhập
+
+en: Step 4 of 6: Check
+vi: Bước 4/6: Kiểm tra
+
+en: Step 5 of 6: Backing up
+vi: Bước 5/6: Đang sao lưu
+
+en: Step 6 of 6: Done
+vi: Bước 6/6: Hoàn tất
+
+en: Step {0} of {1}
+vi: Bước {0}/{1}
+
+en: Stop
+vi: Dừng
+
+en: Stop the backup
+vi: Dừng sao lưu
+
+en: Stopped. Nothing was deleted.
+vi: Dừng lại. Không có gì bị xóa.
+
+en: Strength: fair
+vi: Độ mạnh: trung bình
+
+en: Strength: good
+vi: Độ mạnh: tốt
+
+en: Strength: strong
+vi: Độ mạnh: mạnh
+
+en: Strength: weak
+vi: Độ mạnh: yếu
+
+en: Suggested folders:
+vi: Thư mục đã gợi ý:
+
+en: Temporary files older than the days you choose.
+vi: Tệp tạm cũ hơn số ngày bạn chọn.
+
+en: Terminal (CLI)
+vi: Dòng lệnh (CLI)
+
+en: The Claude Code version in use
+vi: Phiên bản Claude Code đang dùng
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+vi: Thư mục tệp Cowork ({0}) cũng chứa dữ liệu riêng của Claude hoặc thư mục sao lưu nên không thể đưa vào bản sao lưu. Hãy bỏ chọn tệp Cowork hoặc đặt thư mục riêng cho Cowork trong phần cài đặt của Claude.
+
+en: The app asks again at the next start.
+vi: Ứng dụng sẽ hỏi lại vào lần mở tiếp theo.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+vi: Ứng dụng không biết Claude có chạy không. Hãy thử lại lần nữa trong giây lát.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+vi: Bản sao lưu này không bao gồm dữ liệu ứng dụng của {0} (các phiên trong thẻ Code, phiên Cowork và cài đặt ứng dụng máy tính). Các phiên và cài đặt Claude Code vẫn có trong bản sao lưu.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+vi: Claude của {0} đang mở nên dữ liệu ứng dụng của hồ sơ (các phiên trong thẻ Code, phiên Cowork và cài đặt ứng dụng máy tính) không được sao lưu. Các phiên và cài đặt Claude Code vẫn có trong bản sao lưu.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+vi: Claude của các hồ sơ sau đang mở: {0}. Dữ liệu ứng dụng của chúng (các phiên trong thẻ Code, phiên Cowork và cài đặt ứng dụng máy tính) không được sao lưu. Các phiên và cài đặt Claude Code vẫn có trong bản sao lưu.
+
+en: The app's record of the profile
+vi: Bản ghi hồ sơ do ứng dụng lưu
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+vi: Bản sao lưu tự động của {0} không còn nên không thể hoàn tác lần khôi phục này. Không có dữ liệu nào thay đổi.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+vi: Không tìm thấy bản sao lưu tự động của {0} nên không thể đưa thư mục của hồ sơ về vị trí cũ. Không có thay đổi nào khác.
+
+en: The backup cannot be read: {0}
+vi: Không thể đọc bản sao lưu: {0}
+
+en: The backup could not be made, so nothing was deleted.
+vi: Không thể thực hiện bản sao lưu, vì vậy không có gì đã bị xoá.
+
+en: The backup could not be made.
+vi: Không thể tạo ra bản sao lưu.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+vi: Bản sao lưu thiếu manifest.json. Bản sao lưu đã hỏng hoặc không được tạo bằng ứng dụng này.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+vi: Bản sao lưu chứa tên tệp không an toàn ({0}). Bản sao lưu có thể đã hỏng hoặc được tạo với mục đích gây hại, nên ứng dụng không mở tệp.
+
+en: The backup holds no profile named {0}.
+vi: Bản sao lưu không có hồ sơ nào tên {0}.
+
+en: The backup is cut short. It is damaged.
+vi: Bản sao lưu bị thiếu phần cuối và đã hỏng.
+
+en: The backup is damaged at {0}.
+vi: Bản sao lưu bị hỏng tại {0}.
+
+en: The backup is missing {0}.
+vi: Bản sao lưu thiếu {0}.
+
+en: The backup is too large to protect with a password.
+vi: Bản sao lưu quá lớn để bảo vệ bằng mật khẩu.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+vi: Bản sao lưu trước chưa hoàn tất: một số tập tin không thể đọc được, hoặc Claude đã được mở trong lúc đó. Không có gì bị xóa; các bản sao lưu đã được cất giữ.
+
+en: The backup was restored.
+vi: Đã khôi phục bản sao lưu.
+
+en: The backup was stopped. Nothing was kept.
+vi: Đã dừng sao lưu. Không có dữ liệu nào được giữ lại.
+
+en: The backup's format version cannot be read. The backup is damaged.
+vi: Không thể đọc phiên bản định dạng của bản sao lưu. Bản sao lưu đã hỏng.
+
+en: The backup's header is damaged.
+vi: Phần đầu của bản sao lưu đã hỏng.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+vi: Không thể đọc manifest.json trong bản sao lưu. Bản sao lưu đã hỏng.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+vi: manifest.json trong bản sao lưu không đầy đủ. Bản sao lưu đã hỏng.
+
+en: The check could not be done.
+vi: Không thể kiểm tra.
+
+en: The check was stopped.
+vi: Đã dừng kiểm tra.
+
+en: The checks could not run: {0}
+vi: Không thể chạy các phép kiểm tra: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+vi: Không còn tìm thấy phiên đã chọn. Nhấn F5 để cập nhật danh sách phiên.
+
+en: The clean could not be done.
+vi: Không thể dọn dẹp.
+
+en: The clean was stopped.
+vi: Đã dừng dọn dẹp.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+vi: Bản sao cũ hơn 7 ngày của các hồ sơ đã bị thay thế trong quá trình khôi phục.
+
+en: The file got shorter while it was copied: {0}
+vi: Tập tin bị ngắn hơn khi được sao chép: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+vi: Không thể xác định dung lượng trống của {0}. Hãy bảo đảm còn khoảng {1}.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+vi: Gợi ý được lưu trong tệp sao lưu mà không được bảo vệ. Đừng ghi mật khẩu vào gợi ý.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+vi: Không thể làm được biểu tượng hay đường tắt {0}: {1}
+
+en: The largest sessions
+vi: Các phiên có dung lượng lớn nhất
+
+en: The logs of the last days.
+vi: Nhật ký của những ngày cuối cùng.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+vi: Không thể xóa hồ sơ chính tại đây. Để đặt lại, trong Claude hãy chọn Trợ giúp > Khắc phục sự cố > Đặt lại dữ liệu ứng dụng.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+vi: Không thể thay thế hồ sơ chính vì thư mục chính của Claude phải giữ nguyên vị trí. Hãy chọn thêm dữ liệu vào hồ sơ.
+
+en: The main profile is never deleted.
+vi: Hồ sơ chính sẽ không bao giờ bị xóa.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+vi: Bản sao lưu mới không vượt qua bước kiểm tra ({0}) nên không được giữ lại.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+vi: Tên mới hiển thị trên thẻ và phím tắt. Thư mục giữ tên của họ.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+vi: Tập lệnh khởi chạy cũ của {0} không mở được hồ sơ. Bạn có thể xóa tập lệnh trong Dọn dẹp, tại phần dữ liệu còn sót của hồ sơ đã xóa. Để tạo lối tắt hoạt động được, chọn Tạo lại các lối tắt trên thẻ hồ sơ.
+
+en: The old scripts that opened the same profiles.
+vi: Những văn lệnh cũ đã mở cùng một hồ sơ.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+vi: Đã sao lưu các phiên cũ của {0} vào {1}, nhưng chưa di chuyển chúng: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+vi: Không sao lưu được các phiên cũ của {0}. Chưa xóa dữ liệu nào: {1}
+
+en: The password has a character that cannot be used. Type it again.
+vi: Mật khẩu có một ký tự không dùng được. Đánh lại đi.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+vi: Mật khẩu không đúng với bản sao lưu này. Nếu bạn chắc đã nhập đúng, tệp sao lưu có thể đã hỏng.
+
+en: The password starts or ends with a space. That space is part of the password.
+vi: Mật khẩu bắt đầu hoặc kết thúc bằng dấu cách. Dấu cách đó là một phần của mật khẩu.
+
+en: The passwords don't match.
+vi: Hai mật khẩu không khớp.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+vi: Hồ sơ đã sẵn sàng. Hãy mở hồ sơ và đăng nhập bằng tài khoản bạn muốn dùng.
+
+en: The profile {0} was not found on this PC.
+vi: Không tìm thấy hồ sơ {0} trên máy tính này.
+
+en: The profile {0} was not found. Press F5 and try again.
+vi: Không tìm thấy hồ sơ {0}. Nhấn F5 và thử lại.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+vi: Không thể đọc tệp settings.json của hồ sơ nên ứng dụng không sửa tệp.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+vi: Các hồ sơ đã thay đổi kể từ khi các kích cỡ được đo. Chúng được đo lần nữa: hãy kiểm tra lựa chọn, sau đó làm sạch.
+
+en: The profiles could not be found. Press F5 and try again.
+vi: Không tìm thấy hồ sơ. Nhấn F5 và thử lại.
+
+en: The profiles have not been found yet. Try again in a moment.
+vi: Chưa tìm thấy hồ sơ. Hãy thử lại lần nữa trong giây lát.
+
+en: The report could not be copied: {0}
+vi: Không thể sao chép bản báo cáo: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+vi: Đã sao chép báo cáo vào bảng tạm. Đường dẫn thư mục cá nhân, địa chỉ email và tên người dùng đã được lược bỏ ở mọi chỗ xuất hiện.
+
+en: The restore cannot start:
+vi: Không thể phục hồi lại:
+
+en: The restore could not be done. Everything was put back as it was.
+vi: Việc khôi phục không thể thực hiện được. Mọi thứ đã được đặt lại như cũ.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+vi: Đã hoàn tác lần khôi phục vào {0}. Các mục được thêm vào được chuyển đến khu cách ly trong 7 ngày, còn các mục đã bị thay thế được đưa về như cũ.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+vi: Quá trình khôi phục đã dừng nhưng không thể đưa {0} về vị trí cũ: {1} Sau khi khắc phục, hãy hoàn tác trong thẻ sao lưu.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+vi: Bạn sẽ không thể hoàn tác lần khôi phục đã tạo bản sao lưu này. Bản sao lưu sẽ bị xóa sau 7 ngày.
+
+en: The restore was cancelled. Nothing was changed.
+vi: Việc khôi phục đã bị hủy bỏ. Không có gì thay đổi cả.
+
+en: The restore was stopped. Everything was put back as it was.
+vi: Việc khôi phục đã chấm dứt. Mọi thứ đã được đặt lại như cũ.
+
+en: The restore's journal cannot be read.
+vi: Không thể đọc được nhật ký phục hồi.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+vi: Không tìm thấy các tệp đã giải nén nên không thể tiếp tục. Hãy hoàn tác rồi khôi phục lại.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+vi: Bản sao đã lưu của {0} bị hỏng nên không thể đưa về vị trí cũ. Không có thay đổi nào khác.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+vi: Bản sao đã lưu của {0} bị hỏng nên quá trình khôi phục đã dừng. Hãy hoàn tác để đưa mọi thứ về trạng thái ban đầu.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+vi: Phiên {0} đang mở trong Claude Code nên được giữ nguyên.
+
+en: The settings file and its newest 3 copies.
+vi: Tập tin thiết lập và 3 bản sao mới nhất.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+vi: Lối tắt của {0} không còn mở được gì vì ứng dụng đã được di chuyển. Chọn Sửa để tạo lại các lối tắt.
+
+en: The shortcuts this app made.
+vi: Các lối tắt do ứng dụng này tạo.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+vi: Các lối tắt sẽ mở bản ứng dụng này. Hãy cài ứng dụng trên máy này trong mục Giới thiệu để các lối tắt vẫn hoạt động nếu bạn di chuyển tệp.
+
+en: The sizes could not be measured.
+vi: Kích cỡ không thể đo được.
+
+en: The start-up clean-up could not finish: {0}
+vi: Việc dọn dẹp khởi động không thể hoàn tất: {0}
+
+en: The task was not started: little memory is free.
+vi: Không bắt đầu tác vụ vì còn quá ít bộ nhớ trống.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+vi: Các mục đã chọn sẽ chuyển vào khu cách ly. Bạn có thể hoàn tác trong vòng 7 ngày ở mục Giới thiệu.
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+vi: Bạn sẽ mất khả năng khôi phục những hồ sơ, phiên và mục đã dọn này: chúng sẽ bị xóa vĩnh viễn ngay bây giờ.
+
+en: The undo was not started.
+vi: Chưa bắt đầu hoàn tác.
+
+en: The undo was stopped.
+vi: Đã dừng hoàn tác.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+vi: Lần khôi phục chưa hoàn tất vào {0} đang chờ xử lý. Ứng dụng sẽ hỏi lại vào lần mở tiếp theo.
+
+en: The unfinished restore into {0} was finished.
+vi: Đã hoàn tất lần khôi phục còn dang dở vào {0}.
+
+en: The unfinished restore into {0} was not changed.
+vi: Lần khôi phục còn dang dở vào {0} được giữ nguyên.
+
+en: The unfinished restore into {0} was undone.
+vi: Đã hoàn tác lần khôi phục còn dang dở vào {0}.
+
+en: The version Claude uses now, and any version a session is pinned to.
+vi: Phiên bản Claude đang dùng và mọi phiên bản mà một phiên làm việc đã được ghim vào.
+
+en: There are no profiles to bring in.
+vi: Không có hồ sơ gì để đưa vào.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+vi: Không có hồ sơ Claude nào tên “{0}”. Mở Profile Manager for Claude để xem danh sách hồ sơ.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+vi: Không đủ dung lượng trống trên {0}. Bản sao lưu cần {1} nhưng chỉ còn trống {2}.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+vi: Những hồ sơ này được tạo bằng tập lệnh cũ. Hãy nhập chúng để xem tại đây và mở bằng các lối tắt mới. Không có gì bị di chuyển hoặc xóa.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+vi: Ứng dụng chưa nhận biết được cách phiên bản Claude này lưu dữ liệu. Để bảo vệ dữ liệu, ứng dụng đã tắt chức năng sao lưu, khôi phục và xóa.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+vi: Ứng dụng chưa nhận biết được cách phiên bản Claude này lưu dữ liệu. Để bảo vệ dữ liệu, ứng dụng đã tắt chức năng sao lưu, khôi phục, dọn dẹp và xóa. Hãy kiểm tra bản cập nhật cho ứng dụng này.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+vi: Ứng dụng này không biết Claude giữ tập tin của nó trên máy tính này như thế nào, vì vậy nó không thay đổi gì.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+vi: Ứng dụng đã được mở từ bên trong Claude nên Windows hiển thị cho ứng dụng một danh sách tệp khác.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+vi: Ứng dụng đã được mở từ bên trong Claude nên Windows hiển thị cho ứng dụng một danh sách tệp khác. Hãy mở lại ứng dụng đúng cách.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+vi: Ứng dụng đã được mở từ bên trong Claude nên Windows hiển thị cho ứng dụng một danh sách tệp khác. Hãy mở lại từ menu Bắt đầu hoặc từ lối tắt, rồi thêm lại hồ sơ.
+
+en: This backup is protected with a password.
+vi: Bản sao lưu này được bảo vệ bằng mật khẩu.
+
+en: This backup is protected with a password. Enter its password to open it.
+vi: Bản sao lưu được bảo vệ bằng mật khẩu. Hãy nhập mật khẩu để mở.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+vi: Bản sao lưu này sử dụng một kiểu bảo vệ mật khẩu phiên bản này không biết. Cập nhật ứng dụng để mở nó.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+vi: Bản sao lưu này được thực hiện bởi một phiên bản mới hơn của ứng dụng. Cập nhật ứng dụng để mở bản sao lưu này.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+vi: Bản sao lưu này không do ứng dụng này tạo trên máy này. Các thiết lập này có thể chạy chương trình trên máy bạn. Chỉ những thiết lập bạn đánh dấu mới được khôi phục.
+
+en: This check could not run: {0}
+vi: Không thể chạy phép kiểm tra này: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+vi: Thao tác này sẽ xóa vĩnh viễn {0}. Bạn không thể hoàn tác.
+
+en: This drive has little free space left.
+vi: Ổ đĩa này còn lại một ít không gian trống.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+vi: Ổ đĩa này dùng FAT32, không thể chứa một tập tin hơn 4 GB.
+
+en: This file is not a backup made by this app, or it is damaged.
+vi: Tập tin này không phải là bản sao lưu được tạo bởi ứng dụng này, hoặc nó bị hỏng.
+
+en: This file is not a backup made by this app.
+vi: Tập tin này không phải là bản sao lưu được tạo bởi ứng dụng này.
+
+en: This file is not a password-protected backup, or its start is damaged.
+vi: Tệp này không phải bản sao lưu được bảo vệ bằng mật khẩu hoặc phần đầu tệp đã bị hỏng.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+vi: Thư mục này nằm trên cùng ổ đĩa với dữ liệu Claude. Nếu ổ đĩa hỏng, bản sao lưu cũng sẽ mất.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+vi: Thư mục này đồng bộ lên đám mây (OneDrive, Dropbox hoặc Google Drive). Bản sao lưu cũng sẽ được tải lên đó. Hãy dùng mật khẩu nếu bạn cần bảo vệ nó.
+
+en: This item is on another drive than the app's data folder: {0}
+vi: Vật này nằm trên ổ đĩa khác so với thư mục dữ liệu của ứng dụng: {0}
+
+en: This password doesn't open the backup.
+vi: Mật khẩu này không mở được bản sao lưu.
+
+en: This profile has no Claude Code folder.
+vi: Hồ sơ này không có thư mục của Claude Code.
+
+en: This profile has no Claude desktop folder.
+vi: Hồ sơ này không có thư mục Claude Desktop.
+
+en: This profile name cannot be used. Choose another one.
+vi: Không thể dùng tên hồ sơ này. Chọn cái khác đi.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+vi: Hồ sơ này đã đăng nhập bằng {0}, tài khoản mà hồ sơ khác đang dùng. Cả hai sẽ hiển thị cùng các cuộc trò chuyện. Hãy đăng xuất khỏi Claude rồi đăng nhập bằng tài khoản còn lại.
+
+en: This restore has finished. Undo it from the list of finished restores.
+vi: Lần khôi phục này đã hoàn tất. Bạn có thể hoàn tác từ danh sách các lần khôi phục đã hoàn tất.
+
+en: This restore has not finished. Finish or undo it first.
+vi: Lần khôi phục này chưa hoàn tất. Hãy hoàn tất hoặc hoàn tác trước.
+
+en: This session is open in Claude Code right now. Close it there first.
+vi: Phiên này đang mở trong Claude Code. Hãy đóng phiên ở đó trước.
+
+en: Tick at least one part to delete.
+vi: Đánh dấu ít nhất một phần cần xoá.
+
+en: Title
+vi: Tựa
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+vi: Để thêm lối tắt của {0}, hãy chọn Tạo lại các lối tắt trên thẻ hồ sơ.
+
+en: Transcript
+vi: Bản ghi phiên
+
+en: Transcript missing
+vi: Thiếu bản ghi phiên
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+vi: Hai hồ sơ dự phòng sẽ được đưa vào {0}. Chọn một mục tiêu khác cho một trong số chúng.
+
+en: Type
+vi: Loại
+
+en: Type a full folder path, for example D:\Claude Backups.
+vi: Gõ đầy đủ đường dẫn thư mục, chẳng hạn D:\Claude Backups.
+
+en: Type a name for the new profile.
+vi: Gõ tên cho hồ sơ mới.
+
+en: Type a number of days from 1 to 3650.
+vi: Đánh máy một số ngày từ 1 đến 3650.
+
+en: Type the password again
+vi: Gõ lại mật khẩu
+
+en: Type {0} to confirm:
+vi: Nhập {0} để xác nhận:
+
+en: Type {0} to delete them for good.
+vi: Nhập {0} để xóa các mục này vĩnh viễn.
+
+en: Undid the restore into {0}.
+vi: Đã hoàn tác lần khôi phục vào {0}.
+
+en: Undo
+vi: Hoàn tác
+
+en: Undo completes it, so everything is as it was before the restore.
+vi: Chọn Hoàn tác để hoàn tất việc đưa mọi thứ về trạng thái trước khi khôi phục.
+
+en: Undo history
+vi: Lịch sử hoàn tác
+
+en: Undo history (Claude Code's file history)
+vi: Lịch sử hoàn tác (lịch sử tệp của Claude Code)
+
+en: Undo history (Claude Code's file history) · {0}
+vi: Lịch sử hoàn tác (lịch sử tệp của Claude Code) · {0}
+
+en: Undo history of the last days.
+vi: Lịch sử hoàn tác trong những ngày gần đây.
+
+en: Undo restore
+vi: Hoàn tác khôi phục
+
+en: Undo the restore
+vi: Hoàn tác khôi phục
+
+en: Undo the restore that made {0}
+vi: Hoàn tác lần khôi phục đã tạo {0}
+
+en: Undo: {0}
+vi: Hoàn tác: {0}
+
+en: Undoing
+vi: Đang hoàn tác
+
+en: Undoing the restore
+vi: Đang hoàn tác lần khôi phục
+
+en: Undoing the restore into {0}
+vi: Đang hoàn tác lần khôi phục vào {0}
+
+en: Undone restore into {0}
+vi: Đã hoàn tác lần khôi phục vào {0}
+
+en: Unknown profiles
+vi: Không rõ hồ sơ
+
+en: Unpack
+vi: Giải nén
+
+en: Unpack a file from another PC
+vi: Giải nén tệp từ máy khác
+
+en: Unpack the file, choose where your project folders are, then sign in.
+vi: Giải nén tệp, chỉ định vị trí các thư mục dự án rồi đăng nhập.
+
+en: Unpacking the backup
+vi: Đang giải nén bản sao lưu
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+vi: Việc gửi các tin nhắn còn chờ và các tác vụ Code hoặc Cowork đang chạy trong hồ sơ này sẽ dừng lại.
+
+en: Use a password for backups (recommended)
+vi: Đặt mật khẩu cho bản sao lưu (khuyên dùng)
+
+en: Use at most 40 characters.
+vi: Dùng tối đa 40 ký tự.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+vi: Chỉ dùng chữ cái, chữ số, dấu cách, dấu - và dấu _. Tên phải bắt đầu bằng chữ cái hoặc chữ số.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+vi: Dùng nhiều tài khoản Claude song song, sao lưu các phiên và chuyển chúng sang máy khác.
+
+en: Use the one in the backup
+vi: Dùng bản trong tệp sao lưu
+
+en: Wait until the running task finishes, then change the language.
+vi: Đợi đến khi nhiệm vụ hoàn thành, sau đó thay đổi ngôn ngữ.
+
+en: Waiting for sign-in…
+vi: Đang chờ đăng nhập…
+
+en: Was:
+vi: Đã:
+
+en: Welcome
+vi: Chào mừng
+
+en: Welcome to Profile Manager for Claude
+vi: Chào mừng đến với Profile Manager for Claude
+
+en: What Claude uses on this PC
+vi: Những gì Claude sử dụng cho máy tính này
+
+en: What doesn't move
+vi: Dữ liệu không chuyển
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+vi: Các mục sẽ được sao lưu và dung lượng tương ứng. Bộ nhớ đệm, chương trình và máy ảo Cowork luôn bị loại trừ vì Claude sẽ tải lại khi cần.
+
+en: What moves
+vi: Dữ liệu sẽ chuyển
+
+en: What to keep
+vi: Dữ liệu giữ lại
+
+en: What's inside
+vi: Bên trong có gì?
+
+en: Where Claude keeps each profile
+vi: Nơi Claude giữ mỗi hồ sơ
+
+en: Where is {0} on this PC?
+vi: {0} trên máy tính này đâu?
+
+en: Where it goes
+vi: Nó đi đâu?
+
+en: Where it is
+vi: Nó ở đâu?
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+vi: Windows giữ một hồ sơ với tên này bên trong thư mục gói của Claude. Chọn tên khác đi.
+
+en: Windows keeps this profile inside Claude's package folder
+vi: Windows giữ hồ sơ này bên trong thư mục gói của Claude
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+vi: Windows lưu {0} trong thư mục gói của Claude. Gỡ cài đặt Claude sẽ xóa dữ liệu này. Hãy sao lưu ngay. Một phiên bản sau sẽ cho phép chuyển dữ liệu ra ngoài.
+
+en: YOUR CALL
+vi: BẠN QUYẾT ĐỊNH
+
+en: You decide: each says what you keep and what you lose.
+vi: Bạn quyết định: mỗi mục nêu rõ dữ liệu nào được giữ và dữ liệu nào sẽ mất.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+vi: Bạn có một hồ sơ. Hãy thêm hồ sơ khác để dùng song song tài khoản Claude thứ hai.
+
+en: You keep
+vi: Dữ liệu được giữ lại
+
+en: You lose
+vi: Dữ liệu sẽ mất
+
+en: Your Code sessions and their history
+vi: Các phiên Code và lịch sử của chúng
+
+en: Your call
+vi: Bạn quyết định
+
+en: Your chats, sessions, settings and sign-in.
+vi: Các cuộc trò chuyện, phiên, cài đặt và dữ liệu đăng nhập của bạn.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+vi: Tổ chức của bạn quy định Claude Code lưu phiên trong {0} ngày. Ứng dụng này không thể thay đổi thời hạn đó.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+vi: Tổ chức của bạn quy định thời hạn Claude Code lưu phiên. Ứng dụng này không thể thay đổi thời hạn đó.
+
+en: Your profiles are ready.
+vi: Các hồ sơ của bạn đã sẵn sàng.
+
+en: Your profiles as they are now.
+vi: Các hồ sơ của bạn ở trạng thái hiện tại.
+
+en: Your project folders: copy them yourself
+vi: Thư mục dự án của bạn: Hãy tự sao chép chúng
+
+en: Your sessions, settings, skills and sign-in.
+vi: Các phiên, cài đặt, kỹ năng và dữ liệu đăng nhập của bạn.
+
+en: Your sign-in: you sign in again on the new PC
+vi: Dữ liệu đăng nhập: bạn cần đăng nhập lại trên máy mới
+
+en: a file that is never cleaned
+vi: tệp không bao giờ được dọn
+
+en: a name Windows cannot use
+vi: tên không dùng được trên Windows
+
+en: a shortcut that is not ours
+vi: lối tắt không do ứng dụng này tạo
+
+en: a top-level folder
+vi: một thư mục cấp cao
+
+en: an existing transcript is never overwritten
+vi: bản ghi cuộc trò chuyện hiện có không bao giờ bị ghi đè
+
+en: app data skipped
+vi: đã bỏ qua dữ liệu ứng dụng
+
+en: app temp
+vi: tệp tạm của ứng dụng
+
+en: browser storage
+vi: dữ liệu lưu trữ của trình duyệt
+
+en: build or tool settings in the Cowork folder
+vi: cài đặt biên dịch hoặc cài đặt công cụ trong thư mục Cowork
+
+en: cache
+vi: bộ nhớ đệm
+
+en: caches and logs
+vi: bộ nhớ đệm và nhật ký
+
+en: credential helper
+vi: trình quản lý thông tin xác thực
+
+en: days
+vi: ngày
+
+en: empty path
+vi: đường dẫn trống
+
+en: environment variables
+vi: biến môi trường
+
+en: file of a kind that may run programs, in the Cowork folder
+vi: Tập tin của một loại có thể chạy chương trình, trong thư mục Cowork
+
+en: file suggestion
+vi: Đề nghị tập tin
+
+en: files in the Cowork folder are only added, never replaced
+vi: chỉ thêm tệp vào thư mục Cowork, không bao giờ thay thế tệp có sẵn
+
+en: folder trust
+vi: Tin tưởng thư mục
+
+en: global state copies
+vi: bản sao trạng thái toàn cục
+
+en: hidden or settings file in the Cowork folder
+vi: tệp ẩn hoặc tệp cài đặt trong thư mục Cowork
+
+en: hook
+vi: móc sự kiện
+
+en: hook file
+vi: tệp tin móc sự kiện
+
+en: identity
+vi: nhận diện
+
+en: installer
+vi: trình cài đặt
+
+en: invalid path
+vi: đường dẫn không hợp lệ
+
+en: just now
+vi: vừa xong
+
+en: locks
+vi: Khoá tập tin
+
+en: measuring…
+vi: đo…
+
+en: missing
+vi: Thiếu
+
+en: no backup yet
+vi: chưa sao lưu
+
+en: none running
+vi: không có phiên chạy
+
+en: not a file the app may write
+vi: không phải tập tin ứng dụng có khả năng ghi
+
+en: not a new profile's folder
+vi: không phải thư mục hồ sơ mới
+
+en: not a place a restore writes to
+vi: nơi quá trình khôi phục không được phép ghi
+
+en: not a registered cleanup item
+vi: không phải một mục dọn dẹp đã đăng ký
+
+en: not in the allow-list
+vi: không có trong danh sách cho phép
+
+en: not one of the chosen sessions
+vi: không phải là một trong những phiên chạy đã chọn
+
+en: not part of an extra profile
+vi: không phải là một phần của hồ sơ thêm
+
+en: not the app's install folder
+vi: không phải là thư mục cài đặt ứng dụng
+
+en: on this PC
+vi: Trên máy tính này
+
+en: path contains ..
+vi: đường dẫn chứa ..
+
+en: permission mode
+vi: chế độ quyền hạn
+
+en: permission rule
+vi: quy tắc cho phép
+
+en: plugin
+vi: bổ sung
+
+en: plugin file
+vi: Tập tin bổ sung
+
+en: program files of Windows apps
+vi: tệp chương trình của ứng dụng Windows
+
+en: programs and VM
+vi: chương trình và máy ảo
+
+en: reached through a link
+vi: đạt qua liên kết
+
+en: refused
+vi: Từ chối
+
+en: scheduled task
+vi: tác vụ theo lịch
+
+en: scheduled tasks
+vi: các tác vụ theo lịch
+
+en: settings file that cannot be checked
+vi: Tập tin thiết lập không thể kiểm tra
+
+en: sign-in
+vi: đăng nhập
+
+en: sign-in data is never cleaned
+vi: dữ liệu đăng nhập không bao giờ bị xóa khi dọn dẹp
+
+en: skill, agent or command that runs programs
+vi: kỹ năng, tác tử hoặc lệnh chạy chương trình
+
+en: skill, agent or command with settings beyond name and description
+vi: kỹ năng, tác tử hoặc lệnh có cài đặt ngoài tên và mô tả
+
+en: status line
+vi: dòng trạng thái
+
+en: text in an encoding that was not checked
+vi: văn bản trong bộ mã chưa được kiểm tra
+
+en: the Cowork folder has no place on this PC
+vi: thư mục Cowork chưa có vị trí trên máy này
+
+en: the main profile
+vi: hồ sơ chính
+
+en: the main profile is never deleted
+vi: hồ sơ chính không bao giờ bị xóa
+
+en: the main profile's folder is never moved
+vi: thư mục hồ sơ chính không bao giờ bị di chuyển
+
+en: the session "{0}"
+vi: phiên chạy "{0}"
+
+en: too big to read its projects map
+vi: Quá lớn để đọc bản đồ dự án của nó
+
+en: two files of the backup go to the same place
+vi: hai tập tin của bản sao lưu đi đến cùng một nơi
+
+en: undo history (not ticked)
+vi: lịch sử hoàn tác (không được chọn)
+
+en: unknown intent
+vi: ý định không rõ
+
+en: up to {0}
+vi: tối đa {0}
+
+en: use this folder
+vi: sử dụng thư mục này
+
+en: version unknown
+vi: phiên bản không rõ
+
+en: yesterday
+vi: hôm qua
+
+en: {0} GB
+vi: =
+
+en: {0} GB free on {1}
+vi: Còn trống {0} GB trên {1}
+
+en: {0} KB
+vi: =
+
+en: {0} MB
+vi: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+vi: {0} đã có và không phải là tập tin phục hồi, vì vậy việc phục hồi đã dừng lại ở đó.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+vi: Không thể đọc được {0}. Kết nối ổ đĩa, hoặc chọn thư mục khác.
+
+en: {0} cannot be read. Is the drive connected?
+vi: Không thể đọc được {0}. Ổ cứng có kết nối không?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+vi: Không thể dùng {0} làm thư mục dự án. Hãy chọn một thư mục trên ổ đĩa của máy này.
+
+en: {0} could not be removed: {1}
+vi: Không thể gỡ bỏ {0}: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+vi: Có {0} mục đã xóa được giữ lại để có thể hoàn tác. Các mục này sẽ bị xóa vĩnh viễn và không thể khôi phục. Nhập {0} để tiếp tục.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+vi: {0} tập tin trong bản sao lưu bị hư hại, vì vậy không có gì được phục hồi.
+
+en: {0} free on {1}
+vi: Còn trống {0} trên {1}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+vi: {0} đang được khôi phục. Đợi đến khi khôi phục xong, rồi mở lại.
+
+en: {0} is damaged: {1}
+vi: {0} bị hư hại: {1}
+
+en: {0} is missing, so the restore cannot go on.
+vi: {0} đã mất tích, vì vậy việc khôi phục không thể tiếp tục.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+vi: {0} nằm trên ổ đĩa khác với thư mục dữ liệu của ứng dụng nên không thể đưa vào khu cách ly. Không có thay đổi nào khác.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+vi: {0} nằm trên ổ đĩa khác với thư mục dữ liệu của ứng dụng nên không thể đưa vào khu cách ly. Không có dữ liệu nào thay đổi.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+vi: {0} nằm trên ổ đĩa khác với dữ liệu của ứng dụng nên không thể giữ lại để hoàn tác. Phiên đó đã được giữ nguyên.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+vi: {0} đang mở. Hãy đóng để sao lưu cả các phiên và cài đặt Cowork.
+
+en: {0} restored
+vi: Đã phục hồi {0}
+
+en: {0} running
+vi: Đang chạy {0}
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+vi: Có {0} phiên đã quá thời hạn lưu của Claude nên Claude sẽ sớm xóa chúng sau khi khôi phục.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+vi: Có {0} phiên của {1} được lưu vào thư mục Claude Code chính, có thể do một bản cập nhật Claude. Hồ sơ không thể mở các phiên này. Nút Sửa sao chép chúng vào thư mục riêng của hồ sơ và giữ nguyên bản gốc.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+vi: Claude sẽ xóa {0} phiên của {1} trong vòng 7 ngày. Nút Giữ lâu hơn tăng thời hạn lưu phiên cho các hồ sơ đó.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+vi: {0} phiên chạy hoặc tập tin tồn tại trên máy tính này và trong bản sao lưu, với nội dung khác nhau.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+vi: Claude sẽ xóa {0} phiên trong vòng 7 ngày. Hãy sao lưu các phiên này.
+
+en: {0} skipped.
+vi: {0} bỏ qua.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+vi: {0} dùng FAT32, không thể chứa tệp lớn hơn 4 GB. Bản sao lưu này là một tệp có thể lớn tới {1}. Hãy chọn ổ đĩa định dạng NTFS hoặc exFAT.
+
+en: {0} was deleted.
+vi: {0} đã bị xóa.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+vi: Đã đưa {0} vào khu cách ly. Bạn có thể hoàn tác trong mục Giới thiệu trong vòng 7 ngày.
+
+en: {0} · {1}
+vi: =
+
+en: {0} · {1} · {2}
+vi: =
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+vi: {0} · {1}. Lệnh khởi chạy (bí danh thực thi ứng dụng) đang tắt nên hồ sơ không thể mở ứng dụng. Hãy bật trong Cài đặt > Ứng dụng > Cài đặt ứng dụng nâng cao > Bí danh thực thi ứng dụng.
+
+en: {0} → a new profile, {1}
+vi: {0} → hồ sơ mới, {1}
+
+en: {0} → added to {1}
+vi: {0} → thêm vào {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+vi: {0} → thay thế {1} (bản sao lưu tự động của {1} sẽ được giữ 7 ngày)
+
+en: {0}/s
+vi: =
+
+en: {0}: {1}
+vi: =
+
+en: {0}: {1} sessions in {2} projects
+vi: {0}: {1} phiên trong {2} dự án
+
+en: {0}: {1}.
+vi: =
+
+en: ✓ {0} selected
+vi: ✓ {0} Đã chọn
+
+en: About {0} minutes left
+vi: Còn khoảng {0} phút | Còn khoảng {0} phút
+
+en: Claude deletes this in {0} days
+vi: Claude sẽ xóa mục này sau {0} ngày | Claude sẽ xóa mục này sau {0} ngày
+
+en: Found {0} profiles.
+vi: Đã tìm thấy {0} hồ sơ. | Đã tìm thấy {0} hồ sơ.
+
+en: {0} days ago
+vi: {0} ngày trước | {0} ngày trước
+
+en: {0} files
+vi: {0} tệp | {0} tệp
+
+en: {0} files changed since the restore go to the quarantine too.
+vi: {0} tệp đã thay đổi kể từ khi khôi phục cũng sẽ được đưa vào khu cách ly. | {0} tệp đã thay đổi kể từ khi khôi phục cũng sẽ được đưa vào khu cách ly.
+
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+vi: {0} tệp đã thay đổi kể từ đó. Nếu hoàn tác, các tệp này sẽ được đưa vào khu cách ly cùng với các tệp còn lại. | {0} tệp đã thay đổi kể từ đó. Nếu hoàn tác, các tệp này sẽ được đưa vào khu cách ly cùng với các tệp còn lại.
+
+en: {0} folders are left over from deleted profiles.
+vi: Còn {0} thư mục từ các hồ sơ đã xóa. | Còn {0} thư mục từ các hồ sơ đã xóa.
+
+en: {0} hours ago
+vi: {0} giờ trước | {0} giờ trước
+
+en: {0} minutes ago
+vi: {0} phút trước | {0} phút trước
+
+en: {0} sessions
+vi: {0} phiên | {0} phiên
+
+en: {0} things need attention.
+vi: Có {0} mục cần xem xét. | Có {0} mục cần xem xét.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+vi: Một lần khôi phục chưa hoàn tất. Hãy mở ứng dụng, hoàn tất hoặc hoàn tác lần khôi phục rồi mới gỡ cài đặt.
+
+en: A task is running. Wait until it finishes, then uninstall.
+vi: Một tác vụ đang chạy. Hãy đợi tác vụ hoàn tất rồi gỡ cài đặt.
+
+en: Activity history
+vi: Lịch sử hoạt động
+
+en: Brought back: {0}
+vi: Đã khôi phục: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+vi: Các cuộc trò chuyện được lưu trực tuyến trong tài khoản Claude và hiển thị ở mọi hồ sơ đăng nhập vào tài khoản đó. Để lưu bản sao trên máy này, hãy dùng chức năng xuất chính thức của Claude.
+
+en: Check for updates
+vi: Kiểm tra bản cập nhật
+
+en: Check for updates once a day
+vi: Kiểm tra cập nhật mỗi ngày một lần
+
+en: Checking for updates…
+vi: Đang kiểm tra cập nhật…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+vi: Claude tự quản lý máy ảo Cowork và có thể cần dùng lại nên ứng dụng này giữ nguyên máy ảo.
+
+en: Could not check for updates: {0}
+vi: Không thể kiểm tra bản cập nhật: {0}
+
+en: Delete them
+vi: Xóa các mục này
+
+en: Delete them for good
+vi: Xóa vĩnh viễn các mục này
+
+en: Deleted items and automatic backups
+vi: Các mục đã xóa và bản sao lưu tự động
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+vi: Hồ sơ, phiên đã xóa và một số mục đã dọn sẽ được giữ ở đây 7 ngày rồi bị xóa vĩnh viễn.
+
+en: Downloading the update…
+vi: Đang tải về bản cập nhật…
+
+en: Downloading the update… {0}%
+vi: Đang tải về bản cập nhật... {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+vi: Mỗi hồ sơ chạy Claude riêng và đăng nhập độc lập. Hãy đăng nhập một lần bằng tài khoản cần dùng cho hồ sơ. Hồ sơ sẽ giữ trạng thái đăng nhập sau đó.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+vi: Phần mềm tự do và mã nguồn mở theo GNU General Public License v3 (chỉ phiên bản 3), với các điều khoản bổ sung (mục 7). “Claude” là nhãn hiệu của Anthropic.
+
+en: GitHub did not say which release is the latest.
+vi: GitHub không nói việc phát hành nào là mới nhất.
+
+en: Install on this PC
+vi: Cài đặt trên PC này
+
+en: Installed for your user in {0}.
+vi: Đã cài đặt cho tài khoản người dùng của bạn tại {0}.
+
+en: Installed in {0}.
+vi: Cài đặt vào {0}.
+
+en: Installing is for Windows only.
+vi: Cài đặt chỉ cho Windows.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+vi: Không ai có thể mở được bản dự phòng đó, kể cả ứng dụng này. Làm một bản dự phòng mới và giữ mật khẩu ở một nơi an toàn.
+
+en: Nothing has happened yet.
+vi: Chưa có gì xảy ra cả.
+
+en: Nothing is kept for undo.
+vi: Không giữ lại mục nào để hoàn tác.
+
+en: Open the log folder
+vi: Mở thư mục nhật ký
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+vi: Profile Manager for Claude vẫn đang mở. Hãy đóng ứng dụng rồi thử gỡ cài đặt lại.
+
+en: Profile Manager for Claude was removed.
+vi: Đã gỡ cài đặt Profile Manager for Claude.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+vi: Gỡ cài đặt Profile Manager for Claude khỏi máy này? Các hồ sơ và dữ liệu Claude của bạn sẽ được giữ lại.
+
+en: Remove them
+vi: Gỡ bỏ chúng
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+vi: Chạy từ {0}. Cài đặt nó để các phím tắt tiếp tục hoạt động khi bạn di chuyển hay xoá tập tin đã tải về.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+vi: Ứng dụng đang giữ {0} dữ liệu đã xóa để có thể hoàn tác và {1} bản sao lưu tự động. Bạn muốn giữ lại hay xóa vĩnh viễn?
+
+en: The download does not match its SHA-256, so it was deleted.
+vi: Tệp đã tải xuống không khớp với mã SHA-256 nên đã bị xóa.
+
+en: The download is larger than 200 MB.
+vi: Việc tải về lớn hơn 200 MB.
+
+en: The download is not on GitHub.
+vi: Việc tải về không có trên GitHub.
+
+en: The download is smaller than 1 MB.
+vi: Việc tải về nhỏ hơn 1 MB.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+vi: Tệp tải xuống của phiên bản {0} có kích thước khác dự kiến nên không được sử dụng.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+vi: Phiên bản {0} không có trên GitHub, vì thế nó không được sử dụng.
+
+en: The downloaded file is not version {0}, so it was deleted.
+vi: Tập tin đã tải về không phải phiên bản {0}, vì vậy nó đã bị xóa.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+vi: Lối tắt của hồ sơ (“Claude <tên>”) mở Claude qua ứng dụng này và sẽ ngừng hoạt động sau khi gỡ ứng dụng. Bạn có muốn xóa cả các lối tắt không?
+
+en: The update could not be downloaded.
+vi: Không thể tải về bản cập nhật.
+
+en: The update could not be downloaded: {0}
+vi: Không thể tải xuống bản cập nhật: {0}
+
+en: The update could not be installed: {0}
+vi: Không thể cài bản cập nhật: {0}
+
+en: The update feed must be an https address or a file on this PC.
+vi: Nguồn tin cập nhật phải là một địa chỉ https hoặc một tập tin trên máy tính này.
+
+en: The update installs when the running task or restore has finished. Try again then.
+vi: Có thể cài bản cập nhật sau khi tác vụ hoặc quá trình khôi phục đang chạy hoàn tất. Hãy thử lại khi đó.
+
+en: This copy was built on this PC, so it does not update itself.
+vi: Bản này được biên dịch trên máy này nên không tự cập nhật.
+
+en: Type the number shown.
+vi: Hãy gõ số này.
+
+en: Uninstall
+vi: Gỡ cài đặt
+
+en: Uninstall Profile Manager for Claude
+vi: Gỡ cài đặt Profile Manager for Claude
+
+en: Uninstall…
+vi: Gỡ cài đặt…
+
+en: Unofficial – not made by Anthropic.
+vi: Không chính thức — không phải do Anthropic.
+
+en: Update now
+vi: Cập nhật bây giờ
+
+en: Updated to version {0}.
+vi: Đã cập nhật lên phiên bản {0}.
+
+en: Updates
+vi: Cập nhật
+
+en: Version {0}
+vi: Phiên bản {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+vi: Phiên bản {0} không có SHA-256 nên nó không được dùng.
+
+en: Version {0} is available.
+vi: Phiên bản {0} có sẵn.
+
+en: What if I forget a backup's password?
+vi: Nếu quên mật khẩu của bản sao lưu thì sao?
+
+en: Where are my Chat conversations?
+vi: Các cuộc trò chuyện của tôi được lưu ở đâu?
+
+en: Why can't the Cowork VM be deleted here?
+vi: Vì sao không thể xóa máy ảo Cowork ở đây?
+
+en: Why do all profiles share one taskbar icon?
+vi: Tại sao mọi hồ sơ đều có chung một biểu tượng thanh tác vụ?
+
+en: Why must I sign in again in a new profile?
+vi: Vì sao tôi phải đăng nhập lại trong hồ sơ mới?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+vi: Windows nhóm các cửa sổ của cùng một chương trình. Mọi hồ sơ đều chạy cùng ứng dụng Claude nên dùng chung nút trên thanh tác vụ.
+
+en: You have the latest version.
+vi: Bạn đang dùng phiên bản mới nhất.
+
+en: Your profiles and Claude's data are still there.
+vi: Các hồ sơ và dữ liệu Claude của bạn vẫn được giữ nguyên.
+
+en: {0}  ·  {1}
+vi: =
+
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+vi: {0} mục sẽ bị xóa vĩnh viễn và không thể khôi phục. Nhập {0} để xác nhận. | {0} mục sẽ bị xóa vĩnh viễn và không thể khôi phục. Nhập {0} để xác nhận.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+vi: Bản sao lưu này giữ cả dữ liệu đăng nhập nên khi khôi phục trên máy này, bạn không cần đăng nhập lại. Bản sao bắt buộc có mật khẩu và chỉ dùng được trên máy này.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+vi: Một mật khẩu bảo vệ tập tin sao lưu. Không ai có thể mở nó mà không có mật khẩu, ngay cả ứng dụng này.
+
+en: About
+vi: Giới thiệu
+
+en: BACKUP
+vi: SAO LƯU
+
+en: Back up before big changes
+vi: Sao lưu trước khi thay đổi lớn
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+vi: Trước khi xóa hồ sơ hoặc chuyển sang máy mới, hãy tạo bản sao lưu trong thẻ Sao lưu và chuyển. Lưu bản sao ở ổ đĩa khác với ổ đĩa cài Windows.
+
+en: Can I undo a delete or a clean up?
+vi: Tôi có thể hoàn tác việc xóa hoặc dọn dẹp không?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+vi: Claude sẽ xóa các phiên cục bộ cũ sau một thời gian. Thẻ Phiên đánh dấu các phiên sắp bị xóa để bạn có thể sao lưu trước.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+vi: Claude lưu bộ nhớ đệm, nhật ký và các phiên bản cũ. Thẻ Dọn dẹp đo dung lượng các mục này và chỉ dọn những mục bạn chọn.
+
+en: Click a question to see the answer.
+vi: Bấm vào một câu hỏi để xem câu trả lời.
+
+en: Close Claude before you change a profile
+vi: Đóng Claude trước khi bạn thay đổi hồ sơ
+
+en: Could not open the user guide: {0}
+vi: Không thể mở hướng dẫn người dùng: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+vi: Hồ sơ và phiên đã xóa được giữ 7 ngày trong phần mục đã xóa được giữ lại để hoàn tác. Bạn có thể khôi phục chúng trong thời gian này.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+vi: Trong mục Giới thiệu, hồ sơ, phiên đã xóa và một số mục đã dọn được giữ lại 7 ngày. Chọn Hoàn tác để khôi phục. Bộ nhớ đệm, nhật ký và tệp tạm bị xóa ngay.
+
+en: Does the app read my chats or send my data anywhere?
+vi: Ứng dụng này có đọc các cuộc trò chuyện của tôi hay gửi dữ liệu của tôi đi đâu không?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+vi: Mỗi hồ sơ có lối tắt “Claude <tên>” trên màn hình nền và trong menu Bắt đầu. Mở Claude bằng cách khác sẽ mở hồ sơ chính.
+
+en: Free space in Clean up
+vi: Giải phóng dung lượng trong thẻ Dọn dẹp
+
+en: Frequently asked questions
+vi: Câu hỏi thường gặp
+
+en: How Profile Manager for Claude keeps you safe
+vi: Cách Profile Manager for Claude bảo vệ dữ liệu của bạn
+
+en: How do I add a profile?
+vi: Làm thế nào để tôi thêm vào một hồ sơ?
+
+en: How do I continue a session?
+vi: Làm thế nào để tiếp tục một phiên?
+
+en: How do I find a session?
+vi: Làm thế nào để tìm một phiên?
+
+en: How do I move my profiles to a new PC?
+vi: Làm thế nào để chuyển hồ sơ của tôi sang máy tính mới?
+
+en: How do I remove the app?
+vi: Làm thế nào để gỡ bỏ ứng dụng?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+vi: Nếu đã cài ứng dụng, hãy chọn “Gỡ cài đặt…” trong mục Giới thiệu hoặc vào Cài đặt > Ứng dụng của Windows. Nếu chưa cài, chỉ cần xóa tệp đã tải. Các hồ sơ và dữ liệu Claude vẫn được giữ nguyên trong cả hai trường hợp.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+vi: Cài đặt, danh sách hồ sơ, lịch sử hoạt động và các mục đã xóa được giữ để hoàn tác nằm trong %LOCALAPPDATA%\ClaudeProfileManager. Bản sao lưu nằm trong thư mục bạn chọn.
+
+en: It does not change a profile's data while its Claude is open.
+vi: Nó không thay đổi dữ liệu của một hồ sơ trong khi Claude của nó được mở.
+
+en: It never deletes or moves the main profile's folders.
+vi: Ứng dụng không bao giờ xóa hoặc di chuyển các thư mục của hồ sơ chính.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+vi: Ứng dụng không bao giờ đọc mã thông báo đăng nhập hoặc mật khẩu của bạn. Chỉ bản sao đầy đủ cho máy này mới chứa dữ liệu đăng nhập và bắt buộc phải có mật khẩu.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+vi: Ứng dụng đọc tệp phiên trên máy này để hiển thị tiêu đề và dung lượng. Ứng dụng không bao giờ đọc mã thông báo đăng nhập hay gửi dữ liệu đi. Ứng dụng chỉ kiểm tra xem có phiên bản mới hay không và bạn có thể tắt chức năng này.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+vi: Ứng dụng không gửi thông tin nào về bạn hoặc máy của bạn. Ứng dụng chỉ kiểm tra trên GitHub xem có phiên bản mới hay không. Bạn có thể tắt việc kiểm tra trong mục Giới thiệu.
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+vi: Claude của hồ sơ này chưa đăng nhập. Hãy mở bằng lối tắt của hồ sơ rồi đăng nhập.
+
+en: Keep backup passwords safe
+vi: Giữ mật khẩu sao lưu an toàn
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+vi: Hầu hết các thay đổi cần đợi đến khi Claude của hồ sơ đã đóng. Ứng dụng có nút Đóng.
+
+en: No questions match your search.
+vi: Không có câu hỏi nào khớp với tìm kiếm của bạn.
+
+en: Nothing changes until you confirm.
+vi: Sẽ không có gì thay đổi cho đến khi bạn xác nhận.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+vi: Trong thẻ Sao lưu và chuyển, chọn “Chuyển sang máy khác”, rồi chọn “Đóng gói”. Sao chép tệp sang máy mới, cài Claude và ứng dụng này trên đó rồi chọn “Giải nén”. Sau đó đăng nhập lại vào từng hồ sơ.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+vi: Trong thẻ Hồ sơ, chọn “Thêm hồ sơ”, đặt tên và làm theo các bước. Đăng nhập bằng tài khoản bạn muốn dùng cho hồ sơ. Ứng dụng sẽ tạo lối tắt trên màn hình nền và trong menu Bắt đầu.
+
+en: Open each profile from its shortcut
+vi: Mở từng hồ sơ bằng lối tắt riêng
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+vi: Trong thẻ Phiên, nhập một phần tiêu đề hoặc tên thư mục vào ô tìm kiếm tiêu đề và thư mục. Các danh sách bên cạnh cho phép lọc theo hồ sơ, dự án hoặc loại phiên.
+
+en: Read the user guide
+vi: Đọc hướng dẫn người dùng
+
+en: SAFETY
+vi: BẢO VỆ
+
+en: SPACE
+vi: DUNG LƯỢNG
+
+en: Save sessions before Claude deletes them
+vi: Lưu các phiên chạy trước khi Claude xoá chúng
+
+en: Search the questions
+vi: Tìm câu hỏi
+
+en: Search the questions, for example "backup"
+vi: Tìm câu hỏi, ví dụ “sao lưu”
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+vi: Chọn phiên trong thẻ Phiên. Đối với phiên tạo từ thẻ Code, chọn “Mở trong Claude”, hoặc chọn “Tiếp tục trong terminal”.
+
+en: Simple habits that keep your profiles and sessions safe.
+vi: Những thói quen đơn giản giúp bảo vệ hồ sơ và phiên của bạn.
+
+en: Tips
+vi: Mẹo
+
+en: What does "Full copy for this PC" mean?
+vi: “Bản sao đầy đủ cho máy này” nghĩa là gì?
+
+en: Where does the app keep its own files?
+vi: Ứng dụng này giữ tập tin của chính nó ở đâu?
+
+en: Why does a profile say "Not signed in"?
+vi: Vì sao hồ sơ hiển thị “Chưa đăng nhập”?
+
+en: Tips & FAQ
+vi: Mẹo và câu hỏi thường gặp
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+vi: Mục này sẽ được đưa vào khu cách ly. Bạn có 7 ngày để hoàn tác trong phần Giới thiệu.
+
+en: Close Claude and the Claude Code sessions of {0} first.
+vi: Hãy đóng Claude và các phiên Claude Code của {0} trước.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+vi: Thao tác hoàn tác sẽ xóa hồ sơ mới và giữ các thư mục của hồ sơ trong khu cách ly 7 ngày.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+vi: Khi hoàn tác, ứng dụng sẽ chuyển các thư mục hồ sơ hiện tại vào khu cách ly rồi khôi phục từ bản sao lưu tự động.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+vi: Khi hoàn tác, ứng dụng chuyển {0} tệp đã khôi phục còn lại vào khu cách ly, đưa {1} tệp đã bị thay thế về như cũ và đảo ngược các thay đổi cài đặt có liên quan.
+
+en: Last checked: {0}
+vi: Kiểm tra lần cuối: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+vi: Bản cập nhật Windows tải từ GitHub Releases được đối chiếu với mã SHA256 và số phiên bản.
+
+en: Made by Philip Droubi
+vi: Do Philip Droubi tạo ra
+
+en: Portfolio
+vi: Hồ sơ năng lực
+
+en: Philip Droubi | Software Engineer
+vi: Philip Droubi | Kỹ sư phần mềm
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+vi: Kỹ sư phần mềm. Kết nối với Philip Droubi trên LinkedIn.
+
+en: Open chat folder
+vi: Mở thư mục trò chuyện

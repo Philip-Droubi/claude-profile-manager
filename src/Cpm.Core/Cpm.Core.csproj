@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Cpm.Core</RootNamespace>
+    <AssemblyName>Cpm.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- tests may derive backup keys with fewer rounds (CpmCrypto.EncryptTo with iterations) -->
+    <InternalsVisibleTo Include="Cpm.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="$(SystemManagementVersion)" />
+  </ItemGroup>
+</Project>

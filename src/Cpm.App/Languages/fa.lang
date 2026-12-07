@@ -1,0 +1,2984 @@
+# Profile Manager for Claude - Persian. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "fa:" line under it is its translation. "=" keeps the English.
+@name = فارسی
+@rtl = yes
+
+en: (untitled)
+fa: (بدون عنوان)
+
+en: 0 KB
+fa: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+fa: اگر لازم شود Windows دوباره نصب شود، درایوی غیر از درایو Windows نسخه‌های پشتیبان را امن نگه می‌دارد.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+fa: پشتیبان‌گیری از یکی از فایل‌های جلسه {0} ممکن نشد، پس جلسه دست‌نخورده باقی ماند.
+
+en: A full copy holds your sign-in, so it needs a password.
+fa: نسخه کامل اطلاعات ورود شما را در خود دارد، پس به رمز عبور نیاز دارد.
+
+en: A later restore into {0} must be undone first.
+fa: اول باید بازیابی جدیدتر در {0} برگردانده شود.
+
+en: A profile with this name already exists.
+fa: نمایه‌ای با این نام از قبل وجود دارد.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+fa: در حین باز کردن بسته نسخه پشتیبان، نمایه‌ای با این نام ساخته شد. هیچ تغییری ایجاد نشد.
+
+en: A restore did not finish
+fa: یک بازیابی تمام نشد
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+fa: یک بازیابی در {0} کامل نشد. وقتی برنامه دوباره بتواند فایل‌ها را تغییر دهد، تکمیل یا برگرداندن آن را پیشنهاد می‌کند؛ نوار بالا می‌گوید چرا اکنون نمی‌تواند.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+fa: یک بازیابی در {0} کامل نشد: برنامه در حین اجرای آن بسته شد یا رایانه خاموش شد.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+fa: یک بازیابی در {0} تمام نشده است. اول آن را تکمیل کنید یا برگردانید.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+fa: یکی از جلسه‌هایی که باید کپی شود در Claude Code باز است. آن را ببندید، سپس دوباره امتحان کنید.
+
+en: About {0} h {1} min left
+fa: حدود {0} ساعت و {1} دقیقه باقی مانده
+
+en: About {0} in {1}.
+fa: حدود {0} در {1}.
+
+en: About {0} with everything ticked.
+fa: حدود {0} با انتخاب همه موارد.
+
+en: Activity log
+fa: گزارش فعالیت
+
+en: Add a shortcut in the Start menu
+fa: افزودن میان‌بر در منوی شروع
+
+en: Add a shortcut on the desktop
+fa: افزودن میان‌بر روی میز کار
+
+en: Add profile
+fa: افزودن نمایه
+
+en: Add to a profile on this PC
+fa: افزودن به نمایه‌ای در این رایانه
+
+en: All profiles
+fa: همه نمایه‌ها
+
+en: All projects
+fa: همه پروژه‌ها
+
+en: All set
+fa: همه‌چیز آماده است
+
+en: All types
+fa: همه انواع
+
+en: An empty Claude Code folder of a deleted profile.
+fa: پوشه خالی Claude Code از یک نمایه حذف‌شده.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+fa: برگرداندن بازیابی در {0} کامل نشد: برنامه در حین اجرای آن بسته شد یا رایانه خاموش شد.
+
+en: An unofficial tool. It is not made by Anthropic.
+fa: یک ابزار غیررسمی. توسط Anthropic ساخته نشده است.
+
+en: And {0} more.
+fa: و {0} مورد دیگر.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+fa: بازیابی دیگری در {0} تمام نشده است. اول آن را تکمیل کنید یا برگردانید.
+
+en: Another task is running. Wait until it finishes.
+fa: کار دیگری در حال انجام است. صبر کنید تا تمام شود.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+fa: هر کسی که این فایل به دستش برسد می‌تواند جلسه‌ها، کد و هر کلید API موجود در تنظیمات شما را بخواند.
+
+en: App data
+fa: داده‌های برنامه
+
+en: Apr
+fa: آوریل
+
+en: Archived
+fa: بایگانی‌شده
+
+en: As a new profile
+fa: به‌عنوان نمایه جدید
+
+en: Aug
+fa: اوت
+
+en: Automatic
+fa: خودکار
+
+en: Automatic backup of {0}
+fa: نسخه پشتیبان خودکار {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+fa: نسخه‌های پشتیبان خودکار 7 روز گذشته (برای برگرداندن یک بازیابی لازم هستند).
+
+en: Back
+fa: بازگشت
+
+en: Back up
+fa: پشتیبان‌گیری
+
+en: Back up all
+fa: پشتیبان‌گیری از همه
+
+en: Back up first
+fa: ابتدا پشتیبان‌گیری شود
+
+en: Back up now
+fa: اکنون پشتیبان‌گیری شود
+
+en: Back up now keeps your sessions and settings safe in a single file.
+fa: «اکنون پشتیبان‌گیری شود» جلسه‌ها و تنظیمات شما را در یک فایل امن نگه می‌دارد.
+
+en: Back up this session
+fa: پشتیبان‌گیری از این جلسه
+
+en: Back up without them
+fa: پشتیبان‌گیری بدون آن‌ها
+
+en: Back up {0}
+fa: پشتیبان‌گیری از {0}
+
+en: Back up {0} into {1}?
+fa: از {0} در {1} پشتیبان‌گیری شود؟
+
+en: Backed up first, then kept 7 days for undo
+fa: ابتدا پشتیبان‌گیری می‌شود، سپس 7 روز برای برگرداندن نگه داشته می‌شود
+
+en: Backed up to {0}
+fa: نسخه پشتیبان در {0} ذخیره شد
+
+en: Backed up {0}: {1}
+fa: از {0} پشتیبان‌گیری شد: {1}
+
+en: Backing up
+fa: در حال پشتیبان‌گیری
+
+en: Backing up {0}
+fa: در حال پشتیبان‌گیری از {0}
+
+en: Backing up {0}…
+fa: در حال پشتیبان‌گیری از {0}…
+
+en: Backup & move
+fa: پشتیبان‌گیری و انتقال
+
+en: Backup folder
+fa: پوشه پشتیبان‌ها
+
+en: Backup folders made by the old instructions
+fa: پوشه‌های پشتیبانی که با دستورالعمل‌های قدیمی ساخته شده‌اند
+
+en: Backup made and checked.
+fa: نسخه پشتیبان تهیه و بررسی شد.
+
+en: Backup made: {0}
+fa: نسخه پشتیبان تهیه شد: {0}
+
+en: Backup restored: {0}
+fa: نسخه پشتیبان بازیابی شد: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+fa: وقتی برنامه در حالت امن است یا از داخل Claude باز شده است، پشتیبان‌گیری و بازیابی خاموش است. نوار بالا دلیل آن را می‌گوید.
+
+en: Backups in the backup folder
+fa: نسخه‌های پشتیبان در پوشه پشتیبان‌ها
+
+en: Bring in
+fa: وارد کردن
+
+en: Bring in your profiles
+fa: وارد کردن نمایه‌های شما
+
+en: Bring in {0}
+fa: وارد کردن {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+fa: پوشه‌های پروژه خود را بیاورید، یا هنگام باز کردن بسته انتخاب کنید که کجا هستند.
+
+en: CLAUDE USES
+fa: مصرف Claude
+
+en: CLAUDE_CONFIG_DIR for your user
+fa: <ltr>CLAUDE_CONFIG_DIR</ltr> برای کاربر شما
+
+en: Caches
+fa: حافظه‌های پنهان
+
+en: Cancel
+fa: لغو
+
+en: Cancel stops the restore and puts everything back as it was.
+fa: «لغو» بازیابی را متوقف می‌کند و همه‌چیز را به حالت قبل برمی‌گرداند.
+
+en: Cancel the backup
+fa: لغو پشتیبان‌گیری
+
+en: Cancel the restore
+fa: لغو بازیابی
+
+en: Cancel the running task
+fa: لغو کار در حال انجام
+
+en: Cannot be read now
+fa: اکنون قابل خواندن نیست
+
+en: Change colour
+fa: تغییر رنگ
+
+en: Change colour…
+fa: تغییر رنگ…
+
+en: Change the backup folder
+fa: تغییر پوشه پشتیبان‌ها
+
+en: Changed the colour of {0}.
+fa: رنگ {0} تغییر کرد.
+
+en: Change…
+fa: تغییر…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+fa: گفتگوهای چت به‌صورت آنلاین در حساب Claude شما ذخیره می‌شوند، نه در این رایانه. برای نگه داشتن یک نسخه از آن‌ها، از خروجی رسمی Claude استفاده کنید.
+
+en: Check
+fa: بررسی
+
+en: Check again
+fa: بررسی دوباره
+
+en: Check backup
+fa: بررسی نسخه پشتیبان
+
+en: Check {0}
+fa: بررسی {0}
+
+en: Checked
+fa: بررسی‌شده
+
+en: Checked again: every file is as it was written.
+fa: دوباره بررسی شد: هر فایل دقیقاً همان‌گونه است که نوشته شده بود.
+
+en: Checked {0}: every file is as it was written.
+fa: {0} بررسی شد: هر فایل دقیقاً همان‌گونه است که نوشته شده بود.
+
+en: Checking
+fa: در حال بررسی
+
+en: Checking the backup
+fa: در حال بررسی نسخه پشتیبان
+
+en: Checking {0}
+fa: در حال بررسی {0}
+
+en: Checking…
+fa: در حال بررسی…
+
+en: Choose a backup
+fa: انتخاب نسخه پشتیبان
+
+en: Choose a backup file
+fa: انتخاب فایل پشتیبان
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+fa: رنگی برای آواتار نمایه و نماد میان‌بر آن انتخاب کنید.
+
+en: Choose a file…
+fa: انتخاب فایل…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+fa: پوشه‌ای روی درایوی با حرف درایو، برای مثال <ltr>D:\Claude Backups</ltr>، یا روی یک پوشه اشتراکی در شبکه، مانند <ltr>\\server\share</ltr>، انتخاب کنید.
+
+en: Choose a row to see what you keep, what you lose and where it is.
+fa: یک ردیف را انتخاب کنید تا ببینید چه چیزی نگه می‌دارید، چه چیزی از دست می‌دهید و محل آن کجاست.
+
+en: Choose at least one profile to restore.
+fa: دست‌کم یک نمایه برای بازیابی انتخاب کنید.
+
+en: Choose the backup folder
+fa: انتخاب پوشه پشتیبان‌ها
+
+en: Choose the backup to restore. Nothing changes until the last step.
+fa: نسخه پشتیبانی را که می‌خواهید بازیابی شود انتخاب کنید. تا مرحله آخر چیزی تغییر نمی‌کند.
+
+en: Choose the folder for {0}
+fa: انتخاب پوشه برای {0}
+
+en: Choose…
+fa: انتخاب…
+
+en: Chosen backup
+fa: نسخه پشتیبان انتخاب‌شده
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+fa: Claude نمایه {0} باز است و این جلسه در اختیار آن است. از «باز کردن در Claude» استفاده کنید، یا اول Claude را ببندید.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+fa: Claude نمایه {0} در حین پشتیبان‌گیری باز شد، پس داده‌های برنامه آن کنار گذاشته شد. جلسه‌های Claude Code در نسخه پشتیبان هستند. برای افزودن بقیه، وقتی Claude بسته است دوباره پشتیبان‌گیری کنید.
+
+en: Claude Code
+fa: =
+
+en: Claude Code data
+fa: داده‌های Claude Code
+
+en: Claude Code data: found
+fa: داده‌های Claude Code: پیدا شد
+
+en: Claude Code data: missing
+fa: داده‌های Claude Code: موجود نیست
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+fa: Claude Code در ترمینال با حسابی متفاوت از حساب Claude این نمایه وارد شده است.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+fa: Claude Code در ترمینال یک بار به ورود جداگانه نیاز دارد. با همان حساب این نمایه ({0}) وارد شوید.
+
+en: Claude Code is running in {0}. Close it first.
+fa: Claude Code در نمایه {0} در حال اجراست. اول آن را ببندید.
+
+en: Claude Code running
+fa: Claude Code در حال اجرا
+
+en: Claude Code session (terminal)
+fa: جلسه Claude Code در ترمینال
+
+en: Claude Code sessions and settings
+fa: جلسه‌ها و تنظیمات Claude Code
+
+en: Claude Code settings file
+fa: فایل تنظیمات Claude Code
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+fa: تنظیمات Claude Code، فایل <ltr>CLAUDE.md</ltr>، مهارت‌ها، عامل‌ها و فرمان‌ها
+
+en: Claude Code's MCP logs
+fa: گزارش‌های MCP مربوط به Claude Code
+
+en: Claude Code's temporary files
+fa: فایل‌های موقت Claude Code
+
+en: Claude Desktop
+fa: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+fa: Claude Desktop نصب نیست. آن را از <ltr>claude.ai/download</ltr> یا Microsoft Store دریافت کنید، یک بار بازش کنید، سپس روی «بررسی دوباره» کلیک کنید.
+
+en: Claude Desktop isn't installed for this Windows account.
+fa: Claude Desktop برای این حساب Windows نصب نشده است.
+
+en: Claude app data (Code tab, Cowork, settings)
+fa: داده‌های برنامه Claude  ·  زبانه Code، Cowork، تنظیمات
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+fa: باز کردن Claude از اینجا ممکن نشد. به‌جای آن از میان‌بر نمایه استفاده کنید.
+
+en: Claude could not be opened: {0}
+fa: باز کردن Claude ممکن نشد: {0}
+
+en: Claude data
+fa: داده‌های Claude
+
+en: Claude data: found
+fa: داده‌های Claude: پیدا شد
+
+en: Claude data: missing
+fa: داده‌های Claude: موجود نیست
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+fa: Claude جلسه‌های Code را پس از 30 روز بدون فعالیت حذف می‌کند. می‌توانید آن‌ها را برای هر نمایه طولانی‌تر نگه دارید (در نسخه‌ای بعدی در دسترس خواهد بود):
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+fa: Claude روی این رایانه نصب نیست. Claude را نصب کنید، سپس دوباره امتحان کنید.
+
+en: Claude is not installed.
+fa: Claude نصب نیست.
+
+en: Claude itself and this app: install them there
+fa: خود Claude و این برنامه: آن‌ها را آنجا نصب کنید
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+fa: Claude این را خودش مدیریت می‌کند. هر دو راه آزاد کردن آن چیزهایی را هم حذف می‌کنند: <ltr>Settings > This computer > System > Storage</ltr> گفتگوهای غیرفعال و کارهای Cowork را که انتخاب می‌کنید حذف می‌کند؛ <ltr>Help > Troubleshooting > Delete Cowork Data and Restart</ltr> همه جلسه‌ها، کارها و حافظه محلی Cowork را حذف می‌کند. سابقه محلی Cowork فقط روی این رایانه وجود دارد، پس اول نسخه پشتیبان بگیرید.
+
+en: Claude moved its main folder to a place this app does not know yet.
+fa: Claude پوشه اصلی خود را به جایی منتقل کرده است که این برنامه هنوز آن را نمی‌شناسد.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+fa: Claude در اینجا به‌صورت استقرار شخص ثالث اجرا می‌شود. این برنامه فقط آن را می‌خواند.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+fa: Claude ورود از مرورگر را به پنجره‌ای از Claude می‌فرستد که از قبل باز است. اول این‌ها را ببندید تا ورود به نمایه جدید برسد:
+
+en: Claude shows these sessions only to {0}.
+fa: Claude این جلسه‌ها را فقط به {0} نشان می‌دهد.
+
+en: Claude updates
+fa: به‌روزرسانی‌های Claude
+
+en: Claude uses this name itself. Choose another one.
+fa: Claude خودش از این نام استفاده می‌کند. نام دیگری انتخاب کنید.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+fa: Claude در حین پشتیبان‌گیری باز شد، پس اطلاعات این جلسه در نسخه پشتیبان نیست. Claude را ببندید و دوباره پشتیبان‌گیری کنید.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+fa: Claude از {0} به {1} به‌روزرسانی شد. یک به‌روزرسانی ممکن است محل نگهداری داده‌های Claude را تغییر دهد: «رفع مشکل» نمایه‌ها را دوباره پیدا می‌کند و این نسخه را به خاطر می‌سپارد.
+
+en: Claude {0}, as at the last check.
+fa: Claude {0}، همان نسخه بررسی قبلی.
+
+en: Claude's caches
+fa: حافظه‌های پنهان Claude
+
+en: Claude's files in the Windows temporary folder
+fa: فایل‌های Claude در پوشه موقت Windows
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+fa: پوشه‌های <ltr>Claude-*-OldBackup-*</ltr> روی میز کار. ممکن است یکی از آن‌ها تنها نسخه یک نمایه حذف‌شده باشد.
+
+en: Clean
+fa: پاک کردن
+
+en: Clean selected
+fa: پاک‌سازی انتخاب‌شده‌ها
+
+en: Clean selected ({0})
+fa: پاک‌سازی انتخاب‌شده‌ها ({0})
+
+en: Clean up
+fa: پاک‌سازی
+
+en: Clean up: {0}
+fa: پاک‌سازی: {0}
+
+en: Clean {0}
+fa: پاک‌سازی {0}
+
+en: Clean {0} items: {1}.
+fa: پاک‌سازی {0} مورد: {1}.
+
+en: Clean {0} of {1}
+fa: پاک‌سازی {0} در {1}
+
+en: Cleaning up
+fa: در حال پاک‌سازی
+
+en: Cleaning…
+fa: در حال پاک‌سازی…
+
+en: Close
+fa: بستن
+
+en: Close Claude
+fa: بستن Claude
+
+en: Close Claude ({0})
+fa: بستن Claude {0}
+
+en: Close Claude ({0}) first
+fa: ابتدا Claude {0} را ببندید
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+fa: ابتدا Claude {0} را ببندید تا نسخه پشتیبان همه آن را در بر بگیرد.
+
+en: Close Claude ({0}) first.
+fa: اول Claude نمایه {0} را ببندید.
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+fa: ابتدا Claude {0} را ببندید: اطلاعات این جلسه در داده‌های برنامه آن است.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+fa: برای پشتیبان‌گیری از داده‌های برنامه، Claude {0} را ببندید، یا پشتیبان‌گیری فقط از جلسه‌های Claude Code را انتخاب کنید.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+fa: برای ادامه، Claude {0} را ببندید. هر چه در حال تایپ آن هستید ذخیره کنید، سپس <ltr>Claude > Quit Claude</ltr> را انتخاب کنید. وقتی Claude بسته شد، کار خودبه‌خود ادامه پیدا می‌کند.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+fa: برای ادامه، Claude {0} را ببندید. هر چه در حال تایپ آن هستید ذخیره کنید، سپس روی نماد Claude در کنار ساعت راست‌کلیک کنید و گزینه Quit را انتخاب کنید. وقتی Claude بسته شد، کار خودبه‌خود ادامه پیدا می‌کند.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+fa: ابتدا Claude و Claude Code را در {0} ببندید، سپس دوباره امتحان کنید.
+
+en: Close every Claude window and Claude Code session first
+fa: اول همه پنجره‌های Claude و جلسه‌های Claude Code را ببندید
+
+en: Close the Claude Code sessions of {0} first
+fa: اول جلسه‌های Claude Code نمایه {0} را ببندید
+
+en: Close {0}…
+fa: بستن {0}…
+
+en: Closed
+fa: بسته
+
+en: Code tab
+fa: زبانه Code
+
+en: Code tab session
+fa: جلسه زبانه Code
+
+en: Colour
+fa: رنگ
+
+en: Colour {0}
+fa: رنگ {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+fa: تنظیمات، <ltr>CLAUDE.md</ltr>، مهارت‌ها، عامل‌ها و فرمان‌ها را کپی می‌کند. اطلاعات ورود، سابقه و جلسه‌ها هرگز کپی نمی‌شوند.
+
+en: Copy Claude Code settings from
+fa: کپی تنظیمات Claude Code از
+
+en: Copy report
+fa: کپی گزارش
+
+en: Copy the backup file to the new PC.
+fa: فایل پشتیبان را به رایانه جدید کپی کنید.
+
+en: Copy the sessions
+fa: کپی جلسه‌ها
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+fa: این جلسه‌ها در پوشه Claude Code نمایه خودشان کپی شوند؟ نسخه‌های اصلی سر جای خود می‌مانند.
+
+en: Could not be read.
+fa: قابل خواندن نبود.
+
+en: Could not check whether Claude ({0}) is closed
+fa: بررسی بسته بودن Claude نمایه {0} ممکن نشد
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+fa: بررسی بسته بودن Claude نمایه {0} ممکن نشد، پس داده‌های برنامه آن کنار گذاشته شد. جلسه‌های Claude Code در نسخه پشتیبان هستند. برای افزودن بقیه، دوباره پشتیبان‌گیری کنید.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+fa: بررسی بسته بودن Claude نمایه {0} ممکن نشد. دوباره بررسی کنید، یا بدون داده‌های برنامه آن پشتیبان‌گیری کنید.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+fa: بررسی اینکه Claude {0} بسته است یا نه ممکن نشد. چند لحظه دیگر دوباره امتحان کنید.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+fa: بررسی اینکه {0} بسته است یا نه ممکن نشد. «بررسی دوباره» را بزنید، یا بدون داده‌های برنامه آن پشتیبان‌گیری کنید.
+
+en: Could not open a terminal: {0}
+fa: باز کردن ترمینال ممکن نشد: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+fa: باز کردن دوباره برنامه ممکن نشد. آن را ببندید و از منوی شروع یا میان‌بر آن اجرا کنید.
+
+en: Could not start {0}
+fa: اجرای {0} ممکن نشد
+
+en: Cowork
+fa: =
+
+en: Cowork VM
+fa: ماشین مجازی Cowork
+
+en: Cowork documents
+fa: اسناد Cowork
+
+en: Cowork files
+fa: فایل‌های Cowork
+
+en: Cowork files (shared by all profiles)
+fa: فایل‌های Cowork  ·  مشترک بین همه نمایه‌ها
+
+en: Cowork files · {0}
+fa: فایل‌های Cowork · {0}
+
+en: Cowork folder
+fa: پوشه Cowork
+
+en: Cowork session
+fa: جلسه Cowork
+
+en: Cowork skills cache
+fa: حافظه پنهان مهارت‌های Cowork
+
+en: Cowork's virtual machine
+fa: ماشین مجازی Cowork
+
+en: Create
+fa: ایجاد
+
+en: Customize
+fa: سفارشی‌سازی
+
+en: Customize: show what goes in, with sizes
+fa: سفارشی‌سازی: نمایش آنچه در آن قرار می‌گیرد، با حجم‌ها
+
+en: DARK MODE
+fa: حالت تیره
+
+en: Damaged
+fa: آسیب‌دیده
+
+en: Damaged files: {0}
+fa: فایل‌های آسیب‌دیده: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+fa: داده‌های برنامه‌هایی که داخل Claude اجرا کرده‌اید. اگر Claude حذف نصب شود، Windows آن را حذف می‌کند.
+
+en: Dec
+fa: دسامبر
+
+en: Delete
+fa: حذف
+
+en: Delete for good
+fa: حذف دائمی
+
+en: Delete {0}
+fa: حذف {0}
+
+en: Deleted
+fa: حذف می‌شود
+
+en: Deleted for good now
+fa: همین حالا برای همیشه حذف می‌شود
+
+en: Deleted items kept for undo
+fa: موارد حذف‌شده‌ای که برای برگرداندن نگه داشته شده‌اند
+
+en: Delete…
+fa: حذف…
+
+en: Demo mode started.
+fa: حالت نمایشی شروع شد.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+fa: حالت نمایشی: داده‌های نمایش‌داده‌شده ساختگی هستند. هیچ چیزی در این رایانه خوانده یا تغییر داده نمی‌شود.
+
+en: Don't copy
+fa: کپی نشود
+
+en: Don't use a password
+fa: از رمز عبور استفاده نشود
+
+en: Done
+fa: تمام
+
+en: Downloads that stopped halfway.
+fa: دانلودهایی که نیمه‌کاره متوقف شده‌اند.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+fa: هر نمایه یک Claude جداگانه با حساب، گفتگوها و تنظیمات مخصوص خودش است.
+
+en: Each profile's name and colour
+fa: نام و رنگ هر نمایه
+
+en: Enter a name.
+fa: یک نام وارد کنید.
+
+en: Enter the password of {0}.
+fa: رمز عبور {0} را وارد کنید.
+
+en: Every Claude Code that works.
+fa: هر نسخه Claude Code که کار می‌کند.
+
+en: Every extra profile has a shortcut.
+fa: هر نمایه اضافی یک میان‌بر دارد.
+
+en: Every profile you have.
+fa: همه نمایه‌هایی که دارید.
+
+en: Every profile's launcher works.
+fa: راه‌انداز همه نمایه‌ها کار می‌کند.
+
+en: Everything looks fine.
+fa: همه‌چیز خوب به نظر می‌رسد.
+
+en: Everything of the last days.
+fa: همه‌چیز از روزهای اخیر.
+
+en: Everything to move to another PC
+fa: همه‌چیز برای انتقال به رایانه دیگر
+
+en: Extra copies of Claude Code's settings file
+fa: نسخه‌های اضافی فایل تنظیمات Claude Code
+
+en: Feb
+fa: فوریه
+
+en: File {0} of {1}
+fa: فایل {0} از {1}
+
+en: Find the profiles again
+fa: یافتن دوباره نمایه‌ها
+
+en: Finding sessions…
+fa: در حال یافتن جلسه‌ها…
+
+en: Finding…
+fa: در حال یافتن…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+fa: «تکمیل بازیابی» آن را از همان جایی که متوقف شده بود کامل می‌کند. «برگرداندن بازیابی» همه‌چیز را به حالت پیش از بازیابی برمی‌گرداند.
+
+en: Finish the restore
+fa: تکمیل بازیابی
+
+en: Finishing the restore
+fa: در حال تکمیل بازیابی
+
+en: Fix
+fa: رفع مشکل
+
+en: Fixed: {0}
+fa: برطرف شد: {0}
+
+en: Folder
+fa: پوشه
+
+en: Folder missing
+fa: پوشه موجود نیست
+
+en: Folder name: {0}
+fa: نام پوشه: {0}
+
+en: Folders on this PC
+fa: پوشه‌ها در این رایانه
+
+en: For example: Work
+fa: برای مثال: کار
+
+en: Force close
+fa: بستن اجباری
+
+en: Found
+fa: پیدا شد
+
+en: Free space on the system drive
+fa: فضای خالی درایو سیستم
+
+en: Free space on {0}: unknown
+fa: فضای خالی {0}: نامشخص
+
+en: Freed or kept for undo: {0}.
+fa: آزاد شده یا برای برگرداندن نگه داشته شده: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+fa: نسخه کامل فقط برای این رایانه (همراه با اطلاعات ورود)
+
+en: Get started
+fa: شروع
+
+en: Getting ready…
+fa: در حال آماده‌سازی…
+
+en: Half-written temporary copies and older copies.
+fa: نسخه‌های موقت نیمه‌نوشته و نسخه‌های قدیمی‌تر.
+
+en: Health
+fa: سلامت
+
+
+en: Hidden (signed in to another account)
+fa: پنهان (با حساب دیگری وارد شده)
+
+en: Hint (optional)
+fa: یادآور (اختیاری)
+
+en: Hint: {0}
+fa: یادآور: {0}
+
+en: Hook
+fa: هوک
+
+en: How Claude keeps its files
+fa: روش نگهداری فایل‌ها در Claude
+
+en: INFO
+fa: اطلاعات
+
+en: If you forget this password, nobody can open this backup.
+fa: اگر این رمز عبور را فراموش کنید، هیچ‌کس نمی‌تواند این نسخه پشتیبان را باز کند.
+
+en: In the Code tab, type /resume to open this session.
+fa: در زبانه Code، برای باز کردن این جلسه <ltr>/resume</ltr> را تایپ کنید.
+
+en: Install Claude, open it once, then close it.
+fa: Claude را نصب کنید، یک بار بازش کنید، سپس آن را ببندید.
+
+en: Install this app.
+fa: این برنامه را نصب کنید.
+
+en: Interrupted Claude Code downloads
+fa: دانلودهای نیمه‌تمام Claude Code
+
+en: It could not be fixed.
+fa: رفع آن ممکن نشد.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+fa: این متغیر برای کل حساب کاربری شما روی {0} تنظیم شده است، پس هر Claude که خارج از این برنامه باز شود از آن پوشه استفاده می‌کند. نمایه‌هایی که این برنامه باز می‌کند همچنان پوشه خود را دارند. این برنامه محیط شما را تغییر نمی‌دهد؛ اگر آن را عمداً تنظیم نکرده‌اید، در تنظیمات > سیستم > درباره > تنظیمات پیشرفته سیستم > متغیرهای محیطی حذفش کنید.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+fa: پیش از آنکه فایل‌ها سر جایشان قرار بگیرند متوقف شد، پس فقط می‌توان آن را برگرداند. پس از آن، نسخه پشتیبان را دوباره بازیابی کنید.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+fa: مواردی که به قرنطینه می‌روند، فضای خود را پس از 7 روز آزاد می‌کنند، یا همین حالا با «موارد حذف‌شده‌ای که برای برگرداندن نگه داشته شده‌اند».
+
+en: Jan
+fa: ژانویه
+
+en: Jul
+fa: ژوئیه
+
+en: Jun
+fa: ژوئن
+
+en: Keep Code sessions of {0} longer
+fa: نگه داشتن طولانی‌تر جلسه‌های Code در {0}
+
+en: Keep both (recommended)
+fa: نگه داشتن هر دو (پیشنهادی)
+
+en: Keep longer
+fa: نگه داشتن طولانی‌تر
+
+en: Keep sessions longer (recommended)
+fa: نگه داشتن طولانی‌تر جلسه‌ها (پیشنهادی)
+
+en: Keep the one on this PC
+fa: نگه داشتن نسخه این رایانه
+
+en: Keep your work safe
+fa: کار خود را امن نگه دارید
+
+en: Keep {0}: {1}
+fa: نگه داشتن {0}: {1}
+
+en: Kept 7 days for undo
+fa: 7 روز برای برگرداندن نگه داشته می‌شود
+
+en: Known: {0}
+fa: شناخته‌شده: {0}
+
+en: LAST BACKUP
+fa: آخرین پشتیبان‌گیری
+
+en: LIGHT MODE
+fa: حالت روشن
+
+en: Language
+fa: زبان
+
+en: Last activity
+fa: آخرین فعالیت
+
+en: Last backup: never
+fa: آخرین پشتیبان‌گیری: هرگز
+
+en: Last backup: {0}
+fa: آخرین پشتیبان‌گیری: {0}
+
+en: Later
+fa: بعداً
+
+en: Leave them as they are
+fa: نگه داشتن به همان حالت
+
+en: Left out (caches, logs, programs, sign-in)
+fa: کنار گذاشته‌شده (حافظه‌های پنهان، گزارش‌ها، برنامه‌ها، اطلاعات ورود)
+
+en: Left out because they could not be read:
+fa: این موارد کنار گذاشته شدند، چون خوانده نشدند:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+fa: این موارد از تنظیمات کپی‌شده کنار گذاشته شدند، چون اطلاعات محرمانه ورود را در خود دارند: {0}
+
+en: Leftovers of deleted profiles
+fa: باقی‌مانده نمایه‌های حذف‌شده
+
+en: Less than a minute left
+fa: کمتر از یک دقیقه باقی مانده
+
+en: Light or dark theme
+fa: طرح زمینه روشن یا تیره
+
+en: Little memory free
+fa: حافظه آزاد کم است
+
+en: Loading the backups
+fa: در حال بارگذاری نسخه‌های پشتیبان
+
+en: Logs
+fa: گزارش‌ها
+
+en: Logs of MCP servers older than the days you choose.
+fa: گزارش‌های سرورهای MCP که قدیمی‌تر از روزهای انتخابی شما هستند.
+
+en: Logs of a deleted profile.
+fa: گزارش‌های یک نمایه حذف‌شده.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+fa: گزارش‌های نمایه‌های حذف‌شده، و راه‌اندازهایی که چیزی را باز نمی‌کنند.
+
+en: Logs older than the days you choose.
+fa: گزارش‌های قدیمی‌تر از روزهایی که انتخاب می‌کنید.
+
+en: Looking for Claude
+fa: جست‌وجوی Claude
+
+en: MCP server
+fa: سرور MCP
+
+en: Made by a newer version
+fa: ساخته‌شده با نسخه جدیدتر
+
+en: Made on {0} on {1}.
+fa: در رایانه {0}، در تاریخ {1} ساخته شده است.
+
+en: Made the shortcuts of {0} again.
+fa: میان‌برهای {0} دوباره ساخته شد.
+
+en: Main
+fa: اصلی
+
+en: Main profile
+fa: نمایه اصلی
+
+en: Make a backup first
+fa: ابتدا نسخه پشتیبان تهیه شود
+
+en: Make a desktop and Start menu shortcut
+fa: ساختن میان‌بر روی میز کار و منوی شروع
+
+en: Make a desktop and Start menu shortcut for {0}
+fa: ساختن میان‌بر میز کار و منوی شروع برای {0}
+
+en: Make a new desktop and Start menu shortcut
+fa: ساختن میان‌بر جدید روی میز کار و منوی شروع
+
+en: Make the shortcuts again
+fa: ساختن دوباره میان‌برها
+
+en: Make the shortcuts on the desktop and in the Start menu?
+fa: میان‌برها روی میز کار و در منوی شروع ساخته شوند؟
+
+en: Make your first backup now (recommended).
+fa: همین حالا اولین نسخه پشتیبان را تهیه کنید (پیشنهادی).
+
+en: Making the backup first… This can take a few minutes.
+fa: ابتدا در حال تهیه نسخه پشتیبان… این کار ممکن است چند دقیقه طول بکشد.
+
+en: Making the folders, the icon and the shortcuts…
+fa: در حال ساختن پوشه‌ها، نماد و میان‌برها…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+fa: نمایه‌های Claude خود را مدیریت کنید، از جلسه‌هایتان نسخه پشتیبان بگیرید، آن‌ها را به رایانه دیگری منتقل کنید و فضا آزاد کنید. تا تأیید نکنید، چیزی تغییر نمی‌کند.
+
+en: Mar
+fa: مارس
+
+en: Mark them as used today
+fa: علامت‌گذاری به‌عنوان استفاده‌شده در امروز
+
+en: Markdown too big to check
+fa: فایل Markdown برای بررسی بیش از حد بزرگ است
+
+en: May
+fa: مه
+
+en: Measure
+fa: اندازه‌گیری
+
+en: Measure sizes
+fa: اندازه‌گیری حجم‌ها
+
+en: Measure the size of {0}
+fa: اندازه‌گیری حجم {0}
+
+en: Measured again in a moment for the new number of days.
+fa: تا لحظاتی دیگر برای تعداد روزهای جدید دوباره اندازه‌گیری می‌شود.
+
+en: Measured. {0} can be freed.
+fa: اندازه‌گیری شد. {0} فضا را می‌توان آزاد کرد.
+
+en: Measuring sizes
+fa: در حال اندازه‌گیری حجم‌ها
+
+en: Measuring was stopped.
+fa: اندازه‌گیری متوقف شد.
+
+en: Measuring…
+fa: در حال اندازه‌گیری…
+
+en: Microsoft Store
+fa: =
+
+en: Model
+fa: مدل
+
+en: More actions
+fa: کارهای بیشتر
+
+en: More actions for {0}
+fa: کارهای بیشتر برای {0}
+
+en: Move to another PC
+fa: انتقال به رایانه دیگر
+
+en: Moving Cowork sessions is not tested yet.
+fa: انتقال جلسه‌های Cowork هنوز آزمایش نشده است.
+
+en: Moving to the quarantine…
+fa: در حال انتقال به قرنطینه…
+
+en: NEEDS ATTENTION
+fa: نیاز به توجه
+
+en: Name
+fa: نام
+
+en: Name of the new profile for {0}
+fa: نام نمایه جدید برای {0}
+
+en: Needs attention
+fa: نیاز به توجه
+
+en: Never
+fa: هرگز
+
+en: Next
+fa: بعدی
+
+en: No backups in this folder yet.
+fa: هنوز نسخه پشتیبانی در این پوشه نیست.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+fa: {0} میان‌بر ندارد. «رفع مشکل» یک میان‌بر روی میز کار و در منوی شروع می‌سازد.
+
+en: No sign-in seen yet. Open Claude again to try once more.
+fa: هنوز ورودی دیده نشده است. برای امتحان دوباره، Claude را دوباره باز کنید.
+
+en: No version to compare.
+fa: نسخه‌ای برای مقایسه نیست.
+
+en: No: the app sees your real files.
+fa: خیر: برنامه فایل‌های واقعی شما را می‌بیند.
+
+en: None
+fa: هیچ
+
+en: None within the next 7 days.
+fa: در 7 روز آینده هیچ‌کدام.
+
+en: None: every profile is in its own folder.
+fa: هیچ: هر نمایه در پوشه خود است.
+
+en: None: every profile's sessions are in its own folder.
+fa: هیچ: جلسه‌های هر نمایه در پوشه خود آن هستند.
+
+en: Not checked yet
+fa: هنوز بررسی نشده
+
+en: Not cleaned here: shown so you know where the space goes.
+fa: اینجا پاک‌سازی نمی‌شود: نمایش داده می‌شود تا بدانید فضا کجا می‌رود.
+
+en: Not fixed: {0}. {1}
+fa: برطرف نشد: {0}. {1}
+
+en: Not found
+fa: پیدا نشد
+
+en: Not set: each profile uses its own Claude Code folder.
+fa: تنظیم نشده: هر نمایه از پوشه Claude Code خودش استفاده می‌کند.
+
+en: Not signed in
+fa: وارد حساب نشده
+
+en: Not used on this PC yet
+fa: هنوز روی این رایانه استفاده نشده است
+
+en: Notes
+fa: یادداشت‌ها
+
+en: Notes for {0}, kept only in this app.
+fa: یادداشت‌های {0}، که فقط در این برنامه نگه داشته می‌شوند.
+
+en: Notes…
+fa: یادداشت‌ها…
+
+en: Nothing of these items.
+fa: هیچ‌چیز از این موارد.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+fa: چیز ارزشمندی نیست: Claude این‌ها را دوباره می‌سازد یا دیگر به آن‌ها نیاز ندارد.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+fa: هیچ‌چیز: Claude آن‌ها را دوباره می‌سازد (ممکن است یک بار کمی کندتر شروع شود).
+
+en: Nov
+fa: نوامبر
+
+en: OK
+fa: سالم
+
+en: ONLY SHOWN
+fa: فقط نمایش
+
+en: Oct
+fa: اکتبر
+
+en: Official export
+fa: خروجی رسمی
+
+en: Old Claude Code versions
+fa: نسخه‌های قدیمی Claude Code
+
+en: Old automatic backups
+fa: نسخه‌های پشتیبان خودکار قدیمی
+
+en: Old launcher: found
+fa: راه‌انداز قدیمی: پیدا شد
+
+en: Old launchers
+fa: راه‌اندازهای قدیمی
+
+en: Old launchers replaced by shortcuts
+fa: راه‌اندازهای قدیمی که با میان‌برها جایگزین شده‌اند
+
+en: Old logs
+fa: گزارش‌های قدیمی
+
+en: Old session: {0}
+fa: جلسه قدیمی: {0}
+
+en: Old sessions
+fa: جلسه‌های قدیمی
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+fa: جلسه‌های قدیمی از فهرست‌های Claude. ابتدا از آن‌ها نسخه پشتیبان گرفته می‌شود و 7 روز برای برگرداندن نگه داشته می‌شوند.
+
+en: Old undo history
+fa: سابقه برگرداندن قدیمی
+
+en: Older than
+fa: قدیمی‌تر از
+
+en: Older than how many days, for {0}
+fa: قدیمی‌تر از چند روز، برای {0}
+
+en: Older versions. Claude downloads a version again if it needs one.
+fa: نسخه‌های قدیمی‌تر. اگر Claude به نسخه‌ای نیاز داشته باشد، آن را دوباره دانلود می‌کند.
+
+en: On the new PC
+fa: در رایانه جدید
+
+en: On this PC
+fa: در این رایانه
+
+en: On this PC:
+fa: در این رایانه:
+
+en: Only shown
+fa: فقط نمایش داده می‌شود
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+fa: فقط {0} GB فضای خالی روی {1} است. به‌روزرسانی‌های Claude و ماشین مجازی Cowork به فضا نیاز دارند: زبانه «پاک‌سازی» نشان می‌دهد چه چیزهایی را می‌توان حذف کرد.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+fa: فقط {0} MB حافظه آزاد است. ممکن است پشتیبان‌گیری کند باشد و برنامه‌های دیگر هم کند شوند. برای اینکه با این حال شروع شود، دوباره «پشتیبان‌گیری» را بزنید.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+fa: فقط {0} MB حافظه آزاد است. ممکن است بررسی کند باشد. برای اینکه با این حال شروع شود، یک بار دیگر «بررسی دوباره» را بزنید.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+fa: فقط {0} MB حافظه آزاد است. ممکن است این کار کند باشد و برنامه‌های دیگر هم کند شوند.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+fa: فقط {0} MB حافظه آزاد است. ممکن است این کار کند باشد و برنامه‌های دیگر هم کند شوند. با این حال شروع شود؟
+
+en: Open
+fa: باز کردن
+
+en: Open Claude
+fa: باز کردن Claude
+
+en: Open Claude as {0}
+fa: باز کردن Claude به‌عنوان {0}
+
+en: Open Claude once, then close it, so it can create its own folder.
+fa: یک بار Claude را باز کنید، سپس ببندیدش تا بتواند پوشه خود را بسازد.
+
+en: Open Claude once, then look again.
+fa: یک بار Claude را باز کنید، سپس دوباره جست‌وجو کنید.
+
+en: Open Claude {0} and sign in
+fa: باز کردن Claude {0} و ورود
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+fa: برای دیدن جلسه‌هایتان، Claude {0} را باز کنید و با {1} وارد شوید.
+
+en: Open Claude {0} and sign in to see your sessions.
+fa: برای دیدن جلسه‌هایتان، Claude {0} را باز کنید و وارد حساب شوید.
+
+en: Open Claude {0} to see the restored sessions.
+fa: برای دیدن جلسه‌های بازیابی‌شده، Claude {0} را باز کنید.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+fa: برای دیدن جلسه‌های بازیابی‌شده، Claude {0} را باز کنید. اگر هنوز وارد حساب نشده است، با {1} وارد شوید.
+
+en: Open a terminal
+fa: باز کردن ترمینال
+
+en: Open a terminal as this profile
+fa: باز کردن ترمینال به‌عنوان این نمایه
+
+en: Open and sign in
+fa: باز کردن و ورود
+
+
+en: Open in Claude
+fa: باز کردن در Claude
+
+en: Open location
+fa: باز کردن محل
+
+en: Open terminal
+fa: باز کردن ترمینال
+
+en: Open the backup folder
+fa: باز کردن پوشه پشتیبان‌ها
+
+en: Open the file with this app (Unpack).
+fa: فایل را با این برنامه باز کنید («باز کردن بسته»).
+
+en: Open the official Claude export page
+fa: باز کردن صفحه خروجی رسمی Claude
+
+en: Open {0}
+fa: باز کردن {0}
+
+en: Open {0} of {1}
+fa: باز کردن {0} در {1}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+fa: ترمینال به‌عنوان {0} باز شد. پس از ورود، F5 را فشار دهید تا حساب بررسی شود.
+
+en: Opened inside Claude
+fa: باز شده از داخل Claude
+
+en: Opened {0}.
+fa: {0} باز شد.
+
+en: Other
+fa: سایر
+
+en: Other programs' data inside Claude
+fa: داده‌های برنامه‌های دیگر داخل Claude
+
+en: PROBLEM
+fa: مشکل
+
+en: PROFILES
+fa: نمایه‌ها
+
+en: Pack
+fa: بسته‌بندی
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+fa: نمایه‌ها را در یک فایل پشتیبان بسته‌بندی کنید. از رمز عبور استفاده کنید: این فایل جابه‌جا می‌شود.
+
+en: Pack the profiles into a file
+fa: بسته‌بندی نمایه‌ها در یک فایل
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+fa: نمایه‌های خود را اینجا در یک فایل بسته‌بندی کنید، سپس بسته را در رایانه دیگر باز کنید.
+
+en: Part
+fa: بخش
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+fa: بخش {0} نسخه پشتیبان آسیب دیده یا تغییر کرده است، پس نمی‌توان به فایل‌های داخل آن اعتماد کرد.
+
+en: Password
+fa: رمز عبور
+
+en: Password hint
+fa: یادآور رمز عبور
+
+en: Password of the backup
+fa: رمز عبور نسخه پشتیبان
+
+en: Path
+fa: مسیر
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+fa: روی «اندازه‌گیری حجم‌ها» کلیک کنید تا ببینید Claude چه فضایی مصرف می‌کند و چه مقدار را می‌توان آزاد کرد. تا انتخاب و تأیید نکنید، چیزی پاک نمی‌شود.
+
+en: Profile
+fa: نمایه
+
+en: Profile Manager for Claude
+fa: =
+
+en: Profile name
+fa: نام نمایه
+
+en: Profile shortcuts
+fa: میان‌برهای نمایه‌ها
+
+en: Profile to restore {0} into
+fa: نمایه‌ای که {0} در آن بازیابی شود
+
+en: Profiles
+fa: نمایه‌ها
+
+en: Profiles inside Claude's package folder
+fa: نمایه‌ها داخل پوشه بسته Claude
+
+en: Profiles made with the old scripts
+fa: نمایه‌هایی که با اسکریپت‌های قدیمی ساخته شده‌اند
+
+en: Programs
+fa: برنامه‌ها
+
+en: Progress
+fa: پیشرفت
+
+en: Project
+fa: پروژه
+
+en: Protected with a password
+fa: محافظت‌شده با رمز عبور
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+fa: مدت نگه‌داری جلسه‌ها توسط Claude برای این نمایه‌ها افزایش یابد؟ Claude و Claude Code هر نمایه باید بسته باشند.
+
+en: Refused for safety: {0} ({1})
+fa: به دلایل ایمنی رد شد: {0} ({1})
+
+en: Rename profile
+fa: تغییر نام نمایه
+
+en: Renamed {0} to {1}.
+fa: نام {0} به {1} تغییر کرد.
+
+en: Rename…
+fa: تغییر نام…
+
+en: Reopen correctly
+fa: باز کردن دوباره به‌درستی
+
+en: Replace a profile on this PC
+fa: جایگزینی نمایه‌ای در این رایانه
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+fa: جایگزینی نمایه‌ای در این رایانه (یک نسخه پشتیبان خودکار از آن 7 روز نگه داشته می‌شود)
+
+en: Replace the old launchers with the new shortcuts
+fa: جایگزینی راه‌اندازهای قدیمی با میان‌برهای جدید
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+fa: جایگزینی راه‌اندازهای قدیمی با میان‌برهای جدید (وقتی Windows ابزار VBScript را حذف کند، این میان‌برها همچنان کار می‌کنند)
+
+en: Replaced {0} with a backup
+fa: {0} با یک نسخه پشتیبان جایگزین شد
+
+en: Restore
+fa: بازیابی
+
+en: Restore as
+fa: نحوه بازیابی
+
+en: Restore from file
+fa: بازیابی از فایل
+
+en: Restore {0}
+fa: بازیابی {0}
+
+en: Restored as the new profile {0}
+fa: به‌عنوان نمایه جدید {0} بازیابی شد
+
+en: Restored into {0}
+fa: در {0} بازیابی شد
+
+en: Restored profile
+fa: نمایه بازیابی شده
+
+en: Restores you can undo
+fa: بازیابی‌هایی که می‌توانید برگردانید
+
+en: Restoring
+fa: در حال بازیابی
+
+en: Restoring files
+fa: در حال بازیابی فایل‌ها
+
+en: Resume in terminal
+fa: ادامه در ترمینال
+
+en: Resumed "{0}" in a terminal.
+fa: «{0}» در یک ترمینال از سر گرفته شد.
+
+en: Review
+fa: بازبینی
+
+en: Review in Clean up
+fa: بازبینی در «پاک‌سازی»
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+fa: امکان بازگشت به عقب (برگرداندن ویرایش‌ها) در جلسه‌های قدیمی‌تر از روزهایی که انتخاب می‌کنید.
+
+en: Running
+fa: در حال اجرا
+
+en: SAFE
+fa: امن
+
+en: Safe to clean
+fa: امن برای پاک‌سازی
+
+en: Save
+fa: ذخیره
+
+en: Save as Markdown
+fa: ذخیره به‌صورت Markdown
+
+en: Saved the notes of {0}.
+fa: یادداشت‌های {0} ذخیره شد.
+
+en: Saved {0}
+fa: {0} ذخیره شد
+
+en: Search titles and folders
+fa: جست‌وجو در عنوان‌ها و پوشه‌ها
+
+en: Select a session to see its details.
+fa: یک جلسه را انتخاب کنید تا جزئیات آن را ببینید.
+
+en: Sep
+fa: سپتامبر
+
+en: Sessions
+fa: جلسه‌ها
+
+en: Sessions Claude will delete soon
+fa: جلسه‌هایی که Claude به‌زودی حذف می‌کند
+
+en: Sessions and settings (recommended)
+fa: جلسه‌ها و تنظیمات (پیشنهادی)
+
+en: Sessions in the wrong Claude Code folder
+fa: جلسه‌ها در پوشه اشتباه Claude Code
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+fa: جلسه‌ها در پوشه پروژه خود باز می‌شوند. محل هر پوشه را در این رایانه انتخاب کنید؛ پوشه‌ای که پیدا نشود جلوی بازیابی را می‌گیرد.
+
+en: Sessions that already exist
+fa: جلسه‌هایی که از قبل وجود دارند
+
+en: Sessions used in the last days, and a backup of the old ones.
+fa: جلسه‌هایی که در روزهای اخیر استفاده شده‌اند، و یک نسخه پشتیبان از جلسه‌های قدیمی.
+
+en: Settings that run programs
+fa: تنظیماتی که برنامه اجرا می‌کنند
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+fa: اسنپ‌شات‌های پوسته، داده‌های تله‌متری در انتظار ارسال، حافظه‌های پنهان و سوابق جلسه‌های پایان‌یافته.
+
+en: Shortcuts
+fa: میان‌برها
+
+en: Shortcuts and launchers
+fa: میان‌برها و راه‌اندازها
+
+en: Show folder
+fa: نمایش پوشه
+
+en: Show in folder
+fa: نمایش در پوشه
+
+en: Show in folder: {0}
+fa: نمایش در پوشه: {0}
+
+en: Show or hide {0}
+fa: نمایش یا پنهان کردن {0}
+
+en: Show the password
+fa: نمایش رمز عبور
+
+en: Sign in to each profile with the account it used.
+fa: در هر نمایه با همان حسابی که در آن استفاده می‌شد وارد شوید.
+
+en: Signed in as {0}
+fa: وارد شده با {0}
+
+en: Size
+fa: اندازه
+
+en: Skipped {0}
+fa: رد شد: {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+fa: برخی از فایل‌های این جلسه خوانده نشدند، پس در نسخه پشتیبان نیستند. چند لحظه دیگر دوباره امتحان کنید.
+
+en: Something is already at the original place: {0}
+fa: چیزی از قبل در محل اصلی وجود دارد: {0}
+
+en: Sort by
+fa: مرتب‌سازی بر اساس
+
+en: Space needed: {0}
+fa: فضای لازم: {0}
+
+en: Standalone
+fa: نسخه مستقل
+
+en: Start anyway
+fa: با این حال شروع شود
+
+en: Started
+fa: تاریخ شروع
+
+en: Status unknown
+fa: وضعیت نامشخص
+
+en: Step 1 of 4: Name and colour
+fa: مرحله 1 از 4: نام و رنگ
+
+en: Step 1 of 6: What to back up
+fa: مرحله 1 از 6: از چه چیزی پشتیبان‌گیری شود
+
+en: Step 2 of 4: Options
+fa: مرحله 2 از 4: گزینه‌ها
+
+en: Step 2 of 6: Where to keep it
+fa: مرحله 2 از 6: کجا نگه داشته شود
+
+en: Step 3 of 4: Creating the profile
+fa: مرحله 3 از 4: ایجاد نمایه
+
+en: Step 3 of 6: Protect it
+fa: مرحله 3 از 6: محافظت از آن
+
+en: Step 4 of 4: Sign in
+fa: مرحله 4 از 4: ورود به حساب
+
+en: Step 4 of 6: Check
+fa: مرحله 4 از 6: بررسی
+
+en: Step 5 of 6: Backing up
+fa: مرحله 5 از 6: در حال پشتیبان‌گیری
+
+en: Step 6 of 6: Done
+fa: مرحله 6 از 6: تمام
+
+en: Step {0} of {1}
+fa: مرحله {0} از {1}
+
+en: Stop
+fa: توقف
+
+en: Stop the backup
+fa: توقف پشتیبان‌گیری
+
+en: Stopped. Nothing was deleted.
+fa: متوقف شد. هیچ چیزی حذف نشد.
+
+en: Strength: fair
+fa: قدرت: متوسط
+
+en: Strength: good
+fa: قدرت: خوب
+
+en: Strength: strong
+fa: قدرت: قوی
+
+en: Strength: weak
+fa: قدرت: ضعیف
+
+en: Suggested folders:
+fa: پوشه‌های پیشنهادی:
+
+en: Temporary files older than the days you choose.
+fa: فایل‌های موقت قدیمی‌تر از روزهایی که انتخاب می‌کنید.
+
+en: Terminal (CLI)
+fa: ترمینال  ·  CLI
+
+en: The Claude Code version in use
+fa: نسخه Claude Code در حال استفاده
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+fa: پوشه {0} که برای فایل‌های Cowork است، داده‌های خود Claude یا پوشه پشتیبان‌ها را هم در بر دارد، پس نمی‌تواند در نسخه پشتیبان قرار بگیرد. فایل‌های Cowork را کنار بگذارید، یا در تنظیمات Claude یک پوشه جداگانه به Cowork بدهید.
+
+en: The app asks again at the next start.
+fa: برنامه در اجرای بعدی دوباره می‌پرسد.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+fa: برنامه نمی‌تواند تشخیص دهد که Claude در حال اجراست یا نه. چند لحظه دیگر دوباره امتحان کنید.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+fa: داده‌های برنامه {0} (جلسه‌های زبانه Code و Cowork، تنظیمات برنامه دسکتاپ) از این نسخه پشتیبان کنار گذاشته می‌شود. جلسه‌ها و تنظیمات Claude Code آن در این نسخه پشتیبان هستند.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+fa: داده‌های برنامه {0}، یعنی جلسه‌های زبانه Code و Cowork و تنظیمات برنامه دسکتاپ، کنار گذاشته می‌شود، چون Claude آن باز است. جلسه‌ها و تنظیمات Claude Code آن در نسخه پشتیبان قرار دارند.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+fa: داده‌های برنامه {0}، یعنی جلسه‌های زبانه Code و Cowork و تنظیمات برنامه دسکتاپ، کنار گذاشته می‌شود، چون Claude آن‌ها باز است. جلسه‌ها و تنظیمات Claude Code آن‌ها در نسخه پشتیبان قرار دارند.
+
+en: The app's record of the profile
+fa: اطلاعات ثبت‌شده نمایه در برنامه
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+fa: نسخه پشتیبان خودکار {0} دیگر وجود ندارد، پس این بازیابی دیگر قابل برگرداندن نیست. هیچ تغییری ایجاد نشد.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+fa: نسخه پشتیبان خودکار {0} موجود نیست، پس پوشه آن را نمی‌توان برگرداند. هیچ تغییر دیگری ایجاد نشد.
+
+en: The backup cannot be read: {0}
+fa: نسخه پشتیبان خوانده نمی‌شود: {0}
+
+en: The backup could not be made, so nothing was deleted.
+fa: تهیه نسخه پشتیبان ممکن نشد، پس هیچ چیزی حذف نشد.
+
+en: The backup could not be made.
+fa: تهیه نسخه پشتیبان ممکن نشد.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+fa: نسخه پشتیبان فایل <ltr>manifest.json</ltr> را ندارد. آسیب دیده است یا با این برنامه ساخته نشده است.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+fa: نسخه پشتیبان یک نام فایل ناامن دارد ({0}). آسیب دیده است یا برای آسیب رساندن ساخته شده است، پس باز نمی‌شود.
+
+en: The backup holds no profile named {0}.
+fa: نسخه پشتیبان هیچ نمایه‌ای با نام {0} ندارد.
+
+en: The backup is cut short. It is damaged.
+fa: انتهای نسخه پشتیبان وجود ندارد. آسیب دیده است.
+
+en: The backup is damaged at {0}.
+fa: نسخه پشتیبان در {0} آسیب دیده است.
+
+en: The backup is missing {0}.
+fa: {0} در نسخه پشتیبان وجود ندارد.
+
+en: The backup is too large to protect with a password.
+fa: نسخه پشتیبان برای محافظت با رمز عبور بیش از حد بزرگ است.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+fa: نسخه پشتیبانی که ابتدا تهیه شد کامل نیست: برخی فایل‌ها خوانده نشدند، یا در این فاصله Claude باز شد. هیچ چیزی حذف نشد؛ نسخه پشتیبان نگه داشته شد.
+
+en: The backup was restored.
+fa: نسخه پشتیبان بازیابی شد.
+
+en: The backup was stopped. Nothing was kept.
+fa: پشتیبان‌گیری متوقف شد. هیچ چیزی نگه داشته نشد.
+
+en: The backup's format version cannot be read. The backup is damaged.
+fa: نسخه قالب فایل پشتیبان قابل خواندن نیست. نسخه پشتیبان آسیب دیده است.
+
+en: The backup's header is damaged.
+fa: سرآیند نسخه پشتیبان آسیب دیده است.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+fa: فایل <ltr>manifest.json</ltr> نسخه پشتیبان قابل خواندن نیست. نسخه پشتیبان آسیب دیده است.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+fa: فایل <ltr>manifest.json</ltr> نسخه پشتیبان ناقص است. نسخه پشتیبان آسیب دیده است.
+
+en: The check could not be done.
+fa: انجام بررسی ممکن نشد.
+
+en: The check was stopped.
+fa: بررسی متوقف شد.
+
+en: The checks could not run: {0}
+fa: اجرای بررسی‌ها ممکن نشد: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+fa: جلسه انتخاب‌شده دیگر پیدا نشد. برای دیدن وضعیت فعلی جلسه‌ها، کلید F5 را بزنید.
+
+en: The clean could not be done.
+fa: انجام پاک‌سازی ممکن نشد.
+
+en: The clean was stopped.
+fa: پاک‌سازی متوقف شد.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+fa: نسخه‌های نمایه‌هایی که یک بازیابی جایگزینشان کرده است، قدیمی‌تر از 7 روز.
+
+en: The file got shorter while it was copied: {0}
+fa: فایل در حین کپی کوتاه‌تر شد: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+fa: فضای خالی {0} قابل خواندن نیست. مطمئن شوید حدود {1} فضا دارد.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+fa: یادآور بدون محافظت در فایل پشتیبان ذخیره می‌شود. رمز عبور را در آن ننویسید.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+fa: ساختن نماد یا میان‌برهای {0} ممکن نشد: {1}
+
+en: The largest sessions
+fa: بزرگ‌ترین جلسه‌ها
+
+en: The logs of the last days.
+fa: گزارش‌های روزهای اخیر.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+fa: نمایه اصلی را نمی‌توان اینجا حذف کرد. برای شروع دوباره آن، از <ltr>Help > Troubleshooting > Reset App Data</ltr> در Claude استفاده کنید.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+fa: نمایه اصلی را نمی‌توان جایگزین کرد، چون پوشه اصلی Claude هرگز نباید جابه‌جا شود. به‌جای آن «افزودن به» را انتخاب کنید.
+
+en: The main profile is never deleted.
+fa: نمایه اصلی هرگز حذف نمی‌شود.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+fa: نسخه پشتیبان جدید در بررسی خود رد شد ({0}). نگه داشته نشد.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+fa: نام جدید روی کارت و میان‌برها نمایش داده می‌شود. نام پوشه‌ها تغییر نمی‌کند.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+fa: اسکریپت راه‌انداز قدیمی {0} چیزی را باز نمی‌کند. «پاک‌سازی» آن را حذف می‌کند («باقی‌مانده نمایه‌های حذف‌شده»)؛ «ساختن دوباره میان‌برها» در کارت نمایه، میان‌بری به آن می‌دهد که کار می‌کند.
+
+en: The old scripts that opened the same profiles.
+fa: اسکریپت‌های قدیمی که همان نمایه‌ها را باز می‌کردند.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+fa: از جلسه‌های قدیمی {0} در {1} نسخه پشتیبان گرفته شد، اما منتقل نشدند: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+fa: از جلسه‌های قدیمی {0} نسخه پشتیبان گرفته نشد، پس چیزی حذف نشد: {1}
+
+en: The password has a character that cannot be used. Type it again.
+fa: رمز عبور نویسه‌ای دارد که قابل استفاده نیست. آن را دوباره وارد کنید.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+fa: رمز عبور برای این نسخه پشتیبان درست نیست. اگر مطمئن هستید که درست است، ممکن است فایل پشتیبان آسیب دیده باشد.
+
+en: The password starts or ends with a space. That space is part of the password.
+fa: رمز عبور با فاصله شروع یا تمام می‌شود. آن فاصله بخشی از رمز عبور است.
+
+en: The passwords don't match.
+fa: رمزهای عبور یکسان نیستند.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+fa: نمایه آماده است. آن را باز کنید و با حسابی که می‌خواهید در آن استفاده شود وارد شوید.
+
+en: The profile {0} was not found on this PC.
+fa: نمایه {0} در این رایانه پیدا نشد.
+
+en: The profile {0} was not found. Press F5 and try again.
+fa: نمایه {0} پیدا نشد. F5 را فشار دهید و دوباره امتحان کنید.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+fa: فایل <ltr>settings.json</ltr> نمایه قابل خواندن نیست، پس تغییر داده نشد.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+fa: نمایه‌ها پس از اندازه‌گیری حجم‌ها تغییر کرده‌اند. دوباره اندازه‌گیری شدند: انتخاب‌ها را بررسی کنید، سپس پاک‌سازی کنید.
+
+en: The profiles could not be found. Press F5 and try again.
+fa: نمایه‌ها پیدا نشدند. F5 را فشار دهید و دوباره امتحان کنید.
+
+en: The profiles have not been found yet. Try again in a moment.
+fa: نمایه‌ها هنوز پیدا نشده‌اند. چند لحظه دیگر دوباره امتحان کنید.
+
+en: The report could not be copied: {0}
+fa: کپی گزارش ممکن نشد: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+fa: گزارش در کلیپ‌بورد است. پوشه خانگی، نشانی‌های ایمیل و نام کاربری شما هر جا که آمده باشند حذف شده‌اند.
+
+en: The restore cannot start:
+fa: بازیابی نمی‌تواند شروع شود:
+
+en: The restore could not be done. Everything was put back as it was.
+fa: انجام بازیابی ممکن نشد. همه‌چیز به حالت قبل برگردانده شد.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+fa: بازیابی در {0} برگردانده می‌شود: آنچه آورده به قرنطینه می‌رود (7 روز نگه داشته می‌شود) و آنچه جایگزین کرده برمی‌گردد.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+fa: بازیابی متوقف شد، اما برگرداندن {0} به حالت قبل ممکن نشد: {1} پس از رفع این مشکل، آن را در زبانه «پشتیبان‌گیری و انتقال» برگردانید.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+fa: بازیابی‌ای که این نسخه پشتیبان را ساخت دیگر قابل برگرداندن نیست. این نسخه پشتیبان پس از 7 روز حذف می‌شود.
+
+en: The restore was cancelled. Nothing was changed.
+fa: بازیابی لغو شد. هیچ تغییری ایجاد نشد.
+
+en: The restore was stopped. Everything was put back as it was.
+fa: بازیابی متوقف شد. همه‌چیز به حالت قبل برگردانده شد.
+
+en: The restore's journal cannot be read.
+fa: دفتر ثبت بازیابی قابل خواندن نیست.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+fa: فایل‌هایی که برای این بازیابی از بسته باز شده بودند موجود نیستند، پس بازیابی نمی‌تواند ادامه یابد. آن را برگردانید و دوباره بازیابی کنید.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+fa: نسخه ذخیره‌شده {0} آسیب دیده است، پس برگردانده نشد. هیچ تغییر دیگری ایجاد نشد.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+fa: نسخه ذخیره‌شده {0} آسیب دیده است، پس بازیابی متوقف شد. برای برگرداندن همه‌چیز به حالت قبل، بازیابی را برگردانید.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+fa: جلسه {0} در Claude Code باز است، پس دست‌نخورده باقی ماند.
+
+en: The settings file and its newest 3 copies.
+fa: فایل تنظیمات و 3 نسخه آخر آن.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+fa: میان‌برهای {0} چیزی را باز نمی‌کنند (این برنامه جابه‌جا شده است). «رفع مشکل» آن‌ها را دوباره می‌سازد.
+
+en: The shortcuts this app made.
+fa: میان‌برهایی که این برنامه ساخته است.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+fa: میان‌برها همین نسخه از برنامه را باز می‌کنند. برنامه را از «درباره» روی این رایانه نصب کنید تا اگر این فایل جابه‌جا شد، میان‌برها همچنان کار کنند.
+
+en: The sizes could not be measured.
+fa: اندازه‌گیری حجم‌ها ممکن نشد.
+
+en: The start-up clean-up could not finish: {0}
+fa: پاک‌سازی هنگام شروع برنامه کامل نشد: {0}
+
+en: The task was not started: little memory is free.
+fa: کار شروع نشد: حافظه آزاد کم است.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+fa: بخش‌های انتخاب‌شده به قرنطینه منتقل می‌شوند. تا 7 روز می‌توانید این کار را در «درباره» برگردانید.
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+fa: امکان برگرداندن نمایه‌ها و جلسه‌های حذف‌شده و موارد پاک‌شده: این موارد همین حالا برای همیشه حذف می‌شوند.
+
+en: The undo was not started.
+fa: برگرداندن شروع نشد.
+
+en: The undo was stopped.
+fa: برگرداندن متوقف شد.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+fa: بازیابی نیمه‌تمام در {0} منتظر می‌ماند. برنامه در اجرای بعدی دوباره می‌پرسد.
+
+en: The unfinished restore into {0} was finished.
+fa: بازیابی نیمه‌تمام در {0} تکمیل شد.
+
+en: The unfinished restore into {0} was not changed.
+fa: بازیابی نیمه‌تمام در {0} تغییری نکرد.
+
+en: The unfinished restore into {0} was undone.
+fa: بازیابی نیمه‌تمام در {0} برگردانده شد.
+
+en: The version Claude uses now, and any version a session is pinned to.
+fa: نسخه‌ای که Claude اکنون استفاده می‌کند، و هر نسخه‌ای که جلسه‌ای روی آن ثابت شده است.
+
+en: There are no profiles to bring in.
+fa: نمایه‌ای برای وارد کردن وجود ندارد.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+fa: هیچ نمایه Claude با نام «{0}» وجود ندارد. برای دیدن نمایه‌هایتان، Profile Manager for Claude را باز کنید.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+fa: روی {0} فضای خالی کافی نیست. نسخه پشتیبان به {1} نیاز دارد و {2} خالی است.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+fa: این نمایه‌ها با اسکریپت‌های قدیمی ساخته شده‌اند. آن‌ها را وارد کنید تا اینجا ببینیدشان و با میان‌برهای جدید بازشان کنید. چیزی منتقل یا حذف نمی‌شود.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+fa: این نسخه از Claude داده‌ها را به روشی ذخیره می‌کند که این برنامه هنوز آن را نمی‌شناسد. برای حفظ امنیت داده‌های شما، پشتیبان‌گیری، بازیابی و حذف خاموش شده‌اند.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+fa: این نسخه Claude داده‌ها را به روشی ذخیره می‌کند که این برنامه هنوز نمی‌شناسد. پشتیبان‌گیری، بازیابی، پاک‌سازی و حذف برای امن ماندن داده‌های شما غیرفعال شده‌اند. به‌دنبال به‌روزرسانی این برنامه باشید.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+fa: این برنامه نمی‌داند Claude فایل‌هایش را در این رایانه چگونه نگه می‌دارد، پس هیچ چیزی را تغییر نمی‌دهد.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+fa: این برنامه از داخل Claude باز شده است، به همین دلیل Windows نمای متفاوتی از فایل‌های شما را به آن نشان می‌دهد.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+fa: این برنامه از داخل Claude باز شده است، به همین دلیل Windows نمای متفاوتی از فایل‌های شما را به آن نشان می‌دهد. آن را به‌درستی دوباره باز کنید.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+fa: این برنامه از داخل Claude باز شده است، به همین دلیل Windows نمای متفاوتی از فایل‌های شما را به آن نشان می‌دهد. آن را از منوی شروع یا میان‌بر آن دوباره باز کنید، سپس نمایه را دوباره اضافه کنید.
+
+en: This backup is protected with a password.
+fa: این نسخه پشتیبان با رمز عبور محافظت شده است.
+
+en: This backup is protected with a password. Enter its password to open it.
+fa: این نسخه پشتیبان با رمز عبور محافظت شده است. برای باز کردن آن، رمز عبورش را وارد کنید.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+fa: این نسخه پشتیبان از نوعی محافظت با رمز عبور استفاده می‌کند که این نسخه از برنامه آن را نمی‌شناسد. برای باز کردن آن، برنامه را به‌روزرسانی کنید.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+fa: این نسخه پشتیبان با نسخه جدیدتری از برنامه ساخته شده است. برای باز کردن آن، برنامه را به‌روزرسانی کنید.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+fa: این نسخه پشتیبان با این برنامه در این رایانه ساخته نشده است. این تنظیمات برنامه‌هایی را روی رایانه شما اجرا می‌کنند، پس هیچ‌کدام بازیابی نمی‌شود مگر اینکه آن را علامت بزنید.
+
+en: This check could not run: {0}
+fa: اجرای این بررسی ممکن نشد: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+fa: این کار {0} را برای همیشه حذف می‌کند. این کار قابل برگرداندن نیست.
+
+en: This drive has little free space left.
+fa: فضای خالی کمی در این درایو باقی مانده است.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+fa: این درایو از FAT32 استفاده می‌کند که نمی‌تواند فایلی بزرگ‌تر از 4 GB را نگه دارد.
+
+en: This file is not a backup made by this app, or it is damaged.
+fa: این فایل نسخه پشتیبانی نیست که با این برنامه ساخته شده باشد، یا آسیب دیده است.
+
+en: This file is not a backup made by this app.
+fa: این فایل نسخه پشتیبانی نیست که با این برنامه ساخته شده باشد.
+
+en: This file is not a password-protected backup, or its start is damaged.
+fa: این فایل نسخه پشتیبان محافظت‌شده با رمز عبور نیست، یا ابتدای آن آسیب دیده است.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+fa: این پوشه روی همان درایوی است که داده‌های Claude روی آن است. اگر آن درایو خراب شود، نسخه پشتیبان هم همراه با آن از دست می‌رود.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+fa: این پوشه با فضای ابری، یعنی OneDrive، Dropbox یا Google Drive، همگام‌سازی می‌شود. نسخه پشتیبان هم در آنجا بارگذاری می‌شود؛ اگر این موضوع برایتان مهم است، از رمز عبور استفاده کنید.
+
+en: This item is on another drive than the app's data folder: {0}
+fa: این مورد روی درایوی غیر از درایو پوشه داده‌های برنامه است: {0}
+
+en: This password doesn't open the backup.
+fa: این رمز عبور نسخه پشتیبان را باز نمی‌کند.
+
+en: This profile has no Claude Code folder.
+fa: این نمایه پوشه Claude Code ندارد.
+
+en: This profile has no Claude desktop folder.
+fa: این نمایه پوشه Claude Desktop ندارد.
+
+en: This profile name cannot be used. Choose another one.
+fa: از این نام نمایه نمی‌توان استفاده کرد. نام دیگری انتخاب کنید.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+fa: این نمایه با {0} وارد شد که نمایه دیگری از قبل از آن استفاده می‌کند، پس هر دو گفتگوهای یکسانی نشان خواهند داد. در Claude از حساب خارج شوید، سپس با حساب دیگر وارد شوید.
+
+en: This restore has finished. Undo it from the list of finished restores.
+fa: این بازیابی تمام شده است. آن را از فهرست بازیابی‌های تمام‌شده برگردانید.
+
+en: This restore has not finished. Finish or undo it first.
+fa: این بازیابی تمام نشده است. اول آن را تکمیل کنید یا برگردانید.
+
+en: This session is open in Claude Code right now. Close it there first.
+fa: این جلسه هم‌اکنون در Claude Code باز است. اول آن را در همان‌جا ببندید.
+
+en: Tick at least one part to delete.
+fa: دست‌کم یک بخش را برای حذف انتخاب کنید.
+
+en: Title
+fa: عنوان
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+fa: برای افزودن میان‌برهای {0}، از «ساختن دوباره میان‌برها» در کارت آن استفاده کنید.
+
+en: Transcript
+fa: رونوشت گفتگو
+
+en: Transcript missing
+fa: رونوشت گفتگو موجود نیست
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+fa: دو نمایه از نسخه پشتیبان به {0} می‌روند. برای یکی از آن‌ها مقصد دیگری انتخاب کنید.
+
+en: Type
+fa: نوع
+
+en: Type a full folder path, for example D:\Claude Backups.
+fa: مسیر کامل یک پوشه، برای مثال <ltr>D:\Claude Backups</ltr>، را وارد کنید.
+
+en: Type a name for the new profile.
+fa: نامی برای نمایه جدید وارد کنید.
+
+en: Type a number of days from 1 to 3650.
+fa: تعداد روزها را از 1 تا 3650 وارد کنید.
+
+en: Type the password again
+fa: رمز عبور را دوباره وارد کنید
+
+en: Type {0} to confirm:
+fa: برای تأیید، {0} را تایپ کنید:
+
+en: Type {0} to delete them for good.
+fa: برای حذف دائمی آن‌ها، {0} را تایپ کنید.
+
+en: Undid the restore into {0}.
+fa: بازیابی در {0} برگردانده شد.
+
+en: Undo
+fa: برگرداندن
+
+en: Undo completes it, so everything is as it was before the restore.
+fa: «برگرداندن بازیابی» آن را کامل می‌کند تا همه‌چیز به حالت پیش از بازیابی برگردد.
+
+en: Undo history
+fa: سابقه برگرداندن
+
+en: Undo history (Claude Code's file history)
+fa: سابقه برگرداندن (سابقه‌ای که Claude Code از فایل‌ها نگه می‌دارد)
+
+en: Undo history (Claude Code's file history) · {0}
+fa: سابقه برگرداندن (سابقه‌ای که Claude Code از فایل‌ها نگه می‌دارد) · {0}
+
+en: Undo history of the last days.
+fa: سابقه برگرداندن روزهای اخیر.
+
+en: Undo restore
+fa: برگرداندن بازیابی
+
+en: Undo the restore
+fa: برگرداندن بازیابی
+
+en: Undo the restore that made {0}
+fa: برگرداندن بازیابی‌ای که {0} را ساخت
+
+en: Undo: {0}
+fa: برگرداندن: {0}
+
+en: Undoing
+fa: در حال برگرداندن
+
+en: Undoing the restore
+fa: در حال برگرداندن بازیابی
+
+en: Undoing the restore into {0}
+fa: در حال برگرداندن بازیابی در {0}
+
+en: Undone restore into {0}
+fa: بازیابی برگردانده‌شده در {0}
+
+en: Unknown profiles
+fa: نمایه‌های نامشخص
+
+en: Unpack
+fa: باز کردن بسته
+
+en: Unpack a file from another PC
+fa: باز کردن بسته فایلی از رایانه دیگر
+
+en: Unpack the file, choose where your project folders are, then sign in.
+fa: بسته فایل را باز کنید، محل پوشه‌های پروژه خود را انتخاب کنید، سپس وارد شوید.
+
+en: Unpacking the backup
+fa: در حال باز کردن بسته نسخه پشتیبان
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+fa: پیام‌های ارسال‌نشده و کارهای Code یا Cowork که در این نمایه در حال اجرا هستند متوقف می‌شوند.
+
+en: Use a password for backups (recommended)
+fa: استفاده از رمز عبور برای نسخه‌های پشتیبان (پیشنهادی)
+
+en: Use at most 40 characters.
+fa: حداکثر 40 نویسه استفاده کنید.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+fa: فقط از حروف، رقم‌ها، فاصله، - و _ استفاده کنید، و با یک حرف یا رقم شروع کنید.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+fa: از چند حساب Claude در کنار هم استفاده کنید، و از جلسه‌های خود نسخه پشتیبان بگیرید و آن‌ها را منتقل کنید.
+
+en: Use the one in the backup
+fa: استفاده از نسخه موجود در پشتیبان
+
+en: Wait until the running task finishes, then change the language.
+fa: صبر کنید تا کار در حال انجام تمام شود، سپس زبان را تغییر دهید.
+
+en: Waiting for sign-in…
+fa: در انتظار ورود…
+
+en: Was:
+fa: قبلاً:
+
+en: Welcome
+fa: خوش آمدید
+
+en: Welcome to Profile Manager for Claude
+fa: به Profile Manager for Claude خوش آمدید
+
+en: What Claude uses on this PC
+fa: مصرف Claude در این رایانه
+
+en: What doesn't move
+fa: آنچه منتقل نمی‌شود
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+fa: آنچه در نسخه پشتیبان قرار می‌گیرد، با حجم‌ها. حافظه‌های پنهان، برنامه‌ها و ماشین مجازی Cowork هرگز در آن قرار نمی‌گیرند: Claude آن‌ها را دوباره دانلود می‌کند.
+
+en: What moves
+fa: آنچه منتقل می‌شود
+
+en: What to keep
+fa: چه چیزی نگه داشته شود
+
+en: What's inside
+fa: محتویات
+
+en: Where Claude keeps each profile
+fa: محل نگهداری هر نمایه در Claude
+
+en: Where is {0} on this PC?
+fa: {0} در این رایانه کجاست؟
+
+en: Where it goes
+fa: به کجا می‌رود
+
+en: Where it is
+fa: محل آن
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+fa: Windows نمایه‌ای با این نام را داخل پوشه بسته خود Claude نگه می‌دارد. نام دیگری انتخاب کنید.
+
+en: Windows keeps this profile inside Claude's package folder
+fa: Windows این نمایه را داخل پوشه بسته Claude نگه می‌دارد
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+fa: Windows نمایه {0} را داخل پوشه بسته Claude نگه می‌دارد: حذف نصب Claude آن را حذف می‌کند. همین حالا از آن نسخه پشتیبان بگیرید؛ امکان انتقال آن به بیرون در نسخه‌ای بعدی می‌آید.
+
+en: YOUR CALL
+fa: به انتخاب شما
+
+en: You decide: each says what you keep and what you lose.
+fa: تصمیم با شماست: هر مورد می‌گوید چه چیزی را نگه می‌دارید و چه چیزی را از دست می‌دهید.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+fa: شما یک نمایه دارید. نمایه دیگری اضافه کنید تا از حساب دوم Claude در کنار آن استفاده کنید.
+
+en: You keep
+fa: آنچه نگه می‌دارید
+
+en: You lose
+fa: آنچه از دست می‌دهید
+
+en: Your Code sessions and their history
+fa: جلسه‌های Code شما و سابقه آن‌ها
+
+en: Your call
+fa: به انتخاب شما
+
+en: Your chats, sessions, settings and sign-in.
+fa: گفتگوها، جلسه‌ها، تنظیمات و اطلاعات ورود شما.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+fa: سازمان شما تعیین می‌کند Claude Code جلسه‌ها را چه مدت نگه دارد ({0} روز). این برنامه نمی‌تواند آن را تغییر دهد.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+fa: سازمان شما تعیین می‌کند Claude Code جلسه‌ها را چه مدت نگه دارد. این برنامه نمی‌تواند آن را تغییر دهد.
+
+en: Your profiles are ready.
+fa: نمایه‌های شما آماده‌اند.
+
+en: Your profiles as they are now.
+fa: نمایه‌های شما به همان شکلی که اکنون هستند.
+
+en: Your project folders: copy them yourself
+fa: پوشه‌های پروژه شما: خودتان آن‌ها را کپی کنید
+
+en: Your sessions, settings, skills and sign-in.
+fa: جلسه‌ها، تنظیمات، مهارت‌ها و اطلاعات ورود شما.
+
+en: Your sign-in: you sign in again on the new PC
+fa: اطلاعات ورود شما: در رایانه جدید دوباره وارد حساب می‌شوید
+
+en: a file that is never cleaned
+fa: فایلی که هرگز پاک نمی‌شود
+
+en: a name Windows cannot use
+fa: نامی که Windows نمی‌تواند از آن استفاده کند
+
+en: a shortcut that is not ours
+fa: میان‌بری که متعلق به این برنامه نیست
+
+en: a top-level folder
+fa: یک پوشه سطح بالا
+
+en: an existing transcript is never overwritten
+fa: رونوشت گفتگوی موجود هرگز بازنویسی نمی‌شود
+
+en: app data skipped
+fa: داده‌های برنامه (رد شده)
+
+en: app temp
+fa: فایل‌های موقت برنامه
+
+en: browser storage
+fa: فضای ذخیره‌سازی مرورگر
+
+en: build or tool settings in the Cowork folder
+fa: تنظیمات ساخت یا ابزار در پوشه Cowork
+
+en: cache
+fa: حافظه پنهان
+
+en: caches and logs
+fa: حافظه‌های پنهان و گزارش‌ها
+
+en: credential helper
+fa: دستیار اعتبارنامه
+
+en: days
+fa: روز
+
+en: empty path
+fa: مسیر خالی
+
+en: environment variables
+fa: متغیرهای محیطی
+
+en: file of a kind that may run programs, in the Cowork folder
+fa: فایلی از نوعی که ممکن است برنامه اجرا کند، در پوشه Cowork
+
+en: file suggestion
+fa: پیشنهاد فایل
+
+en: files in the Cowork folder are only added, never replaced
+fa: فایل‌های پوشه Cowork فقط اضافه می‌شوند، هرگز جایگزین نمی‌شوند
+
+en: folder trust
+fa: اعتماد به پوشه
+
+en: global state copies
+fa: نسخه‌های فایل وضعیت سراسری
+
+en: hidden or settings file in the Cowork folder
+fa: فایل پنهان یا فایل تنظیمات در پوشه Cowork
+
+en: hook
+fa: هوک
+
+en: hook file
+fa: فایل هوک
+
+en: identity
+fa: هویت
+
+en: installer
+fa: فایل نصب
+
+en: invalid path
+fa: مسیر نامعتبر
+
+en: just now
+fa: لحظاتی پیش
+
+en: locks
+fa: فایل‌های قفل
+
+en: measuring…
+fa: در حال اندازه‌گیری…
+
+en: missing
+fa: موجود نیست
+
+en: no backup yet
+fa: هنوز پشتیبان‌گیری نشده
+
+en: none running
+fa: هیچ‌کدام در حال اجرا نیست
+
+en: not a file the app may write
+fa: فایلی نیست که برنامه اجازه نوشتن آن را داشته باشد
+
+en: not a new profile's folder
+fa: پوشه یک نمایه جدید نیست
+
+en: not a place a restore writes to
+fa: جایی نیست که بازیابی در آن می‌نویسد
+
+en: not a registered cleanup item
+fa: مورد پاک‌سازی ثبت‌شده‌ای نیست
+
+en: not in the allow-list
+fa: در فهرست مجاز نیست
+
+en: not one of the chosen sessions
+fa: جزو جلسه‌های انتخاب‌شده نیست
+
+en: not part of an extra profile
+fa: بخشی از یک نمایه اضافی نیست
+
+en: not the app's install folder
+fa: پوشه نصب برنامه نیست
+
+en: on this PC
+fa: در این رایانه
+
+en: path contains ..
+fa: مسیر شامل <ltr>..</ltr> است
+
+en: permission mode
+fa: حالت مجوز
+
+en: permission rule
+fa: قانون مجوز
+
+en: plugin
+fa: افزونه
+
+en: plugin file
+fa: فایل افزونه
+
+en: program files of Windows apps
+fa: فایل‌های برنامه‌های Windows
+
+en: programs and VM
+fa: برنامه‌ها و ماشین مجازی
+
+en: reached through a link
+fa: مسیری که از یک پیوند می‌گذرد
+
+en: refused
+fa: رد شد
+
+en: scheduled task
+fa: وظیفه زمان‌بندی‌شده
+
+en: scheduled tasks
+fa: وظایف زمان‌بندی‌شده
+
+en: settings file that cannot be checked
+fa: فایل تنظیماتی که قابل بررسی نیست
+
+en: sign-in
+fa: اطلاعات ورود
+
+en: sign-in data is never cleaned
+fa: داده‌های ورود هرگز پاک نمی‌شوند
+
+en: skill, agent or command that runs programs
+fa: مهارت، عامل یا فرمانی که برنامه اجرا می‌کند
+
+en: skill, agent or command with settings beyond name and description
+fa: مهارت، عامل یا فرمانی با تنظیماتی فراتر از نام و توضیحات
+
+en: status line
+fa: خط وضعیت
+
+en: text in an encoding that was not checked
+fa: متنی با کدگذاری‌ای که بررسی نشده است
+
+en: the Cowork folder has no place on this PC
+fa: پوشه Cowork در این رایانه جایی ندارد
+
+en: the main profile
+fa: نمایه اصلی
+
+en: the main profile is never deleted
+fa: نمایه اصلی هرگز حذف نمی‌شود
+
+en: the main profile's folder is never moved
+fa: پوشه نمایه اصلی هرگز جابه‌جا نمی‌شود
+
+en: the session "{0}"
+fa: جلسه «{0}»
+
+en: too big to read its projects map
+fa: برای خواندن نقشه پروژه‌هایش بیش از حد بزرگ است
+
+en: two files of the backup go to the same place
+fa: دو فایل از نسخه پشتیبان به یک محل می‌روند
+
+en: undo history (not ticked)
+fa: سابقه برگرداندن (انتخاب نشده)
+
+en: unknown intent
+fa: هدف نامشخص
+
+en: up to {0}
+fa: تا {0}
+
+en: use this folder
+fa: استفاده از این پوشه
+
+en: version unknown
+fa: نسخه نامشخص
+
+en: yesterday
+fa: دیروز
+
+en: {0} GB
+fa: {0} GB
+
+en: {0} GB free on {1}
+fa: {0} GB فضای خالی در {1}
+
+en: {0} KB
+fa: {0} KB
+
+en: {0} MB
+fa: {0} MB
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+fa: {0} از قبل وجود دارد و فایل بازیابی‌شده نیست، پس بازیابی همان‌جا متوقف شد.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+fa: {0} قابل خواندن نیست. درایو را وصل کنید، یا پوشه دیگری انتخاب کنید.
+
+en: {0} cannot be read. Is the drive connected?
+fa: {0} خوانده نمی‌شود. آیا درایو وصل است؟
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+fa: از {0} نمی‌توان به‌عنوان پوشه پروژه استفاده کرد. پوشه‌ای روی یکی از درایوهای این رایانه انتخاب کنید.
+
+en: {0} could not be removed: {1}
+fa: حذف {0} ممکن نشد: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+fa: {0} مورد حذف‌شده برای برگرداندن نگه داشته شده‌اند. این موارد برای همیشه حذف می‌شوند و دیگر نمی‌توان آن‌ها را برگرداند. برای ادامه، {0} را تایپ کنید.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+fa: {0} فایل در نسخه پشتیبان آسیب دیده است، پس هیچ چیزی بازیابی نشد.
+
+en: {0} free on {1}
+fa: {0} فضای خالی در {1}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+fa: {0} در حال بازیابی است. صبر کنید تا بازیابی تمام شود، سپس دوباره آن را باز کنید.
+
+en: {0} is damaged: {1}
+fa: {0} آسیب دیده است: {1}
+
+en: {0} is missing, so the restore cannot go on.
+fa: {0} موجود نیست، پس بازیابی نمی‌تواند ادامه یابد.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+fa: {0} روی درایوی غیر از درایو پوشه داده‌های برنامه است، پس نمی‌تواند به قرنطینه برود. هیچ تغییر دیگری ایجاد نشد.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+fa: {0} روی درایوی غیر از درایو پوشه داده‌های برنامه است، پس نمی‌تواند به قرنطینه برود. هیچ تغییری ایجاد نشد.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+fa: {0} روی درایوی غیر از درایو داده‌های برنامه است، پس نمی‌توان آن را برای برگرداندن نگه داشت. آن جلسه دست‌نخورده باقی ماند.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+fa: {0} باز است. آن را ببندید تا جلسه‌ها و تنظیمات Cowork آن هم در نسخه پشتیبان باشد.
+
+en: {0} restored
+fa: {0} بازیابی شده
+
+en: {0} running
+fa: {0} در حال اجرا
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+fa: {0} جلسه قدیمی‌تر از مدتی است که Claude جلسه‌ها را نگه می‌دارد، پس Claude آن‌ها را کمی پس از بازیابی حذف خواهد کرد.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+fa: {0} جلسه از نمایه {1} در پوشه اصلی Claude Code ذخیره شده‌اند (یک به‌روزرسانی Claude ممکن است این کار را بکند)، پس نمایه نمی‌تواند آن‌ها را باز کند. «رفع مشکل» آن‌ها را در پوشه خود نمایه کپی می‌کند و نسخه‌های اصلی را نگه می‌دارد.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+fa: Claude ظرف 7 روز {0} جلسه از {1} را حذف می‌کند. «نگه داشتن طولانی‌تر» مدتی را که Claude جلسه‌های آن نمایه‌ها را نگه می‌دارد افزایش می‌دهد.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+fa: {0} جلسه یا فایل هم در این رایانه و هم در نسخه پشتیبان وجود دارد، با محتوای متفاوت.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+fa: {0} جلسه ظرف 7 روز حذف خواهند شد: از آن‌ها نسخه پشتیبان بگیرید.
+
+en: {0} skipped.
+fa: {0} مورد رد شد.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+fa: {0} از FAT32 استفاده می‌کند که نمی‌تواند فایلی بزرگ‌تر از 4 GB را نگه دارد، و این نسخه پشتیبان یک فایل تا حجم {1} است. درایوی را انتخاب کنید که با NTFS یا exFAT قالب‌بندی شده باشد.
+
+en: {0} was deleted.
+fa: {0} حذف شد.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+fa: {0} به قرنطینه منتقل شد. تا 7 روز می‌توانید این کار را در «درباره» برگردانید.
+
+en: {0} · {1}
+fa: {0} · {1}
+
+en: {0} · {1} · {2}
+fa: {0} · {1} · {2}
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+fa: {0} · {1}. فرمان آن (نام مستعار اجرای برنامه) خاموش است، پس نمایه‌ها نمی‌توانند آن را باز کنند. آن را در تنظیمات > برنامه‌ها > تنظیمات پیشرفته برنامه > نام‌های مستعار اجرای برنامه روشن کنید.
+
+en: {0} → a new profile, {1}
+fa: {0} ← نمایه جدید، {1}
+
+en: {0} → added to {1}
+fa: {0} ← افزوده به {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+fa: {0} ← جایگزین {1} می‌شود (یک نسخه پشتیبان خودکار از {1} به مدت 7 روز نگه داشته می‌شود)
+
+en: {0}/s
+fa: {0}/s
+
+en: {0}: {1}
+fa: {0}: {1}
+
+en: {0}: {1} sessions in {2} projects
+fa: {0}: {1} جلسه در {2} پروژه
+
+en: {0}: {1}.
+fa: {0}: {1}.
+
+en: ✓ {0} selected
+fa: ✓ {0} مورد انتخاب‌شده
+
+# plural (one: About {0} minute left)
+en: About {0} minutes left
+fa: حدود {0} دقیقه باقی مانده | حدود {0} دقیقه باقی مانده
+
+# plural (one: Claude deletes this in {0} day)
+en: Claude deletes this in {0} days
+fa: Claude این را {0} روز دیگر حذف می‌کند | Claude این را {0} روز دیگر حذف می‌کند
+
+# plural (one: Found {0} profile.)
+en: Found {0} profiles.
+fa: {0} نمایه پیدا شد. | {0} نمایه پیدا شد.
+
+# plural (one: {0} day ago)
+en: {0} days ago
+fa: {0} روز پیش | {0} روز پیش
+
+# plural (one: {0} file)
+en: {0} files
+fa: {0} فایل | {0} فایل
+
+# plural (one: {0} file changed since the restore goes to the quarantine too.)
+en: {0} files changed since the restore go to the quarantine too.
+fa: {0} فایل که پس از بازیابی تغییر کرده است نیز به قرنطینه منتقل می‌شود. | {0} فایل که پس از بازیابی تغییر کرده‌اند نیز به قرنطینه منتقل می‌شوند.
+
+# plural (one: {0} file changed since then. Undo moves it to the quarantine with the rest.)
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+fa: {0} فایل از آن زمان تغییر کرده است. «برگرداندن» آن را همراه با بقیه به قرنطینه منتقل می‌کند. | {0} فایل از آن زمان تغییر کرده‌اند. «برگرداندن» آن‌ها را همراه با بقیه به قرنطینه منتقل می‌کند.
+
+# plural (one: {0} folder is left over from a deleted profile.)
+en: {0} folders are left over from deleted profiles.
+fa: {0} پوشه از یک نمایه حذف‌شده باقی مانده است. | {0} پوشه از نمایه‌های حذف‌شده باقی مانده است.
+
+# plural (one: {0} hour ago)
+en: {0} hours ago
+fa: {0} ساعت پیش | {0} ساعت پیش
+
+# plural (one: {0} minute ago)
+en: {0} minutes ago
+fa: {0} دقیقه پیش | {0} دقیقه پیش
+
+# plural (one: {0} session)
+en: {0} sessions
+fa: {0} جلسه | {0} جلسه
+
+# plural (one: {0} thing needs attention.)
+en: {0} things need attention.
+fa: {0} مورد نیاز به توجه دارد. | {0} مورد نیاز به توجه دارد.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+fa: یک بازیابی تمام نشد. برنامه را باز کنید، آن را تکمیل کنید یا برگردانید، سپس حذف نصب کنید.
+
+en: A task is running. Wait until it finishes, then uninstall.
+fa: کاری در حال انجام است. صبر کنید تا تمام شود، سپس حذف نصب کنید.
+
+en: Activity history
+fa: سابقه فعالیت
+
+en: Brought back: {0}
+fa: برگردانده شد: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+fa: گفتگوهای چت به‌صورت آنلاین در حساب Claude شما نگه داشته می‌شوند، نه در این رایانه. این گفتگوها در هر نمایه‌ای که با آن حساب وارد شده باشد نمایش داده می‌شوند. برای نگه داشتن یک نسخه از آن‌ها، از خروجی رسمی Claude استفاده کنید.
+
+en: Check for updates
+fa: بررسی به‌روزرسانی‌ها
+
+en: Check for updates once a day
+fa: بررسی به‌روزرسانی‌ها روزی یک بار
+
+en: Checking for updates…
+fa: در حال بررسی به‌روزرسانی‌ها…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+fa: Claude ماشین مجازی Cowork را خودش مدیریت می‌کند و ممکن است دوباره به آن نیاز داشته باشد، پس این برنامه به آن دست نمی‌زند.
+
+en: Could not check for updates: {0}
+fa: بررسی به‌روزرسانی‌ها ممکن نشد: {0}
+
+en: Delete them
+fa: حذف آن‌ها
+
+en: Delete them for good
+fa: حذف دائمی آن‌ها
+
+en: Deleted items and automatic backups
+fa: موارد حذف‌شده و نسخه‌های پشتیبان خودکار
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+fa: نمایه‌ها و جلسه‌های حذف‌شده و برخی از موارد پاک‌شده 7 روز اینجا می‌مانند، سپس برای همیشه حذف می‌شوند.
+
+en: Downloading the update…
+fa: در حال دانلود به‌روزرسانی…
+
+en: Downloading the update… {0}%
+fa: در حال دانلود به‌روزرسانی… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+fa: هر نمایه یک Claude جداگانه با اطلاعات ورود مخصوص خودش است. یک بار با حسابی که باید در آن نمایه استفاده شود وارد شوید؛ پس از آن، نمایه وارد حساب باقی می‌ماند.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+fa: نرم‌افزار آزاد و متن‌باز تحت مجوز GNU General Public License v3، فقط نسخه 3، با شرایط اضافی (بخش 7). «Claude» علامت تجاری Anthropic است.
+
+en: GitHub did not say which release is the latest.
+fa: GitHub مشخص نکرد کدام نسخه منتشرشده جدیدترین است.
+
+en: Install on this PC
+fa: نصب روی این رایانه
+
+en: Installed for your user in {0}.
+fa: برای حساب کاربری شما در {0} نصب شده است.
+
+en: Installed in {0}.
+fa: در {0} نصب شد.
+
+en: Installing is for Windows only.
+fa: نصب فقط در Windows امکان‌پذیر است.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+fa: در این صورت هیچ‌کس، حتی این برنامه، نمی‌تواند آن نسخه پشتیبان را باز کند. یک نسخه پشتیبان جدید تهیه کنید و رمز عبور آن را در جای امنی نگه دارید.
+
+en: Nothing has happened yet.
+fa: هنوز اتفاقی نیفتاده است.
+
+en: Nothing is kept for undo.
+fa: چیزی برای برگرداندن نگه داشته نشده است.
+
+en: Open the log folder
+fa: باز کردن پوشه گزارش‌ها
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+fa: Profile Manager for Claude هنوز باز است. آن را ببندید، سپس دوباره حذف نصب کنید.
+
+en: Profile Manager for Claude was removed.
+fa: Profile Manager for Claude حذف شد.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+fa: Profile Manager for Claude از این رایانه حذف شود؟ نمایه‌های شما و داده‌های Claude سر جای خود می‌مانند.
+
+en: Remove them
+fa: حذف آن‌ها
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+fa: برنامه از {0} اجرا می‌شود. آن را نصب کنید تا اگر فایل دانلودشده را جابه‌جا یا حذف کنید، میان‌برها همچنان کار کنند.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+fa: برنامه {0} از موارد حذف‌شده (برای برگرداندن) و {1} از نسخه‌های پشتیبان خودکار را نگه می‌دارد. آن‌ها نگه داشته شوند یا برای همیشه حذف شوند؟
+
+en: The download does not match its SHA-256, so it was deleted.
+fa: فایل دانلود با SHA-256 خود مطابقت ندارد، پس حذف شد.
+
+en: The download is larger than 200 MB.
+fa: حجم فایل دانلود بیشتر از 200 MB است.
+
+en: The download is not on GitHub.
+fa: فایل دانلود روی GitHub نیست.
+
+en: The download is smaller than 1 MB.
+fa: حجم فایل دانلود کمتر از 1 MB است.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+fa: فایل دانلود نسخه {0} حجم غیرمنتظره‌ای دارد، پس از آن استفاده نمی‌شود.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+fa: فایل دانلود نسخه {0} روی GitHub نیست، پس از آن استفاده نمی‌شود.
+
+en: The downloaded file is not version {0}, so it was deleted.
+fa: فایل دانلودشده نسخه {0} نیست، پس حذف شد.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+fa: میان‌برهای نمایه‌ها («Claude <نام>») Claude را از طریق این برنامه باز می‌کنند، پس بدون آن از کار می‌افتند. آن‌ها هم حذف شوند؟
+
+en: The update could not be downloaded.
+fa: دانلود به‌روزرسانی ممکن نشد.
+
+en: The update could not be downloaded: {0}
+fa: دانلود به‌روزرسانی ممکن نشد: {0}
+
+en: The update could not be installed: {0}
+fa: نصب به‌روزرسانی ممکن نشد: {0}
+
+en: The update feed must be an https address or a file on this PC.
+fa: منبع به‌روزرسانی باید یک نشانی https یا فایلی در این رایانه باشد.
+
+en: The update installs when the running task or restore has finished. Try again then.
+fa: به‌روزرسانی پس از تمام شدن کار در حال انجام یا بازیابی نصب می‌شود. پس از آن دوباره امتحان کنید.
+
+en: This copy was built on this PC, so it does not update itself.
+fa: این نسخه از برنامه روی همین رایانه ساخته شده است، پس خودبه‌خود به‌روزرسانی نمی‌شود.
+
+en: Type the number shown.
+fa: عدد نمایش‌داده‌شده را تایپ کنید.
+
+en: Uninstall
+fa: حذف نصب
+
+en: Uninstall Profile Manager for Claude
+fa: حذف نصب Profile Manager for Claude
+
+en: Uninstall…
+fa: حذف نصب…
+
+en: Unofficial – not made by Anthropic.
+fa: غیررسمی – توسط Anthropic ساخته نشده است.
+
+en: Update now
+fa: اکنون به‌روزرسانی شود
+
+en: Updated to version {0}.
+fa: به نسخه {0} به‌روزرسانی شد.
+
+en: Updates
+fa: به‌روزرسانی‌ها
+
+en: Version {0}
+fa: نسخه {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+fa: نسخه {0} سطر SHA-256 ندارد، پس از آن استفاده نمی‌شود.
+
+en: Version {0} is available.
+fa: نسخه {0} در دسترس است.
+
+en: What if I forget a backup's password?
+fa: اگر رمز عبور یک نسخه پشتیبان را فراموش کنم، چه می‌شود؟
+
+en: Where are my Chat conversations?
+fa: گفتگوهای چت من کجا هستند؟
+
+en: Why can't the Cowork VM be deleted here?
+fa: چرا ماشین مجازی Cowork را نمی‌توان اینجا حذف کرد؟
+
+en: Why do all profiles share one taskbar icon?
+fa: چرا همه نمایه‌ها در نوار وظیفه یک نماد مشترک دارند؟
+
+en: Why must I sign in again in a new profile?
+fa: چرا باید در نمایه جدید دوباره وارد حساب شوم؟
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+fa: Windows پنجره‌های یک برنامه را با هم گروه‌بندی می‌کند. همه نمایه‌ها همان Claude را اجرا می‌کنند، پس دکمه آن در نوار وظیفه بین آن‌ها مشترک است.
+
+en: You have the latest version.
+fa: جدیدترین نسخه را دارید.
+
+en: Your profiles and Claude's data are still there.
+fa: نمایه‌های شما و داده‌های Claude همچنان سر جای خود هستند.
+
+en: {0}  ·  {1}
+fa: =
+
+# plural (one: 1 item is deleted for good and cannot be brought back. Type 1 to confirm.)
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+fa: {0} مورد برای همیشه حذف می‌شود و دیگر نمی‌توان آن را برگرداند. برای تأیید، {0} را تایپ کنید. | {0} مورد برای همیشه حذف می‌شوند و دیگر نمی‌توان آن‌ها را برگرداند. برای تأیید، {0} را تایپ کنید.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+fa: نسخه پشتیبانی که اطلاعات ورود را هم در خود نگه می‌دارد، پس با بازیابی آن در این رایانه نیازی به ورود دوباره نیست. این نسخه به رمز عبور نیاز دارد و فقط در همین رایانه کار می‌کند.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+fa: رمز عبور از فایل پشتیبان محافظت می‌کند. بدون رمز عبور هیچ‌کس، حتی این برنامه، نمی‌تواند آن را باز کند.
+
+en: About
+fa: درباره
+
+en: BACKUP
+fa: پشتیبان‌گیری
+
+en: Back up before big changes
+fa: پیش از تغییرهای بزرگ، نسخه پشتیبان بگیرید
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+fa: پیش از حذف یک نمایه یا انتقال به رایانه جدید، در زبانه «پشتیبان‌گیری و انتقال» یک نسخه پشتیبان تهیه کنید. آن را روی درایوی غیر از درایو Windows نگه دارید.
+
+en: Can I undo a delete or a clean up?
+fa: آیا می‌توانم یک حذف یا پاک‌سازی را برگردانم؟
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+fa: Claude جلسه‌های محلی قدیمی را پس از مدتی حذف می‌کند. زبانه «جلسه‌ها» جلسه‌هایی را که Claude به‌زودی حذف می‌کند مشخص می‌کند تا بتوانید پیش از آن از آن‌ها نسخه پشتیبان بگیرید.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+fa: Claude حافظه‌های پنهان، گزارش‌ها و نسخه‌های قدیمی را نگه می‌دارد. زبانه «پاک‌سازی» حجم آن‌ها را اندازه می‌گیرد و فقط فضای مواردی را که انتخاب می‌کنید آزاد می‌کند.
+
+en: Click a question to see the answer.
+fa: برای دیدن پاسخ، روی یک پرسش کلیک کنید.
+
+en: Close Claude before you change a profile
+fa: پیش از تغییر یک نمایه، Claude را ببندید
+
+en: Could not open the user guide: {0}
+fa: باز کردن راهنمای کاربر ممکن نشد: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+fa: نمایه‌ها و جلسه‌های حذف‌شده 7 روز در «موارد حذف‌شده‌ای که برای برگرداندن نگه داشته شده‌اند» می‌مانند تا بتوان آن‌ها را برگرداند.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+fa: نمایه‌ها و جلسه‌های حذف‌شده و برخی از موارد پاک‌شده، 7 روز در بخش «موارد حذف‌شده‌ای که برای برگرداندن نگه داشته شده‌اند» در صفحه «درباره» می‌مانند و در آنجا با «برگرداندن» می‌توانید آن‌ها را بازگردانید. حافظه‌های پنهان، گزارش‌ها و فایل‌های موقت فوراً حذف می‌شوند.
+
+en: Does the app read my chats or send my data anywhere?
+fa: آیا برنامه گفتگوهای من را می‌خواند یا داده‌هایم را به جایی می‌فرستد؟
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+fa: هر نمایه یک میان‌بر روی میز کار و در منوی شروع به نام «Claude <نام>» دارد. اگر Claude را از هر راه دیگری باز کنید، نمایه اصلی باز می‌شود.
+
+en: Free space in Clean up
+fa: فضا را در «پاک‌سازی» آزاد کنید
+
+en: Frequently asked questions
+fa: پرسش‌های متداول
+
+
+en: How Profile Manager for Claude keeps you safe
+fa: Profile Manager for Claude چگونه از شما محافظت می‌کند
+
+en: How do I add a profile?
+fa: چگونه یک نمایه اضافه کنم؟
+
+en: How do I continue a session?
+fa: چگونه یک جلسه را ادامه دهم؟
+
+en: How do I find a session?
+fa: چگونه یک جلسه را پیدا کنم؟
+
+en: How do I move my profiles to a new PC?
+fa: چگونه نمایه‌هایم را به رایانه جدید منتقل کنم؟
+
+en: How do I remove the app?
+fa: چگونه برنامه را حذف کنم؟
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+fa: اگر آن را نصب کرده‌اید، از «حذف نصب…» در صفحه «درباره» استفاده کنید، یا در Windows به تنظیمات > برنامه‌ها بروید. اگر نصب نکرده‌اید، فایل دانلودشده را حذف کنید. در هر دو حالت، نمایه‌های شما و داده‌های Claude سر جای خود می‌مانند.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+fa: در <ltr>%LOCALAPPDATA%\ClaudeProfileManager</ltr>: تنظیمات برنامه، فهرست نمایه‌ها، سابقه فعالیت و موارد حذف‌شده‌ای که برای برگرداندن نگه داشته شده‌اند. نسخه‌های پشتیبان در پوشه‌ای که انتخاب می‌کنید ذخیره می‌شوند.
+
+en: It does not change a profile's data while its Claude is open.
+fa: تا وقتی Claude مربوط به یک نمایه باز است، داده‌های آن نمایه را تغییر نمی‌دهد.
+
+en: It never deletes or moves the main profile's folders.
+fa: هرگز پوشه‌های نمایه اصلی را حذف یا جابه‌جا نمی‌کند.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+fa: هرگز توکن‌های ورود یا رمزهای عبور شما را نمی‌خواند. داده‌های ورود هرگز در نسخه پشتیبان قرار نمی‌گیرند، مگر در «نسخه کامل فقط برای این رایانه» که به رمز عبور نیاز دارد.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+fa: برنامه فایل‌های جلسه‌ها را در این رایانه می‌خواند تا عنوان و حجم آن‌ها را نشان دهد، و هرگز توکن‌های ورود را نمی‌خواند. چیزی به هیچ‌جا نمی‌فرستد: فقط می‌پرسد که آیا نسخه جدیدی وجود دارد، و می‌توانید این کار را خاموش کنید.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+fa: هیچ اطلاعاتی درباره شما یا رایانه‌تان نمی‌فرستد. فقط از GitHub می‌پرسد که آیا نسخه جدیدی وجود دارد، و می‌توانید این کار را در صفحه «درباره» خاموش کنید.
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+fa: Claude این نمایه هنوز حسابی ندارد. آن را از میان‌بر خودش باز کنید و وارد حساب شوید.
+
+en: Keep backup passwords safe
+fa: رمزهای عبور نسخه‌های پشتیبان را امن نگه دارید
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+fa: بیشتر تغییرهای یک نمایه تا بسته شدن Claude آن نمایه منتظر می‌مانند. برنامه یک دکمه «بستن» نشان می‌دهد.
+
+en: No questions match your search.
+fa: هیچ پرسشی با جست‌وجوی شما مطابقت ندارد.
+
+en: Nothing changes until you confirm.
+fa: تا تأیید نکنید، چیزی تغییر نمی‌کند.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+fa: در زبانه «پشتیبان‌گیری و انتقال»، روی «انتقال به رایانه دیگر» و سپس «بسته‌بندی» کلیک کنید. فایل را به رایانه جدید کپی کنید، Claude و این برنامه را در آنجا نصب کنید و روی «باز کردن بسته» کلیک کنید. سپس دوباره در هر نمایه وارد حساب شوید.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+fa: در زبانه «نمایه‌ها»، روی «افزودن نمایه» کلیک کنید، نامی برای آن انتخاب کنید و مراحل را دنبال کنید. سپس با حسابی که باید در آن نمایه استفاده شود وارد شوید. برنامه میان‌برهای آن را روی میز کار و در منوی شروع می‌سازد.
+
+en: Open each profile from its shortcut
+fa: هر نمایه را از میان‌بر خودش باز کنید
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+fa: زبانه «جلسه‌ها» را باز کنید و بخشی از عنوان یا نام پوشه آن جلسه را در کادر «جست‌وجو در عنوان‌ها و پوشه‌ها» تایپ کنید. فهرست‌های کنار آن، نمایش را فقط به یک نمایه، یک پروژه یا یک نوع جلسه محدود می‌کنند.
+
+en: Read the user guide
+fa: خواندن راهنمای کاربر
+
+en: SAFETY
+fa: ایمنی
+
+en: SPACE
+fa: فضا
+
+en: Save sessions before Claude deletes them
+fa: جلسه‌ها را پیش از آنکه Claude حذفشان کند حفظ کنید
+
+en: Search the questions
+fa: جست‌وجو در پرسش‌ها
+
+en: Search the questions, for example "backup"
+fa: جست‌وجو در پرسش‌ها، برای مثال «پشتیبان»
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+fa: آن را در زبانه «جلسه‌ها» انتخاب کنید، سپس برای جلسه زبانه Code روی «باز کردن در Claude» کلیک کنید، یا روی «ادامه در ترمینال» کلیک کنید.
+
+en: Simple habits that keep your profiles and sessions safe.
+fa: عادت‌های ساده‌ای که نمایه‌ها و جلسه‌های شما را امن نگه می‌دارند.
+
+en: Tips
+fa: نکته‌ها
+
+en: What does "Full copy for this PC" mean?
+fa: منظور از «نسخه کامل فقط برای این رایانه» چیست؟
+
+en: Where does the app keep its own files?
+fa: برنامه فایل‌های خودش را کجا نگه می‌دارد؟
+
+en: Why does a profile say "Not signed in"?
+fa: چرا برای یک نمایه «وارد حساب نشده» نوشته شده است؟
+
+en: Tips & FAQ
+fa: نکته‌ها و پرسش‌های رایج
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+fa: مورد به قرنطینه منتقل می‌شود. تا 7 روز می‌توانید در بخش «درباره» آن را برگردانید.
+
+en: Close Claude and the Claude Code sessions of {0} first.
+fa: ابتدا Claude و نشست‌های Claude Code مربوط به {0} را ببندید.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+fa: با واگردانی، نمایهٔ جدید حذف می‌شود و پوشه‌هایش 7 روز در قرنطینه می‌مانند.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+fa: با واگردانی، پوشه‌های کنونی نمایه به قرنطینه می‌روند و پشتیبان خودکار بازگردانده می‌شود.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+fa: با واگردانی، فایل‌های بازیابی‌شدهٔ باقی‌مانده ({0}) به قرنطینه می‌روند، فایل‌های جایگزین‌شده ({1}) برمی‌گردند و تغییرات قابل بازگشت تنظیمات لغو می‌شوند.
+
+en: Last checked: {0}
+fa: آخرین بررسی: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+fa: برای به‌روزرسانی‌های Windows از GitHub Releases، مقدار SHA256 و شمارهٔ نسخه بررسی می‌شود.
+
+en: Made by Philip Droubi
+fa: ساختهٔ Philip Droubi
+
+en: Portfolio
+fa: نمونه‌کارها
+
+en: Philip Droubi | Software Engineer
+fa: Philip Droubi | مهندس نرم‌افزار
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+fa: مهندس نرم‌افزار. با Philip Droubi در LinkedIn در ارتباط باشید.
+
+en: Open chat folder
+fa: باز کردن پوشهٔ گفتگو

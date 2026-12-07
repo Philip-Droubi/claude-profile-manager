@@ -1,0 +1,2968 @@
+# Profile Manager for Claude - Indonesian. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "id:" line under it is its translation. "=" keeps the English.
+@name = Bahasa Indonesia
+@rtl = no
+
+en: (untitled)
+id: (tanpa judul)
+
+en: 0 KB
+id: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+id: Simpan cadangan di drive lain agar tetap aman jika Windows harus dipasang ulang.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+id: Salah satu file sesi {0} gagal dicadangkan, sehingga sesi tersebut dibiarkan apa adanya.
+
+en: A full copy holds your sign-in, so it needs a password.
+id: Salinan lengkap berisi data masuk Anda dan harus dilindungi dengan kata sandi.
+
+en: A later restore into {0} must be undone first.
+id: Urungkan dulu pemulihan yang lebih baru ke {0}.
+
+en: A profile with this name already exists.
+id: Profil dengan nama ini sudah ada.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+id: Profil dengan nama ini dibuat saat cadangan sedang diekstrak. Tidak ada yang diubah.
+
+en: A restore did not finish
+id: Pemulihan belum selesai
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+id: Pemulihan ke {0} belum selesai. Setelah aplikasi dapat mengubah file lagi, Anda dapat melanjutkan atau mengurungkannya. Bilah di atas menjelaskan penyebabnya.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+id: Pemulihan ke {0} belum selesai karena aplikasi ditutup atau PC mati saat proses berjalan.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+id: Pemulihan ke {0} belum selesai. Selesaikan atau urungkan dahulu.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+id: Sesi yang akan disalin masih terbuka di Claude Code. Tutup sesi itu lalu coba lagi.
+
+en: About {0} h {1} min left
+id: Tersisa sekitar {0} jam {1} menit
+
+en: About {0} in {1}.
+id: Sekitar {0} di {1}.
+
+en: About {0} with everything ticked.
+id: Sekitar {0} jika semua item dipilih.
+
+en: Activity log
+id: Jurnal aktivitas
+
+en: Add a shortcut in the Start menu
+id: Tambahkan pintasan ke menu Mulai
+
+en: Add a shortcut on the desktop
+id: Tambahkan pintasan pada desktop
+
+en: Add profile
+id: Tambah profil
+
+en: Add to a profile on this PC
+id: Tambahkan ke profil pada PC ini
+
+en: All profiles
+id: Semua profil
+
+en: All projects
+id: Semua proyek
+
+en: All set
+id: Semua siap
+
+en: All types
+id: Semua jenis
+
+en: An empty Claude Code folder of a deleted profile.
+id: Folder Claude Code kosong milik profil yang telah dihapus.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+id: Pengurungan pemulihan ke {0} terhenti karena aplikasi ditutup atau PC mati selama proses berlangsung.
+
+en: An unofficial tool. It is not made by Anthropic.
+id: Alat tidak resmi ini tidak dibuat oleh Anthropic.
+
+en: And {0} more.
+id: Dan {0} lagi.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+id: Pemulihan lain ke {0} belum selesai. Selesaikan atau urungkan terlebih dahulu.
+
+en: Another task is running. Wait until it finishes.
+id: Tugas lain sedang berjalan. Tunggu sampai selesai.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+id: Siapa pun yang memperoleh file ini dapat membaca sesi, kode, dan kunci API yang tersimpan dalam pengaturan Anda.
+
+en: App data
+id: Data aplikasi
+
+en: Apr
+id: =
+
+en: Archived
+id: Diarsipkan
+
+en: As a new profile
+id: Sebagai profil baru
+
+en: Aug
+id: Agu
+
+en: Automatic
+id: Otomatis
+
+en: Automatic backup of {0}
+id: Cadangan otomatis untuk {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+id: Cadangan otomatis dari 7 hari terakhir. Cadangan ini diperlukan untuk mengurungkan pemulihan.
+
+en: Back
+id: Kembali
+
+en: Back up
+id: Cadangkan
+
+en: Back up all
+id: Cadangkan semua
+
+en: Back up first
+id: Cadangkan dahulu
+
+en: Back up now
+id: Cadangkan sekarang
+
+en: Back up now keeps your sessions and settings safe in a single file.
+id: Cadangkan sekarang untuk menyimpan sesi dan pengaturan Anda dalam satu file.
+
+en: Back up this session
+id: Cadangkan sesi ini
+
+en: Back up without them
+id: Cadangkan tanpa item tersebut
+
+en: Back up {0}
+id: Cadangkan {0}
+
+en: Back up {0} into {1}?
+id: Cadangkan {0} ke {1}?
+
+en: Backed up first, then kept 7 days for undo
+id: Dicadangkan terlebih dahulu, lalu disimpan 7 hari agar dapat dipulihkan
+
+en: Backed up to {0}
+id: Cadangan disimpan di {0}
+
+en: Backed up {0}: {1}
+id: {0} dicadangkan: {1}
+
+en: Backing up
+id: Membuat cadangan
+
+en: Backing up {0}
+id: Mencadangkan {0}
+
+en: Backing up {0}…
+id: Mencadangkan {0}…
+
+en: Backup & move
+id: Cadangan & transfer
+
+en: Backup folder
+id: Folder cadangan
+
+en: Backup folders made by the old instructions
+id: Folder cadangan yang dibuat mengikuti petunjuk lama
+
+en: Backup made and checked.
+id: Cadangan sudah dibuat dan diperiksa.
+
+en: Backup made: {0}
+id: Cadangan dibuat: {0}
+
+en: Backup restored: {0}
+id: Cadangan dipulihkan: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+id: Pencadangan dan pemulihan tidak tersedia saat aplikasi dalam mode aman atau dibuka dari Claude. Lihat penyebabnya di bilah atas.
+
+en: Backups in the backup folder
+id: Cadangan di folder cadangan
+
+en: Bring in
+id: Impor
+
+en: Bring in your profiles
+id: Impor profil Anda
+
+en: Bring in {0}
+id: Impor {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+id: Bawa folder proyek Anda atau tentukan lokasinya saat mengekstrak cadangan.
+
+en: CLAUDE USES
+id: RUANG UNTUK CLAUDE
+
+en: CLAUDE_CONFIG_DIR for your user
+id: CLAUDE_CONFIG_DIR untuk akun pengguna Anda
+
+en: Caches
+id: Cache
+
+en: Cancel
+id: Batal
+
+en: Cancel stops the restore and puts everything back as it was.
+id: Pilih Batal untuk menghentikan pemulihan dan mengembalikan semuanya ke keadaan semula.
+
+en: Cancel the backup
+id: Batalkan pencadangan
+
+en: Cancel the restore
+id: Batalkan pemulihan
+
+en: Cancel the running task
+id: Batalkan tugas yang berjalan
+
+en: Cannot be read now
+id: Tidak dapat dibaca sekarang
+
+en: Change colour
+id: Ubah warna
+
+en: Change colour…
+id: Ubah warna…
+
+en: Change the backup folder
+id: Ubah folder cadangan
+
+en: Changed the colour of {0}.
+id: Warna {0} telah diubah.
+
+en: Change…
+id: Ubah…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+id: Percakapan disimpan secara daring di akun Claude Anda. Untuk menyimpan salinannya, gunakan fitur ekspor resmi Claude.
+
+en: Check
+id: Periksa
+
+en: Check again
+id: Periksa lagi
+
+en: Check backup
+id: Periksa cadangan
+
+en: Check {0}
+id: Periksa {0}
+
+en: Checked
+id: Sudah diperiksa
+
+en: Checked again: every file is as it was written.
+id: Pemeriksaan ulang selesai. Semua file sama seperti saat ditulis.
+
+en: Checked {0}: every file is as it was written.
+id: {0} selesai diperiksa. Semua file sama seperti saat ditulis.
+
+en: Checking
+id: Memeriksa
+
+en: Checking the backup
+id: Memeriksa cadangan
+
+en: Checking {0}
+id: Memeriksa {0}
+
+en: Checking…
+id: Memeriksa…
+
+en: Choose a backup
+id: Pilih cadangan
+
+en: Choose a backup file
+id: Pilih berkas cadangan
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+id: Pilih warna avatar profil dan ikon pintasannya.
+
+en: Choose a file…
+id: Pilih sebuah berkas…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+id: Pilih folder di drive berhuruf (misalnya D:\Claude Backups) atau lokasi jaringan (\\server\share).
+
+en: Choose a row to see what you keep, what you lose and where it is.
+id: Pilih baris untuk melihat data yang disimpan, yang akan hilang, dan lokasinya.
+
+en: Choose at least one profile to restore.
+id: Pilih setidaknya satu profil untuk dipulihkan.
+
+en: Choose the backup folder
+id: Pilih folder cadangan
+
+en: Choose the backup to restore. Nothing changes until the last step.
+id: Pilih cadangan yang ingin dipulihkan. Tidak ada perubahan sampai langkah terakhir.
+
+en: Choose the folder for {0}
+id: Pilih folder untuk {0}
+
+en: Choose…
+id: Pilih…
+
+en: Chosen backup
+id: Cadangan terpilih
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+id: Claude ({0}) sedang terbuka dan menggunakan sesi ini. Pilih Buka di Claude atau tutup Claude dahulu.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+id: Claude ({0}) dibuka saat pencadangan, sehingga data aplikasinya tidak disertakan. Sesi Claude Code sudah dicadangkan. Tutup Claude lalu ulangi pencadangan untuk menyertakan data lainnya.
+
+en: Claude Code
+id: =
+
+en: Claude Code data
+id: Data Claude Code
+
+en: Claude Code data: found
+id: Data Claude Code: ditemukan
+
+en: Claude Code data: missing
+id: Data Claude Code: tidak ditemukan
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+id: Akun Claude Code di terminal berbeda dengan akun Claude dalam profil ini.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+id: Anda perlu masuk sekali ke Claude Code di terminal. Gunakan akun yang sama dengan profil ini ({0}).
+
+en: Claude Code is running in {0}. Close it first.
+id: Claude Code dijalankan dalam {0}. Tutup dulu.
+
+en: Claude Code running
+id: Claude Code berjalan
+
+en: Claude Code session (terminal)
+id: Sesi Claude Code (terminal)
+
+en: Claude Code sessions and settings
+id: Sesi dan pengaturan Claude Code
+
+en: Claude Code settings file
+id: File pengaturan Claude Code
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+id: Pengaturan Claude Code, CLAUDE.md, keterampilan, agen, dan perintah
+
+en: Claude Code's MCP logs
+id: Log MCP milik Claude Code
+
+en: Claude Code's temporary files
+id: Berkas sementara Claude Code
+
+en: Claude Desktop
+id: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+id: Claude Desktop belum terpasang. Unduh dari claude.ai/download atau Microsoft Store, buka sekali, lalu pilih Periksa lagi.
+
+en: Claude Desktop isn't installed for this Windows account.
+id: Claude Desktop belum terpasang untuk akun Windows ini.
+
+en: Claude app data (Code tab, Cowork, settings)
+id: Data aplikasi Claude (tab Code, Cowork, pengaturan)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+id: Claude tidak dapat dibuka dari sini. Gunakan pintasan profil.
+
+en: Claude could not be opened: {0}
+id: Claude tidak dapat dibuka: {0}
+
+en: Claude data
+id: Data Claude
+
+en: Claude data: found
+id: Data Claude: ditemukan
+
+en: Claude data: missing
+id: Data Claude: tidak ditemukan
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+id: Claude menghapus sesi Code setelah 30 hari tanpa aktivitas. Opsi untuk memperpanjang masa simpan per profil tersedia pada versi mendatang:
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+id: Claude tidak terpasang di PC ini. Pasang Claude, kemudian coba lagi.
+
+en: Claude is not installed.
+id: Claude belum terpasang.
+
+en: Claude itself and this app: install them there
+id: Claude dan aplikasi ini: pasang keduanya di PC tujuan
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+id: Claude mengelola data ini. Kedua cara mengosongkan ruang juga menghapus data. Settings > This computer > System > Storage menghapus percakapan tidak aktif dan tugas Cowork yang Anda pilih. Help > Troubleshooting > Delete Cowork Data and Restart menghapus semua sesi, tugas, dan memori Cowork lokal. Riwayat Cowork lokal hanya ada di komputer ini. Cadangkan dahulu.
+
+en: Claude moved its main folder to a place this app does not know yet.
+id: Claude memindahkan folder utamanya ke tempat yang belum diketahui aplikasi ini.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+id: Claude dijalankan melalui penyedia pihak ketiga. Aplikasi ini hanya membaca datanya.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+id: Claude mengirim proses masuk dari peramban ke jendela Claude yang sudah terbuka. Tutup jendela berikut agar proses masuk diteruskan ke profil baru:
+
+en: Claude shows these sessions only to {0}.
+id: Claude menunjukkan sesi ini hanya untuk {0}.
+
+en: Claude updates
+id: Pemutakhiran Claude
+
+en: Claude uses this name itself. Choose another one.
+id: Nama ini digunakan oleh Claude. Pilih nama lain.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+id: Claude dibuka saat pencadangan. Catatan sesi ini tidak disertakan. Tutup Claude lalu cadangkan kembali.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+id: Claude telah diperbarui dari {0} ke {1}. Pembaruan dapat mengubah lokasi penyimpanan data. Pilih Perbaiki untuk mencari kembali profil dan mencatat versi ini.
+
+en: Claude {0}, as at the last check.
+id: Versi Claude pada pemeriksaan terakhir: {0}.
+
+en: Claude's caches
+id: Cache Claude
+
+en: Claude's files in the Windows temporary folder
+id: Berkas Claude dalam folder sementara Windows
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+id: Folder Claude-*-OldBackup-* di desktop. Salah satu folder ini mungkin berisi satu-satunya salinan profil yang telah dihapus.
+
+en: Clean
+id: Bersihkan
+
+en: Clean selected
+id: Bersihkan yang dipilih
+
+en: Clean selected ({0})
+id: Bersihkan yang dipilih ({0})
+
+en: Clean up
+id: Pembersihan
+
+en: Clean up: {0}
+id: Pembersihan: {0}
+
+en: Clean {0}
+id: Bersihkan {0}
+
+en: Clean {0} items: {1}.
+id: Bersihkan {0} item: {1}.
+
+en: Clean {0} of {1}
+id: Bersihkan {0} dari {1}
+
+en: Cleaning up
+id: Membersihkan
+
+en: Cleaning…
+id: Membersihkan…
+
+en: Close
+id: Tutup
+
+en: Close Claude
+id: Tutup Claude
+
+en: Close Claude ({0})
+id: Tutup Claude ({0})
+
+en: Close Claude ({0}) first
+id: Tutup Claude ({0}) terlebih dahulu
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+id: Tutup Claude ({0}) agar semua datanya masuk ke cadangan.
+
+en: Close Claude ({0}) first.
+id: Tutup Claude ({0}) dulu.
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+id: Tutup Claude ({0}) dahulu. Catatan sesi ini berada dalam data aplikasinya.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+id: Tutup Claude ({0}) agar data aplikasinya ikut dicadangkan, atau pilih untuk mencadangkan sesi Claude Code saja.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+id: Tutup Claude ({0}) untuk melanjutkan. Simpan teks yang sedang diketik, lalu pilih Claude > Quit Claude. Proses akan dilanjutkan otomatis setelah Claude ditutup.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+id: Tutup Claude ({0}) untuk melanjutkan. Simpan teks yang sedang diketik, lalu klik kanan ikon Claude di dekat jam dan pilih Quit. Proses akan dilanjutkan otomatis setelah Claude ditutup.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+id: Tutup Claude dan Claude Code di {0} terlebih dahulu, lalu coba lagi.
+
+en: Close every Claude window and Claude Code session first
+id: Tutup semua jendela Claude dan semua sesi Claude Code terlebih dahulu
+
+en: Close the Claude Code sessions of {0} first
+id: Tutup sesi Claude Code milik {0} terlebih dahulu
+
+en: Close {0}…
+id: Tutup {0}…
+
+en: Closed
+id: Ditutup
+
+en: Code tab
+id: Tab Code
+
+en: Code tab session
+id: Sesi tab Code
+
+en: Colour
+id: Warna
+
+en: Colour {0}
+id: Warna {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+id: Menyalin pengaturan, CLAUDE.md, skill, agen, dan perintah. Data masuk, riwayat, dan sesi tidak pernah disalin.
+
+en: Copy Claude Code settings from
+id: Salin pengaturan Claude Code dari
+
+en: Copy report
+id: Salin laporan
+
+en: Copy the backup file to the new PC.
+id: Salin berkas cadangan ke PC baru.
+
+en: Copy the sessions
+id: Salin sesi
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+id: Salin sesi ini ke folder Claude Code milik profilnya? File asli akan tetap di lokasinya.
+
+en: Could not be read.
+id: Tidak bisa dibaca.
+
+en: Could not check whether Claude ({0}) is closed
+id: Tak bisa memeriksa apakah Claude ({0}) ditutup
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+id: Tidak dapat memastikan Claude ({0}) sudah ditutup. Data aplikasinya tidak disertakan, tetapi sesi Claude Code sudah dicadangkan. Cadangkan kembali untuk menyertakan sisanya.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+id: Tidak dapat memastikan Claude ({0}) sudah ditutup. Periksa lagi atau cadangkan tanpa data aplikasinya.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+id: Tak bisa memeriksa apakah Claude ({0}) ditutup. Coba lagi sebentar lagi.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+id: Tidak dapat memastikan {0} sudah ditutup. Periksa lagi atau cadangkan tanpa data aplikasinya.
+
+en: Could not open a terminal: {0}
+id: Tak bisa membuka terminal: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+id: Aplikasi tidak dapat dibuka kembali. Tutup aplikasi, lalu jalankan dari menu Mulai atau melalui pintasannya.
+
+en: Could not start {0}
+id: Tidak dapat memulai {0}
+
+en: Cowork
+id: =
+
+en: Cowork VM
+id: Mesin virtual Cowork
+
+en: Cowork documents
+id: Dokumen Cowork
+
+en: Cowork files
+id: File Cowork
+
+en: Cowork files (shared by all profiles)
+id: File Cowork (digunakan bersama oleh semua profil)
+
+en: Cowork files · {0}
+id: File Cowork · {0}
+
+en: Cowork folder
+id: Folder Cowork
+
+en: Cowork session
+id: Sesi Cowork
+
+en: Cowork skills cache
+id: Cache skill Cowork
+
+en: Cowork's virtual machine
+id: Mesin virtual Cowork
+
+en: Create
+id: Buat
+
+en: Customize
+id: Sesuaikan
+
+en: Customize: show what goes in, with sizes
+id: Sesuaikan: lihat item yang disertakan dan ukurannya
+
+en: DARK MODE
+id: MODE GELAP
+
+en: Damaged
+id: Rusak
+
+en: Damaged files: {0}
+id: Berkas rusak: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+id: Data program yang Anda jalankan di dalam Claude. Windows menghapusnya jika Claude dihapus dari PC.
+
+en: Dec
+id: Des
+
+en: Delete
+id: Hapus
+
+en: Delete for good
+id: Hapus permanen
+
+en: Delete {0}
+id: Hapus {0}
+
+en: Deleted
+id: Dihapus
+
+en: Deleted for good now
+id: Langsung dihapus permanen
+
+en: Deleted items kept for undo
+id: Item terhapus yang dapat dipulihkan
+
+en: Delete…
+id: Hapus…
+
+en: Demo mode started.
+id: Mode demo dimulai.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+id: Mode demo menggunakan data rekaan. Aplikasi tidak membaca atau mengubah data di PC ini.
+
+en: Don't copy
+id: Jangan salin
+
+en: Don't use a password
+id: Tanpa kata sandi
+
+en: Done
+id: Selesai
+
+en: Downloads that stopped halfway.
+id: Unduhan yang terhenti sebelum selesai.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+id: Setiap profil adalah Claude terpisah dengan akun, obrolan dan pengaturan sendiri.
+
+en: Each profile's name and colour
+id: Nama dan warna setiap profil
+
+en: Enter a name.
+id: Masukkan sebuah nama.
+
+en: Enter the password of {0}.
+id: Masukkan sandi {0}.
+
+en: Every Claude Code that works.
+id: Semua instalasi Claude Code yang berfungsi.
+
+en: Every extra profile has a shortcut.
+id: Setiap profil tambahan memiliki pintasan.
+
+en: Every profile you have.
+id: Semua profil Anda.
+
+en: Every profile's launcher works.
+id: Peluncur setiap profil berfungsi.
+
+en: Everything looks fine.
+id: Semuanya terlihat baik-baik saja.
+
+en: Everything of the last days.
+id: Semuanya dari hari-hari terakhir.
+
+en: Everything to move to another PC
+id: Semua data untuk dipindahkan ke PC lain
+
+en: Extra copies of Claude Code's settings file
+id: Salinan tambahan file pengaturan Claude Code
+
+en: Feb
+id: =
+
+en: File {0} of {1}
+id: File {0} dari {1}
+
+en: Find the profiles again
+id: Cari profil lagi
+
+en: Finding sessions…
+id: Mencari sesi…
+
+en: Finding…
+id: Mencari…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+id: Lanjutkan untuk menyelesaikan proses dari titik terakhir. Urungkan untuk mengembalikan semuanya ke keadaan sebelum pemulihan.
+
+en: Finish the restore
+id: Selesaikan pemulihan
+
+en: Finishing the restore
+id: Menyelesaikan pemulihan
+
+en: Fix
+id: Perbaiki
+
+en: Fixed: {0}
+id: Berhasil diperbaiki: {0}
+
+en: Folder
+id: =
+
+en: Folder missing
+id: Folder tidak ditemukan
+
+en: Folder name: {0}
+id: Nama folder: {0}
+
+en: Folders on this PC
+id: Folder pada PC ini
+
+en: For example: Work
+id: Sebagai contoh: Pekerjaan
+
+en: Force close
+id: Tutup paksa
+
+en: Found
+id: Ditemukan
+
+en: Free space on the system drive
+id: Ruang kosong pada drive sistem
+
+en: Free space on {0}: unknown
+id: Ruang kosong pada {0}: tidak diketahui
+
+en: Freed or kept for undo: {0}.
+id: Ruang dikosongkan atau data disimpan agar dapat dipulihkan: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+id: Salinan lengkap khusus PC ini (termasuk data masuk)
+
+en: Get started
+id: Mulai
+
+en: Getting ready…
+id: Bersiap-siap…
+
+en: Half-written temporary copies and older copies.
+id: Salinan sementara yang belum selesai ditulis dan salinan lama.
+
+en: Health
+id: Kondisi sistem
+
+en: Hidden (signed in to another account)
+id: Tersembunyi (masuk dengan akun lain)
+
+en: Hint (optional)
+id: Petunjuk (opsional)
+
+en: Hint: {0}
+id: Petunjuk: {0}
+
+en: Hook
+id: =
+
+en: How Claude keeps its files
+id: Bagaimana Claude menyimpan berkasnya
+
+en: INFO
+id: =
+
+en: If you forget this password, nobody can open this backup.
+id: Jika Anda lupa kata sandi ini, tidak seorang pun dapat membuka cadangan ini.
+
+en: In the Code tab, type /resume to open this session.
+id: Di tab Code, ketik /resume untuk membuka sesi ini.
+
+en: Install Claude, open it once, then close it.
+id: Instal Claude, buka sekali, lalu tutup.
+
+en: Install this app.
+id: Pasang aplikasi ini.
+
+en: Interrupted Claude Code downloads
+id: Unduhan Claude Code yang terhenti
+
+en: It could not be fixed.
+id: Ini tidak bisa diperbaiki.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+id: Nilainya ditetapkan ke {0} untuk seluruh akun pengguna Anda. Claude yang dibuka dari luar aplikasi ini menggunakan folder itu. Profil yang dibuka melalui aplikasi ini tetap menggunakan folder masing-masing. Aplikasi ini tidak mengubah variabel lingkungan Anda. Jika nilai ini tidak sengaja ditetapkan, hapus di Settings > System > About > Advanced system settings > Environment Variables.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+id: Proses terhenti sebelum file ditempatkan, jadi hanya dapat diurungkan. Setelah itu, pulihkan kembali cadangannya.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+id: Item dalam karantina baru mengosongkan ruang setelah 7 hari. Untuk langsung mengosongkannya, pilih “Item terhapus yang dapat dipulihkan”.
+
+en: Jan
+id: =
+
+en: Jul
+id: =
+
+en: Jun
+id: =
+
+en: Keep Code sessions of {0} longer
+id: Simpan sesi Code milik {0} lebih lama
+
+en: Keep both (recommended)
+id: Simpan keduanya (disarankan)
+
+en: Keep longer
+id: Simpan lebih lama
+
+en: Keep sessions longer (recommended)
+id: Simpan sesi lebih lama (disarankan)
+
+en: Keep the one on this PC
+id: Pertahankan versi di PC ini
+
+en: Keep your work safe
+id: Lindungi pekerjaan Anda
+
+en: Keep {0}: {1}
+id: Pertahankan {0}: {1}
+
+en: Kept 7 days for undo
+id: Disimpan selama 7 hari agar dapat dipulihkan
+
+en: Known: {0}
+id: Dikenal: {0}
+
+en: LAST BACKUP
+id: CADANGAN TERAKHIR
+
+en: LIGHT MODE
+id: MODE TERANG
+
+en: Language
+id: Bahasa
+
+en: Last activity
+id: Aktivitas terakhir
+
+en: Last backup: never
+id: Belum pernah dicadangkan
+
+en: Last backup: {0}
+id: Cadangan terakhir: {0}
+
+en: Later
+id: Nanti
+
+en: Leave them as they are
+id: Biarkan apa adanya
+
+en: Left out (caches, logs, programs, sign-in)
+id: Tidak disertakan (cache, log, program, dan data masuk)
+
+en: Left out because they could not be read:
+id: Tidak disertakan karena tidak dapat dibaca:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+id: Pengaturan ini tidak disalin karena berisi rahasia untuk masuk: {0}
+
+en: Leftovers of deleted profiles
+id: Sisa-sisa profil yang telah dihapus
+
+en: Less than a minute left
+id: Kurang dari satu menit tersisa
+
+en: Light or dark theme
+id: Tema terang atau gelap
+
+en: Little memory free
+id: Memori yang tersedia tinggal sedikit
+
+en: Loading the backups
+id: Memuat cadangan
+
+en: Logs
+id: Log
+
+en: Logs of MCP servers older than the days you choose.
+id: Log server MCP yang lebih lama dari jumlah hari yang dipilih.
+
+en: Logs of a deleted profile.
+id: Log dari profil yang dihapus.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+id: Log profil yang dihapus, dan peluncur yang tidak membuka apa-apa.
+
+en: Logs older than the days you choose.
+id: Log yang lebih lama dari jumlah hari yang dipilih.
+
+en: Looking for Claude
+id: Mencari Claude
+
+en: MCP server
+id: Server MCP
+
+en: Made by a newer version
+id: Dibuat dengan versi yang lebih baru
+
+en: Made on {0} on {1}.
+id: Dibuat pada {0} di {1}.
+
+en: Made the shortcuts of {0} again.
+id: Pintasan {0} sudah dibuat ulang.
+
+en: Main
+id: Utama
+
+en: Main profile
+id: Profil utama
+
+en: Make a backup first
+id: Cadangkan terlebih dahulu
+
+en: Make a desktop and Start menu shortcut
+id: Buat pintasan di desktop dan menu Start
+
+en: Make a desktop and Start menu shortcut for {0}
+id: Buat pintasan {0} di desktop dan menu Start
+
+en: Make a new desktop and Start menu shortcut
+id: Buat pintasan baru di desktop dan menu Start
+
+en: Make the shortcuts again
+id: Buat ulang pintasan
+
+en: Make the shortcuts on the desktop and in the Start menu?
+id: Buat pintasan di desktop dan menu Start?
+
+en: Make your first backup now (recommended).
+id: Buat cadangan pertama sekarang (disarankan).
+
+en: Making the backup first… This can take a few minutes.
+id: Mencadangkan terlebih dahulu… Proses ini dapat memerlukan beberapa menit.
+
+en: Making the folders, the icon and the shortcuts…
+id: Membuat folder, ikon, dan pintasan…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+id: Kelola profil Claude, cadangkan sesi, pindahkan sesi ke PC lain, dan kosongkan ruang. Data baru berubah setelah Anda mengonfirmasi.
+
+en: Mar
+id: =
+
+en: Mark them as used today
+id: Tandai sebagai digunakan hari ini
+
+en: Markdown too big to check
+id: Markdown terlalu besar untuk diperiksa
+
+en: May
+id: Mei
+
+en: Measure
+id: Ukur
+
+en: Measure sizes
+id: Ukur ukuran
+
+en: Measure the size of {0}
+id: Mengukur ukuran {0}
+
+en: Measured again in a moment for the new number of days.
+id: Ukuran akan dihitung ulang sebentar lagi berdasarkan jumlah hari yang baru.
+
+en: Measured. {0} can be freed.
+id: Pengukuran selesai. Ruang yang dapat dikosongkan: {0}.
+
+en: Measuring sizes
+id: Menghitung ukuran
+
+en: Measuring was stopped.
+id: Pengukuran dihentikan.
+
+en: Measuring…
+id: Mengukur…
+
+en: Microsoft Store
+id: =
+
+en: Model
+id: =
+
+en: More actions
+id: Tindakan lain
+
+en: More actions for {0}
+id: Tindakan lain untuk {0}
+
+en: Move to another PC
+id: Pindah ke PC lain
+
+en: Moving Cowork sessions is not tested yet.
+id: Pemindahan sesi Cowork belum diuji.
+
+en: Moving to the quarantine…
+id: Pindah ke karantina…
+
+en: NEEDS ATTENTION
+id: PERLU PERHATIAN
+
+en: Name
+id: Nama
+
+en: Name of the new profile for {0}
+id: Nama profil baru untuk {0}
+
+en: Needs attention
+id: Perlu perhatian
+
+en: Never
+id: Tidak pernah
+
+en: Next
+id: Berikutnya
+
+en: No backups in this folder yet.
+id: Belum ada cadangan dalam folder ini.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+id: Tidak ada pintasan untuk {0}. Pilih Perbaiki untuk membuat pintasan di desktop dan menu Mulai.
+
+en: No sign-in seen yet. Open Claude again to try once more.
+id: Belum terdeteksi proses masuk. Buka kembali Claude untuk mencoba lagi.
+
+en: No version to compare.
+id: Tidak ada versi untuk dibandingkan.
+
+en: No: the app sees your real files.
+id: Tidak: aplikasi ini mengakses berkas Anda yang sebenarnya.
+
+en: None
+id: Tidak ada
+
+en: None within the next 7 days.
+id: Tidak ada dalam 7 hari ke depan.
+
+en: None: every profile is in its own folder.
+id: Tidak ada: setiap profil dalam folder sendiri.
+
+en: None: every profile's sessions are in its own folder.
+id: Tidak ada: sesi dari setiap profil berada di folder profil tersebut.
+
+en: Not checked yet
+id: Belum diperiksa
+
+en: Not cleaned here: shown so you know where the space goes.
+id: Hanya ditampilkan agar Anda tahu penggunaan ruang. Item ini tidak dibersihkan di sini.
+
+en: Not fixed: {0}. {1}
+id: Gagal diperbaiki: {0}. {1}
+
+en: Not found
+id: Tidak ditemukan
+
+en: Not set: each profile uses its own Claude Code folder.
+id: Belum diatur: setiap profil menggunakan folder Claude Code sendiri.
+
+en: Not signed in
+id: Belum masuk
+
+en: Not used on this PC yet
+id: Belum digunakan di PC ini
+
+en: Notes
+id: Catatan
+
+en: Notes for {0}, kept only in this app.
+id: Catatan untuk {0}, hanya disimpan dalam aplikasi ini.
+
+en: Notes…
+id: Catatan…
+
+en: Nothing of these items.
+id: Tidak ada dari item-item ini.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+id: Tidak ada data penting yang hilang: Claude dapat membuat ulang item ini atau sudah tidak membutuhkannya.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+id: Tidak ada: Claude akan membuat ulang item ini. Saat pertama dibuka kembali, Claude mungkin sedikit lebih lambat.
+
+en: Nov
+id: =
+
+en: OK
+id: =
+
+en: ONLY SHOWN
+id: HANYA INFORMASI
+
+en: Oct
+id: Okt
+
+en: Official export
+id: Ekspor resmi
+
+en: Old Claude Code versions
+id: Versi lama Claude Code
+
+en: Old automatic backups
+id: Cadangan otomatis lama
+
+en: Old launcher: found
+id: Peluncur lama: ditemukan
+
+en: Old launchers
+id: Peluncur lama
+
+en: Old launchers replaced by shortcuts
+id: Peluncur lama yang telah diganti dengan pintasan
+
+en: Old logs
+id: Log lama
+
+en: Old session: {0}
+id: Sesi lama: {0}
+
+en: Old sessions
+id: Sesi lama
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+id: Sesi lama dari daftar Claude. Sesi ini dicadangkan dahulu, lalu disimpan selama 7 hari agar dapat dipulihkan.
+
+en: Old undo history
+id: Riwayat lama tindakan yang dapat diurungkan
+
+en: Older than
+id: Lebih lama dari
+
+en: Older than how many days, for {0}
+id: Untuk {0}, pilih item yang lebih lama dari berapa hari?
+
+en: Older versions. Claude downloads a version again if it needs one.
+id: Versi yang lebih tua. Claude mengunduh versi lagi jika perlu.
+
+en: On the new PC
+id: Di PC baru
+
+en: On this PC
+id: Pada PC ini
+
+en: On this PC:
+id: Pada PC ini:
+
+en: Only shown
+id: Hanya informasi
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+id: Hanya tersisa {0} GB pada {1}. Pembaruan Claude dan mesin virtual Cowork memerlukan ruang kosong. Tab Pembersihan menampilkan item yang dapat dihapus.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+id: Memori kosong hanya {0} MB. Pencadangan dan program lain mungkin melambat. Pilih Cadangkan sekali lagi untuk tetap memulai.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+id: Memori kosong hanya {0} MB. Pemeriksaan mungkin lambat. Pilih Periksa lagi sekali lagi untuk tetap memulai.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+id: Memori kosong hanya {0} MB. Tugas ini dan program lain mungkin berjalan lambat.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+id: Memori kosong hanya {0} MB. Tugas ini dan program lain mungkin berjalan lambat. Tetap mulai?
+
+en: Open
+id: Buka
+
+en: Open Claude
+id: Buka Claude
+
+en: Open Claude as {0}
+id: Buka Claude sebagai {0}
+
+en: Open Claude once, then close it, so it can create its own folder.
+id: Buka Claude sekali agar foldernya dapat dibuat, lalu tutup.
+
+en: Open Claude once, then look again.
+id: Buka Claude sekali, lalu lihat lagi.
+
+en: Open Claude {0} and sign in
+id: Buka Claude {0} dan masuk
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+id: Buka Claude {0} lalu masuk sebagai {1} untuk melihat sesi Anda.
+
+en: Open Claude {0} and sign in to see your sessions.
+id: Buka Claude {0} lalu masuk untuk melihat sesi Anda.
+
+en: Open Claude {0} to see the restored sessions.
+id: Buka Claude {0} untuk melihat sesi yang telah dipulihkan.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+id: Buka Claude {0} untuk melihat sesi yang dipulihkan. Jika belum masuk, masuk sebagai {1}.
+
+en: Open a terminal
+id: Buka terminal
+
+en: Open a terminal as this profile
+id: Buka terminal sebagai profil ini
+
+en: Open and sign in
+id: Buka dan masuk
+
+en: Open in Claude
+id: Buka di Claude
+
+en: Open location
+id: Buka lokasi
+
+en: Open terminal
+id: Buka terminal
+
+en: Open the backup folder
+id: Buka folder cadangan
+
+en: Open the file with this app (Unpack).
+id: Buka berkas dengan aplikasi ini lalu pilih Ekstrak.
+
+en: Open the official Claude export page
+id: Buka halaman ekspor resmi Claude
+
+en: Open {0}
+id: Buka {0}
+
+en: Open {0} of {1}
+id: Buka {0} dari {1}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+id: Terminal dibuka sebagai {0}. Setelah masuk, tekan F5 untuk memeriksa akun.
+
+en: Opened inside Claude
+id: Diluncurkan dari dalam Claude
+
+en: Opened {0}.
+id: {0} sudah dibuka.
+
+en: Other
+id: Lainnya
+
+en: Other programs' data inside Claude
+id: Data program lain di dalam Claude
+
+en: PROBLEM
+id: MASALAH
+
+en: PROFILES
+id: PROFIL
+
+en: Pack
+id: Kemas
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+id: Kemas profil menjadi satu file cadangan. Lindungi file dengan kata sandi karena akan dibawa ke PC lain.
+
+en: Pack the profiles into a file
+id: Kemas profil ke dalam berkas
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+id: Kemas profil menjadi satu file di sini, lalu ekstrak di PC lain.
+
+en: Part
+id: Komponen
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+id: Bagian {0} cadangan rusak atau diubah, sehingga file di dalamnya tidak dapat dipercaya.
+
+en: Password
+id: Kata sandi
+
+en: Password hint
+id: Petunjuk kata sandi
+
+en: Password of the backup
+id: Kata sandi cadangan
+
+en: Path
+id: Jalur
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+id: Pilih Ukur ukuran untuk melihat ruang yang digunakan Claude dan ruang yang bisa dikosongkan. Anda harus memilih item dan mengonfirmasi sebelum pembersihan dimulai.
+
+en: Profile
+id: Profil
+
+en: Profile Manager for Claude
+id: =
+
+en: Profile name
+id: Nama profil
+
+en: Profile shortcuts
+id: Pintasan profil
+
+en: Profile to restore {0} into
+id: Profil tujuan untuk memulihkan {0}
+
+en: Profiles
+id: Profil
+
+en: Profiles inside Claude's package folder
+id: Profil di dalam folder paket Claude
+
+en: Profiles made with the old scripts
+id: Profil yang dibuat dengan skrip lama
+
+en: Programs
+id: Program
+
+en: Progress
+id: Kemajuan
+
+en: Project
+id: Proyek
+
+en: Protected with a password
+id: Dilindungi dengan sandi
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+id: Perpanjang masa simpan sesi untuk profil berikut? Tutup Claude dan Claude Code untuk setiap profil terlebih dahulu.
+
+en: Refused for safety: {0} ({1})
+id: Ditolak demi keamanan: {0} ({1})
+
+en: Rename profile
+id: Ubah nama profil
+
+en: Renamed {0} to {1}.
+id: Nama {0} telah diubah menjadi {1}.
+
+en: Rename…
+id: Ganti Nama…
+
+en: Reopen correctly
+id: Buka kembali dengan benar
+
+en: Replace a profile on this PC
+id: Ganti profil di PC ini
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+id: Ganti profil di PC ini (cadangan otomatisnya disimpan selama 7 hari)
+
+en: Replace the old launchers with the new shortcuts
+id: Ganti peluncur lama dengan pintasan baru
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+id: Ganti peluncur lama dengan pintasan baru yang tetap berfungsi saat Windows menghapus VBScript
+
+en: Replaced {0} with a backup
+id: {0} telah diganti dengan cadangan
+
+en: Restore
+id: Pulihkan
+
+en: Restore as
+id: Pulihkan sebagai
+
+en: Restore from file
+id: Pulihkan dari file
+
+en: Restore {0}
+id: Pulihkan {0}
+
+en: Restored as the new profile {0}
+id: Dipulihkan sebagai profil baru {0}
+
+en: Restored into {0}
+id: Dipulihkan ke {0}
+
+en: Restored profile
+id: Profil yang dipulihkan
+
+en: Restores you can undo
+id: Pemulihan yang dapat diurungkan
+
+en: Restoring
+id: Memulihkan
+
+en: Restoring files
+id: Memulihkan file
+
+en: Resume in terminal
+id: Lanjutkan di terminal
+
+en: Resumed "{0}" in a terminal.
+id: Melanjutkan "{0}" dalam terminal.
+
+en: Review
+id: Tinjau
+
+en: Review in Clean up
+id: Tinjau di Pembersihan
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+id: Riwayat untuk mengurungkan perubahan pada sesi yang lebih lama dari jumlah hari yang dipilih.
+
+en: Running
+id: Berjalan
+
+en: SAFE
+id: AMAN
+
+en: Safe to clean
+id: Aman dibersihkan
+
+en: Save
+id: Simpan
+
+en: Save as Markdown
+id: Simpan sebagai Markdown
+
+en: Saved the notes of {0}.
+id: Catatan untuk {0} sudah disimpan.
+
+en: Saved {0}
+id: Disimpan {0}
+
+en: Search titles and folders
+id: Cari judul dan folder
+
+en: Select a session to see its details.
+id: Pilih sebuah sesi untuk melihat rinciannya.
+
+en: Sep
+id: =
+
+en: Sessions
+id: Sesi
+
+en: Sessions Claude will delete soon
+id: Sesi yang akan segera dihapus oleh Claude
+
+en: Sessions and settings (recommended)
+id: Sesi dan pengaturan (disarankan)
+
+en: Sessions in the wrong Claude Code folder
+id: Sesi pada folder Claude Code yang salah
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+id: Setiap sesi dibuka di folder proyeknya. Tentukan lokasi tiap folder di PC ini. Pemulihan hanya dapat dilakukan setelah semua folder ditemukan.
+
+en: Sessions that already exist
+id: Sesi yang sudah ada
+
+en: Sessions used in the last days, and a backup of the old ones.
+id: Sesi yang digunakan beberapa hari terakhir serta cadangan sesi lama.
+
+en: Settings that run programs
+id: Pengaturan yang menjalankan program
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+id: Snapshot shell, telemetri menunggu untuk dikirim, cache dan catatan sesi yang berakhir.
+
+en: Shortcuts
+id: Pintasan
+
+en: Shortcuts and launchers
+id: Pintasan dan peluncur
+
+en: Show folder
+id: Tampilkan folder
+
+en: Show in folder
+id: Tampilkan di folder
+
+en: Show in folder: {0}
+id: Tampilkan di folder: {0}
+
+en: Show or hide {0}
+id: Tampilkan atau sembunyikan {0}
+
+en: Show the password
+id: Tampilkan sandi
+
+en: Sign in to each profile with the account it used.
+id: Masuk ke setiap profil dengan akun yang sebelumnya digunakan.
+
+en: Signed in as {0}
+id: Masuk sebagai {0}
+
+en: Size
+id: Ukuran
+
+en: Skipped {0}
+id: Dilewati: {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+id: Sebagian file dalam sesi ini tidak dapat dibaca dan tidak disertakan dalam cadangan. Coba lagi sebentar.
+
+en: Something is already at the original place: {0}
+id: Sesuatu sudah di tempat asli: {0}
+
+en: Sort by
+id: Urutkan menurut
+
+en: Space needed: {0}
+id: Ruang yang diperlukan: {0}
+
+en: Standalone
+id: Mandiri
+
+en: Start anyway
+id: Tetap mulai
+
+en: Started
+id: Dimulai
+
+en: Status unknown
+id: Status tidak diketahui
+
+en: Step 1 of 4: Name and colour
+id: Langkah 1 dari 4: Nama dan warna
+
+en: Step 1 of 6: What to back up
+id: Langkah 1 dari 6: Pilih data untuk dicadangkan
+
+en: Step 2 of 4: Options
+id: Langkah 2 dari 4: Opsi
+
+en: Step 2 of 6: Where to keep it
+id: Langkah 2 dari 6: Lokasi penyimpanan
+
+en: Step 3 of 4: Creating the profile
+id: Langkah 3 dari 4: Membuat profil
+
+en: Step 3 of 6: Protect it
+id: Langkah 3 dari 6: Lindungi cadangan
+
+en: Step 4 of 4: Sign in
+id: Langkah 4 dari 4: Masuk
+
+en: Step 4 of 6: Check
+id: Langkah 4 dari 6: Periksa
+
+en: Step 5 of 6: Backing up
+id: Langkah 5 dari 6: Mencadangkan
+
+en: Step 6 of 6: Done
+id: Langkah 6 dari 6: Selesai
+
+en: Step {0} of {1}
+id: Langkah {0} dari {1}
+
+en: Stop
+id: Hentikan
+
+en: Stop the backup
+id: Hentikan pencadangan
+
+en: Stopped. Nothing was deleted.
+id: Dihentikan. Tidak ada yang dihapus.
+
+en: Strength: fair
+id: Kekuatan: sedang
+
+en: Strength: good
+id: Kekuatan: baik
+
+en: Strength: strong
+id: Kekuatan: kuat
+
+en: Strength: weak
+id: Kekuatan: lemah
+
+en: Suggested folders:
+id: Folder yang disarankan:
+
+en: Temporary files older than the days you choose.
+id: Berkas sementara yang usianya melebihi jumlah hari yang Anda pilih.
+
+en: Terminal (CLI)
+id: =
+
+en: The Claude Code version in use
+id: Versi Claude Code yang sedang digunakan
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+id: Folder file Cowork ({0}) juga berisi data Claude atau folder cadangan, sehingga tidak bisa disertakan dalam cadangan. Kecualikan file Cowork atau pilih folder khusus untuk Cowork di pengaturan Claude.
+
+en: The app asks again at the next start.
+id: Aplikasi akan menanyakannya lagi saat berikutnya dibuka.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+id: Aplikasi ini tidak dapat mengetahui apakah Claude sedang berjalan. Coba lagi sebentar lagi.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+id: Data aplikasi {0} (sesi tab Code, sesi Cowork, dan pengaturan desktop) tidak disertakan. Cadangan ini berisi sesi dan pengaturan Claude Code.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+id: Claude milik {0} sedang terbuka. Data aplikasinya (sesi tab Code, sesi Cowork, dan pengaturan desktop) tidak disertakan. Sesi dan pengaturan Claude Code sudah dicadangkan.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+id: Claude milik {0} sedang terbuka. Data aplikasinya (sesi tab Code, sesi Cowork, dan pengaturan desktop) tidak disertakan. Sesi dan pengaturan Claude Code sudah dicadangkan.
+
+en: The app's record of the profile
+id: Catatan profil yang disimpan aplikasi
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+id: Cadangan otomatis {0} sudah tidak ada. Pemulihan ini tidak lagi dapat diurungkan. Tidak ada yang diubah.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+id: Cadangan otomatis {0} tidak ditemukan sehingga foldernya tidak dapat dikembalikan. Tidak ada perubahan lebih lanjut.
+
+en: The backup cannot be read: {0}
+id: Cadangan tidak dapat dibaca: {0}
+
+en: The backup could not be made, so nothing was deleted.
+id: Cadangan gagal dibuat. Tidak ada yang dihapus.
+
+en: The backup could not be made.
+id: Cadangan gagal dibuat.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+id: File manifest.json tidak ada. Cadangan ini rusak atau bukan dibuat oleh aplikasi ini.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+id: Cadangan ini berisi nama file yang tidak aman ({0}). Cadangan mungkin rusak atau sengaja dibuat berbahaya, sehingga tidak dibuka.
+
+en: The backup holds no profile named {0}.
+id: Tidak ada profil bernama {0} dalam cadangan ini.
+
+en: The backup is cut short. It is damaged.
+id: File cadangan terpotong dan tidak dapat digunakan.
+
+en: The backup is damaged at {0}.
+id: Cadangan rusak di {0}.
+
+en: The backup is missing {0}.
+id: Cadangan tidak memuat {0}.
+
+en: The backup is too large to protect with a password.
+id: Cadangan terlalu besar untuk dilindungi dengan kata sandi.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+id: Cadangan awal tidak lengkap karena beberapa file tidak dapat dibaca atau Claude dibuka selama proses. Tidak ada yang dihapus. Cadangan tetap disimpan.
+
+en: The backup was restored.
+id: Cadangan telah dipulihkan.
+
+en: The backup was stopped. Nothing was kept.
+id: Pencadangan dihentikan. Tidak ada hasil yang disimpan.
+
+en: The backup's format version cannot be read. The backup is damaged.
+id: Versi format cadangan tidak terbaca. Cadangan rusak.
+
+en: The backup's header is damaged.
+id: Bagian awal file cadangan rusak.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+id: manifest.json tidak dapat dibaca. Cadangan rusak.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+id: manifest.json tidak lengkap. Cadangan rusak.
+
+en: The check could not be done.
+id: Pemeriksaan tidak dapat dilakukan.
+
+en: The check was stopped.
+id: Verifikasi dihentikan.
+
+en: The checks could not run: {0}
+id: Pemeriksaan tidak dapat dijalankan: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+id: Sesi yang dipilih tidak ditemukan lagi. Tekan F5 untuk memperbarui daftar sesi.
+
+en: The clean could not be done.
+id: Pembersihan tidak dapat dilakukan.
+
+en: The clean was stopped.
+id: Pembersihan dihentikan.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+id: Salinan berusia lebih dari 7 hari dari profil yang pernah diganti saat pemulihan.
+
+en: The file got shorter while it was copied: {0}
+id: Ukuran berkas berkurang saat sedang disalin: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+id: Ruang kosong {0} tidak bisa dibaca. Pastikan memiliki ruang untuk sekitar {1}.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+id: Petunjuk disimpan tanpa perlindungan di file cadangan. Jangan tulis kata sandi di dalamnya.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+id: Ikon atau pintasan dari {0} tidak dapat dibuat: {1}
+
+en: The largest sessions
+id: Sesi memakai ruang disk yang paling banyak
+
+en: The logs of the last days.
+id: Log dari beberapa hari terakhir.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+id: Profil utama tidak dapat dihapus di sini. Untuk mengatur ulang profil ini, buka Help > Troubleshooting > Reset App Data di Claude.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+id: Profil utama tidak dapat diganti karena folder utama Claude tidak boleh dipindahkan. Pilih opsi untuk menambahkan data ke profil ini.
+
+en: The main profile is never deleted.
+id: Profil utama tidak pernah dihapus.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+id: Cadangan baru gagal saat diperiksa ({0}) sehingga tidak disimpan.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+id: Nama baru ditampilkan di kartu dan pintasan. Nama folder tetap sama.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+id: Skrip peluncur lama untuk {0} tidak berfungsi. Hapus melalui Pembersihan di bagian sisa profil terhapus. Buat ulang pintasan dari kartu profil untuk menggantinya.
+
+en: The old scripts that opened the same profiles.
+id: Skrip lama yang digunakan untuk membuka profil yang sama.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+id: Sesi lama milik {0} sudah dicadangkan ke {1}, tetapi belum dipindahkan: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+id: Sesi lama milik {0} gagal dicadangkan. Tidak ada yang dihapus: {1}
+
+en: The password has a character that cannot be used. Type it again.
+id: Kata sandi memiliki karakter yang tidak dapat digunakan. Ketik lagi.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+id: Kata sandi untuk cadangan ini salah. Jika Anda yakin sudah benar, file cadangan mungkin rusak.
+
+en: The password starts or ends with a space. That space is part of the password.
+id: Kata sandi diawali atau diakhiri spasi. Spasi itu merupakan bagian dari kata sandi.
+
+en: The passwords don't match.
+id: Kata sandinya tidak sama.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+id: Profil siap digunakan. Buka lalu masuk dengan akun yang ingin Anda gunakan untuk profil ini.
+
+en: The profile {0} was not found on this PC.
+id: Profil {0} tidak ditemukan di PC ini.
+
+en: The profile {0} was not found. Press F5 and try again.
+id: Profil {0} tidak ditemukan. Tekan F5 dan coba lagi.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+id: File settings.json milik profil tidak dapat dibaca, sehingga tidak diubah.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+id: Profil berubah setelah pengukuran. Ukuran telah dihitung ulang. Periksa kembali pilihan Anda sebelum membersihkan.
+
+en: The profiles could not be found. Press F5 and try again.
+id: Profil tidak dapat ditemukan. Tekan F5 dan coba lagi.
+
+en: The profiles have not been found yet. Try again in a moment.
+id: Profil belum ditemukan. Coba lagi sebentar lagi.
+
+en: The report could not be copied: {0}
+id: Laporan ini tidak dapat disalin: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+id: Laporan telah disalin ke papan klip. Setiap kemunculan lokasi folder pribadi, alamat email, dan nama pengguna Anda sudah dihilangkan.
+
+en: The restore cannot start:
+id: Pemulihan belum bisa dimulai:
+
+en: The restore could not be done. Everything was put back as it was.
+id: Pemulihan gagal. Semuanya telah dikembalikan ke keadaan semula.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+id: Pemulihan ke {0} sudah diurungkan. Data yang ditambahkan masuk karantina selama 7 hari. Data yang sebelumnya diganti telah dikembalikan.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+id: Pemulihan terhenti dan {0} tidak dapat dikembalikan: {1} Setelah masalah diperbaiki, urungkan pemulihan dari tab pencadangan.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+id: Pemulihan yang menghasilkan cadangan ini tidak dapat diurungkan lagi. Cadangan dihapus setelah 7 hari.
+
+en: The restore was cancelled. Nothing was changed.
+id: Pemulihan dibatalkan. Tidak ada yang berubah.
+
+en: The restore was stopped. Everything was put back as it was.
+id: Pemulihan telah dihentikan. Semuanya sudah dikembalikan seperti semula.
+
+en: The restore's journal cannot be read.
+id: Jurnal pemulihan tidak dapat dibaca.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+id: Berkas hasil ekstraksi tidak ditemukan sehingga pemulihan tidak dapat dilanjutkan. Urungkan pemulihan, lalu pulihkan kembali cadangan.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+id: Salinan tersimpan untuk {0} rusak, sehingga tidak dikembalikan. Tidak ada perubahan lebih lanjut.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+id: Salinan tersimpan dari {0} rusak sehingga pemulihan dihentikan. Urungkan pemulihan untuk mengembalikan semuanya ke keadaan semula.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+id: Sesi {0} sedang terbuka di Claude Code sehingga tidak diubah.
+
+en: The settings file and its newest 3 copies.
+id: Berkas pengaturan dan 3 salinan terbaru.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+id: Pintasan {0} tidak berfungsi karena aplikasi ini dipindahkan. Pilih Perbaiki untuk membuatnya kembali.
+
+en: The shortcuts this app made.
+id: Pintasan yang dibuat oleh aplikasi ini.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+id: Pintasan akan membuka salinan aplikasi ini. Instal aplikasi pada PC ini melalui Tentang agar pintasan tetap berfungsi jika berkas ini dipindahkan.
+
+en: The sizes could not be measured.
+id: Ukuran tidak dapat diukur.
+
+en: The start-up clean-up could not finish: {0}
+id: Pembersihan saat aplikasi dimulai tidak dapat diselesaikan: {0}
+
+en: The task was not started: little memory is free.
+id: Tugas tidak dimulai karena memori yang tersedia tinggal sedikit.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+id: Bagian yang dicentang akan dipindahkan ke karantina. Anda dapat mengurungkannya dalam 7 hari melalui menu Tentang.
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+id: Item pemulihan untuk profil, sesi, dan data yang sebelumnya dibersihkan. Jika dipilih, item ini langsung dihapus permanen.
+
+en: The undo was not started.
+id: Proses mengurungkan perubahan belum dimulai.
+
+en: The undo was stopped.
+id: Proses mengurungkan perubahan dihentikan.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+id: Pemulihan ke {0} belum selesai dan sedang ditunda. Aplikasi akan menanyakannya lagi saat berikutnya dibuka.
+
+en: The unfinished restore into {0} was finished.
+id: Pemulihan ke {0} yang tertunda telah diselesaikan.
+
+en: The unfinished restore into {0} was not changed.
+id: Pemulihan ke {0} yang tertunda tidak diubah.
+
+en: The unfinished restore into {0} was undone.
+id: Pemulihan ke {0} yang tertunda telah diurungkan.
+
+en: The version Claude uses now, and any version a session is pinned to.
+id: Versi yang sedang digunakan Claude dan versi yang ditetapkan secara khusus untuk sesi tertentu.
+
+en: There are no profiles to bring in.
+id: Tidak ada profil untuk diimpor.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+id: Tidak ada profil Claude bernama “{0}”. Buka Profile Manager for Claude untuk melihat profil Anda.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+id: Ruang kosong di {0} tidak cukup. Pencadangan memerlukan {1}, tetapi hanya {2} yang tersedia.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+id: Profil berikut dibuat dengan skrip lama. Impor agar profil muncul di sini dan dapat dibuka dengan pintasan baru. Tidak ada data yang dipindahkan atau dihapus.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+id: Versi Claude ini menyimpan data dengan cara yang belum dikenali. Pencadangan, pemulihan, dan penghapusan dinonaktifkan untuk melindungi data Anda.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+id: Versi Claude ini menyimpan data dengan cara yang belum dikenali. Untuk melindungi data Anda, pencadangan, pemulihan, pembersihan, dan penghapusan dinonaktifkan. Periksa pembaruan aplikasi ini.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+id: Aplikasi ini belum mengenali cara Claude menyimpan berkas di PC ini, jadi tidak ada yang diubah.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+id: Aplikasi ini dibuka dari dalam Claude, jadi Windows menunjukkan tampilan berbeda dari berkas Anda.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+id: Aplikasi ini dibuka dari dalam Claude, jadi Windows menunjukkan tampilan berbeda dari berkas Anda. Buka kembali dengan benar.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+id: Aplikasi dibuka dari dalam Claude sehingga Windows menampilkan berkas Anda secara berbeda. Buka kembali aplikasi melalui menu Mulai atau pintasannya, lalu tambahkan kembali profil.
+
+en: This backup is protected with a password.
+id: Cadangan ini dilindungi kata sandi.
+
+en: This backup is protected with a password. Enter its password to open it.
+id: Cadangan ini dilindungi kata sandi. Masukkan kata sandinya untuk membukanya.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+id: Jenis perlindungan kata sandi pada cadangan ini belum didukung oleh versi ini. Perbarui aplikasi untuk membukanya.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+id: Cadangan ini dibuat dengan versi aplikasi yang lebih baru. Perbarui aplikasi untuk membukanya.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+id: Cadangan ini tidak dibuat oleh aplikasi ini di PC ini. Pengaturan ini menjalankan program di PC Anda. Hanya pengaturan yang Anda centang yang akan dipulihkan.
+
+en: This check could not run: {0}
+id: Pemeriksaan ini tidak dapat dijalankan: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+id: Tindakan ini menghapus {0} secara permanen dan tidak dapat diurungkan.
+
+en: This drive has little free space left.
+id: Drive ini memiliki sedikit ruang kosong yang tersisa.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+id: Kandar ini menggunakan FAT32, yang tidak dapat menyimpan sebuah berkas lebih dari 4 GB.
+
+en: This file is not a backup made by this app, or it is damaged.
+id: Berkas ini bukan cadangan yang dibuat oleh aplikasi ini, atau berkasnya rusak.
+
+en: This file is not a backup made by this app.
+id: Berkas ini bukan cadangan yang dibuat oleh aplikasi ini.
+
+en: This file is not a password-protected backup, or its start is damaged.
+id: Berkas ini bukan cadangan yang dilindungi kata sandi, atau bagian awal berkasnya rusak.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+id: Folder ini berada di drive yang sama dengan data Claude. Jika drive itu rusak, cadangan juga akan hilang.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+id: Folder ini disinkronkan ke cloud (OneDrive, Dropbox, atau Google Drive). Cadangan akan ikut diunggah. Gunakan kata sandi jika ingin melindunginya.
+
+en: This item is on another drive than the app's data folder: {0}
+id: Item ini berada pada drive yang berbeda dari folder data aplikasi: {0}
+
+en: This password doesn't open the backup.
+id: Kata sandi ini tidak dapat membuka cadangan.
+
+en: This profile has no Claude Code folder.
+id: Profil ini tidak memiliki folder Claude Code.
+
+en: This profile has no Claude desktop folder.
+id: Profil ini tidak memiliki folder Claude Desktop.
+
+en: This profile name cannot be used. Choose another one.
+id: Nama profil ini tidak dapat digunakan. Pilih satu lagi.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+id: Profil ini masuk sebagai {0}, sama seperti profil lain. Keduanya akan menampilkan percakapan yang sama. Keluar dari Claude lalu masuk dengan akun lain.
+
+en: This restore has finished. Undo it from the list of finished restores.
+id: Pemulihan ini sudah selesai. Anda dapat mengurungkannya dari daftar pemulihan yang sudah selesai.
+
+en: This restore has not finished. Finish or undo it first.
+id: Pemulihan ini belum selesai. Selesaikan atau urungkan terlebih dahulu.
+
+en: This session is open in Claude Code right now. Close it there first.
+id: Sesi ini sedang terbuka di Claude Code. Tutup sesi di sana terlebih dahulu.
+
+en: Tick at least one part to delete.
+id: Centang setidaknya satu bagian yang akan dihapus.
+
+en: Title
+id: Judul
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+id: Untuk menambah pintasan {0}, pilih Buat ulang pintasan di kartu profil.
+
+en: Transcript
+id: Transkrip
+
+en: Transcript missing
+id: Transkrip tidak ditemukan
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+id: Dua profil cadangan akan masuk ke {0}. Pilih target lain untuk salah satu dari mereka.
+
+en: Type
+id: Tipe
+
+en: Type a full folder path, for example D:\Claude Backups.
+id: Ketikkan path folder lengkap, misalnya D:\Claude Backups.
+
+en: Type a name for the new profile.
+id: Ketik nama untuk profil baru.
+
+en: Type a number of days from 1 to 3650.
+id: Masukkan jumlah hari antara 1 dan 3650.
+
+en: Type the password again
+id: Ketik sandi lagi
+
+en: Type {0} to confirm:
+id: Ketik {0} untuk mengonfirmasi:
+
+en: Type {0} to delete them for good.
+id: Ketik {0} untuk menghapusnya secara permanen.
+
+en: Undid the restore into {0}.
+id: Pemulihan ke {0} sudah diurungkan.
+
+en: Undo
+id: Urungkan
+
+en: Undo completes it, so everything is as it was before the restore.
+id: Pilih Urungkan untuk mengembalikan semuanya ke keadaan sebelum pemulihan.
+
+en: Undo history
+id: Riwayat tindakan yang dapat diurungkan
+
+en: Undo history (Claude Code's file history)
+id: Riwayat pembatalan perubahan (riwayat file Claude Code)
+
+en: Undo history (Claude Code's file history) · {0}
+id: Riwayat pembatalan perubahan (riwayat file Claude Code) · {0}
+
+en: Undo history of the last days.
+id: Riwayat pembatalan perubahan beberapa hari terakhir.
+
+en: Undo restore
+id: Urungkan pemulihan
+
+en: Undo the restore
+id: Urungkan pemulihan
+
+en: Undo the restore that made {0}
+id: Urungkan pemulihan yang menghasilkan {0}
+
+en: Undo: {0}
+id: Urungkan: {0}
+
+en: Undoing
+id: Mengurungkan
+
+en: Undoing the restore
+id: Mengurungkan pemulihan
+
+en: Undoing the restore into {0}
+id: Mengurungkan pemulihan ke {0}
+
+en: Undone restore into {0}
+id: Pemulihan ke {0} telah diurungkan
+
+en: Unknown profiles
+id: Profil tak dikenal
+
+en: Unpack
+id: Ekstrak
+
+en: Unpack a file from another PC
+id: Ekstrak file dari PC lain
+
+en: Unpack the file, choose where your project folders are, then sign in.
+id: Ekstrak file, tentukan lokasi folder proyek, lalu masuk.
+
+en: Unpacking the backup
+id: Mengekstrak cadangan
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+id: Pesan yang belum dikirim dan tugas Code atau Cowork yang sedang berjalan di profil ini akan terhenti.
+
+en: Use a password for backups (recommended)
+id: Lindungi cadangan dengan kata sandi (disarankan)
+
+en: Use at most 40 characters.
+id: Gunakan paling banyak 40 karakter.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+id: Gunakan hanya huruf, angka, spasi, tanda - dan _. Awali dengan huruf atau angka.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+id: Gunakan beberapa akun Claude secara berdampingan, lalu cadangkan dan pindahkan sesi Anda.
+
+en: Use the one in the backup
+id: Gunakan versi dari cadangan
+
+en: Wait until the running task finishes, then change the language.
+id: Tunggu sampai tugas selesai sebelum mengubah bahasa.
+
+en: Waiting for sign-in…
+id: Menunggu Anda masuk…
+
+en: Was:
+id: Sebelumnya:
+
+en: Welcome
+id: Selamat Datang
+
+en: Welcome to Profile Manager for Claude
+id: Selamat Datang di Profile Manager for Claude
+
+en: What Claude uses on this PC
+id: Ruang yang digunakan Claude di PC ini
+
+en: What doesn't move
+id: Data yang tidak dipindahkan
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+id: Isi cadangan beserta ukurannya. Cache, program, dan mesin virtual Cowork tidak pernah disertakan karena Claude dapat mengunduhnya kembali.
+
+en: What moves
+id: Data yang dipindahkan
+
+en: What to keep
+id: Data yang disimpan
+
+en: What's inside
+id: Isi cadangan
+
+en: Where Claude keeps each profile
+id: Lokasi penyimpanan profil Claude
+
+en: Where is {0} on this PC?
+id: Di mana lokasi {0} di PC ini?
+
+en: Where it goes
+id: Lokasi tujuan
+
+en: Where it is
+id: Lokasi
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+id: Windows menyimpan profil dengan nama ini di dalam folder paket Claude sendiri. Pilih nama lain.
+
+en: Windows keeps this profile inside Claude's package folder
+id: Windows menyimpan profil ini di dalam folder paket Claude
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+id: Windows menyimpan {0} di folder paket Claude. Jika Claude dihapus, data ini juga ikut terhapus. Cadangkan sekarang. Opsi untuk memindahkannya tersedia pada versi mendatang.
+
+en: YOUR CALL
+id: KEPUTUSAN ANDA
+
+en: You decide: each says what you keep and what you lose.
+id: Anda yang menentukan. Setiap item menjelaskan data yang disimpan dan yang akan hilang.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+id: Anda memiliki satu profil. Tambahkan profil baru untuk menggunakan akun Claude kedua secara berdampingan.
+
+en: You keep
+id: Yang disimpan
+
+en: You lose
+id: Yang akan hilang
+
+en: Your Code sessions and their history
+id: Sesi Code dan riwayatnya
+
+en: Your call
+id: Keputusan Anda
+
+en: Your chats, sessions, settings and sign-in.
+id: Percakapan, sesi, pengaturan, dan data masuk Anda.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+id: Organisasi Anda menetapkan berapa lama Claude Code menjaga sesi ({0} hari). Aplikasi ini tidak dapat mengubahnya.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+id: Organisasi Anda mengatur masa simpan sesi Claude Code. Aplikasi ini tidak dapat mengubahnya.
+
+en: Your profiles are ready.
+id: Profil Anda sudah siap.
+
+en: Your profiles as they are now.
+id: Profil Anda seperti sekarang.
+
+en: Your project folders: copy them yourself
+id: Folder projek Anda: salin sendiri
+
+en: Your sessions, settings, skills and sign-in.
+id: Sesi, pengaturan, skill, dan data masuk Anda.
+
+en: Your sign-in: you sign in again on the new PC
+id: Data masuk: Anda perlu masuk lagi di PC baru
+
+en: a file that is never cleaned
+id: berkas yang tidak pernah dibersihkan
+
+en: a name Windows cannot use
+id: nama ini tidak dapat digunakan oleh Windows
+
+en: a shortcut that is not ours
+id: pintasan ini bukan buatan aplikasi ini
+
+en: a top-level folder
+id: sebuah folder tingkat atas
+
+en: an existing transcript is never overwritten
+id: transkrip yang sudah ada tidak pernah ditimpa
+
+en: app data skipped
+id: data aplikasi dilewati
+
+en: app temp
+id: file sementara aplikasi
+
+en: browser storage
+id: penyimpanan peramban
+
+en: build or tool settings in the Cowork folder
+id: konfigurasi alat atau kompilasi dalam folder Cowork
+
+en: cache
+id: =
+
+en: caches and logs
+id: cache dan log
+
+en: credential helper
+id: pengelola kredensial
+
+en: days
+id: hari
+
+en: empty path
+id: jalur kosong
+
+en: environment variables
+id: variabel lingkungan
+
+en: file of a kind that may run programs, in the Cowork folder
+id: berkas jenis yang mungkin menjalankan program, dalam folder Cowork
+
+en: file suggestion
+id: saran berkas
+
+en: files in the Cowork folder are only added, never replaced
+id: file hanya ditambahkan ke folder Cowork; file yang ada tidak pernah diganti
+
+en: folder trust
+id: kepercayaan folder
+
+en: global state copies
+id: salinan keadaan global
+
+en: hidden or settings file in the Cowork folder
+id: berkas konfigurasi atau tersembunyi dalam folder Cowork
+
+en: hook
+id: event hook
+
+en: hook file
+id: berkas event hook
+
+en: identity
+id: identitas
+
+en: installer
+id: program instalasi
+
+en: invalid path
+id: jalur tidak valid
+
+en: just now
+id: baru saja
+
+en: locks
+id: kunci berkas
+
+en: measuring…
+id: Mengukur…
+
+en: missing
+id: hilang
+
+en: no backup yet
+id: belum ada cadangan
+
+en: none running
+id: tidak ada sesi berjalan
+
+en: not a file the app may write
+id: aplikasi tidak diizinkan menulis ke file ini
+
+en: not a new profile's folder
+id: bukan folder profil baru
+
+en: not a place a restore writes to
+id: pemulihan tidak menulis ke lokasi ini
+
+en: not a registered cleanup item
+id: bukan item pembersihan yang terdaftar
+
+en: not in the allow-list
+id: tidak termasuk dalam daftar yang diizinkan
+
+en: not one of the chosen sessions
+id: bukan salah satu sesi yang dipilih
+
+en: not part of an extra profile
+id: bukan bagian dari profil ekstra
+
+en: not the app's install folder
+id: bukan folder instalasi aplikasi
+
+en: on this PC
+id: pada PC ini
+
+en: path contains ..
+id: jalur mengandung ..
+
+en: permission mode
+id: mode izin
+
+en: permission rule
+id: aturan izin
+
+en: plugin
+id: =
+
+en: plugin file
+id: berkas plugin
+
+en: program files of Windows apps
+id: berkas program dari aplikasi Windows
+
+en: programs and VM
+id: program dan VM
+
+en: reached through a link
+id: diakses melalui tautan
+
+en: refused
+id: ditolak
+
+en: scheduled task
+id: tugas yang dijadwalkan
+
+en: scheduled tasks
+id: tugas yang dijadwalkan
+
+en: settings file that cannot be checked
+id: berkas pengaturan yang tidak dapat diperiksa
+
+en: sign-in
+id: akses masuk
+
+en: sign-in data is never cleaned
+id: data masuk tidak pernah dihapus saat pembersihan
+
+en: skill, agent or command that runs programs
+id: keterampilan, agen atau perintah yang menjalankan program
+
+en: skill, agent or command with settings beyond name and description
+id: keterampilan, agen atau perintah dengan pengaturan diluar nama dan deskripsi
+
+en: status line
+id: baris status
+
+en: text in an encoding that was not checked
+id: teks dalam pengkodean yang tidak diperiksa
+
+en: the Cowork folder has no place on this PC
+id: folder Cowork tidak memiliki tempat pada PC ini
+
+en: the main profile
+id: profil utama
+
+en: the main profile is never deleted
+id: profil utama tidak pernah dihapus
+
+en: the main profile's folder is never moved
+id: folder profil utama tidak pernah dipindahkan
+
+en: the session "{0}"
+id: sesi "{0}"
+
+en: too big to read its projects map
+id: terlalu besar untuk membaca peta proyeknya
+
+en: two files of the backup go to the same place
+id: dua berkas dalam cadangan memiliki tujuan yang sama
+
+en: undo history (not ticked)
+id: riwayat tindakan yang dapat diurungkan (tidak dicentang)
+
+en: unknown intent
+id: tujuan tidak diketahui
+
+en: up to {0}
+id: hingga {0}
+
+en: use this folder
+id: gunakan folder ini
+
+en: version unknown
+id: versi tidak diketahui
+
+en: yesterday
+id: kemarin
+
+en: {0} GB
+id: =
+
+en: {0} GB free on {1}
+id: Tersisa {0} GB pada {1}
+
+en: {0} KB
+id: =
+
+en: {0} MB
+id: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+id: {0} sudah ada dan bukan berkas hasil pemulihan, sehingga pemulihan berhenti di sana.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+id: {0} tidak bisa dibaca. Hubungkan drive, atau pilih folder lain.
+
+en: {0} cannot be read. Is the drive connected?
+id: {0} tidak bisa dibaca. Apakah drive terhubung?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+id: {0} tidak dapat digunakan sebagai folder projek. Pilih folder pada drive PC ini.
+
+en: {0} could not be removed: {1}
+id: {0} tidak dapat dihapus: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+id: Ada {0} item terhapus yang disimpan agar bisa dipulihkan. Item ini akan dihapus secara permanen dan tidak dapat dipulihkan. Ketik {0} untuk melanjutkan.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+id: Ada {0} berkas rusak dalam cadangan, sehingga tidak ada yang dipulihkan.
+
+en: {0} free on {1}
+id: Tersisa {0} pada {1}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+id: {0} sedang dipulihkan. Tunggu hingga pemulihan selesai, lalu buka kembali.
+
+en: {0} is damaged: {1}
+id: {0} rusak: {1}
+
+en: {0} is missing, so the restore cannot go on.
+id: {0} tidak ditemukan sehingga pemulihan tidak dapat dilanjutkan.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+id: {0} berada pada drive yang berbeda dari folder data aplikasi sehingga tidak dapat dikarantina. Tidak ada perubahan lebih lanjut.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+id: {0} berada pada drive yang berbeda dari folder data aplikasi sehingga tidak dapat dikarantina. Tidak ada yang diubah.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+id: {0} berada pada drive yang berbeda dari data aplikasi sehingga tidak dapat disimpan untuk dikembalikan nanti. Sesi tersebut dibiarkan seperti semula.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+id: {0} sedang terbuka. Tutup agar sesi dan pengaturan Cowork ikut disertakan.
+
+en: {0} restored
+id: {0} dipulihkan
+
+en: {0} running
+id: {0} berjalan
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+id: Ada {0} sesi yang telah melewati masa simpan Claude. Claude akan menghapusnya tidak lama setelah pemulihan.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+id: {0} sesi milik {1} tersimpan di folder utama Claude Code, sehingga tidak dapat dibuka dari profilnya. Hal ini dapat terjadi setelah pembaruan Claude. Pilih Perbaiki untuk menyalin sesi ke folder profil. File asli tetap disimpan.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+id: Claude akan menghapus {0} sesi milik {1} dalam 7 hari. Pilih Simpan lebih lama untuk memperpanjang masa simpan sesi profil tersebut.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+id: {0} sesi atau berkas ada di PC ini dan dalam cadangan, dengan konten yang berbeda.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+id: {0} sesi akan dihapus dalam 7 hari. Cadangkan terlebih dahulu.
+
+en: {0} skipped.
+id: {0} dilewati.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+id: {0} menggunakan FAT32, yang tidak dapat menyimpan berkas berukuran lebih dari 4 GB. Cadangan ini berupa satu berkas yang ukurannya dapat mencapai {1}. Pilih drive berformat NTFS atau exFAT.
+
+en: {0} was deleted.
+id: {0} dihapus.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+id: {0} dipindahkan ke karantina. Anda dapat mengurungkannya dalam 7 hari melalui menu Tentang.
+
+en: {0} · {1}
+id: =
+
+en: {0} · {1} · {2}
+id: =
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+id: {0} · {1}. Alias eksekusi aplikasi dinonaktifkan sehingga profil tidak dapat membukanya. Aktifkan di Settings > Apps > Advanced app settings > App execution aliases.
+
+en: {0} → a new profile, {1}
+id: {0} → profil baru, {1}
+
+en: {0} → added to {1}
+id: {0} → ditambahkan ke {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+id: {0} → menggantikan {1} (cadangan otomatis {1} disimpan selama 7 hari)
+
+en: {0}/s
+id: =
+
+en: {0}: {1}
+id: =
+
+en: {0}: {1} sessions in {2} projects
+id: {0}: {1} sesi dalam {2} proyek
+
+en: {0}: {1}.
+id: =
+
+en: ✓ {0} selected
+id: ✓ {0} dipilih
+
+en: About {0} minutes left
+id: Tersisa sekitar {0} menit | Tersisa sekitar {0} menit
+
+en: Claude deletes this in {0} days
+id: Claude akan menghapusnya dalam {0} hari | Claude akan menghapusnya dalam {0} hari
+
+en: Found {0} profiles.
+id: Ditemukan {0} profil. | Ditemukan {0} profil.
+
+en: {0} days ago
+id: {0} hari yang lalu | {0} hari yang lalu
+
+en: {0} files
+id: {0} file | {0} file
+
+en: {0} files changed since the restore go to the quarantine too.
+id: Sebanyak {0} file yang berubah sejak pemulihan juga akan dikarantina. | Sebanyak {0} file yang berubah sejak pemulihan juga akan dikarantina.
+
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+id: Sejak saat itu, {0} file telah berubah. Jika Anda mengurungkan tindakan ini, file tersebut akan dikarantina bersama file lainnya. | Sejak saat itu, {0} file telah berubah. Jika Anda mengurungkan tindakan ini, file tersebut akan dikarantina bersama file lainnya.
+
+en: {0} folders are left over from deleted profiles.
+id: Masih ada {0} folder dari profil yang sudah dihapus. | Masih ada {0} folder dari profil yang sudah dihapus.
+
+en: {0} hours ago
+id: {0} jam yang lalu | {0} jam yang lalu
+
+en: {0} minutes ago
+id: {0} menit yang lalu | {0} menit yang lalu
+
+en: {0} sessions
+id: {0} sesi | {0} sesi
+
+en: {0} things need attention.
+id: Ada {0} hal yang perlu diperhatikan. | Ada {0} hal yang perlu diperhatikan.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+id: Pemulihan belum selesai. Buka aplikasi, selesaikan atau urungkan pemulihan, lalu copot pemasangan.
+
+en: A task is running. Wait until it finishes, then uninstall.
+id: Ada tugas yang sedang berjalan. Tunggu sampai selesai sebelum mencopot pemasangan.
+
+en: Activity history
+id: Riwayat aktivitas
+
+en: Brought back: {0}
+id: Dikembalikan: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+id: Percakapan tersimpan secara daring di akun Claude Anda. Semua profil yang masuk dengan akun itu menampilkan percakapan yang sama. Untuk menyimpan salinannya, gunakan fitur ekspor resmi Claude.
+
+en: Check for updates
+id: Periksa pembaruan
+
+en: Check for updates once a day
+id: Periksa pembaruan sekali sehari
+
+en: Checking for updates…
+id: Memeriksa pembaruan…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+id: Claude mengelola mesin virtual Cowork itu sendiri dan mungkin membutuhkannya lagi, jadi aplikasi ini membiarkannya sendiri.
+
+en: Could not check for updates: {0}
+id: Tidak dapat memeriksa pembaruan: {0}
+
+en: Delete them
+id: Hapus item tersebut
+
+en: Delete them for good
+id: Hapus item tersebut secara permanen
+
+en: Deleted items and automatic backups
+id: Item yang dihapus dan cadangan otomatis
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+id: Profil dan sesi yang dihapus, serta sebagian item yang dibersihkan, disimpan di sini selama 7 hari sebelum dihapus permanen.
+
+en: Downloading the update…
+id: Mengunduh pembaruan…
+
+en: Downloading the update… {0}%
+id: Mengunduh pembaruan… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+id: Setiap profil menjalankan Claude dengan akun tersendiri. Masuk sekali dengan akun yang diinginkan, dan profil itu akan tetap masuk.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+id: Perangkat lunak bebas dan sumber terbuka berdasarkan GNU General Public License v3 (hanya versi 3), dengan ketentuan tambahan (bagian 7). “Claude” adalah merek dagang Anthropic.
+
+en: GitHub did not say which release is the latest.
+id: GitHub tidak mengatakan rilis mana yang terbaru.
+
+en: Install on this PC
+id: Instal di PC ini
+
+en: Installed for your user in {0}.
+id: Dipasang untuk pengguna Anda di {0}.
+
+en: Installed in {0}.
+id: Terpasang di {0}.
+
+en: Installing is for Windows only.
+id: Pemasangan hanya tersedia di Windows.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+id: Tidak seorang pun dapat membuka cadangan itu, termasuk aplikasi ini. Buat cadangan baru dan simpan kata sandinya di tempat aman.
+
+en: Nothing has happened yet.
+id: Belum ada yang terjadi.
+
+en: Nothing is kept for undo.
+id: Tidak ada item yang disimpan untuk dipulihkan nanti.
+
+en: Open the log folder
+id: Buka folder log
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+id: Profile Manager for Claude masih terbuka. Tutup aplikasi lalu coba copot pemasangannya lagi.
+
+en: Profile Manager for Claude was removed.
+id: Pemasangan Profile Manager for Claude telah dicopot.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+id: Copot pemasangan Profile Manager for Claude dari PC ini? Profil dan data Claude Anda akan tetap tersimpan.
+
+en: Remove them
+id: Hapus item tersebut
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+id: Aplikasi berjalan dari {0}. Pasang aplikasi agar pintasan tetap berfungsi jika file unduhan dipindahkan atau dihapus.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+id: Aplikasi menyimpan {0} data terhapus yang dapat dipulihkan dan {1} cadangan otomatis. Simpan data tersebut atau hapus permanen?
+
+en: The download does not match its SHA-256, so it was deleted.
+id: Nilai SHA-256 berkas yang diunduh tidak cocok, sehingga berkas dihapus.
+
+en: The download is larger than 200 MB.
+id: Berkas unduhan lebih besar dari 200 MB.
+
+en: The download is not on GitHub.
+id: Berkas unduhan tidak berada di GitHub.
+
+en: The download is smaller than 1 MB.
+id: Berkas unduhan lebih kecil dari 1 MB.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+id: Ukuran berkas unduhan versi {0} tidak sesuai perkiraan sehingga berkas tidak digunakan.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+id: Berkas unduhan versi {0} tidak berada di GitHub sehingga tidak digunakan.
+
+en: The downloaded file is not version {0}, so it was deleted.
+id: Berkas yang diunduh bukan versi {0}, jadi sudah dihapus.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+id: Pintasan profil “Claude <nama>” membuka Claude melalui aplikasi ini. Jika aplikasi dihapus, pintasan tidak dapat digunakan. Hapus juga pintasannya?
+
+en: The update could not be downloaded.
+id: Pemutakhiran tidak dapat diunduh.
+
+en: The update could not be downloaded: {0}
+id: Pembaruan tidak dapat diunduh: {0}
+
+en: The update could not be installed: {0}
+id: Pembaruan tidak dapat diinstal: {0}
+
+en: The update feed must be an https address or a file on this PC.
+id: Sumber pembaruan harus berupa alamat https atau file di PC ini.
+
+en: The update installs when the running task or restore has finished. Try again then.
+id: Tunggu sampai tugas atau pemulihan yang sedang berjalan selesai, lalu coba pasang pembaruan lagi.
+
+en: This copy was built on this PC, so it does not update itself.
+id: Salinan ini dibangun di PC ini, sehingga tidak memperbarui dirinya sendiri.
+
+en: Type the number shown.
+id: Ketik nomor yang ditampilkan.
+
+en: Uninstall
+id: Copot pemasangan
+
+en: Uninstall Profile Manager for Claude
+id: Copot pemasangan Profile Manager for Claude
+
+en: Uninstall…
+id: Copot pemasangan…
+
+en: Unofficial – not made by Anthropic.
+id: Tidak resmi - tidak dibuat oleh Anthropic.
+
+en: Update now
+id: Perbarui sekarang
+
+en: Updated to version {0}.
+id: Diperbarui ke versi {0}.
+
+en: Updates
+id: Pembaruan
+
+en: Version {0}
+id: Versi {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+id: Versi {0} tidak mencantumkan SHA-256 sehingga tidak digunakan.
+
+en: Version {0} is available.
+id: Versi {0} tersedia.
+
+en: What if I forget a backup's password?
+id: Bagaimana jika saya lupa kata sandi cadangan?
+
+en: Where are my Chat conversations?
+id: Di mana percakapan saya disimpan?
+
+en: Why can't the Cowork VM be deleted here?
+id: Mengapa mesin virtual Cowork tidak dapat dihapus di sini?
+
+en: Why do all profiles share one taskbar icon?
+id: Mengapa semua profil berbagi satu ikon taskbar?
+
+en: Why must I sign in again in a new profile?
+id: Mengapa saya harus masuk lagi di profil baru?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+id: Windows mengelompokkan jendela dari program yang sama. Semua profil menjalankan aplikasi Claude yang sama, jadi tombolnya pada bilah tugas juga sama.
+
+en: You have the latest version.
+id: Anda memiliki versi terbaru.
+
+en: Your profiles and Claude's data are still there.
+id: Profil Anda dan data Claude masih ada.
+
+en: {0}  ·  {1}
+id: =
+
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+id: Sebanyak {0} item akan dihapus secara permanen dan tidak dapat dipulihkan. Ketik {0} untuk mengonfirmasi. | Sebanyak {0} item akan dihapus secara permanen dan tidak dapat dipulihkan. Ketik {0} untuk mengonfirmasi.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+id: Cadangan ini juga menyimpan data masuk sehingga Anda tidak perlu masuk kembali setelah memulihkannya di PC ini. Cadangan wajib dilindungi kata sandi dan hanya dapat digunakan di PC ini.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+id: Kata sandi melindungi file cadangan. Siapa pun, termasuk aplikasi ini, tidak dapat membukanya tanpa kata sandi tersebut.
+
+en: About
+id: Tentang
+
+en: BACKUP
+id: CADANGAN
+
+en: Back up before big changes
+id: Buat cadangan sebelum perubahan besar
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+id: Sebelum menghapus profil atau berpindah ke PC baru, buat cadangan dari tab pencadangan. Simpan di drive yang berbeda dari drive Windows.
+
+en: Can I undo a delete or a clean up?
+id: Bisakah saya mengurungkan penghapusan atau pembersihan?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+id: Claude menghapus sesi lokal lama setelah masa simpannya habis. Tab Sesi menandai sesi yang akan segera dihapus sehingga Anda dapat mencadangkannya terlebih dahulu.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+id: Claude menyimpan cache, log, dan versi lama. Tab Pembersihan mengukur ukurannya dan hanya menghapus item yang Anda centang.
+
+en: Click a question to see the answer.
+id: Klik pertanyaan untuk melihat jawabannya.
+
+en: Close Claude before you change a profile
+id: Tutup Claude sebelum Anda mengubah profil
+
+en: Could not open the user guide: {0}
+id: Tidak dapat membuka panduan pengguna: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+id: Profil dan sesi yang dihapus tersimpan selama 7 hari dalam “Item terhapus yang dapat dipulihkan”. Anda dapat mengembalikannya selama periode ini.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+id: Profil dan sesi yang dihapus serta sebagian item yang dibersihkan disimpan selama 7 hari di Tentang > Item terhapus yang dapat dipulihkan. Pilih Urungkan untuk mengembalikannya. Cache, log, dan berkas sementara langsung dihapus.
+
+en: Does the app read my chats or send my data anywhere?
+id: Apakah aplikasi membaca percakapan saya atau mengirim data saya di mana saja?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+id: Setiap profil memiliki pintasan “Claude <nama>” di desktop dan menu Start. Jika Claude dibuka dengan cara lain, profil utama yang terbuka.
+
+en: Free space in Clean up
+id: Kosongkan ruang melalui Pembersihan
+
+en: Frequently asked questions
+id: Pertanyaan yang sering diajukan
+
+en: How Profile Manager for Claude keeps you safe
+id: Cara Profile Manager for Claude melindungi data Anda
+
+en: How do I add a profile?
+id: Bagaimana cara menambahkan profil?
+
+en: How do I continue a session?
+id: Bagaimana cara melanjutkan sesi?
+
+en: How do I find a session?
+id: Bagaimana cara menemukan sesi?
+
+en: How do I move my profiles to a new PC?
+id: Bagaimana cara memindahkan profil saya ke PC baru?
+
+en: How do I remove the app?
+id: Bagaimana cara menghapus aplikasinya?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+id: Jika aplikasi sudah diinstal, pilih opsi untuk mencopot pemasangan di bagian Tentang atau buka Pengaturan Windows > Aplikasi. Jika belum diinstal, hapus berkas yang diunduh. Profil dan data Claude Anda tetap tersimpan.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+id: Pengaturan, daftar profil, riwayat aktivitas, dan item terhapus yang bisa dipulihkan tersimpan di %LOCALAPPDATA%\ClaudeProfileManager. Cadangan disimpan di folder pilihan Anda.
+
+en: It does not change a profile's data while its Claude is open.
+id: Aplikasi tidak mengubah data profil selama Claude untuk profil tersebut masih terbuka.
+
+en: It never deletes or moves the main profile's folders.
+id: Aplikasi tidak pernah menghapus atau memindahkan folder profil utama.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+id: Aplikasi tidak pernah membaca token masuk atau kata sandi Anda. Data masuk hanya disertakan dalam salinan lengkap untuk PC ini, yang wajib dilindungi kata sandi.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+id: Aplikasi membaca file sesi di PC ini untuk menampilkan judul dan ukurannya. Token masuk tidak pernah dibaca. Aplikasi tidak mengirim data Anda. Aplikasi hanya memeriksa ketersediaan versi baru, dan pemeriksaan ini dapat dimatikan.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+id: Aplikasi tidak mengirim informasi tentang Anda atau PC Anda. Aplikasi hanya bertanya ke GitHub apakah ada versi baru. Pemeriksaan ini dapat dimatikan di menu Tentang.
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+id: Claude di profil ini belum masuk ke akun mana pun. Buka lewat pintasan profil lalu masuk.
+
+en: Keep backup passwords safe
+id: Simpan kata sandi cadangan di tempat yang aman
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+id: Sebagian besar perubahan profil menunggu sampai Claude untuk profil itu ditutup. Gunakan tombol Tutup yang tersedia.
+
+en: No questions match your search.
+id: Tidak ada pertanyaan yang cocok dengan pencarian Anda.
+
+en: Nothing changes until you confirm.
+id: Tidak ada perubahan sebelum Anda mengonfirmasi.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+id: Di tab pencadangan, pilih “Pindah ke PC lain”, lalu “Kemas”. Salin file ke PC baru, pasang Claude dan aplikasi ini, lalu pilih “Ekstrak”. Masuk kembali ke setiap profil.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+id: Di tab Profil, pilih “Tambah profil”, beri nama, lalu ikuti langkahnya. Masuk dengan akun yang ingin digunakan. Aplikasi membuat pintasan di desktop dan menu Start.
+
+en: Open each profile from its shortcut
+id: Buka setiap profil melalui pintasannya
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+id: Pada tab Sesi, ketik sebagian judul sesi atau nama folder dalam kotak “Cari judul dan folder”. Gunakan daftar di sebelahnya untuk memfilter berdasarkan profil, proyek, atau jenis sesi.
+
+en: Read the user guide
+id: Baca panduan pengguna
+
+en: SAFETY
+id: KEAMANAN
+
+en: SPACE
+id: RUANG
+
+en: Save sessions before Claude deletes them
+id: Simpan sesi sebelum Claude menghapusnya
+
+en: Search the questions
+id: Cari pertanyaan
+
+en: Search the questions, for example "backup"
+id: Cari pertanyaan, misalnya “cadangan”
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+id: Pilih sesi di tab Sesi. Untuk sesi dari tab Code, klik “Buka di Claude”. Anda juga dapat memilih “Lanjutkan di terminal”.
+
+en: Simple habits that keep your profiles and sessions safe.
+id: Kebiasaan sederhana yang menjaga profil dan sesi Anda aman.
+
+en: Tips
+id: =
+
+en: What does "Full copy for this PC" mean?
+id: Apa artinya "salinan penuh untuk PC ini"?
+
+en: Where does the app keep its own files?
+id: Di mana aplikasi menyimpan berkasnya sendiri?
+
+en: Why does a profile say "Not signed in"?
+id: Mengapa profil menampilkan “Belum masuk”?
+
+en: Tips & FAQ
+id: Kiat & tanya jawab
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+id: Item ini akan dikarantina. Anda dapat mengurungkannya selama 7 hari di Tentang.
+
+en: Close Claude and the Claude Code sessions of {0} first.
+id: Tutup Claude dan sesi Claude Code milik {0} terlebih dahulu.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+id: Mengurungkan tindakan ini akan menghapus profil baru dan menyimpan foldernya di karantina selama 7 hari.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+id: Saat diurungkan, folder profil saat ini dipindahkan ke karantina dan cadangan otomatis dipulihkan.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+id: Saat diurungkan, {0} file hasil pemulihan yang tersisa dipindahkan ke karantina, {1} file yang diganti dikembalikan, dan perubahan pengaturan yang terkait dibatalkan.
+
+en: Last checked: {0}
+id: Terakhir diperiksa: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+id: Pembaruan Windows dari GitHub Releases diperiksa berdasarkan SHA256 dan nomor versinya.
+
+en: Made by Philip Droubi
+id: Dibuat oleh Philip Droubi
+
+en: Portfolio
+id: Portofolio
+
+en: Philip Droubi | Software Engineer
+id: Philip Droubi | Insinyur perangkat lunak
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+id: Insinyur perangkat lunak. Terhubung dengan Philip Droubi di LinkedIn.
+
+en: Open chat folder
+id: Buka folder percakapan

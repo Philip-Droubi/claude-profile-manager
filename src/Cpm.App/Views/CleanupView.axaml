@@ -1,0 +1,172 @@
+<!--
+  Profile Manager for Claude - Copyright (C) 2026 Philip Droubi - https://github.com/Philip-Droubi
+  Free software under the GNU GPL v3 with additional terms (section 7): see LICENSE and NOTICE.
+
+  Clean up, as in Disk Cleanup Helper: the toolbar, the progress line, the profile filter and the usage bar; the Safe,
+  Your call and Only shown cards on the left; the chosen row's details on the right.
+-->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Cpm.App.ViewModels"
+             xmlns:controls="using:Cpm.App.Controls"
+             xmlns:l="using:Cpm.App.Localization"
+             x:Class="Cpm.App.Views.CleanupView"
+             x:DataType="vm:CleanupViewModel">
+  <Grid RowDefinitions="Auto,Auto,Auto,*">
+
+    <!-- Toolbar -->
+    <WrapPanel Grid.Row="0" Orientation="Horizontal">
+      <Button x:Name="MeasureButton" Classes="primary" Content="{l:T 'Measure sizes'}" Command="{Binding MeasureCommand}" Margin="0,0,8,6"
+              AutomationProperties.Name="{l:T 'Measure sizes'}"/>
+      <Button Classes="go" Content="{Binding CleanText}" Command="{Binding CleanCommand}" Margin="0,0,8,6"
+              AutomationProperties.Name="{Binding CleanText}"/>
+      <Button Content="{l:T 'Stop'}" Command="{Binding StopCommand}" Margin="0,0,8,6" AutomationProperties.Name="{l:T 'Stop'}"/>
+      <ComboBox ItemsSource="{Binding ProfileChoices}" SelectedItem="{Binding ProfileFilter}" MinWidth="160" Margin="8,0,0,6"
+                AutomationProperties.Name="{l:T 'Profile'}">
+        <ComboBox.ItemTemplate>
+          <DataTemplate x:DataType="vm:CopyChoice"><TextBlock Text="{Binding Name}"/></DataTemplate>
+        </ComboBox.ItemTemplate>
+      </ComboBox>
+    </WrapPanel>
+
+    <!-- Progress and status -->
+    <StackPanel Grid.Row="1" Spacing="4" Margin="0,2,0,8">
+      <ProgressBar Height="6" Minimum="0" Maximum="100" Value="{Binding Job.Percent}" IsIndeterminate="{Binding Job.IsIndeterminate}" IsVisible="{Binding Owner.IsJobRunning}"
+                   AutomationProperties.Name="{Binding Job.ProgressName}"/>
+      <TextBlock Classes="muted" Text="{Binding StatusText}" TextWrapping="Wrap"
+                 IsVisible="{Binding StatusText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
+    </StackPanel>
+
+    <!-- What Claude uses -->
+    <Border Grid.Row="2" Classes="card" Padding="14,10" Margin="0,0,0,10" IsVisible="{Binding HasUsage}">
+      <StackPanel Spacing="6">
+        <TextBlock Text="{l:T 'What Claude uses on this PC'}" FontWeight="SemiBold"/>
+        <controls:UsageBar Parts="{Binding Usage}"/>
+      </StackPanel>
+    </Border>
+
+    <Grid Grid.Row="3" ColumnDefinitions="*,12,370">
+
+      <Border Classes="note" VerticalAlignment="Top" IsVisible="{Binding IsEmpty}">
+        <TextBlock Classes="body2" TextWrapping="Wrap"
+                   Text="{l:T 'Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.'}"/>
+      </Border>
+
+      <ScrollViewer HorizontalScrollBarVisibility="Disabled" IsVisible="{Binding IsMeasured}">
+        <ItemsControl ItemsSource="{Binding Groups}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="vm:CleanupGroupViewModel">
+              <Border Classes="card" Padding="6,12,6,6" Margin="0,0,0,10" IsVisible="{Binding HasRows}">
+                <StackPanel Spacing="6">
+                  <Grid ColumnDefinitions="Auto,Auto,*,Auto,Auto" Margin="6,0">
+                    <Button Classes="link" Command="{Binding ToggleCommand}" Padding="2,0" Margin="0,0,6,0" VerticalAlignment="Center"
+                            AutomationProperties.Name="{Binding ToggleName}">
+                      <TextBlock Text="{Binding Chevron}" FontSize="14"/>
+                    </Button>
+                    <Border Grid.Column="1" Classes="pill" Classes.safe="{Binding IsSafe}" Classes.call="{Binding IsYourCall}" Classes.shown="{Binding IsOnlyShown}"
+                            VerticalAlignment="Center" Margin="0,0,8,0">
+                      <TextBlock Text="{Binding Pill}"/>
+                    </Border>
+                    <TextBlock Grid.Column="2" Classes="h2" Text="{Binding Title}" VerticalAlignment="Center" TextWrapping="Wrap"/>
+                    <Border Grid.Column="3" Classes="chip code" IsVisible="{Binding HasSelected}" VerticalAlignment="Center" Margin="8,0,0,0">
+                      <TextBlock Text="{Binding SelectedText}"/>
+                    </Border>
+                    <TextBlock Grid.Column="4" Text="{Binding TotalText}" FontWeight="SemiBold" VerticalAlignment="Center" Margin="12,0,0,0"/>
+                  </Grid>
+                  <TextBlock Classes="muted" Text="{Binding Description}" TextWrapping="Wrap" Margin="6,0"/>
+                  <!-- One chosen row for all groups: shown one way; a choice is passed up by the view (SelectionChanged),
+                       so a group that loses the choice does not clear it. Tab goes into a row's tick box, days and Close. -->
+                  <ListBox ItemsSource="{Binding Rows}" IsVisible="{Binding IsExpanded}" Background="Transparent"
+                           SelectedItem="{Binding $parent[UserControl].((vm:CleanupViewModel)DataContext).SelectedRow, Mode=OneWay}"
+                           KeyboardNavigation.TabNavigation="Continue"
+                           ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Disabled"
+                           AutomationProperties.Name="{Binding Title}">
+                    <ListBox.ItemTemplate>
+                      <DataTemplate x:DataType="vm:CleanupItemViewModel">
+                        <Grid ColumnDefinitions="30,*,100" Margin="4,2">
+                          <CheckBox IsChecked="{Binding IsChecked}" IsEnabled="{Binding IsSelectable}" IsVisible="{Binding HasCheckBox}"
+                                    VerticalAlignment="Center" AutomationProperties.Name="{Binding CheckName}"/>
+                          <StackPanel Grid.Column="1" Spacing="2" VerticalAlignment="Center">
+                            <TextBlock Text="{Binding Name}" FontSize="13.5" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                            <TextBlock Classes="muted" Text="{Binding Note}" TextWrapping="Wrap"/>
+                            <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding HasDays}">
+                              <TextBlock Classes="muted" Text="{l:T 'Older than'}" VerticalAlignment="Center"/>
+                              <TextBox Text="{Binding DaysText}" Width="64" MinHeight="26" Padding="6,2" VerticalAlignment="Center"
+                                       AutomationProperties.Name="{Binding DaysName}"/>
+                              <TextBlock Classes="muted" Text="{l:T 'days'}" VerticalAlignment="Center"/>
+                            </StackPanel>
+                            <TextBlock Classes="error" Text="{Binding DaysError}" TextWrapping="Wrap"
+                                       IsVisible="{Binding DaysError, Converter={x:Static ObjectConverters.IsNotNull}}"/>
+                            <TextBlock Classes="muted" Text="{l:T 'Measured again in a moment for the new number of days.'}" TextWrapping="Wrap"
+                                       IsVisible="{Binding IsStale}"/>
+                            <!-- Under the name, so a narrow window never puts it over the days box -->
+                            <WrapPanel Orientation="Horizontal" IsVisible="{Binding IsGated}" Margin="0,2,0,0">
+                              <Border Classes="chip warn" Margin="0,0,6,2">
+                                <TextBlock Text="{Binding GatedReason}" TextWrapping="Wrap"/>
+                              </Border>
+                              <Button Content="{l:T 'Close'}" Command="{Binding CloseCommand}" IsVisible="{Binding ShowClose}" Padding="10,3" Margin="0,0,0,2"
+                                      AutomationProperties.Name="{Binding CloseName}"/>
+                            </WrapPanel>
+                          </StackPanel>
+                          <TextBlock Grid.Column="2" Text="{Binding SizeText}" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Right"
+                                     VerticalAlignment="Center" TextAlignment="Right"/>
+                        </Grid>
+                      </DataTemplate>
+                    </ListBox.ItemTemplate>
+                  </ListBox>
+                </StackPanel>
+              </Border>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </ScrollViewer>
+
+      <!-- Details -->
+      <Border Grid.Column="2" Classes="card" Padding="18,16" VerticalAlignment="Stretch">
+        <Panel>
+          <TextBlock Classes="muted" TextWrapping="Wrap" IsVisible="{Binding Details, Converter={x:Static ObjectConverters.IsNull}}"
+                     Text="{l:T 'Choose a row to see what you keep, what you lose and where it is.'}"/>
+          <Grid RowDefinitions="Auto,*,Auto" IsVisible="{Binding Details, Converter={x:Static ObjectConverters.IsNotNull}}">
+            <StackPanel Spacing="2">
+              <TextBlock Classes="h1" Text="{Binding Details.Title}" TextWrapping="Wrap"/>
+              <TextBlock Classes="muted" Text="{Binding Details.Sub}" TextWrapping="Wrap"/>
+            </StackPanel>
+            <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled" Margin="0,10">
+              <StackPanel Spacing="10">
+                <StackPanel Spacing="2" IsVisible="{Binding Details.HasKeeps}">
+                  <TextBlock Text="{l:T 'You keep'}" FontWeight="SemiBold"/>
+                  <TextBlock Classes="body2" Text="{Binding Details.Keeps}" TextWrapping="Wrap"/>
+                  <TextBlock Text="{l:T 'You lose'}" FontWeight="SemiBold" Margin="0,6,0,0"/>
+                  <TextBlock Classes="body2" Text="{Binding Details.Loses}" TextWrapping="Wrap"/>
+                  <TextBlock Text="{l:T 'Where it goes'}" FontWeight="SemiBold" Margin="0,6,0,0"/>
+                  <TextBlock Classes="body2" Text="{Binding Details.Where}" TextWrapping="Wrap"/>
+                </StackPanel>
+                <TextBlock Classes="body2" Text="{Binding Details.Note}" TextWrapping="Wrap" IsVisible="{Binding Details.HasNote}"/>
+                <StackPanel Spacing="2">
+                  <TextBlock Text="{l:T 'Where it is'}" FontWeight="SemiBold"/>
+                  <TextBlock Classes="muted" Text="{l:T 'Finding…'}" IsVisible="{Binding Details.IsFinding}"/>
+                  <ItemsControl ItemsSource="{Binding Details.PathLines}">
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate x:DataType="x:String">
+                        <TextBlock Classes="muted" Text="{Binding}" TextWrapping="Wrap" Margin="0,1"/>
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                  <TextBlock Classes="muted" Text="{Binding Details.More}" IsVisible="{Binding Details.HasMore}"/>
+                </StackPanel>
+              </StackPanel>
+            </ScrollViewer>
+            <WrapPanel Grid.Row="2" Orientation="Horizontal">
+              <Button Content="{l:T 'Open location'}" Command="{Binding OpenLocationCommand}" Margin="0,0,8,4"
+                      AutomationProperties.Name="{l:T 'Open location'}"/>
+              <Button Content="{l:T 'Back up first'}" Command="{Binding BackUpFirstCommand}" IsVisible="{Binding Details.IsCoworkVm}" Margin="0,0,8,4"
+                      AutomationProperties.Name="{l:T 'Back up first'}"/>
+              <Button Content="{l:T 'Open Claude'}" Command="{Binding OpenClaudeCommand}" IsVisible="{Binding Details.IsCoworkVm}" Margin="0,0,8,4"
+                      AutomationProperties.Name="{l:T 'Open Claude'}"/>
+            </WrapPanel>
+          </Grid>
+        </Panel>
+      </Border>
+    </Grid>
+  </Grid>
+</UserControl>

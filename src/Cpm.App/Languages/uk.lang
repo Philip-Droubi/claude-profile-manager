@@ -1,0 +1,2968 @@
+# Profile Manager for Claude - Ukrainian. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "uk:" line under it is its translation. "=" keeps the English.
+@name = Українська
+@rtl = no
+
+en: (untitled)
+uk: (без назви)
+
+en: 0 KB
+uk: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+uk: Якщо доведеться перевстановити Windows, резервні копії на іншому диску залишаться в безпеці.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+uk: Не вдалося створити резервну копію одного з файлів сеансу {0}. Сеанс залишено без змін.
+
+en: A full copy holds your sign-in, so it needs a password.
+uk: Повна копія містить дані для входу, тому потребує пароля.
+
+en: A later restore into {0} must be undone first.
+uk: Спочатку скасуйте пізніше відновлення до {0}.
+
+en: A profile with this name already exists.
+uk: Профіль з такою назвою вже існує.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+uk: Під час розпакування копії створено профіль із такою назвою. Нічого не змінено.
+
+en: A restore did not finish
+uk: Відновлення не завершено
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+uk: Відновлення до {0} не завершено. Коли програма знову зможе змінювати файли, вона запропонує завершити або скасувати відновлення. Причину обмеження вказано на верхній панелі.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+uk: Відновлення до {0} перервано: під час роботи закрили програму або вимкнули комп’ютер.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+uk: Відновлення до {0} не завершено. Спочатку завершіть або скасуйте його.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+uk: Відкрито сеанс для копіювання в Claude Code. Закрийте його, потім спробуйте знову.
+
+en: About {0} h {1} min left
+uk: Залишилося приблизно {0} год {1} хв
+
+en: About {0} in {1}.
+uk: Приблизно {0} у {1}.
+
+en: About {0} with everything ticked.
+uk: Приблизно {0}, якщо вибрати все.
+
+en: Activity log
+uk: Журнал дій
+
+en: Add a shortcut in the Start menu
+uk: Додати ярлик до меню «Пуск»
+
+en: Add a shortcut on the desktop
+uk: Додати ярлик на робочому столі
+
+en: Add profile
+uk: Додати профіль
+
+en: Add to a profile on this PC
+uk: Додати до профілю на цьому ПК
+
+en: All profiles
+uk: Всі профілі
+
+en: All projects
+uk: Усі проєкти
+
+en: All set
+uk: Усе готово
+
+en: All types
+uk: Усі типи
+
+en: An empty Claude Code folder of a deleted profile.
+uk: Порожня папка Claude Code видаленого профілю.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+uk: Скасування відновлення до {0} не завершено: під час роботи закрили програму або вимкнули комп’ютер.
+
+en: An unofficial tool. It is not made by Anthropic.
+uk: Неофіційна програма. Її розроблено незалежно від Anthropic.
+
+en: And {0} more.
+uk: І ще {0}.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+uk: Інше відновлення до {0} не завершено. Спочатку завершіть або скасуйте його.
+
+en: Another task is running. Wait until it finishes.
+uk: Триває інше завдання. Зачекайте, доки воно завершиться.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+uk: Кожен, хто отримає цей файл, зможе прочитати ваші сеанси, код і ключі API в налаштуваннях.
+
+en: App data
+uk: Дані програми
+
+en: Apr
+uk: кві
+
+en: Archived
+uk: Архівовано
+
+en: As a new profile
+uk: Як новий профіль
+
+en: Aug
+uk: сер
+
+en: Automatic
+uk: Автоматично
+
+en: Automatic backup of {0}
+uk: Автоматична резервна копія {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+uk: Автоматичні копії за останні 7 днів. Вони потрібні, щоб скасувати відновлення.
+
+en: Back
+uk: Назад
+
+en: Back up
+uk: Створити копію
+
+en: Back up all
+uk: Створити копію всього
+
+en: Back up first
+uk: Спершу створити копію
+
+en: Back up now
+uk: Створити копію зараз
+
+en: Back up now keeps your sessions and settings safe in a single file.
+uk: «Створити копію зараз» зберігає сеанси та налаштування в одному файлі.
+
+en: Back up this session
+uk: Створити копію сеансу
+
+en: Back up without them
+uk: Створити копію без них
+
+en: Back up {0}
+uk: Створити резервну копію {0}
+
+en: Back up {0} into {1}?
+uk: Створити резервну копію {0} у {1}?
+
+en: Backed up first, then kept 7 days for undo
+uk: Спершу створюється копія, потім елемент можна відновити протягом 7 днів
+
+en: Backed up to {0}
+uk: Резервну копію збережено в {0}
+
+en: Backed up {0}: {1}
+uk: Створено копію {0}: {1}
+
+en: Backing up
+uk: Створення резервної копії
+
+en: Backing up {0}
+uk: Створення копії: {0}
+
+en: Backing up {0}…
+uk: Створення копії: {0}…
+
+en: Backup & move
+uk: Копії та перенесення
+
+en: Backup folder
+uk: Папка резервних копій
+
+en: Backup folders made by the old instructions
+uk: Папки резервних копій, створені за старими інструкціями
+
+en: Backup made and checked.
+uk: Копію створено й перевірено.
+
+en: Backup made: {0}
+uk: Створено копію: {0}
+
+en: Backup restored: {0}
+uk: Копію відновлено: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+uk: Створення й відновлення копій вимкнені, коли програма в безпечному режимі або запущена з Claude. Причину показано на панелі вгорі.
+
+en: Backups in the backup folder
+uk: Копії в папці резервних копій
+
+en: Bring in
+uk: Імпортувати
+
+en: Bring in your profiles
+uk: Імпортуйте свої профілі
+
+en: Bring in {0}
+uk: Імпортувати {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+uk: Перенесіть папки проєктів або вкажіть їхнє розташування під час розпакування.
+
+en: CLAUDE USES
+uk: МІСЦЕ, ЯКЕ ЗАЙМАЄ CLAUDE
+
+en: CLAUDE_CONFIG_DIR for your user
+uk: CLAUDE_CONFIG_DIR для вашого користувача
+
+en: Caches
+uk: Кеші
+
+en: Cancel
+uk: Скасувати
+
+en: Cancel stops the restore and puts everything back as it was.
+uk: Скасування зупинить відновлення та поверне все до попереднього стану.
+
+en: Cancel the backup
+uk: Скасувати резервне копіювання
+
+en: Cancel the restore
+uk: Скасувати відновлення
+
+en: Cancel the running task
+uk: Скасувати поточне завдання
+
+en: Cannot be read now
+uk: Зараз не вдалося прочитати
+
+en: Change colour
+uk: Змінити колір
+
+en: Change colour…
+uk: Змінити колір…
+
+en: Change the backup folder
+uk: Змінити папку резервних копій
+
+en: Changed the colour of {0}.
+uk: Колір {0} змінено.
+
+en: Change…
+uk: Змінити…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+uk: Чати зберігаються у вашому обліковому записі Claude в інтернеті. Щоб зберегти їхню копію на цьому комп’ютері, скористайтеся офіційним експортом Claude.
+
+en: Check
+uk: Перевірити
+
+en: Check again
+uk: Перевірити ще раз
+
+en: Check backup
+uk: Перевірити копію
+
+en: Check {0}
+uk: Перевірити {0}
+
+en: Checked
+uk: Перевірено
+
+en: Checked again: every file is as it was written.
+uk: Перевірено повторно: усі файли такі самі, як під час запису.
+
+en: Checked {0}: every file is as it was written.
+uk: Перевірено {0}: усі файли такі самі, як під час запису.
+
+en: Checking
+uk: Перевірка
+
+en: Checking the backup
+uk: Перевірка резервної копії
+
+en: Checking {0}
+uk: Перевірка {0}
+
+en: Checking…
+uk: Перевірка…
+
+en: Choose a backup
+uk: Виберіть резервну копію
+
+en: Choose a backup file
+uk: Виберіть файл резервної копії
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+uk: Виберіть колір аватара профілю та значка ярлика.
+
+en: Choose a file…
+uk: Виберіть файл…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+uk: Виберіть папку на диску з літерою (наприклад D:\Claude Backups) або в спільному мережевому ресурсі (\\server\share).
+
+en: Choose a row to see what you keep, what you lose and where it is.
+uk: Виберіть рядок, щоб побачити, що залишиться, що буде втрачено та де це зберігається.
+
+en: Choose at least one profile to restore.
+uk: Виберіть хоча б один профіль для відновлення.
+
+en: Choose the backup folder
+uk: Виберіть папку резервного копіювання
+
+en: Choose the backup to restore. Nothing changes until the last step.
+uk: Виберіть копію для відновлення. До останнього кроку нічого не зміниться.
+
+en: Choose the folder for {0}
+uk: Виберіть папку для {0}
+
+en: Choose…
+uk: Вибрати…
+
+en: Chosen backup
+uk: Вибрана резервна копія
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+uk: Цей сеанс належить відкритій програмі Claude ({0}). Виберіть «Відкрити в Claude» або спершу закрийте Claude.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+uk: Під час створення копії відкрили Claude ({0}), тому дані програми до неї не потрапили. Сеанси Claude Code є в копії. Щоб додати решту, закрийте Claude і повторіть копіювання.
+
+en: Claude Code
+uk: =
+
+en: Claude Code data
+uk: Дані Claude Code
+
+en: Claude Code data: found
+uk: Дані Claude Code знайдено
+
+en: Claude Code data: missing
+uk: Даних Claude Code немає
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+uk: У Claude Code в терміналі виконано вхід до іншого облікового запису, ніж у Claude в цьому профілі.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+uk: У Claude Code в терміналі потрібно один раз увійти окремо. Скористайтеся тим самим обліковим записом, що й у профілі {0}.
+
+en: Claude Code is running in {0}. Close it first.
+uk: Claude Code працює в {0}. Закрийте його першим.
+
+en: Claude Code running
+uk: Claude Code запущено
+
+en: Claude Code session (terminal)
+uk: Сеанс Claude Code (термінал)
+
+en: Claude Code sessions and settings
+uk: Сеанси та налаштування Claude Code
+
+en: Claude Code settings file
+uk: Файл налаштувань Claude Code
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+uk: Налаштування Claude Code, CLAUDE.md, навички, агенти й команди
+
+en: Claude Code's MCP logs
+uk: Журнали MCP у Claude Code
+
+en: Claude Code's temporary files
+uk: Тимчасові файли Claude Code
+
+en: Claude Desktop
+uk: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+uk: Claude Desktop не встановлено. Завантажте програму з claude.ai/download або з Microsoft Store, відкрийте її один раз і натисніть «Перевірити ще раз».
+
+en: Claude Desktop isn't installed for this Windows account.
+uk: Claude Desktop не встановлено для цього облікового запису Windows.
+
+en: Claude app data (Code tab, Cowork, settings)
+uk: Дані програми Claude (вкладка Code, Cowork, налаштування)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+uk: Не вдалося відкрити Claude звідси. Скористайтеся ярликом профілю.
+
+en: Claude could not be opened: {0}
+uk: Claude не вдалося відкрити: {0}
+
+en: Claude data
+uk: Дані Claude
+
+en: Claude data: found
+uk: Дані Claude знайдено
+
+en: Claude data: missing
+uk: Даних Claude немає
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+uk: Claude видаляє сеанси Code після 30 днів бездіяльності. У наступній версії можна буде продовжити строк зберігання для кожного профілю:
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+uk: Claude не встановлено на цьому комп’ютері. Установіть Claude і повторіть спробу.
+
+en: Claude is not installed.
+uk: Claude не встановлено.
+
+en: Claude itself and this app: install them there
+uk: Claude і ця програма: встановіть їх на новому комп’ютері
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+uk: Цим місцем керує Claude. Обидва способи його звільнення видаляють дані. Settings > This computer > System > Storage видаляє вибрані неактивні чати й завдання Cowork. Help > Troubleshooting > Delete Cowork Data and Restart видаляє всі локальні сеанси, завдання й пам’ять Cowork. Локальна історія Cowork є лише на цьому комп’ютері, тому спершу створіть копію.
+
+en: Claude moved its main folder to a place this app does not know yet.
+uk: Claude перемістив основну папку в місце, яке ця програма ще не розпізнає.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+uk: Тут використовується стороннє розгортання Claude. Ця програма має доступ лише для читання.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+uk: Claude передає запит на вхід із браузера у вже відкрите вікно Claude. Спочатку закрийте ці вікна, щоб увійти в новому профілі:
+
+en: Claude shows these sessions only to {0}.
+uk: Claude показує ці сеанси лише профілю {0}.
+
+en: Claude updates
+uk: Оновлення Claude
+
+en: Claude uses this name itself. Choose another one.
+uk: Claude вже використовує цю назву. Виберіть іншу.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+uk: Під час копіювання відкрили Claude, тому запис цього сеансу до копії не потрапив. Закрийте Claude й повторіть копіювання.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+uk: Claude оновлено з {0} до {1}. Після оновлення розташування даних може змінитися. Дія «Виправити» повторно знайде профілі та запам’ятає цю версію.
+
+en: Claude {0}, as at the last check.
+uk: Claude {0}, за результатами останньої перевірки.
+
+en: Claude's caches
+uk: Кеш Claude
+
+en: Claude's files in the Windows temporary folder
+uk: Файли Claude у тимчасовій папці Windows
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+uk: Папки Claude-*-OldBackup-* на робочому столі. В одній із них може бути єдина копія видаленого профілю.
+
+en: Clean
+uk: Очистити
+
+en: Clean selected
+uk: Очистити вибране
+
+en: Clean selected ({0})
+uk: Очистити вибране ({0})
+
+en: Clean up
+uk: Очищення
+
+en: Clean up: {0}
+uk: Очищення: {0}
+
+en: Clean {0}
+uk: Очистити {0}
+
+en: Clean {0} items: {1}.
+uk: Очистити елементи ({0}): {1}.
+
+en: Clean {0} of {1}
+uk: Очистити {0} у профілі {1}
+
+en: Cleaning up
+uk: Очищення
+
+en: Cleaning…
+uk: Очищення…
+
+en: Close
+uk: Закрити
+
+en: Close Claude
+uk: Закрити Claude
+
+en: Close Claude ({0})
+uk: Закрити Claude ({0})
+
+en: Close Claude ({0}) first
+uk: Спершу закрийте Claude ({0})
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+uk: Спершу закрийте Claude ({0}), щоб до копії потрапили всі дані.
+
+en: Close Claude ({0}) first.
+uk: Спершу закрийте Claude ({0}).
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+uk: Спершу закрийте Claude ({0}): запис цього сеансу зберігається в даних програми.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+uk: Закрийте Claude ({0}), щоб скопіювати дані програми, або виберіть копіювання лише сеансів Claude Code.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+uk: Щоб продовжити, закрийте Claude ({0}). Збережіть введений текст і виберіть Claude > Вийти з Claude. Операція продовжиться автоматично після закриття Claude.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+uk: Щоб продовжити, закрийте Claude ({0}). Збережіть введений текст, клацніть правою кнопкою значок Claude біля годинника й виберіть «Вийти». Операція продовжиться автоматично після закриття Claude.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+uk: Спочатку закрийте Claude і Claude Code у {0}, потім повторіть спробу.
+
+en: Close every Claude window and Claude Code session first
+uk: Спершу закрийте всі вікна Claude і сеанси Claude Code
+
+en: Close the Claude Code sessions of {0} first
+uk: Спершу закрийте сеанси Claude Code профілю {0}
+
+en: Close {0}…
+uk: Закрити {0}…
+
+en: Closed
+uk: Закрито
+
+en: Code tab
+uk: Вкладка Code
+
+en: Code tab session
+uk: Сеанс із вкладки Code
+
+en: Colour
+uk: Колір
+
+en: Colour {0}
+uk: Колір {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+uk: Копіює налаштування, CLAUDE.md, навички, агенти й команди. Дані для входу, історія та сеанси ніколи не копіюються.
+
+en: Copy Claude Code settings from
+uk: Скопіювати налаштування Claude Code з
+
+en: Copy report
+uk: Скопіювати звіт
+
+en: Copy the backup file to the new PC.
+uk: Скопіюйте файл резервної копії на новий комп’ютер.
+
+en: Copy the sessions
+uk: Скопіювати сеанси
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+uk: Скопіювати ці сеанси в окрему папку Claude Code їхнього профілю? Оригінали залишаться на місці.
+
+en: Could not be read.
+uk: Не вдалося прочитати.
+
+en: Could not check whether Claude ({0}) is closed
+uk: Не вдалося перевірити, чи закрито Claude ({0})
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+uk: Не вдалося перевірити, чи закрито Claude ({0}), тому дані програми пропущено. Сеанси Claude Code є в копії. Створіть копію ще раз, щоб включити решту даних.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+uk: Не вдалося перевірити, чи закрито Claude ({0}). Повторіть перевірку або створіть копію без даних програми.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+uk: Не вдалося перевірити, чи закрито Claude ({0}). Спробуйте ще раз за мить.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+uk: Не вдалося перевірити, чи закрито {0}. Повторіть перевірку або створіть копію без даних програми.
+
+en: Could not open a terminal: {0}
+uk: Не вдалося відкрити термінал: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+uk: Не вдалося повторно відкрити програму. Закрийте її та запустіть із меню «Пуск» або за допомогою ярлика.
+
+en: Could not start {0}
+uk: Не вдалося запустити {0}
+
+en: Cowork
+uk: =
+
+en: Cowork VM
+uk: Віртуальна машина Cowork
+
+en: Cowork documents
+uk: Документи Cowork
+
+en: Cowork files
+uk: Файли Cowork
+
+en: Cowork files (shared by all profiles)
+uk: Файли Cowork (спільні для всіх профілів)
+
+en: Cowork files · {0}
+uk: Файли Cowork · {0}
+
+en: Cowork folder
+uk: Папка Cowork
+
+en: Cowork session
+uk: Сеанс Cowork
+
+en: Cowork skills cache
+uk: Кеш навичок Cowork
+
+en: Cowork's virtual machine
+uk: Віртуальна машина Cowork
+
+en: Create
+uk: Створити
+
+en: Customize
+uk: Налаштувати
+
+en: Customize: show what goes in, with sizes
+uk: Налаштувати: показати вміст і розміри
+
+en: DARK MODE
+uk: ТЕМНИЙ РЕЖИМ
+
+en: Damaged
+uk: Пошкоджено
+
+en: Damaged files: {0}
+uk: Пошкоджені файли: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+uk: Дані програм, які ви запускали в Claude. Windows видалить їх у разі видалення Claude.
+
+en: Dec
+uk: гру
+
+en: Delete
+uk: Видалити
+
+en: Delete for good
+uk: Видалити назавжди
+
+en: Delete {0}
+uk: Видалити {0}
+
+en: Deleted
+uk: Видалено
+
+en: Deleted for good now
+uk: Одразу видаляється назавжди
+
+en: Deleted items kept for undo
+uk: Видалені елементи для відновлення
+
+en: Delete…
+uk: Видалити…
+
+en: Demo mode started.
+uk: Розпочався демо-режим.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+uk: Демонстраційний режим: показано вигадані дані. Програма нічого не читає й не змінює на цьому ПК.
+
+en: Don't copy
+uk: Не копіювати
+
+en: Don't use a password
+uk: Не використовувати пароль
+
+en: Done
+uk: Готово
+
+en: Downloads that stopped halfway.
+uk: Незавершені завантаження.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+uk: Кожен профіль - окремий Claude з власним обліковим записом, чатами та налаштуваннями.
+
+en: Each profile's name and colour
+uk: Ім'я та колір кожного профілю
+
+en: Enter a name.
+uk: Введіть ім'я.
+
+en: Enter the password of {0}.
+uk: Введіть пароль {0}.
+
+en: Every Claude Code that works.
+uk: Усі працездатні інсталяції Claude Code.
+
+en: Every extra profile has a shortcut.
+uk: Кожен додатковий профіль має ярлик.
+
+en: Every profile you have.
+uk: Кожен профіль, який ви маєте.
+
+en: Every profile's launcher works.
+uk: Засіб запуску кожного профілю працює.
+
+en: Everything looks fine.
+uk: Усе гаразд.
+
+en: Everything of the last days.
+uk: Усі дані за останні дні.
+
+en: Everything to move to another PC
+uk: Усе потрібне для перенесення на інший комп’ютер
+
+en: Extra copies of Claude Code's settings file
+uk: Додаткові копії файлів налаштувань Claude Code
+
+en: Feb
+uk: лют
+
+en: File {0} of {1}
+uk: Файл {0} з {1}
+
+en: Find the profiles again
+uk: Знайти профілі знову
+
+en: Finding sessions…
+uk: Пошук сеансів…
+
+en: Finding…
+uk: Пошук…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+uk: Завершення продовжить операцію з місця зупинки. Скасування поверне все до стану перед відновленням.
+
+en: Finish the restore
+uk: Завершити відновлення
+
+en: Finishing the restore
+uk: Завершення відновлення
+
+en: Fix
+uk: Виправити
+
+en: Fixed: {0}
+uk: Виправлено: {0}
+
+en: Folder
+uk: Папка
+
+en: Folder missing
+uk: Папку не знайдено
+
+en: Folder name: {0}
+uk: Назва папки: {0}
+
+en: Folders on this PC
+uk: Папки на цьому комп’ютері
+
+en: For example: Work
+uk: Наприклад: Робота
+
+en: Force close
+uk: Примусово закрити
+
+en: Found
+uk: Знайдено
+
+en: Free space on the system drive
+uk: Вільне місце на системному диску
+
+en: Free space on {0}: unknown
+uk: Невідомо, скільки місця вільно на {0}
+
+en: Freed or kept for undo: {0}.
+uk: Звільнено або збережено для скасування: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+uk: Повна копія лише для цього ПК (з даними для входу)
+
+en: Get started
+uk: Почати
+
+en: Getting ready…
+uk: Підготовка…
+
+en: Half-written temporary copies and older copies.
+uk: Недописані тимчасові копії та старіші копії файлів.
+
+en: Health
+uk: Діагностика
+
+en: Hidden (signed in to another account)
+uk: Приховано (виконано вхід в інший обліковий запис)
+
+en: Hint (optional)
+uk: Підказка (необов’язково)
+
+en: Hint: {0}
+uk: Підказка: {0}
+
+en: Hook
+uk: Обробник подій
+
+en: How Claude keeps its files
+uk: Як Claude зберігає свої файли
+
+en: INFO
+uk: ІНФОРМАЦІЯ
+
+en: If you forget this password, nobody can open this backup.
+uk: Якщо забудете цей пароль, ніхто не зможе відкрити цю копію.
+
+en: In the Code tab, type /resume to open this session.
+uk: Щоб відкрити цей сеанс, введіть /resume на вкладці Code.
+
+en: Install Claude, open it once, then close it.
+uk: Встановіть Claude, відкрийте його один раз, потім закрийте його.
+
+en: Install this app.
+uk: Встановити цей додаток.
+
+en: Interrupted Claude Code downloads
+uk: Перервані завантаження Claude Code
+
+en: It could not be fixed.
+uk: Не вдалося виправити.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+uk: Для вашого облікового запису задано значення {0}. Якщо відкрити Claude поза цією програмою, він використовуватиме цю папку. Профілі, відкриті через програму, і далі використовуватимуть власні папки. Програма не змінює змінних середовища. Якщо ви не встановлювали цю змінну навмисно, видаліть її в розділі Параметри > Система > Про систему > Додаткові параметри системи > Змінні середовища.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+uk: Операція зупинилася до розміщення файлів, тому її можна лише скасувати. Після цього повторно відновіть резервну копію.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+uk: Місце, зайняте елементами в карантині, звільниться через 7 днів. Його можна звільнити вже зараз у розділі «Видалені елементи для відновлення».
+
+en: Jan
+uk: січ
+
+en: Jul
+uk: лип
+
+en: Jun
+uk: чер
+
+en: Keep Code sessions of {0} longer
+uk: Довше зберігати сеанси Code профілю {0}
+
+en: Keep both (recommended)
+uk: Зберегти обидва (рекомендовано)
+
+en: Keep longer
+uk: Зберігати довше
+
+en: Keep sessions longer (recommended)
+uk: Зберігати сеанси довше (рекомендовано)
+
+en: Keep the one on this PC
+uk: Зберегти версію з цього ПК
+
+en: Keep your work safe
+uk: Захистіть результати своєї роботи
+
+en: Keep {0}: {1}
+uk: Зберегти {0}: {1}
+
+en: Kept 7 days for undo
+uk: Можна відновити протягом 7 днів
+
+en: Known: {0}
+uk: Відомо: {0}
+
+en: LAST BACKUP
+uk: ОСТАННЯ КОПІЯ
+
+en: LIGHT MODE
+uk: СВІТЛИЙ РЕЖИМ
+
+en: Language
+uk: Мова
+
+en: Last activity
+uk: Остання активність
+
+en: Last backup: never
+uk: Остання резервна копія: ніколи
+
+en: Last backup: {0}
+uk: Останнє резервне копіювання: {0}
+
+en: Later
+uk: Пізніше
+
+en: Leave them as they are
+uk: Залишити без змін
+
+en: Left out (caches, logs, programs, sign-in)
+uk: Не включено: кеш, журнали, програми та дані входу
+
+en: Left out because they could not be read:
+uk: Пропущено через помилку читання:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+uk: Ці параметри не скопійовано, оскільки вони містять конфіденційні дані для входу: {0}
+
+en: Leftovers of deleted profiles
+uk: Залишки видалених профілів
+
+en: Less than a minute left
+uk: Залишилося менше хвилини
+
+en: Light or dark theme
+uk: Світла або темна тема
+
+en: Little memory free
+uk: Мало вільної пам’яті
+
+en: Loading the backups
+uk: Завантаження резервних копій
+
+en: Logs
+uk: Журнали
+
+en: Logs of MCP servers older than the days you choose.
+uk: Журнали серверів MCP, старші за вибрану кількість днів.
+
+en: Logs of a deleted profile.
+uk: Журнали видаленого профілю.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+uk: Журнали видалених профілів і засоби запуску, які нічого не відкривають.
+
+en: Logs older than the days you choose.
+uk: Журнали, старші за вибрану кількість днів.
+
+en: Looking for Claude
+uk: Пошук Claude
+
+en: MCP server
+uk: Сервер MCP
+
+en: Made by a newer version
+uk: Створено новішою версією
+
+en: Made on {0} on {1}.
+uk: Створено на {0}, дата: {1}.
+
+en: Made the shortcuts of {0} again.
+uk: Ярлики {0} створено заново.
+
+en: Main
+uk: Основний
+
+en: Main profile
+uk: Основний профіль
+
+en: Make a backup first
+uk: Спершу створити копію
+
+en: Make a desktop and Start menu shortcut
+uk: Створити ярлики на робочому столі та в меню «Пуск»
+
+en: Make a desktop and Start menu shortcut for {0}
+uk: Створити ярлики для {0} на робочому столі й у меню «Пуск»
+
+en: Make a new desktop and Start menu shortcut
+uk: Створити нові ярлики на робочому столі й у меню «Пуск»
+
+en: Make the shortcuts again
+uk: Створити ярлики знову
+
+en: Make the shortcuts on the desktop and in the Start menu?
+uk: Створити ярлики на робочому столі й у меню «Пуск»?
+
+en: Make your first backup now (recommended).
+uk: Створіть першу резервну копію зараз (рекомендовано).
+
+en: Making the backup first… This can take a few minutes.
+uk: Спершу створюється резервна копія… Це може тривати кілька хвилин.
+
+en: Making the folders, the icon and the shortcuts…
+uk: Створення папок, значка та ярликів…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+uk: Керуйте профілями Claude, створюйте резервні копії сеансів, переносьте їх на інший комп’ютер та звільняйте місце. Нічого не змінюється без вашого підтвердження.
+
+en: Mar
+uk: бер
+
+en: Mark them as used today
+uk: Позначити як використані сьогодні
+
+en: Markdown too big to check
+uk: Файл Markdown завеликий для перевірки
+
+en: May
+uk: тра
+
+en: Measure
+uk: Виміряти
+
+en: Measure sizes
+uk: Виміряти розміри
+
+en: Measure the size of {0}
+uk: Заміряйте розмір {0}
+
+en: Measured again in a moment for the new number of days.
+uk: Розмір буде виміряно повторно за мить із новою кількістю днів.
+
+en: Measured. {0} can be freed.
+uk: Вимірювання завершено. Можна звільнити {0}.
+
+en: Measuring sizes
+uk: Вимірювання розмірів
+
+en: Measuring was stopped.
+uk: Вимірювання було припинено.
+
+en: Measuring…
+uk: Вимірювання…
+
+en: Microsoft Store
+uk: =
+
+en: Model
+uk: Модель
+
+en: More actions
+uk: Інші дії
+
+en: More actions for {0}
+uk: Інші дії для {0}
+
+en: Move to another PC
+uk: Перенести на інший ПК
+
+en: Moving Cowork sessions is not tested yet.
+uk: Перенесення сеансів Cowork ще не перевірено.
+
+en: Moving to the quarantine…
+uk: Переміщення до карантину…
+
+en: NEEDS ATTENTION
+uk: ПОТРЕБУЄ УВАГИ
+
+en: Name
+uk: Назва
+
+en: Name of the new profile for {0}
+uk: Ім'я нового профілю для {0}
+
+en: Needs attention
+uk: Потребує уваги
+
+en: Never
+uk: Ніколи
+
+en: Next
+uk: Далі
+
+en: No backups in this folder yet.
+uk: У цій папці поки що немає резервних копій.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+uk: У {0} немає ярлика. Дія «Виправити» створить ярлики на робочому столі й у меню «Пуск».
+
+en: No sign-in seen yet. Open Claude again to try once more.
+uk: Вхід ще не виявлено. Щоб спробувати знову, повторно відкрийте Claude.
+
+en: No version to compare.
+uk: Немає версії для порівняння.
+
+en: No: the app sees your real files.
+uk: Ні: програма бачить ваші справжні файли.
+
+en: None
+uk: Немає
+
+en: None within the next 7 days.
+uk: Протягом наступних 7 днів — жодного.
+
+en: None: every profile is in its own folder.
+uk: Немає: кожен профіль зберігається у власній папці.
+
+en: None: every profile's sessions are in its own folder.
+uk: Немає: усі сеанси кожного профілю зберігаються у його власній папці.
+
+en: Not checked yet
+uk: Ще не перевірено
+
+en: Not cleaned here: shown so you know where the space goes.
+uk: Тут цей елемент не очищується. Його показано, щоб ви бачили, що займає місце.
+
+en: Not fixed: {0}. {1}
+uk: Не виправлено: {0}. {1}
+
+en: Not found
+uk: Не знайдено
+
+en: Not set: each profile uses its own Claude Code folder.
+uk: Не задано: кожен профіль використовує власну папку Claude Code.
+
+en: Not signed in
+uk: Вхід не виконано
+
+en: Not used on this PC yet
+uk: Ще не використовувався на цьому комп’ютері
+
+en: Notes
+uk: Нотатки
+
+en: Notes for {0}, kept only in this app.
+uk: Нотатки для {0}, що зберігаються тільки в цьому додатку.
+
+en: Notes…
+uk: Нотатки…
+
+en: Nothing of these items.
+uk: Жодного з цих елементів.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+uk: Жодних важливих даних: Claude створить ці елементи знову або вони йому вже не потрібні.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+uk: Нічого: Claude створить їх знову. Перший запуск може бути трохи повільнішим.
+
+en: Nov
+uk: лис
+
+en: OK
+uk: =
+
+en: ONLY SHOWN
+uk: ЛИШЕ ДЛЯ ПЕРЕГЛЯДУ
+
+en: Oct
+uk: жов
+
+en: Official export
+uk: Офіційний експорт
+
+en: Old Claude Code versions
+uk: Старі версії Claude Code
+
+en: Old automatic backups
+uk: Старі автоматичні резервні копії
+
+en: Old launcher: found
+uk: Знайдено старий засіб запуску
+
+en: Old launchers
+uk: Старі засоби запуску
+
+en: Old launchers replaced by shortcuts
+uk: Старі засоби запуску, замінені ярликами
+
+en: Old logs
+uk: Старі журнали
+
+en: Old session: {0}
+uk: Стара сесія: {0}
+
+en: Old sessions
+uk: Старі сесії
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+uk: Старі сеанси зі списків Claude. Спершу для них створюються копії, а після видалення сеанси можна відновити протягом 7 днів.
+
+en: Old undo history
+uk: Давня історія скасувань
+
+en: Older than
+uk: Старші за
+
+en: Older than how many days, for {0}
+uk: Мінімальний вік у днях для {0}
+
+en: Older versions. Claude downloads a version again if it needs one.
+uk: Старі версії. За потреби Claude завантажить потрібну версію знову.
+
+en: On the new PC
+uk: На новому ПК
+
+en: On this PC
+uk: На цьому комп'ютері
+
+en: On this PC:
+uk: На цьому комп'ютері:
+
+en: Only shown
+uk: Лише для перегляду
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+uk: На {1} вільно лише {0} GB. Для оновлень Claude і віртуальної машини Cowork потрібне місце. На вкладці очищення можна побачити, що можна видалити.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+uk: Вільно лише {0} MB пам’яті. Створення копії та робота інших програм можуть сповільнитися. Щоб продовжити, повторно натисніть кнопку створення копії.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+uk: Вільно лише {0} MB пам’яті. Перевірка може тривати довше. Щоб почати попри це, ще раз натисніть кнопку повторної перевірки.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+uk: Вільно лише {0} MB пам’яті. Завдання та інші програми можуть працювати повільніше.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+uk: Вільно лише {0} MB пам’яті. Завдання та інші програми можуть працювати повільніше. Усе одно почати?
+
+en: Open
+uk: Відкрити
+
+en: Open Claude
+uk: Відкрити Claude
+
+en: Open Claude as {0}
+uk: Відкрити Claude з профілем {0}
+
+en: Open Claude once, then close it, so it can create its own folder.
+uk: Один раз відкрийте Claude, щоб програма створила власну папку, а потім закрийте її.
+
+en: Open Claude once, then look again.
+uk: Один раз відкрийте Claude, потім перевірте знову.
+
+en: Open Claude {0} and sign in
+uk: Відкрийте Claude {0} та увійдіть
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+uk: Щоб побачити свої сеанси, відкрийте Claude {0} та ввійдіть як {1}.
+
+en: Open Claude {0} and sign in to see your sessions.
+uk: Щоб побачити свої сеанси, відкрийте Claude {0} та ввійдіть в обліковий запис.
+
+en: Open Claude {0} to see the restored sessions.
+uk: Відкрийте Claude {0}, щоб побачити відновлені сеанси.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+uk: Відкрийте Claude {0}, щоб побачити відновлені сеанси. Якщо вхід ще не виконано, увійдіть як {1}.
+
+en: Open a terminal
+uk: Відкрити термінал
+
+en: Open a terminal as this profile
+uk: Відкрити термінал із цим профілем
+
+en: Open and sign in
+uk: Відкрити й увійти
+
+en: Open in Claude
+uk: Відкрити в Claude
+
+en: Open location
+uk: Відкрити розташування
+
+en: Open terminal
+uk: Відкрити термінал
+
+en: Open the backup folder
+uk: Відкрити папку копій
+
+en: Open the file with this app (Unpack).
+uk: Відкрийте файл у цій програмі та виберіть розпакування.
+
+en: Open the official Claude export page
+uk: Відкрити офіційну сторінку експорту Claude
+
+en: Open {0}
+uk: Відкрити {0}
+
+en: Open {0} of {1}
+uk: Відкрити {0} у профілі {1}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+uk: Відкрито термінал із профілем {0}. Після входу натисніть F5, щоб перевірити обліковий запис.
+
+en: Opened inside Claude
+uk: Запущено з Claude
+
+en: Opened {0}.
+uk: Відкрито {0}.
+
+en: Other
+uk: Інше
+
+en: Other programs' data inside Claude
+uk: Дані інших програм усередині Claude
+
+en: PROBLEM
+uk: ПРОБЛЕМА
+
+en: PROFILES
+uk: ПРОФІЛІ
+
+en: Pack
+uk: Запакувати
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+uk: Запакуйте профілі у файл резервної копії. Для перенесення захистіть файл паролем.
+
+en: Pack the profiles into a file
+uk: Запакувати профілі в один файл
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+uk: Запакуйте профілі в один файл на цьому комп’ютері, а потім розпакуйте його на іншому.
+
+en: Part
+uk: Частина
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+uk: Частину {0} резервної копії пошкоджено або змінено. Файлам у цій частині не можна довіряти.
+
+en: Password
+uk: Пароль
+
+en: Password hint
+uk: Підказка пароля
+
+en: Password of the backup
+uk: Пароль резервної копії
+
+en: Path
+uk: Шлях
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+uk: Натисніть «Виміряти розміри», щоб побачити, скільки місця займає Claude і скільки можна звільнити. Очищення відбудеться лише після вашого вибору й підтвердження.
+
+en: Profile
+uk: Профіль
+
+en: Profile Manager for Claude
+uk: =
+
+en: Profile name
+uk: Назва профілю
+
+en: Profile shortcuts
+uk: Ярлики профілів
+
+en: Profile to restore {0} into
+uk: Профіль, у який відновити {0}
+
+en: Profiles
+uk: Профілі
+
+en: Profiles inside Claude's package folder
+uk: Профілі всередині папки пакета Claude
+
+en: Profiles made with the old scripts
+uk: Профілі, створені старими сценаріями
+
+en: Programs
+uk: Програми
+
+en: Progress
+uk: Прогрес
+
+en: Project
+uk: Проєкт
+
+en: Protected with a password
+uk: Захищений паролем
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+uk: Продовжити строк зберігання сеансів Claude для цих профілів? Спочатку закрийте Claude і Claude Code у кожному з них.
+
+en: Refused for safety: {0} ({1})
+uk: Заблоковано з міркувань безпеки: {0} ({1})
+
+en: Rename profile
+uk: Перейменувати профіль
+
+en: Renamed {0} to {1}.
+uk: Назву змінено з {0} на {1}.
+
+en: Rename…
+uk: Перейменувати…
+
+en: Reopen correctly
+uk: Відкрити знову належним чином
+
+en: Replace a profile on this PC
+uk: Замінити профіль на цьому ПК
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+uk: Замінити профіль на цьому ПК (його автоматична копія зберігатиметься 7 днів)
+
+en: Replace the old launchers with the new shortcuts
+uk: Замінити старі засоби запуску новими ярликами
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+uk: Замінити старі засоби запуску новими ярликами. Вони працюватимуть і після вилучення VBScript із Windows.
+
+en: Replaced {0} with a backup
+uk: Профіль {0} замінено резервною копією
+
+en: Restore
+uk: Відновити
+
+en: Restore as
+uk: Відновити як
+
+en: Restore from file
+uk: Відновити з файлу
+
+en: Restore {0}
+uk: Відновити {0}
+
+en: Restored as the new profile {0}
+uk: Відновлено як новий профіль {0}
+
+en: Restored into {0}
+uk: Відновлено в {0}
+
+en: Restored profile
+uk: Відновлений профіль
+
+en: Restores you can undo
+uk: Відновлення, які можна скасувати
+
+en: Restoring
+uk: Триває відновлення
+
+en: Restoring files
+uk: Відновлення файлів
+
+en: Resume in terminal
+uk: Продовжити в терміналі
+
+en: Resumed "{0}" in a terminal.
+uk: Сеанс «{0}» продовжено в терміналі.
+
+en: Review
+uk: Переглянути
+
+en: Review in Clean up
+uk: Переглянути в розділі «Очищення»
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+uk: Можливість скасувати зміни в сеансах, старших за вибрану кількість днів.
+
+en: Running
+uk: Запущено
+
+en: SAFE
+uk: БЕЗПЕЧНО
+
+en: Safe to clean
+uk: Можна безпечно очистити
+
+en: Save
+uk: Зберегти
+
+en: Save as Markdown
+uk: Зберегти як Markdown
+
+en: Saved the notes of {0}.
+uk: Нотатки для {0} збережено.
+
+en: Saved {0}
+uk: Збережено {0}
+
+en: Search titles and folders
+uk: Шукати за назвою чи папкою
+
+en: Select a session to see its details.
+uk: Виберіть сеанс, щоб побачити його деталі.
+
+en: Sep
+uk: вер
+
+en: Sessions
+uk: Сеанси
+
+en: Sessions Claude will delete soon
+uk: Сеанси, які Claude незабаром видалить
+
+en: Sessions and settings (recommended)
+uk: Сеанси й налаштування (рекомендовано)
+
+en: Sessions in the wrong Claude Code folder
+uk: Сеанси в неправильній папці Claude Code
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+uk: Сеанси відкриваються у власних папках проєктів. Укажіть, де кожна папка на цьому комп’ютері. Якщо папку не знайдено, відновлення не почнеться.
+
+en: Sessions that already exist
+uk: Сеанси, що вже існують
+
+en: Sessions used in the last days, and a backup of the old ones.
+uk: Сеанси, які використовувалися останніми днями, та резервна копія старих сеансів.
+
+en: Settings that run programs
+uk: Налаштування, які запускають програми
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+uk: Знімки стану оболонки, телеметрія в черзі на надсилання, кеш і записи завершених сеансів.
+
+en: Shortcuts
+uk: Ярлики
+
+en: Shortcuts and launchers
+uk: Ярлики та засоби запуску
+
+en: Show folder
+uk: Показати папку
+
+en: Show in folder
+uk: Показати в папці
+
+en: Show in folder: {0}
+uk: Показати в папці: {0}
+
+en: Show or hide {0}
+uk: Показати або приховати {0}
+
+en: Show the password
+uk: Показати пароль
+
+en: Sign in to each profile with the account it used.
+uk: Увійдіть у кожен профіль за допомогою облікового запису, який використовувався в ньому раніше.
+
+en: Signed in as {0}
+uk: Виконано вхід як {0}
+
+en: Size
+uk: Розмір
+
+en: Skipped {0}
+uk: Пропущено {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+uk: Деякі файли цього сеансу не вдалося прочитати, тому їх немає в копії. Повторіть спробу за мить.
+
+en: Something is already at the original place: {0}
+uk: У початковому місці вже є інший елемент: {0}
+
+en: Sort by
+uk: Сортувати за
+
+en: Space needed: {0}
+uk: Потрібно місця: {0}
+
+en: Standalone
+uk: Автономна версія
+
+en: Start anyway
+uk: Усе одно почати
+
+en: Started
+uk: Розпочато
+
+en: Status unknown
+uk: Статус невідомий
+
+en: Step 1 of 4: Name and colour
+uk: Крок 1 з 4: Назва й колір
+
+en: Step 1 of 6: What to back up
+uk: Крок 1 з 6: Що включити до копії
+
+en: Step 2 of 4: Options
+uk: Крок 2 з 4: Параметри
+
+en: Step 2 of 6: Where to keep it
+uk: Крок 2 з 6: Де зберігати копію
+
+en: Step 3 of 4: Creating the profile
+uk: Крок 3 з 4: Створення профілю
+
+en: Step 3 of 6: Protect it
+uk: Крок 3 з 6: Захист копії
+
+en: Step 4 of 4: Sign in
+uk: Крок 4 з 4: Вхід
+
+en: Step 4 of 6: Check
+uk: Крок 4 з 6: Перевірка
+
+en: Step 5 of 6: Backing up
+uk: Крок 5 з 6: Створення копії
+
+en: Step 6 of 6: Done
+uk: Крок 6 з 6: Готово
+
+en: Step {0} of {1}
+uk: Крок {0} з {1}
+
+en: Stop
+uk: Зупинити
+
+en: Stop the backup
+uk: Зупинити створення копії
+
+en: Stopped. Nothing was deleted.
+uk: Зупинено. Нічого не видалено.
+
+en: Strength: fair
+uk: Надійність пароля: задовільна
+
+en: Strength: good
+uk: Надійність пароля: добра
+
+en: Strength: strong
+uk: Надійність пароля: висока
+
+en: Strength: weak
+uk: Надійність пароля: низька
+
+en: Suggested folders:
+uk: Рекомендовані папки:
+
+en: Temporary files older than the days you choose.
+uk: Тимчасові файли, старші за вибрану кількість днів.
+
+en: Terminal (CLI)
+uk: Термінал (CLI)
+
+en: The Claude Code version in use
+uk: Поточна версія Claude Code
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+uk: Папка файлів Cowork ({0}) також містить дані Claude або папку резервних копій, тому її не можна додати до копії. Пропустіть файли Cowork або виберіть для Cowork окрему папку в налаштуваннях Claude.
+
+en: The app asks again at the next start.
+uk: Програма запитає знову під час наступного запуску.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+uk: Не вдалося перевірити, чи запущено Claude. Спробуйте ще раз за мить.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+uk: До цієї копії не входять дані програми профілю {0} (сеанси вкладки Code і Cowork та налаштування настільної програми). Сеанси й налаштування Claude Code до неї входять.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+uk: Дані програми {0} (вкладка Code, сеанси Cowork і налаштування настільної програми) не включено, оскільки Claude відкрито. Сеанси та налаштування Claude Code є в копії.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+uk: Дані програми {0} (вкладка Code, сеанси Cowork і налаштування настільної програми) не включено, оскільки Claude цих профілів відкрито. Сеанси та налаштування Claude Code є в копії.
+
+en: The app's record of the profile
+uk: Запис про профіль у цій програмі
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+uk: Автоматичної копії {0} більше немає, тому це відновлення вже не можна скасувати. Нічого не змінилося.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+uk: Автоматичної копії {0} немає, тому папку не вдалося повернути. Інших змін не внесено.
+
+en: The backup cannot be read: {0}
+uk: Не вдалося прочитати резервну копію: {0}
+
+en: The backup could not be made, so nothing was deleted.
+uk: Резервну копію не створено, тому нічого не видалено.
+
+en: The backup could not be made.
+uk: Не вдалося створити резервну копію.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+uk: У резервній копії немає manifest.json. Файл пошкоджено або його створено іншою програмою.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+uk: Резервна копія містить небезпечну назву файлу ({0}). Вона пошкоджена або навмисно створена для завдання шкоди, тому її не відкрито.
+
+en: The backup holds no profile named {0}.
+uk: У резервній копії немає профілю з назвою {0}.
+
+en: The backup is cut short. It is damaged.
+uk: Файл резервної копії обривається завчасно. Копію пошкоджено.
+
+en: The backup is damaged at {0}.
+uk: У резервній копії пошкоджено {0}.
+
+en: The backup is missing {0}.
+uk: У резервній копії бракує {0}.
+
+en: The backup is too large to protect with a password.
+uk: Резервна копія завелика, щоб захистити її паролем.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+uk: Початкова копія неповна: деякі файли не вдалося прочитати або під час копіювання відкрили Claude. Нічого не видалено. Копію збережено.
+
+en: The backup was restored.
+uk: Резервну копію відновлено.
+
+en: The backup was stopped. Nothing was kept.
+uk: Копіювання зупинено. Нічого не збережено.
+
+en: The backup's format version cannot be read. The backup is damaged.
+uk: Не вдалося прочитати версію формату резервної копії. Копію пошкоджено.
+
+en: The backup's header is damaged.
+uk: Заголовок резервної копії пошкоджено.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+uk: Не вдалося прочитати файл manifest.json у резервній копії. Копію пошкоджено.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+uk: Файл manifest.json у резервній копії неповний. Копію пошкоджено.
+
+en: The check could not be done.
+uk: Не вдалося виконати перевірку.
+
+en: The check was stopped.
+uk: Перевірку зупинено.
+
+en: The checks could not run: {0}
+uk: Не вдалося виконати перевірки: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+uk: Вибраного сеансу більше не знайдено. Натисніть F5, щоб оновити список сеансів.
+
+en: The clean could not be done.
+uk: Не вдалося виконати очищення.
+
+en: The clean was stopped.
+uk: Очищення зупинено.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+uk: Копії профілів, замінених під час відновлення, старші за 7 днів.
+
+en: The file got shorter while it was copied: {0}
+uk: Під час копіювання розмір файлу зменшився: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+uk: Не вдалося визначити обсяг вільного місця на {0}. Переконайтеся, що є приблизно {1}.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+uk: Підказка зберігається у файлі копії без захисту. Не вказуйте в ній пароль.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+uk: Не вдалося створити значок або ярлики для {0}: {1}
+
+en: The largest sessions
+uk: Найбільші сеанси
+
+en: The logs of the last days.
+uk: Журнали останніх днів.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+uk: Основний профіль не можна видалити тут. Щоб почати заново, у Claude виберіть Help > Troubleshooting > Reset App Data.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+uk: Основний профіль не можна замінити, адже основну папку Claude ніколи не можна переміщувати. Виберіть «Додати до».
+
+en: The main profile is never deleted.
+uk: Основний профіль ніколи не видаляється.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+uk: Нова резервна копія не пройшла перевірку ({0}). Її не збережено.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+uk: Нова назва з’явиться на картці й у ярликах. Назви папок залишаться без змін.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+uk: Старий скрипт запуску профілю {0} нічого не відкриває. Його можна видалити в розділі «Очищення» серед залишків видалених профілів. Щоб створити робочий ярлик, виберіть «Створити ярлики знову» на картці профілю.
+
+en: The old scripts that opened the same profiles.
+uk: Старі сценарії, які відкривали ті самі профілі.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+uk: Старі сеанси {0} скопійовано до {1}, але не переміщено: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+uk: Не вдалося створити копію старих сеансів {0}, тому нічого не видалено: {1}
+
+en: The password has a character that cannot be used. Type it again.
+uk: Пароль містить неприпустимий символ. Введіть його ще раз.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+uk: Пароль не підходить до цієї копії. Якщо ви впевнені, що він правильний, файл копії може бути пошкоджено.
+
+en: The password starts or ends with a space. That space is part of the password.
+uk: На початку або в кінці пароля є пробіл. Він є частиною пароля.
+
+en: The passwords don't match.
+uk: Паролі не збігаються.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+uk: Профіль готовий. Відкрийте його та ввійдіть в обліковий запис, який хочете в ньому використовувати.
+
+en: The profile {0} was not found on this PC.
+uk: Профіль {0} не знайдено на цьому комп'ютері.
+
+en: The profile {0} was not found. Press F5 and try again.
+uk: Профіль {0} не знайдено. Натисніть F5 і спробуйте знову.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+uk: Не вдалося прочитати файл settings.json профілю, тому його не змінено.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+uk: Профілі змінилися після вимірювання, тому розміри виміряно знову. Перевірте вибрані елементи, перш ніж починати очищення.
+
+en: The profiles could not be found. Press F5 and try again.
+uk: Профілі не можуть бути знайдені. Натисніть F5 і спробуйте знову.
+
+en: The profiles have not been found yet. Try again in a moment.
+uk: Профілі ще не знайдено. Спробуйте ще раз.
+
+en: The report could not be copied: {0}
+uk: Не вдалося скопіювати звіт: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+uk: Звіт скопійовано до буфера обміну. Усі згадки про домашню папку, електронні адреси й ім’я користувача з нього вилучено.
+
+en: The restore cannot start:
+uk: Неможливо почати відновлення:
+
+en: The restore could not be done. Everything was put back as it was.
+uk: Не вдалося виконати відновлення. Усе повернено до попереднього стану.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+uk: Відновлення в {0} скасовується. Додані файли підуть у карантин на 7 днів, а замінені буде повернуто.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+uk: Відновлення зупинено, але не вдалося повернути {0} до попереднього стану: {1} Після усунення проблеми скасуйте операцію на вкладці резервних копій.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+uk: Відновлення, під час якого створено цю копію, вже не можна скасувати. Копію видаляють через 7 днів.
+
+en: The restore was cancelled. Nothing was changed.
+uk: Відновлення скасовано. Нічого не змінилося.
+
+en: The restore was stopped. Everything was put back as it was.
+uk: Відновлення зупинено. Усе повернуто до попереднього стану.
+
+en: The restore's journal cannot be read.
+uk: Не вдалося прочитати журнал відновлення.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+uk: Розпакованих файлів немає, тому продовжити відновлення неможливо. Скасуйте його та повторіть відновлення з копії.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+uk: Збережену копію {0} пошкоджено, тому її не повернуто. Інших змін не внесено.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+uk: Збережену копію {0} пошкоджено, тому відновлення зупинено. Скасуйте його, щоб повернути все до попереднього стану.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+uk: Сеанс {0} відкрито в Claude Code, тому його залишено без змін.
+
+en: The settings file and its newest 3 copies.
+uk: Файл налаштувань та його найновіші 3 копії.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+uk: Ярлики {0} нічого не відкривають, бо програму переміщено. Дія «Виправити» створить їх заново.
+
+en: The shortcuts this app made.
+uk: Ярлики, створені цією програмою.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+uk: Ярлики відкриватимуть цю копію програми. Встановіть програму на цей ПК у розділі «Про програму», щоб ярлики працювали й після переміщення файлу.
+
+en: The sizes could not be measured.
+uk: Не вдалося виміряти розміри.
+
+en: The start-up clean-up could not finish: {0}
+uk: Не вдалося завершити очищення під час запуску: {0}
+
+en: The task was not started: little memory is free.
+uk: Завдання не запущено, бо залишилося мало вільної пам’яті.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+uk: Позначені частини потраплять до карантину. Протягом 7 днів дію можна скасувати в розділі «Про програму».
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+uk: Видалені профілі, сеанси й очищені елементи, збережені для відновлення. Зараз їх буде видалено назавжди.
+
+en: The undo was not started.
+uk: Скасування не розпочато.
+
+en: The undo was stopped.
+uk: Скасування зупинено.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+uk: Незавершене відновлення до {0} очікує. Програма запитає про нього під час наступного запуску.
+
+en: The unfinished restore into {0} was finished.
+uk: Незавершене відновлення до {0} завершено.
+
+en: The unfinished restore into {0} was not changed.
+uk: Незавершене відновлення до {0} залишено без змін.
+
+en: The unfinished restore into {0} was undone.
+uk: Незавершене відновлення до {0} скасовано.
+
+en: The version Claude uses now, and any version a session is pinned to.
+uk: Версія, яку зараз використовує Claude, і всі версії, закріплені за сеансами.
+
+en: There are no profiles to bring in.
+uk: Немає профілів, щоб принести.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+uk: Немає профілю Claude з назвою «{0}». Щоб переглянути свої профілі, відкрийте Profile Manager for Claude.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+uk: На {0} недостатньо вільного місця. Для копії потрібно {1}, доступно {2}.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+uk: Ці профілі створено старими сценаріями. Імпортуйте їх, щоб бачити тут і відкривати новими ярликами. Нічого не буде переміщено чи видалено.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+uk: Ця версія Claude зберігає дані у форматі, якого програма ще не розпізнає. Щоб захистити дані, створення копій, відновлення та видалення вимкнено.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+uk: Ця версія Claude зберігає дані у спосіб, якого програма ще не розпізнає. Щоб захистити дані, створення копій, відновлення, очищення та видалення вимкнено. Перевірте наявність оновлення програми.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+uk: Програма не розпізнає спосіб зберігання файлів Claude на цьому комп’ютері, тому нічого не змінює.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+uk: Програму запущено з Claude, тому Windows показує їй інше представлення ваших файлів.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+uk: Програму запущено з Claude, тому Windows показує їй інше представлення ваших файлів. Відкрийте її повторно належним способом.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+uk: Програму запущено з Claude, тому Windows показує їй інше представлення ваших файлів. Запустіть її з меню «Пуск» або за допомогою ярлика та додайте профіль знову.
+
+en: This backup is protected with a password.
+uk: Цю резервну копію захищено паролем.
+
+en: This backup is protected with a password. Enter its password to open it.
+uk: Цю резервну копію захищено паролем. Щоб відкрити її, введіть пароль копії.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+uk: Ця версія програми не підтримує спосіб захисту паролем у цій копії. Оновіть програму, щоб відкрити копію.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+uk: Цю резервну копію створено в новішій версії програми. Оновіть програму, щоб відкрити копію.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+uk: Цю копію не було створено цією програмою на цьому комп’ютері. Оскільки ці налаштування запускають програми на вашому комп’ютері, відновлюються лише ті, які ви позначите.
+
+en: This check could not run: {0}
+uk: Не вдалося виконати цю перевірку: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+uk: Ця дія назавжди видалить {0}. Скасувати її неможливо.
+
+en: This drive has little free space left.
+uk: Цей диск має мало вільного простору зліва.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+uk: Цей диск використовує FAT32, яка не підтримує файли понад 4 GB.
+
+en: This file is not a backup made by this app, or it is damaged.
+uk: Цей файл пошкоджено або він не є резервною копією, створеною цією програмою.
+
+en: This file is not a backup made by this app.
+uk: Цей файл не є резервною копією, створеною цією програмою.
+
+en: This file is not a password-protected backup, or its start is damaged.
+uk: Цей файл не є захищеною паролем резервною копією або його початок пошкоджено.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+uk: Ця папка й дані Claude розташовані на одному диску. Якщо диск вийде з ладу, копію також буде втрачено.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+uk: Ця папка синхронізується з хмарою (OneDrive, Dropbox або Google Drive). Копію також буде завантажено туди. За потреби захистіть її паролем.
+
+en: This item is on another drive than the app's data folder: {0}
+uk: Цей пункт знаходиться на іншому диску, ніж папка даних програми: {0}
+
+en: This password doesn't open the backup.
+uk: Цей пароль не відкриває копію.
+
+en: This profile has no Claude Code folder.
+uk: Цей профіль не має папки Claude Code.
+
+en: This profile has no Claude desktop folder.
+uk: У цього профілю немає папки Claude Desktop.
+
+en: This profile name cannot be used. Choose another one.
+uk: Цю назву профілю використовувати не можна. Виберіть іншу.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+uk: Цей профіль увійшов як {0}. Інший профіль уже використовує цей обліковий запис, тому обидва показуватимуть ті самі чати. Вийдіть із Claude й увійдіть в інший обліковий запис.
+
+en: This restore has finished. Undo it from the list of finished restores.
+uk: Це відновлення завершено. Скасувати його можна у списку завершених відновлень.
+
+en: This restore has not finished. Finish or undo it first.
+uk: Це відновлення не завершено. Спочатку завершіть або скасуйте його.
+
+en: This session is open in Claude Code right now. Close it there first.
+uk: Цей сеанс зараз відкритий у Claude Code. Спершу закрийте його там.
+
+en: Tick at least one part to delete.
+uk: Позначте хоча б одну частину для видалення.
+
+en: Title
+uk: Назва
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+uk: Щоб додати ярлики {0}, на картці профілю виберіть повторне створення ярликів.
+
+en: Transcript
+uk: Запис розмови
+
+en: Transcript missing
+uk: Запис розмови відсутній
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+uk: Два профілі з копії потрапили б до {0}. Для одного з них виберіть інше місце.
+
+en: Type
+uk: Тип
+
+en: Type a full folder path, for example D:\Claude Backups.
+uk: Введіть повний шлях до папки, наприклад D:\Claude Backups.
+
+en: Type a name for the new profile.
+uk: Введіть ім'я для нового профілю.
+
+en: Type a number of days from 1 to 3650.
+uk: Введіть кількість днів від 1 до 3650.
+
+en: Type the password again
+uk: Введіть пароль знову
+
+en: Type {0} to confirm:
+uk: Введіть {0} для підтвердження:
+
+en: Type {0} to delete them for good.
+uk: Введіть {0}, щоб видалити їх назавжди.
+
+en: Undid the restore into {0}.
+uk: Відновлення до {0} скасовано.
+
+en: Undo
+uk: Скасувати дію
+
+en: Undo completes it, so everything is as it was before the restore.
+uk: Скасування завершить операцію та поверне все до стану перед відновленням.
+
+en: Undo history
+uk: Історія скасувань
+
+en: Undo history (Claude Code's file history)
+uk: Історія скасування змін (історія файлів Claude Code)
+
+en: Undo history (Claude Code's file history) · {0}
+uk: Історія скасування змін (історія файлів Claude Code) · {0}
+
+en: Undo history of the last days.
+uk: Історія скасування змін за останні дні.
+
+en: Undo restore
+uk: Скасувати відновлення
+
+en: Undo the restore
+uk: Скасувати відновлення
+
+en: Undo the restore that made {0}
+uk: Скасувати відновлення, під час якого створено {0}
+
+en: Undo: {0}
+uk: Скасувати: {0}
+
+en: Undoing
+uk: Триває скасування
+
+en: Undoing the restore
+uk: Скасування відновлення
+
+en: Undoing the restore into {0}
+uk: Скасування відновлення до {0}
+
+en: Undone restore into {0}
+uk: Відновлення до {0} скасовано
+
+en: Unknown profiles
+uk: Невідомі профілі
+
+en: Unpack
+uk: Розпакувати
+
+en: Unpack a file from another PC
+uk: Розпакуйте файл з іншого ПК
+
+en: Unpack the file, choose where your project folders are, then sign in.
+uk: Розпакуйте файл, укажіть розташування папок проєктів, а потім увійдіть в обліковий запис.
+
+en: Unpacking the backup
+uk: Розпакування резервної копії
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+uk: Невідправлені повідомлення й активні завдання Code або Cowork у цьому профілі буде зупинено.
+
+en: Use a password for backups (recommended)
+uk: Захищати резервні копії паролем (рекомендовано)
+
+en: Use at most 40 characters.
+uk: Не більше 40 символів.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+uk: Використовуйте лише літери, цифри, пробіли та символи - і _. Першим символом має бути літера або цифра.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+uk: Працюйте з кількома обліковими записами Claude одночасно, створюйте копії сеансів і переносьте їх.
+
+en: Use the one in the backup
+uk: Використати версію з копії
+
+en: Wait until the running task finishes, then change the language.
+uk: Дочекайтеся завершення поточного завдання, а потім змініть мову.
+
+en: Waiting for sign-in…
+uk: Очікування входу…
+
+en: Was:
+uk: Було:
+
+en: Welcome
+uk: Вітаємо
+
+en: Welcome to Profile Manager for Claude
+uk: Вітаємо у Profile Manager for Claude
+
+en: What Claude uses on this PC
+uk: Що займає місце на цьому комп’ютері у Claude
+
+en: What doesn't move
+uk: Що залишиться на місці
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+uk: Вміст копії із зазначенням розмірів. Кеші, програми та віртуальна машина Cowork ніколи не додаються. Claude завантажує їх знову.
+
+en: What moves
+uk: Що буде перенесено
+
+en: What to keep
+uk: Що зберегти
+
+en: What's inside
+uk: Що всередині
+
+en: Where Claude keeps each profile
+uk: Де Claude зберігає кожен профіль
+
+en: Where is {0} on this PC?
+uk: Де знаходиться {0} на цьому комп'ютері?
+
+en: Where it goes
+uk: Куди потрапить
+
+en: Where it is
+uk: Де зберігається
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+uk: Windows зберігає профіль з такою назвою всередині власної папки пакета Claude. Виберіть інше ім'я.
+
+en: Windows keeps this profile inside Claude's package folder
+uk: Windows зберігає цей профіль всередині папки пакета Claude
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+uk: Windows зберігає {0} у папці пакета Claude. Видалення Claude призведе до втрати цих даних. Зробіть копію зараз. Можливість перенесення за межі цієї папки з’явиться в майбутній версії.
+
+en: YOUR CALL
+uk: ВИРІШУЄТЕ ВИ
+
+en: You decide: each says what you keep and what you lose.
+uk: Вирішуєте ви. Для кожного елемента вказано, що збережеться, а що буде втрачено.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+uk: У вас один профіль. Додайте ще один, щоб користуватися двома обліковими записами Claude одночасно.
+
+en: You keep
+uk: Що ви збережете
+
+en: You lose
+uk: Що ви втратите
+
+en: Your Code sessions and their history
+uk: Ваші сеанси Code та їхня історія
+
+en: Your call
+uk: Вирішуєте ви
+
+en: Your chats, sessions, settings and sign-in.
+uk: Ваші чати, сеанси, налаштування й дані входу.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+uk: Ваша організація встановила строк зберігання сеансів Claude Code: {0} днів. Ця програма не може його змінити.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+uk: Строк зберігання сеансів Claude Code визначає ваша організація. Ця програма не може його змінити.
+
+en: Your profiles are ready.
+uk: Ваші профілі готові.
+
+en: Your profiles as they are now.
+uk: Ваші профілі в поточному стані.
+
+en: Your project folders: copy them yourself
+uk: Папки ваших проєктів: скопіюйте їх самостійно.
+
+en: Your sessions, settings, skills and sign-in.
+uk: Ваші сеанси, налаштування, навички й дані входу.
+
+en: Your sign-in: you sign in again on the new PC
+uk: Дані входу: на новому комп’ютері знадобиться ввійти знову.
+
+en: a file that is never cleaned
+uk: Файл, який ніколи не очищається
+
+en: a name Windows cannot use
+uk: назва, яку не можна використовувати у Windows
+
+en: a shortcut that is not ours
+uk: ярлик, створений не цією програмою
+
+en: a top-level folder
+uk: папка верхнього рівня
+
+en: an existing transcript is never overwritten
+uk: наявний запис розмови ніколи не перезаписується
+
+en: app data skipped
+uk: дані додатків, що пропущені
+
+en: app temp
+uk: тимчасові файли програми
+
+en: browser storage
+uk: сховище браузера
+
+en: build or tool settings in the Cowork folder
+uk: налаштування збирання або інструментів у папці Cowork
+
+en: cache
+uk: кеш
+
+en: caches and logs
+uk: кеш і журнали
+
+en: credential helper
+uk: засіб керування обліковими даними
+
+en: days
+uk: днів
+
+en: empty path
+uk: порожній шлях
+
+en: environment variables
+uk: змінні середовища
+
+en: file of a kind that may run programs, in the Cowork folder
+uk: файл у папці Cowork такого типу, що може запускати програми
+
+en: file suggestion
+uk: Пропозиція файлів
+
+en: files in the Cowork folder are only added, never replaced
+uk: файли в папці Cowork можна лише додавати, а не замінювати
+
+en: folder trust
+uk: довіра до папки
+
+en: global state copies
+uk: копії глобального стану
+
+en: hidden or settings file in the Cowork folder
+uk: прихований файл або файл налаштувань у папці Cowork
+
+en: hook
+uk: обробник події
+
+en: hook file
+uk: файл обробника події
+
+en: identity
+uk: ідентифікаційні дані
+
+en: installer
+uk: програма встановлення
+
+en: invalid path
+uk: недійсний шлях
+
+en: just now
+uk: щойно
+
+en: locks
+uk: блокування
+
+en: measuring…
+uk: вимірювання…
+
+en: missing
+uk: відсутнє
+
+en: no backup yet
+uk: резервної копії ще немає
+
+en: none running
+uk: жодного активного
+
+en: not a file the app may write
+uk: файл, до якого програмі не дозволено записувати
+
+en: not a new profile's folder
+uk: це не папка нового профілю
+
+en: not a place a restore writes to
+uk: відновлення не записує дані в це місце
+
+en: not a registered cleanup item
+uk: цей елемент не зареєстровано для очищення
+
+en: not in the allow-list
+uk: відсутнє в переліку дозволених
+
+en: not one of the chosen sessions
+uk: сеанс не входить до вибраних
+
+en: not part of an extra profile
+uk: елемент не належить до додаткового профілю
+
+en: not the app's install folder
+uk: це не папка встановлення програми
+
+en: on this PC
+uk: на цьому комп'ютері
+
+en: path contains ..
+uk: шлях містить ..
+
+en: permission mode
+uk: режим дозволів
+
+en: permission rule
+uk: правило дозволів
+
+en: plugin
+uk: плагін
+
+en: plugin file
+uk: Файл плагіна
+
+en: program files of Windows apps
+uk: програмні файли додатків Windows
+
+en: programs and VM
+uk: Програми та ВМ
+
+en: reached through a link
+uk: доступ через посилання
+
+en: refused
+uk: відмовлено
+
+en: scheduled task
+uk: планове завдання
+
+en: scheduled tasks
+uk: планові завдання
+
+en: settings file that cannot be checked
+uk: Файл налаштувань, який не можна перевірити
+
+en: sign-in
+uk: вхід
+
+en: sign-in data is never cleaned
+uk: дані для входу ніколи не видаляються під час очищення
+
+en: skill, agent or command that runs programs
+uk: навичка, агент або команда, що запускає програми
+
+en: skill, agent or command with settings beyond name and description
+uk: навичка, агент або команда з налаштуваннями, крім назви й опису
+
+en: status line
+uk: рядок стану
+
+en: text in an encoding that was not checked
+uk: текст у кодуванні, яке не перевірялося
+
+en: the Cowork folder has no place on this PC
+uk: для папки Cowork не вказано розташування на цьому комп’ютері
+
+en: the main profile
+uk: основний профіль
+
+en: the main profile is never deleted
+uk: основний профіль ніколи не видаляється
+
+en: the main profile's folder is never moved
+uk: папка основного профілю ніколи не переміщується
+
+en: the session "{0}"
+uk: сесія "{0}"
+
+en: too big to read its projects map
+uk: файл завеликий для читання карти проєктів
+
+en: two files of the backup go to the same place
+uk: два файли з копії мають однакове місце призначення
+
+en: undo history (not ticked)
+uk: історія скасування змін (не вибрано)
+
+en: unknown intent
+uk: невідома мета операції
+
+en: up to {0}
+uk: до {0}
+
+en: use this folder
+uk: використати цю папку
+
+en: version unknown
+uk: версія невідома
+
+en: yesterday
+uk: учора
+
+en: {0} GB
+uk: =
+
+en: {0} GB free on {1}
+uk: На {1} вільно {0} GB
+
+en: {0} KB
+uk: =
+
+en: {0} MB
+uk: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+uk: {0} вже існує, але це не відновлений файл. Відновлення зупинилося на цьому етапі.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+uk: Не вдалося прочитати {0}. Підключіть диск або виберіть іншу папку.
+
+en: {0} cannot be read. Is the drive connected?
+uk: Не вдалося прочитати {0}. Чи підключено диск?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+uk: {0} не може використовуватися як папка проекту. Виберіть папку на диску цього ПК.
+
+en: {0} could not be removed: {1}
+uk: {0} не вдалося видалити: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+uk: Кількість видалених елементів, збережених для відновлення: {0}. Їх буде видалено назавжди без можливості відновлення. Введіть {0}, щоб продовжити.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+uk: У резервній копії пошкоджено файли ({0}). Нічого не відновлено.
+
+en: {0} free on {1}
+uk: На {1} вільно {0}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+uk: Триває відновлення {0}. Дочекайтеся завершення та відкрийте знову.
+
+en: {0} is damaged: {1}
+uk: {0} пошкоджений: {1}
+
+en: {0} is missing, so the restore cannot go on.
+uk: Бракує {0}. Продовжити відновлення неможливо.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+uk: {0} міститься на іншому диску, ніж папка даних програми. Цей елемент не можна помістити в карантин. Інших змін не внесено.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+uk: {0} міститься на іншому диску, ніж папка даних програми. Цей елемент не можна помістити в карантин. Нічого не змінено.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+uk: {0} міститься на іншому диску, ніж дані програми. Сеанс неможливо зберегти для скасування дії, тому його залишено без змін.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+uk: {0} відкрито. Закрийте, щоб включити до копії сеанси й налаштування Cowork.
+
+en: {0} restored
+uk: Відновлено {0}
+
+en: {0} running
+uk: Активні: {0}
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+uk: Термін зберігання в Claude уже минув для такої кількості сеансів: {0}. Claude видалить їх невдовзі після відновлення.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+uk: Сеанси профілю {1} ({0}) збережено в основній папці Claude Code. Таке трапляється після оновлення Claude. Профіль не може їх відкрити. Дія «Виправити» скопіює їх у папку профілю, залишивши оригінали на місці.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+uk: Протягом 7 днів Claude видалить сеанси ({0}) профілів: {1}. «Зберігати довше» подовжує термін зберігання сеансів цих профілів.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+uk: На цьому комп’ютері та в копії є сеанси або файли з різним вмістом. Кількість: {0}.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+uk: Сеансів, які буде видалено протягом 7 днів: {0}. Створіть їхню копію.
+
+en: {0} skipped.
+uk: Пропущено: {0}.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+uk: На {0} використовується FAT32, яка не підтримує файли понад 4 GB. Ця копія — один файл розміром до {1}. Виберіть диск із NTFS або exFAT.
+
+en: {0} was deleted.
+uk: Видалено {0}.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+uk: Елемент {0} переміщено до карантину. Протягом 7 днів дію можна скасувати в розділі «Про програму».
+
+en: {0} · {1}
+uk: =
+
+en: {0} · {1} · {2}
+uk: =
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+uk: {0} · {1}. Команду запуску (псевдонім виконання програми) вимкнено, тому профілі не можуть її відкрити. Увімкніть її в розділі Параметри > Програми > Додаткові параметри програм > Псевдоніми виконання програм.
+
+en: {0} → a new profile, {1}
+uk: {0} → новий профіль, {1}
+
+en: {0} → added to {1}
+uk: {0} → додано в {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+uk: {0} → замінює {1} (автоматична копія {1} зберігається 7 днів)
+
+en: {0}/s
+uk: {0}/с
+
+en: {0}: {1}
+uk: =
+
+en: {0}: {1} sessions in {2} projects
+uk: {0}: сеансів — {1}, проєктів — {2}
+
+en: {0}: {1}.
+uk: =
+
+en: ✓ {0} selected
+uk: ✓ {0} вибрано
+
+en: About {0} minutes left
+uk: Залишилася приблизно {0} хвилина | Залишилося приблизно {0} хвилини | Залишилося приблизно {0} хвилин
+
+en: Claude deletes this in {0} days
+uk: Claude видалить це через {0} день | Claude видалить це через {0} дні | Claude видалить це через {0} днів
+
+en: Found {0} profiles.
+uk: Знайдено {0} профіль. | Знайдено {0} профілі. | Знайдено {0} профілів.
+
+en: {0} days ago
+uk: {0} день тому | {0} дні тому | {0} днів тому
+
+en: {0} files
+uk: {0} файл | {0} файли | {0} файлів
+
+en: {0} files changed since the restore go to the quarantine too.
+uk: До карантину також потрапить {0} файл, змінений після відновлення. | До карантину також потраплять {0} файли, змінені після відновлення. | До карантину також потрапить {0} файлів, змінених після відновлення.
+
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+uk: Відтоді змінився {0} файл. Якщо скасувати дію, він потрапить до карантину разом з іншими. | Відтоді змінилися {0} файли. Якщо скасувати дію, вони потраплять до карантину разом з іншими. | Відтоді змінилося {0} файлів. Якщо скасувати дію, вони потраплять до карантину разом з іншими.
+
+en: {0} folders are left over from deleted profiles.
+uk: Від видалених профілів залишилася {0} папка. | Від видалених профілів залишилися {0} папки. | Від видалених профілів залишилося {0} папок.
+
+en: {0} hours ago
+uk: {0} годину тому | {0} години тому | {0} годин тому
+
+en: {0} minutes ago
+uk: {0} хвилину тому | {0} хвилини тому | {0} хвилин тому
+
+en: {0} sessions
+uk: {0} сеанс | {0} сеанси | {0} сеансів
+
+en: {0} things need attention.
+uk: {0} елемент потребує уваги. | {0} елементи потребують уваги. | {0} елементів потребують уваги.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+uk: Відновлення не завершено. Відкрийте програму, завершіть або скасуйте відновлення, а потім видаліть програму.
+
+en: A task is running. Wait until it finishes, then uninstall.
+uk: Триває завдання. Дочекайтеся завершення, потім видаліть програму.
+
+en: Activity history
+uk: Історія дій
+
+en: Brought back: {0}
+uk: Повернуто: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+uk: Чати зберігаються онлайн у вашому обліковому записі Claude. Вони відображаються в усіх профілях із цим обліковим записом. Щоб зберегти локальну копію, скористайтеся офіційним експортом Claude.
+
+en: Check for updates
+uk: Перевірити оновлення
+
+en: Check for updates once a day
+uk: Перевірити оновлення один раз на добу
+
+en: Checking for updates…
+uk: Перевірка оновлень…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+uk: Claude сам керує віртуальною машиною Cowork, і вона може знову знадобитися. Тому ця програма її не змінює.
+
+en: Could not check for updates: {0}
+uk: Не вдалося перевірити оновлення: {0}
+
+en: Delete them
+uk: Видалити їх
+
+en: Delete them for good
+uk: Видалити їх назавжди
+
+en: Deleted items and automatic backups
+uk: Видалені елементи й автоматичні копії
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+uk: Видалені профілі, сеанси та деякі очищені елементи зберігаються тут 7 днів, а потім видаляються назавжди.
+
+en: Downloading the update…
+uk: Завантаження оновлення…
+
+en: Downloading the update… {0}%
+uk: Завантаження оновлення... {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+uk: Кожен профіль запускає окремий Claude із власними даними входу. Один раз увійдіть в обліковий запис для цього профілю. Після цього профіль залишатиметься в системі.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+uk: Вільне програмне забезпечення з відкритим кодом за ліцензією GNU General Public License v3 (лише версія 3) з додатковими умовами (розділ 7). «Claude» — торговельна марка Anthropic.
+
+en: GitHub did not say which release is the latest.
+uk: GitHub не вказав, який випуск найновіший.
+
+en: Install on this PC
+uk: Інсталювати на цей ПК
+
+en: Installed for your user in {0}.
+uk: Установлено для поточного користувача в {0}.
+
+en: Installed in {0}.
+uk: Установлено в {0}.
+
+en: Installing is for Windows only.
+uk: Встановлення доступне лише у Windows.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+uk: Після цього ніхто не зможе відкрити копію, навіть ця програма. Створіть нову резервну копію та збережіть пароль у надійному місці.
+
+en: Nothing has happened yet.
+uk: Ніщо ще не сталося.
+
+en: Nothing is kept for undo.
+uk: Немає елементів, які можна повернути.
+
+en: Open the log folder
+uk: Відкрийте папку журналу
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+uk: Profile Manager for Claude досі відкрито. Закрийте програму й повторіть видалення.
+
+en: Profile Manager for Claude was removed.
+uk: Profile Manager for Claude був видалений.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+uk: Видалити Profile Manager for Claude із цього комп’ютера? Ваші профілі та дані Claude залишаться.
+
+en: Remove them
+uk: Вилучити їх
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+uk: Запущено з {0}. Установіть програму, щоб ярлики працювали, навіть якщо перемістите або видалите завантажений файл.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+uk: Програма зберігає видалені елементи, які ще можна відновити ({0}), та автоматичні копії ({1}). Залишити їх чи видалити назавжди?
+
+en: The download does not match its SHA-256, so it was deleted.
+uk: Завантажений файл видалено, бо його SHA-256 не збігається з очікуваним.
+
+en: The download is larger than 200 MB.
+uk: Завантаження більше 200 MB.
+
+en: The download is not on GitHub.
+uk: Файл для завантаження розміщено не на GitHub.
+
+en: The download is smaller than 1 MB.
+uk: Завантаження менше 1 MB.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+uk: Файл версії {0} має неочікуваний розмір, тому його не використано.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+uk: Файл версії {0} розміщено не на GitHub, тому його не використано.
+
+en: The downloaded file is not version {0}, so it was deleted.
+uk: Завантажений файл не є версією {0}, тому він був видалений.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+uk: Ярлики профілів («Claude <назва>») відкривають Claude через цю програму, тому після її видалення вони не працюватимуть. Видалити їх також?
+
+en: The update could not be downloaded.
+uk: Оновлення не можна завантажити.
+
+en: The update could not be downloaded: {0}
+uk: Не вдалося завантажити оновлення: {0}
+
+en: The update could not be installed: {0}
+uk: Не вдалося інсталювати оновлення: {0}
+
+en: The update feed must be an https address or a file on this PC.
+uk: Адреса джерела оновлень має починатися з https або вказувати на файл на цьому комп’ютері.
+
+en: The update installs when the running task or restore has finished. Try again then.
+uk: Оновлення можна встановити після завершення поточного завдання або відновлення. Спробуйте ще раз тоді.
+
+en: This copy was built on this PC, so it does not update itself.
+uk: Цю копію програми зібрано на цьому комп’ютері. Вона не оновлюється автоматично.
+
+en: Type the number shown.
+uk: Введіть номер, який відображається.
+
+en: Uninstall
+uk: Видалити програму
+
+en: Uninstall Profile Manager for Claude
+uk: Видалити Profile Manager for Claude
+
+en: Uninstall…
+uk: Видалити програму…
+
+en: Unofficial – not made by Anthropic.
+uk: Неофіційна програма. Її розроблено незалежно від Anthropic.
+
+en: Update now
+uk: Оновити зараз
+
+en: Updated to version {0}.
+uk: Програму оновлено до версії {0}.
+
+en: Updates
+uk: Оновлення
+
+en: Version {0}
+uk: Версія {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+uk: Для версії {0} немає рядка SHA-256, тому програма її не використовує.
+
+en: Version {0} is available.
+uk: Доступна версія {0}.
+
+en: What if I forget a backup's password?
+uk: Що робити, якщо я забуду пароль резервної копії?
+
+en: Where are my Chat conversations?
+uk: Де мої розмови в чаті?
+
+en: Why can't the Cowork VM be deleted here?
+uk: Чому тут не можна видалити віртуальну машину Cowork?
+
+en: Why do all profiles share one taskbar icon?
+uk: Чому всі профілі мають спільний значок на панелі завдань?
+
+en: Why must I sign in again in a new profile?
+uk: Чому в новому профілі потрібно ввійти ще раз?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+uk: Windows групує вікна однієї програми. Усі профілі запускають той самий Claude, тому мають спільну кнопку на панелі завдань.
+
+en: You have the latest version.
+uk: У вас найновіша версія.
+
+en: Your profiles and Claude's data are still there.
+uk: Ваші профілі та дані Claude збережено.
+
+en: {0}  ·  {1}
+uk: =
+
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+uk: {0} елемент буде видалено назавжди, і його неможливо буде відновити. Введіть {0} для підтвердження. | {0} елементи буде видалено назавжди, і їх неможливо буде відновити. Введіть {0} для підтвердження. | {0} елементів буде видалено назавжди, і їх неможливо буде відновити. Введіть {0} для підтвердження.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+uk: Ця копія також містить дані для входу. Після відновлення на цьому ПК не потрібно входити знову. Копія потребує пароля та працює лише на цьому ПК.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+uk: Файл копії захищено паролем. Без нього ніхто не відкриє файл, навіть ця програма.
+
+en: About
+uk: Про програму
+
+en: BACKUP
+uk: РЕЗЕРВНА КОПІЯ
+
+en: Back up before big changes
+uk: Створюйте резервну копію перед важливими змінами
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+uk: Перш ніж видаляти профіль чи переходити на новий ПК, створіть копію на вкладці «Копії та перенесення». Зберігайте її на іншому диску, ніж той, де встановлено Windows.
+
+en: Can I undo a delete or a clean up?
+uk: Чи можна скасувати видалення або очищення?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+uk: Через певний час Claude видаляє старі локальні сеанси. На вкладці «Сеанси» позначено ті, які незабаром буде видалено, щоб ви встигли створити копію.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+uk: Claude зберігає кеш, журнали та старі версії. Вкладка очищення показує їхній розмір і звільняє місце лише за рахунок вибраних елементів.
+
+en: Click a question to see the answer.
+uk: Клацніть запитання, щоб побачити відповідь.
+
+en: Close Claude before you change a profile
+uk: Закривайте Claude перед зміною профілю
+
+en: Could not open the user guide: {0}
+uk: Не вдалося відкрити посібник користувача: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+uk: Видалені профілі та сеанси можна відновити протягом 7 днів у розділі «Видалені елементи для відновлення».
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+uk: Видалені профілі, сеанси й деякі очищені елементи 7 днів зберігаються в розділі «Про програму» > «Видалені елементи для відновлення». Кнопка «Скасувати дію» повертає їх. Кеші, журнали й тимчасові файли видаляються одразу.
+
+en: Does the app read my chats or send my data anywhere?
+uk: Чи читає програма мої чати і чи надсилає кудись мої дані?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+uk: Кожен профіль має ярлик «Claude <назва>» на робочому столі й у меню «Пуск». Якщо відкрити Claude в інший спосіб, відкриється основний профіль.
+
+en: Free space in Clean up
+uk: Звільніть місце на вкладці очищення
+
+en: Frequently asked questions
+uk: Часті запитання
+
+en: How Profile Manager for Claude keeps you safe
+uk: Як Profile Manager for Claude захищає ваші дані
+
+en: How do I add a profile?
+uk: Як додати профіль?
+
+en: How do I continue a session?
+uk: Як продовжити сеанс?
+
+en: How do I find a session?
+uk: Як знайти сеанс?
+
+en: How do I move my profiles to a new PC?
+uk: Як перемістити мої профілі до нового ПК?
+
+en: How do I remove the app?
+uk: Як видалити додаток?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+uk: Якщо програму встановлено, виберіть «Видалити програму…» у розділі «Про програму» або відкрийте Настройки Windows > Програми. Якщо запускали програму без встановлення, видаліть завантажений файл. В обох випадках профілі й дані Claude збережуться.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+uk: У папці %LOCALAPPDATA%\ClaudeProfileManager зберігаються налаштування, список профілів, історія дій і видалені елементи, які ще можна відновити. Копії зберігаються у вибраній вами папці.
+
+en: It does not change a profile's data while its Claude is open.
+uk: Програма не змінює дані профілю, поки в ньому відкрито Claude.
+
+en: It never deletes or moves the main profile's folders.
+uk: Програма ніколи не видаляє й не переміщує папки основного профілю.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+uk: Програма ніколи не читає токени входу чи паролі. Дані для входу потрапляють лише до «Повної копії для цього ПК», яка потребує пароля.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+uk: Програма читає файли сеансів на цьому ПК, щоб показати назви й розміри. Вона ніколи не читає токени входу й нікуди не надсилає дані. Лише перевіряє наявність нової версії, і це можна вимкнути.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+uk: Програма не надсилає даних про вас чи ваш комп’ютер. Вона лише запитує GitHub про нову версію. Це можна вимкнути в розділі відомостей про програму.
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+uk: У цьому профілі ще не виконано вхід у Claude. Відкрийте його ярликом і ввійдіть в обліковий запис.
+
+en: Keep backup passwords safe
+uk: Зберігайте паролі резервних копій у надійному місці
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+uk: Для більшості змін потрібно спочатку закрити Claude у відповідному профілі. Програма пропонує кнопку закриття.
+
+en: No questions match your search.
+uk: Немає запитань, що відповідають пошуку.
+
+en: Nothing changes until you confirm.
+uk: Поки ви не підтвердите, нічого не зміниться.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+uk: На вкладці резервного копіювання й перенесення виберіть перенесення на інший комп’ютер, а потім запакуйте профілі. Скопіюйте файл на новий комп’ютер, установіть там Claude і цю програму та розпакуйте файл. Потім знову ввійдіть у кожен профіль.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+uk: На вкладці профілів виберіть додавання профілю, задайте назву й виконайте вказівки. Потім увійдіть в обліковий запис для цього профілю. Програма створить ярлики на робочому столі й у меню «Пуск».
+
+en: Open each profile from its shortcut
+uk: Відкрийте кожен профіль з його ярлика
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+uk: На вкладці сеансів уведіть частину назви сеансу або папки в полі пошуку. У списках поруч можна обмежити результати одним профілем, проєктом або типом сеансу.
+
+en: Read the user guide
+uk: Читати посібник користувача
+
+en: SAFETY
+uk: БЕЗПЕКА
+
+en: SPACE
+uk: МІСЦЕ
+
+en: Save sessions before Claude deletes them
+uk: Збережіть сеанси, перш ніж Claude їх видалить
+
+en: Search the questions
+uk: Пошук серед запитань
+
+en: Search the questions, for example "backup"
+uk: Пошук у запитаннях, наприклад «резервна копія»
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+uk: Виберіть сеанс на вкладці «Сеанси». Для сеансу вкладки Code натисніть «Відкрити в Claude» або виберіть «Продовжити в терміналі».
+
+en: Simple habits that keep your profiles and sessions safe.
+uk: Прості звички, які допоможуть захистити ваші профілі та сеанси.
+
+en: Tips
+uk: Поради
+
+en: What does "Full copy for this PC" mean?
+uk: Що означає "Повна копія для цього ПК"?
+
+en: Where does the app keep its own files?
+uk: Де програма зберігає свої файли?
+
+en: Why does a profile say "Not signed in"?
+uk: Чому в профілі вказано, що вхід не виконано?
+
+en: Tips & FAQ
+uk: Поради й запитання
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+uk: Елемент потрапить до карантину. Протягом 7 днів дію можна скасувати в розділі «Про програму».
+
+en: Close Claude and the Claude Code sessions of {0} first.
+uk: Спершу закрийте Claude і сеанси Claude Code профілю {0}.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+uk: Якщо скасувати дію, новий профіль буде вилучено, а його папки зберігатимуться в карантині 7 днів.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+uk: Якщо скасувати дію, поточні папки профілю потраплять до карантину, а автоматичну копію буде відновлено.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+uk: Якщо скасувати дію, решта відновлених файлів ({0}) потрапить до карантину, замінені файли ({1}) буде повернуто, а відповідні зміни налаштувань скасовано.
+
+en: Last checked: {0}
+uk: Востаннє перевірено: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+uk: Для оновлень програми для Windows, завантажених із GitHub Releases, перевіряються сума SHA256 і номер версії.
+
+en: Made by Philip Droubi
+uk: Автор: Philip Droubi
+
+en: Portfolio
+uk: Портфоліо
+
+en: Philip Droubi | Software Engineer
+uk: Philip Droubi | Інженер-програміст
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+uk: Інженер-програміст. Зв'яжіться з Philip Droubi в LinkedIn.
+
+en: Open chat folder
+uk: Відкрити папку чату

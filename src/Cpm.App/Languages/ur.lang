@@ -1,0 +1,2984 @@
+# Profile Manager for Claude - Urdu. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "ur:" line under it is its translation. "=" keeps the English.
+@name = اردو
+@rtl = yes
+
+en: (untitled)
+ur: (بے عنوان)
+
+en: 0 KB
+ur: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+ur: اگر Windows دوبارہ انسٹال کرنا پڑے تو Windows ڈرائیو کے علاوہ کوئی دوسری ڈرائیو بیک اپس کو محفوظ رکھتی ہے۔
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+ur: سیشن {0} کی ایک فائل کا بیک اپ نہیں لیا جا سکا، اس لیے اسے جیسا تھا ویسا ہی چھوڑ دیا گیا۔
+
+en: A full copy holds your sign-in, so it needs a password.
+ur: مکمل کاپی میں آپ کا سائن ان بھی ہوتا ہے، اس لیے اس کے لیے پاس ورڈ ضروری ہے۔
+
+en: A later restore into {0} must be undone first.
+ur: {0} میں بعد والی بحالی پہلے واپس کرنی ہوگی۔
+
+en: A profile with this name already exists.
+ur: اس نام کا پروفائل پہلے سے موجود ہے۔
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+ur: بیک اپ ان پیک ہونے کے دوران اس نام کا ایک پروفائل بنایا گیا۔ کچھ بھی تبدیل نہیں کیا گیا۔
+
+en: A restore did not finish
+ur: ایک بحالی مکمل نہیں ہوئی
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+ur: {0} میں بحالی مکمل نہیں ہوئی۔ جب ایپ دوبارہ فائلیں تبدیل کر سکے گی تو یہ اسے مکمل کرنے یا واپس کرنے کی پیشکش کرے گی؛ اوپر والی پٹی بتاتی ہے کہ ابھی ایسا کیوں نہیں ہو سکتا۔
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ur: {0} میں بحالی مکمل نہیں ہوئی: اس کے چلنے کے دوران ایپ بند ہو گئی یا PC بند ہو گیا۔
+
+en: A restore into {0} has not finished. Finish or undo it first.
+ur: {0} میں ایک بحالی مکمل نہیں ہوئی۔ پہلے اسے مکمل کریں یا واپس کریں۔
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+ur: کاپی کیا جانے والا ایک سیشن Claude Code میں کھلا ہے۔ اسے بند کریں، پھر دوبارہ کوشش کریں۔
+
+en: About {0} h {1} min left
+ur: تقریباً {0} گھنٹے {1} منٹ باقی
+
+en: About {0} in {1}.
+ur: {1} میں تقریباً {0}۔
+
+en: About {0} with everything ticked.
+ur: سب کچھ منتخب ہونے پر تقریباً {0}۔
+
+en: Activity log
+ur: سرگرمی کا لاگ
+
+en: Add a shortcut in the Start menu
+ur: اسٹارٹ مینیو میں شارٹ کٹ شامل کریں
+
+en: Add a shortcut on the desktop
+ur: ڈیسک ٹاپ پر شارٹ کٹ شامل کریں
+
+en: Add profile
+ur: پروفائل شامل کریں
+
+en: Add to a profile on this PC
+ur: اس PC پر کسی پروفائل میں شامل کریں
+
+en: All profiles
+ur: تمام پروفائلز
+
+en: All projects
+ur: تمام پروجیکٹس
+
+en: All set
+ur: سب تیار ہے
+
+en: All types
+ur: تمام اقسام
+
+en: An empty Claude Code folder of a deleted profile.
+ur: حذف شدہ پروفائل کا خالی Claude Code فولڈر۔
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ur: {0} میں بحالی کی واپسی مکمل نہیں ہوئی: اس کے چلنے کے دوران ایپ بند ہو گئی یا PC بند ہو گیا۔
+
+en: An unofficial tool. It is not made by Anthropic.
+ur: ایک غیر سرکاری ٹول۔ اسے Anthropic نے نہیں بنایا۔
+
+en: And {0} more.
+ur: اور {0} مزید۔
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+ur: {0} میں ایک اور بحالی مکمل نہیں ہوئی۔ پہلے اسے مکمل کریں یا واپس کریں۔
+
+en: Another task is running. Wait until it finishes.
+ur: ایک اور کام چل رہا ہے۔ اس کے ختم ہونے تک انتظار کریں۔
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+ur: جس کسی کو بھی یہ فائل ملے وہ آپ کے سیشنز، آپ کا کوڈ اور آپ کی ترتیبات میں موجود کوئی بھی API کلیدیں پڑھ سکتا ہے۔
+
+en: App data
+ur: ایپ ڈیٹا
+
+en: Apr
+ur: اپریل
+
+en: Archived
+ur: آرکائیو شدہ
+
+en: As a new profile
+ur: نئے پروفائل کے طور پر
+
+en: Aug
+ur: اگست
+
+en: Automatic
+ur: خودکار
+
+en: Automatic backup of {0}
+ur: {0} کا خودکار بیک اپ
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+ur: پچھلے 7 دنوں کے خودکار بیک اپس (بحالی واپس کرنے کے لیے ان کی ضرورت ہوتی ہے)۔
+
+en: Back
+ur: پیچھے
+
+en: Back up
+ur: بیک اپ لیں
+
+en: Back up all
+ur: سب کا بیک اپ لیں
+
+en: Back up first
+ur: پہلے بیک اپ لیں
+
+en: Back up now
+ur: ابھی بیک اپ لیں
+
+en: Back up now keeps your sessions and settings safe in a single file.
+ur: "ابھی بیک اپ لیں" آپ کے سیشنز اور ترتیبات کو ایک ہی فائل میں محفوظ رکھتا ہے۔
+
+en: Back up this session
+ur: اس سیشن کا بیک اپ لیں
+
+en: Back up without them
+ur: ان کے بغیر بیک اپ لیں
+
+en: Back up {0}
+ur: {0} کا بیک اپ لیں
+
+en: Back up {0} into {1}?
+ur: کیا {0} کا بیک اپ {1} میں لیں؟
+
+en: Backed up first, then kept 7 days for undo
+ur: پہلے بیک اپ لیا جاتا ہے، پھر واپسی کے لیے 7 دن رکھا جاتا ہے
+
+en: Backed up to {0}
+ur: بیک اپ {0} میں محفوظ ہو گیا
+
+en: Backed up {0}: {1}
+ur: {0} کا بیک اپ لے لیا گیا: {1}
+
+en: Backing up
+ur: بیک اپ لیا جا رہا ہے
+
+en: Backing up {0}
+ur: {0} کا بیک اپ لیا جا رہا ہے
+
+en: Backing up {0}…
+ur: {0} کا بیک اپ لیا جا رہا ہے…
+
+en: Backup & move
+ur: بیک اپ اور منتقلی
+
+en: Backup folder
+ur: بیک اپ فولڈر
+
+en: Backup folders made by the old instructions
+ur: پرانی ہدایات سے بنائے گئے بیک اپ فولڈرز
+
+en: Backup made and checked.
+ur: بیک اپ بن گیا اور چیک ہو گیا۔
+
+en: Backup made: {0}
+ur: بیک اپ بن گیا: {0}
+
+en: Backup restored: {0}
+ur: بیک اپ بحال ہو گیا: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+ur: جب ایپ سیف موڈ میں ہو یا Claude کے اندر سے کھولی گئی ہو تو بیک اپ اور بحالی بند رہتے ہیں۔ اوپر والی پٹی وجہ بتاتی ہے۔
+
+en: Backups in the backup folder
+ur: بیک اپ فولڈر میں موجود بیک اپس
+
+en: Bring in
+ur: درآمد کریں
+
+en: Bring in your profiles
+ur: اپنے پروفائلز درآمد کریں
+
+en: Bring in {0}
+ur: {0} درآمد کریں
+
+en: Bring your project folders, or choose where they are when you unpack.
+ur: اپنے پروجیکٹ فولڈرز ساتھ لائیں، یا ان پیک کرتے وقت منتخب کریں کہ وہ کہاں ہیں۔
+
+en: CLAUDE USES
+ur: Claude کے زیر استعمال
+
+en: CLAUDE_CONFIG_DIR for your user
+ur: <ltr>CLAUDE_CONFIG_DIR</ltr> آپ کے صارف کے لیے
+
+en: Caches
+ur: کیشے
+
+en: Cancel
+ur: منسوخ کریں
+
+en: Cancel stops the restore and puts everything back as it was.
+ur: "منسوخ کریں" بحالی روک دیتا ہے اور ہر چیز کو پہلے جیسی حالت میں واپس لے آتا ہے۔
+
+en: Cancel the backup
+ur: بیک اپ منسوخ کریں
+
+en: Cancel the restore
+ur: بحالی منسوخ کریں
+
+en: Cancel the running task
+ur: جاری کام منسوخ کریں
+
+en: Cannot be read now
+ur: ابھی پڑھا نہیں جا سکتا
+
+en: Change colour
+ur: رنگ تبدیل کریں
+
+en: Change colour…
+ur: رنگ تبدیل کریں…
+
+en: Change the backup folder
+ur: بیک اپ فولڈر تبدیل کریں
+
+en: Changed the colour of {0}.
+ur: {0} کا رنگ تبدیل کر دیا گیا۔
+
+en: Change…
+ur: تبدیل کریں…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+ur: چیٹ کی گفتگو آن لائن آپ کے Claude اکاؤنٹ میں محفوظ ہوتی ہے، اس PC پر نہیں۔ ان کی کاپی رکھنے کے لیے Claude کا آفیشل ایکسپورٹ استعمال کریں۔
+
+en: Check
+ur: چیک کریں
+
+en: Check again
+ur: دوبارہ چیک کریں
+
+en: Check backup
+ur: بیک اپ چیک کریں
+
+en: Check {0}
+ur: {0} چیک کریں
+
+en: Checked
+ur: چیک شدہ
+
+en: Checked again: every file is as it was written.
+ur: دوبارہ چیک کیا گیا: ہر فائل ویسی ہی ہے جیسی لکھی گئی تھی۔
+
+en: Checked {0}: every file is as it was written.
+ur: {0} چیک ہو گیا: ہر فائل ویسی ہی ہے جیسی لکھی گئی تھی۔
+
+en: Checking
+ur: چیک کیا جا رہا ہے
+
+en: Checking the backup
+ur: بیک اپ چیک کیا جا رہا ہے
+
+en: Checking {0}
+ur: {0} چیک کیا جا رہا ہے
+
+en: Checking…
+ur: چیک کیا جا رہا ہے…
+
+en: Choose a backup
+ur: بیک اپ منتخب کریں
+
+en: Choose a backup file
+ur: بیک اپ فائل منتخب کریں
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+ur: پروفائل کے اوتار اور شارٹ کٹ آئیکن کے لیے رنگ منتخب کریں۔
+
+en: Choose a file…
+ur: فائل منتخب کریں…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+ur: ڈرائیو لیٹر والی کسی ڈرائیو پر، مثلاً <ltr>D:\Claude Backups</ltr>، یا کسی نیٹ ورک شیئر پر، مثلاً <ltr>\\server\share</ltr>، فولڈر منتخب کریں۔
+
+en: Choose a row to see what you keep, what you lose and where it is.
+ur: کوئی قطار منتخب کریں تاکہ دیکھ سکیں کہ آپ کے پاس کیا رہے گا، آپ کیا کھو دیں گے اور یہ کہاں ہے۔
+
+en: Choose at least one profile to restore.
+ur: بحال کرنے کے لیے کم از کم ایک پروفائل منتخب کریں۔
+
+en: Choose the backup folder
+ur: بیک اپ فولڈر منتخب کریں
+
+en: Choose the backup to restore. Nothing changes until the last step.
+ur: بحال کرنے کے لیے بیک اپ منتخب کریں۔ آخری مرحلے تک کچھ نہیں بدلتا۔
+
+en: Choose the folder for {0}
+ur: {0} کے لیے فولڈر منتخب کریں
+
+en: Choose…
+ur: منتخب کریں…
+
+en: Chosen backup
+ur: منتخب کردہ بیک اپ
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+ur: پروفائل {0} کا Claude کھلا ہے اور یہ سیشن اسی کے پاس ہے۔ "Claude میں کھولیں" استعمال کریں، یا پہلے Claude بند کریں۔
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+ur: بیک اپ کے دوران پروفائل {0} کا Claude کھولا گیا، اس لیے اس کا ایپ ڈیٹا شامل نہیں کیا گیا۔ Claude Code کے سیشنز بیک اپ میں ہیں۔ باقی ڈیٹا شامل کرنے کے لیے Claude بند کر کے دوبارہ بیک اپ لیں۔
+
+en: Claude Code
+ur: =
+
+en: Claude Code data
+ur: Claude Code کا ڈیٹا
+
+en: Claude Code data: found
+ur: Claude Code کا ڈیٹا: مل گیا
+
+en: Claude Code data: missing
+ur: Claude Code کا ڈیٹا: موجود نہیں
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+ur: ٹرمینل میں Claude Code اس پروفائل کے Claude سے مختلف اکاؤنٹ میں سائن ان ہے۔
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+ur: ٹرمینل میں Claude Code کو ایک بار اپنا الگ سائن ان درکار ہے۔ اس پروفائل والے اکاؤنٹ ({0}) سے ہی سائن ان کریں۔
+
+en: Claude Code is running in {0}. Close it first.
+ur: {0} میں Claude Code چل رہا ہے۔ پہلے اسے بند کریں۔
+
+en: Claude Code running
+ur: Claude Code چل رہا ہے
+
+en: Claude Code session (terminal)
+ur: Claude Code سیشن (ٹرمینل)
+
+en: Claude Code sessions and settings
+ur: Claude Code کے سیشنز اور ترتیبات
+
+en: Claude Code settings file
+ur: Claude Code کی ترتیبات کی فائل
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+ur: Claude Code کی ترتیبات، <ltr>CLAUDE.md</ltr>، اسکلز، ایجنٹس اور کمانڈز
+
+en: Claude Code's MCP logs
+ur: Claude Code کے MCP لاگز
+
+en: Claude Code's temporary files
+ur: Claude Code کی عارضی فائلیں
+
+en: Claude Desktop
+ur: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+ur: Claude Desktop انسٹال نہیں ہے۔ اسے <ltr>claude.ai/download</ltr> یا Microsoft Store سے حاصل کریں، ایک بار کھولیں، پھر "دوبارہ چیک کریں" دبائیں۔
+
+en: Claude Desktop isn't installed for this Windows account.
+ur: اس Windows اکاؤنٹ کے لیے Claude Desktop انسٹال نہیں ہے۔
+
+en: Claude app data (Code tab, Cowork, settings)
+ur: Claude کا ایپ ڈیٹا (Code ٹیب، Cowork، ترتیبات)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+ur: Claude یہاں سے نہیں کھولا جا سکا۔ اس کی بجائے پروفائل کا شارٹ کٹ استعمال کریں۔
+
+en: Claude could not be opened: {0}
+ur: Claude نہیں کھولا جا سکا: {0}
+
+en: Claude data
+ur: Claude کا ڈیٹا
+
+en: Claude data: found
+ur: Claude کا ڈیٹا: مل گیا
+
+en: Claude data: missing
+ur: Claude کا ڈیٹا: موجود نہیں
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+ur: Claude بغیر سرگرمی کے 30 دن بعد Code سیشنز حذف کر دیتا ہے۔ آپ ہر پروفائل کے لیے انہیں زیادہ دیر رکھ سکتے ہیں (بعد کے ورژن میں دستیاب):
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+ur: اس PC پر Claude انسٹال نہیں ہے۔ Claude انسٹال کریں، پھر دوبارہ کوشش کریں۔
+
+en: Claude is not installed.
+ur: Claude انسٹال نہیں ہے۔
+
+en: Claude itself and this app: install them there
+ur: خود Claude اور یہ ایپ: انہیں وہاں انسٹال کریں
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+ur: Claude اس کا انتظام کرتا ہے۔ اسے خالی کرنے کے دونوں طریقے چیزیں حذف بھی کرتے ہیں: <ltr>Settings > This computer > System > Storage</ltr> آپ کی منتخب کردہ غیر فعال چیٹس اور Cowork ٹاسکس ہٹا دیتا ہے؛ <ltr>Help > Troubleshooting > Delete Cowork Data and Restart</ltr> تمام مقامی Cowork سیشنز، ٹاسکس اور میموری ہٹا دیتا ہے۔ مقامی Cowork سرگزشت صرف اسی کمپیوٹر پر ہوتی ہے، اس لیے پہلے بیک اپ لیں۔
+
+en: Claude moved its main folder to a place this app does not know yet.
+ur: Claude نے اپنا مرکزی فولڈر ایسی جگہ منتقل کر دیا ہے جسے یہ ایپ ابھی نہیں جانتی۔
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+ur: یہاں Claude تھرڈ پارٹی ڈیپلائمنٹ کے طور پر چلتا ہے۔ یہ ایپ اسے صرف پڑھتی ہے۔
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+ur: Claude براؤزر سے سائن ان کو پہلے سے کھلی Claude ونڈو پر بھیجتا ہے۔ پہلے انہیں بند کریں، تاکہ سائن ان نئے پروفائل تک پہنچے:
+
+en: Claude shows these sessions only to {0}.
+ur: Claude یہ سیشنز صرف {0} کو دکھاتا ہے۔
+
+en: Claude updates
+ur: Claude کی اپ ڈیٹس
+
+en: Claude uses this name itself. Choose another one.
+ur: Claude یہ نام خود استعمال کرتا ہے۔ کوئی دوسرا نام منتخب کریں۔
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+ur: بیک اپ کے دوران Claude کھولا گیا، اس لیے اس سیشن کا ریکارڈ اس میں شامل نہیں۔ Claude بند کریں اور دوبارہ بیک اپ لیں۔
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+ur: Claude کو {0} سے {1} پر اپ ڈیٹ کیا گیا۔ اپ ڈیٹ سے یہ بدل سکتا ہے کہ Claude چیزیں کہاں رکھتا ہے: "ٹھیک کریں" پروفائلز کو دوبارہ تلاش کرتا ہے اور یہ ورژن یاد رکھتا ہے۔
+
+en: Claude {0}, as at the last check.
+ur: Claude {0}، جیسا کہ پچھلی جانچ میں تھا۔
+
+en: Claude's caches
+ur: Claude کے کیشے
+
+en: Claude's files in the Windows temporary folder
+ur: Windows کے عارضی فولڈر میں Claude کی فائلیں
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+ur: ڈیسک ٹاپ پر <ltr>Claude-*-OldBackup-*</ltr> فولڈرز۔ ان میں سے کوئی ایک کسی حذف شدہ پروفائل کی واحد کاپی ہو سکتا ہے۔
+
+en: Clean
+ur: صاف کریں
+
+en: Clean selected
+ur: منتخب کردہ صاف کریں
+
+en: Clean selected ({0})
+ur: منتخب کردہ صاف کریں ({0})
+
+en: Clean up
+ur: صفائی
+
+en: Clean up: {0}
+ur: صفائی: {0}
+
+en: Clean {0}
+ur: {0} صاف کریں
+
+en: Clean {0} items: {1}.
+ur: {0} آئٹمز صاف کریں: {1}۔
+
+en: Clean {0} of {1}
+ur: {1} میں {0} صاف کریں
+
+en: Cleaning up
+ur: صفائی ہو رہی ہے
+
+en: Cleaning…
+ur: صاف کیا جا رہا ہے…
+
+en: Close
+ur: بند کریں
+
+en: Close Claude
+ur: Claude بند کریں
+
+en: Close Claude ({0})
+ur: Claude {0} بند کریں
+
+en: Close Claude ({0}) first
+ur: پہلے Claude {0} بند کریں
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+ur: پہلے Claude {0} بند کریں، تاکہ بیک اپ میں سب کچھ آ جائے۔
+
+en: Close Claude ({0}) first.
+ur: پہلے پروفائل {0} کا Claude بند کریں۔
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+ur: پہلے Claude {0} بند کریں: اس سیشن کا ریکارڈ اس کے ایپ ڈیٹا میں ہے۔
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+ur: اس کے ایپ ڈیٹا کا بیک اپ لینے کے لیے Claude {0} بند کریں، یا صرف Claude Code سیشنز کا بیک اپ لینا منتخب کریں۔
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+ur: جاری رکھنے کے لیے Claude {0} بند کریں۔ جو کچھ آپ ٹائپ کر رہے ہیں اسے محفوظ کریں، پھر <ltr>Claude > Quit Claude</ltr> منتخب کریں۔ Claude بند ہونے پر یہ خود بخود جاری ہو جائے گا۔
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+ur: جاری رکھنے کے لیے Claude {0} بند کریں۔ جو کچھ آپ ٹائپ کر رہے ہیں اسے محفوظ کریں، پھر گھڑی کے پاس Claude کے آئیکن پر دائیں کلک کریں اور "Quit" منتخب کریں۔ Claude بند ہونے پر یہ خود بخود جاری ہو جائے گا۔
+
+en: Close Claude and Claude Code in {0} first, then try again.
+ur: پہلے {0} میں Claude اور Claude Code بند کریں، پھر دوبارہ کوشش کریں۔
+
+en: Close every Claude window and Claude Code session first
+ur: پہلے Claude کی ہر ونڈو اور Claude Code کا ہر سیشن بند کریں
+
+en: Close the Claude Code sessions of {0} first
+ur: پہلے {0} کے Claude Code سیشنز بند کریں
+
+en: Close {0}…
+ur: {0} بند کریں…
+
+en: Closed
+ur: بند
+
+en: Code tab
+ur: Code ٹیب
+
+en: Code tab session
+ur: Code ٹیب کا سیشن
+
+en: Colour
+ur: رنگ
+
+en: Colour {0}
+ur: رنگ {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+ur: ترتیبات، <ltr>CLAUDE.md</ltr>، اسکلز، ایجنٹس اور کمانڈز کاپی کرتا ہے۔ سائن ان، سرگزشت اور سیشنز کبھی کاپی نہیں ہوتے۔
+
+en: Copy Claude Code settings from
+ur: Claude Code کی ترتیبات کہاں سے کاپی کریں
+
+en: Copy report
+ur: رپورٹ کاپی کریں
+
+en: Copy the backup file to the new PC.
+ur: بیک اپ فائل نئے PC پر کاپی کریں۔
+
+en: Copy the sessions
+ur: سیشنز کاپی کریں
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+ur: کیا یہ سیشنز ان کے پروفائل کے اپنے Claude Code فولڈر میں کاپی کریں؟ اصل سیشنز اپنی جگہ پر رہیں گے۔
+
+en: Could not be read.
+ur: پڑھا نہیں جا سکا۔
+
+en: Could not check whether Claude ({0}) is closed
+ur: یہ چیک نہیں ہو سکا کہ پروفائل {0} کا Claude بند ہے یا نہیں
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+ur: یہ چیک نہیں ہو سکا کہ پروفائل {0} کا Claude بند ہے یا نہیں، اس لیے اس کا ایپ ڈیٹا شامل نہیں کیا گیا۔ Claude Code کے سیشنز بیک اپ میں ہیں۔ باقی ڈیٹا شامل کرنے کے لیے دوبارہ بیک اپ لیں۔
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+ur: یہ چیک نہیں ہو سکا کہ پروفائل {0} کا Claude بند ہے یا نہیں۔ دوبارہ چیک کریں، یا اس کے ایپ ڈیٹا کے بغیر بیک اپ لیں۔
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+ur: یہ چیک نہیں ہو سکا کہ Claude {0} بند ہے یا نہیں۔ تھوڑی دیر میں دوبارہ کوشش کریں۔
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+ur: یہ چیک نہیں ہو سکا کہ {0} بند ہے یا نہیں۔ دوبارہ چیک کریں، یا اس کے ایپ ڈیٹا کے بغیر بیک اپ لیں۔
+
+en: Could not open a terminal: {0}
+ur: ٹرمینل نہیں کھل سکا: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+ur: ایپ دوبارہ نہیں کھل سکی۔ اسے بند کریں اور اسٹارٹ مینیو یا اس کے شارٹ کٹ سے شروع کریں۔
+
+en: Could not start {0}
+ur: {0} شروع نہیں ہو سکا
+
+en: Cowork
+ur: =
+
+en: Cowork VM
+ur: Cowork ورچوئل مشین
+
+en: Cowork documents
+ur: Cowork دستاویزات
+
+en: Cowork files
+ur: Cowork فائلیں
+
+en: Cowork files (shared by all profiles)
+ur: Cowork فائلیں (تمام پروفائلز میں مشترک)
+
+en: Cowork files · {0}
+ur: Cowork فائلیں · {0}
+
+en: Cowork folder
+ur: Cowork فولڈر
+
+en: Cowork session
+ur: Cowork سیشن
+
+en: Cowork skills cache
+ur: Cowork اسکلز کیشے
+
+en: Cowork's virtual machine
+ur: Cowork کی ورچوئل مشین
+
+en: Create
+ur: بنائیں
+
+en: Customize
+ur: حسب ضرورت بنائیں
+
+en: Customize: show what goes in, with sizes
+ur: حسب ضرورت بنائیں: دیکھیں کہ کیا شامل ہوتا ہے، سائز کے ساتھ
+
+en: DARK MODE
+ur: گہرا موڈ
+
+en: Damaged
+ur: خراب
+
+en: Damaged files: {0}
+ur: خراب فائلیں: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+ur: ان پروگراموں کا ڈیٹا جو آپ نے Claude کے اندر چلائے۔ اگر Claude ان انسٹال کیا جائے تو Windows اسے حذف کر دیتا ہے۔
+
+en: Dec
+ur: دسمبر
+
+en: Delete
+ur: حذف کریں
+
+en: Delete for good
+ur: ہمیشہ کے لیے حذف کریں
+
+en: Delete {0}
+ur: {0} حذف کریں
+
+en: Deleted
+ur: حذف ہو جاتا ہے
+
+en: Deleted for good now
+ur: ابھی ہمیشہ کے لیے حذف ہو جاتا ہے
+
+en: Deleted items kept for undo
+ur: واپسی کے لیے رکھے گئے حذف شدہ آئٹمز
+
+en: Delete…
+ur: حذف کریں…
+
+en: Demo mode started.
+ur: ڈیمو موڈ شروع ہو گیا۔
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+ur: ڈیمو موڈ: دکھایا گیا ڈیٹا فرضی ہے۔ اس PC پر نہ کچھ پڑھا جاتا ہے اور نہ کچھ تبدیل کیا جاتا ہے۔
+
+en: Don't copy
+ur: کاپی نہ کریں
+
+en: Don't use a password
+ur: پاس ورڈ استعمال نہ کریں
+
+en: Done
+ur: مکمل
+
+en: Downloads that stopped halfway.
+ur: وہ ڈاؤن لوڈز جو بیچ میں رک گئے۔
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+ur: ہر پروفائل ایک الگ Claude ہے جس کا اپنا اکاؤنٹ، چیٹس اور ترتیبات ہیں۔
+
+en: Each profile's name and colour
+ur: ہر پروفائل کا نام اور رنگ
+
+en: Enter a name.
+ur: نام درج کریں۔
+
+en: Enter the password of {0}.
+ur: {0} کا پاس ورڈ درج کریں۔
+
+en: Every Claude Code that works.
+ur: Claude Code کا ہر وہ ورژن جو کام کرتا ہے۔
+
+en: Every extra profile has a shortcut.
+ur: ہر اضافی پروفائل کا شارٹ کٹ موجود ہے۔
+
+en: Every profile you have.
+ur: آپ کا ہر پروفائل۔
+
+en: Every profile's launcher works.
+ur: ہر پروفائل کا لانچر کام کرتا ہے۔
+
+en: Everything looks fine.
+ur: سب کچھ ٹھیک لگ رہا ہے۔
+
+en: Everything of the last days.
+ur: پچھلے دنوں کی ہر چیز۔
+
+en: Everything to move to another PC
+ur: دوسرے PC پر منتقل کرنے کے لیے سب کچھ
+
+en: Extra copies of Claude Code's settings file
+ur: Claude Code کی ترتیبات کی فائل کی اضافی کاپیاں
+
+en: Feb
+ur: فروری
+
+en: File {0} of {1}
+ur: فائل {0} از {1}
+
+en: Find the profiles again
+ur: پروفائلز دوبارہ تلاش کریں
+
+en: Finding sessions…
+ur: سیشنز تلاش کیے جا رہے ہیں…
+
+en: Finding…
+ur: تلاش کیا جا رہا ہے…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+ur: "بحالی مکمل کریں" اسے وہیں سے مکمل کرتا ہے جہاں یہ رکی تھی۔ "بحالی واپس کریں" ہر چیز کو ویسی ہی کر دیتا ہے جیسی بحالی سے پہلے تھی۔
+
+en: Finish the restore
+ur: بحالی مکمل کریں
+
+en: Finishing the restore
+ur: بحالی مکمل کی جا رہی ہے
+
+en: Fix
+ur: ٹھیک کریں
+
+en: Fixed: {0}
+ur: ٹھیک ہو گیا: {0}
+
+en: Folder
+ur: فولڈر
+
+en: Folder missing
+ur: فولڈر موجود نہیں
+
+en: Folder name: {0}
+ur: فولڈر کا نام: {0}
+
+en: Folders on this PC
+ur: اس PC پر فولڈرز
+
+en: For example: Work
+ur: مثلاً: کام
+
+en: Force close
+ur: زبردستی بند کریں
+
+en: Found
+ur: مل گیا
+
+en: Free space on the system drive
+ur: سسٹم ڈرائیو پر خالی جگہ
+
+en: Free space on {0}: unknown
+ur: {0} پر خالی جگہ: نامعلوم
+
+en: Freed or kept for undo: {0}.
+ur: خالی کی گئی یا واپسی کے لیے رکھی گئی جگہ: {0}۔
+
+en: Full copy for this PC only (includes sign-in)
+ur: صرف اس PC کے لیے مکمل کاپی (سائن ان سمیت)
+
+en: Get started
+ur: شروع کریں
+
+en: Getting ready…
+ur: تیاری ہو رہی ہے…
+
+en: Half-written temporary copies and older copies.
+ur: آدھی لکھی گئی عارضی کاپیاں اور پرانی کاپیاں۔
+
+en: Health
+ur: صحت
+
+
+en: Hidden (signed in to another account)
+ur: پوشیدہ (کسی اور اکاؤنٹ میں سائن ان ہے)
+
+en: Hint (optional)
+ur: اشارہ (اختیاری)
+
+en: Hint: {0}
+ur: اشارہ: {0}
+
+en: Hook
+ur: ہک
+
+en: How Claude keeps its files
+ur: Claude اپنی فائلیں کیسے رکھتا ہے
+
+en: INFO
+ur: معلومات
+
+en: If you forget this password, nobody can open this backup.
+ur: اگر آپ یہ پاس ورڈ بھول گئے تو کوئی بھی یہ بیک اپ نہیں کھول سکے گا۔
+
+en: In the Code tab, type /resume to open this session.
+ur: Code ٹیب میں، یہ سیشن کھولنے کے لیے <ltr>/resume</ltr> ٹائپ کریں۔
+
+en: Install Claude, open it once, then close it.
+ur: Claude انسٹال کریں، اسے ایک بار کھولیں، پھر بند کر دیں۔
+
+en: Install this app.
+ur: یہ ایپ انسٹال کریں۔
+
+en: Interrupted Claude Code downloads
+ur: Claude Code کے ادھورے ڈاؤن لوڈز
+
+en: It could not be fixed.
+ur: اسے ٹھیک نہیں کیا جا سکا۔
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+ur: یہ آپ کے پورے صارف کے لیے {0} پر سیٹ ہے، اس لیے اس ایپ کے باہر کھولا گیا Claude وہی فولڈر استعمال کرتا ہے۔ اس ایپ سے کھولے گئے پروفائلز کو پھر بھی اپنا الگ فولڈر ملتا ہے۔ یہ ایپ آپ کا ماحول تبدیل نہیں کرتی؛ اگر آپ نے اسے جان بوجھ کر سیٹ نہیں کیا تو اسے ترتیبات > سسٹم > کے بارے میں > اعلیٰ درجے کی سسٹم ترتیبات > ماحولیاتی متغیرات میں ہٹا دیں۔
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+ur: بحالی فائلیں اپنی جگہ رکھے جانے سے پہلے ہی رک گئی تھی، اس لیے اسے صرف واپس کیا جا سکتا ہے۔ اس کے بعد بیک اپ دوبارہ بحال کریں۔
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+ur: جو آئٹمز قرنطینہ میں جاتے ہیں وہ 7 دن بعد اپنی جگہ خالی کرتے ہیں، یا "واپسی کے لیے رکھے گئے حذف شدہ آئٹمز" کے ذریعے ابھی۔
+
+en: Jan
+ur: جنوری
+
+en: Jul
+ur: جولائی
+
+en: Jun
+ur: جون
+
+en: Keep Code sessions of {0} longer
+ur: {0} کے Code سیشنز زیادہ دیر رکھیں
+
+en: Keep both (recommended)
+ur: دونوں رکھیں (تجویز کردہ)
+
+en: Keep longer
+ur: زیادہ دیر رکھیں
+
+en: Keep sessions longer (recommended)
+ur: سیشنز زیادہ دیر رکھیں (تجویز کردہ)
+
+en: Keep the one on this PC
+ur: اس PC والا رکھیں
+
+en: Keep your work safe
+ur: اپنا کام محفوظ رکھیں
+
+en: Keep {0}: {1}
+ur: {0} رکھیں: {1}
+
+en: Kept 7 days for undo
+ur: واپسی کے لیے 7 دن رکھا جاتا ہے
+
+en: Known: {0}
+ur: معلوم: {0}
+
+en: LAST BACKUP
+ur: آخری بیک اپ
+
+en: LIGHT MODE
+ur: ہلکا موڈ
+
+en: Language
+ur: زبان
+
+en: Last activity
+ur: آخری سرگرمی
+
+en: Last backup: never
+ur: آخری بیک اپ: کبھی نہیں
+
+en: Last backup: {0}
+ur: آخری بیک اپ: {0}
+
+en: Later
+ur: بعد میں
+
+en: Leave them as they are
+ur: انہیں جیسے ہیں ویسے ہی رہنے دیں
+
+en: Left out (caches, logs, programs, sign-in)
+ur: شامل نہیں (کیشے، لاگز، پروگرام، سائن ان)
+
+en: Left out because they could not be read:
+ur: چھوڑ دیے گئے کیونکہ انہیں پڑھا نہیں جا سکا:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+ur: کاپی کی گئی ترتیبات سے نکال دی گئیں، کیونکہ ان میں سائن ان کی خفیہ معلومات ہوتی ہیں: {0}
+
+en: Leftovers of deleted profiles
+ur: حذف شدہ پروفائلز کی باقیات
+
+en: Less than a minute left
+ur: ایک منٹ سے کم باقی
+
+en: Light or dark theme
+ur: ہلکی یا گہری تھیم
+
+en: Little memory free
+ur: خالی میموری کم ہے
+
+en: Loading the backups
+ur: بیک اپس لوڈ ہو رہے ہیں
+
+en: Logs
+ur: لاگز
+
+en: Logs of MCP servers older than the days you choose.
+ur: MCP سرورز کے وہ لاگز جو آپ کے منتخب کردہ دنوں سے پرانے ہیں۔
+
+en: Logs of a deleted profile.
+ur: حذف شدہ پروفائل کے لاگز۔
+
+en: Logs of deleted profiles, and launchers that open nothing.
+ur: حذف شدہ پروفائلز کے لاگز، اور وہ لانچرز جو کچھ نہیں کھولتے۔
+
+en: Logs older than the days you choose.
+ur: وہ لاگز جو آپ کے منتخب کردہ دنوں سے پرانے ہیں۔
+
+en: Looking for Claude
+ur: Claude کی تلاش
+
+en: MCP server
+ur: MCP سرور
+
+en: Made by a newer version
+ur: نئے ورژن سے بنایا گیا
+
+en: Made on {0} on {1}.
+ur: {0} پر {1} کو بنایا گیا۔
+
+en: Made the shortcuts of {0} again.
+ur: {0} کے شارٹ کٹس دوبارہ بنا دیے گئے۔
+
+en: Main
+ur: مرکزی
+
+en: Main profile
+ur: مرکزی پروفائل
+
+en: Make a backup first
+ur: پہلے بیک اپ بنائیں
+
+en: Make a desktop and Start menu shortcut
+ur: ڈیسک ٹاپ اور اسٹارٹ مینیو شارٹ کٹ بنائیں
+
+en: Make a desktop and Start menu shortcut for {0}
+ur: {0} کے لیے ڈیسک ٹاپ اور اسٹارٹ مینیو کا شارٹ کٹ بنائیں
+
+en: Make a new desktop and Start menu shortcut
+ur: نیا ڈیسک ٹاپ اور اسٹارٹ مینیو شارٹ کٹ بنائیں
+
+en: Make the shortcuts again
+ur: شارٹ کٹس دوبارہ بنائیں
+
+en: Make the shortcuts on the desktop and in the Start menu?
+ur: کیا ڈیسک ٹاپ پر اور اسٹارٹ مینیو میں شارٹ کٹس بنائیں؟
+
+en: Make your first backup now (recommended).
+ur: ابھی اپنا پہلا بیک اپ بنائیں (تجویز کردہ)۔
+
+en: Making the backup first… This can take a few minutes.
+ur: پہلے بیک اپ بنایا جا رہا ہے… اس میں چند منٹ لگ سکتے ہیں۔
+
+en: Making the folders, the icon and the shortcuts…
+ur: فولڈرز، آئیکن اور شارٹ کٹس بنائے جا رہے ہیں…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+ur: اپنے Claude پروفائلز کا انتظام کریں، اپنے سیشنز کا بیک اپ لیں، انہیں دوسرے PC پر منتقل کریں، اور جگہ خالی کریں۔ جب تک آپ تصدیق نہ کریں، کچھ نہیں بدلتا۔
+
+en: Mar
+ur: مارچ
+
+en: Mark them as used today
+ur: انہیں آج استعمال شدہ کے طور پر نشان زد کریں
+
+en: Markdown too big to check
+ur: چیک کرنے کے لیے بہت بڑی Markdown فائل
+
+en: May
+ur: مئی
+
+en: Measure
+ur: ناپیں
+
+en: Measure sizes
+ur: سائز ناپیں
+
+en: Measure the size of {0}
+ur: {0} کا سائز ناپیں
+
+en: Measured again in a moment for the new number of days.
+ur: دنوں کی نئی تعداد کے لیے کچھ دیر میں دوبارہ ناپا جائے گا۔
+
+en: Measured. {0} can be freed.
+ur: ناپ لیا گیا۔ {0} جگہ خالی کی جا سکتی ہے۔
+
+en: Measuring sizes
+ur: سائز ناپے جا رہے ہیں
+
+en: Measuring was stopped.
+ur: ناپنا روک دیا گیا۔
+
+en: Measuring…
+ur: ناپا جا رہا ہے…
+
+en: Microsoft Store
+ur: =
+
+en: Model
+ur: ماڈل
+
+en: More actions
+ur: مزید کارروائیاں
+
+en: More actions for {0}
+ur: {0} کے لیے مزید کارروائیاں
+
+en: Move to another PC
+ur: دوسرے PC پر منتقل کریں
+
+en: Moving Cowork sessions is not tested yet.
+ur: Cowork سیشنز کی منتقلی ابھی ٹیسٹ نہیں کی گئی۔
+
+en: Moving to the quarantine…
+ur: قرنطینہ میں منتقل کیا جا رہا ہے…
+
+en: NEEDS ATTENTION
+ur: توجہ درکار
+
+en: Name
+ur: نام
+
+en: Name of the new profile for {0}
+ur: {0} کے لیے نئے پروفائل کا نام
+
+en: Needs attention
+ur: توجہ درکار
+
+en: Never
+ur: کبھی نہیں
+
+en: Next
+ur: اگلا
+
+en: No backups in this folder yet.
+ur: اس فولڈر میں ابھی تک کوئی بیک اپ نہیں۔
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+ur: {0} کا کوئی شارٹ کٹ نہیں۔ "ٹھیک کریں" ڈیسک ٹاپ پر اور اسٹارٹ مینیو میں ایک شارٹ کٹ بنا دیتا ہے۔
+
+en: No sign-in seen yet. Open Claude again to try once more.
+ur: ابھی تک کوئی سائن ان نظر نہیں آیا۔ ایک بار پھر کوشش کرنے کے لیے Claude دوبارہ کھولیں۔
+
+en: No version to compare.
+ur: موازنے کے لیے کوئی ورژن نہیں۔
+
+en: No: the app sees your real files.
+ur: نہیں: ایپ آپ کی اصل فائلیں دیکھتی ہے۔
+
+en: None
+ur: کوئی نہیں
+
+en: None within the next 7 days.
+ur: اگلے 7 دنوں میں کوئی نہیں۔
+
+en: None: every profile is in its own folder.
+ur: کوئی نہیں: ہر پروفائل اپنے فولڈر میں ہے۔
+
+en: None: every profile's sessions are in its own folder.
+ur: کوئی نہیں: ہر پروفائل کے سیشنز اس کے اپنے فولڈر میں ہیں۔
+
+en: Not checked yet
+ur: ابھی چیک نہیں ہوا
+
+en: Not cleaned here: shown so you know where the space goes.
+ur: یہاں صاف نہیں ہوتا: اس لیے دکھایا گیا ہے تاکہ آپ جان سکیں کہ جگہ کہاں جا رہی ہے۔
+
+en: Not fixed: {0}. {1}
+ur: ٹھیک نہیں ہوا: {0}۔ {1}
+
+en: Not found
+ur: نہیں ملا
+
+en: Not set: each profile uses its own Claude Code folder.
+ur: سیٹ نہیں: ہر پروفائل اپنا Claude Code فولڈر استعمال کرتا ہے۔
+
+en: Not signed in
+ur: سائن ان نہیں
+
+en: Not used on this PC yet
+ur: اس PC پر ابھی تک استعمال نہیں ہوا
+
+en: Notes
+ur: نوٹس
+
+en: Notes for {0}, kept only in this app.
+ur: {0} کے لیے نوٹس، جو صرف اسی ایپ میں رکھے جاتے ہیں۔
+
+en: Notes…
+ur: نوٹس…
+
+en: Nothing of these items.
+ur: ان آئٹمز میں سے کچھ نہیں۔
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+ur: کوئی قیمتی چیز نہیں: Claude انہیں دوبارہ بنا لیتا ہے یا اسے اب ان کی ضرورت نہیں رہی۔
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+ur: کچھ نہیں: Claude انہیں دوبارہ بنا لیتا ہے (ایک بار یہ تھوڑا آہستہ شروع ہو سکتا ہے)۔
+
+en: Nov
+ur: نومبر
+
+en: OK
+ur: ٹھیک
+
+en: ONLY SHOWN
+ur: صرف دکھانے کے لیے
+
+en: Oct
+ur: اکتوبر
+
+en: Official export
+ur: آفیشل ایکسپورٹ
+
+en: Old Claude Code versions
+ur: Claude Code کے پرانے ورژن
+
+en: Old automatic backups
+ur: پرانے خودکار بیک اپس
+
+en: Old launcher: found
+ur: پرانا لانچر: مل گیا
+
+en: Old launchers
+ur: پرانے لانچرز
+
+en: Old launchers replaced by shortcuts
+ur: شارٹ کٹس سے بدلے گئے پرانے لانچرز
+
+en: Old logs
+ur: پرانے لاگز
+
+en: Old session: {0}
+ur: پرانا سیشن: {0}
+
+en: Old sessions
+ur: پرانے سیشنز
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+ur: Claude کی فہرستوں سے پرانے سیشنز۔ ان کا پہلے بیک اپ لیا جاتا ہے اور واپسی کے لیے انہیں 7 دن تک رکھا جاتا ہے۔
+
+en: Old undo history
+ur: واپسی کی پرانی سرگزشت
+
+en: Older than
+ur: اس سے پرانے:
+
+en: Older than how many days, for {0}
+ur: {0} کے لیے: کتنے دن سے پرانے
+
+en: Older versions. Claude downloads a version again if it needs one.
+ur: پرانے ورژن۔ اگر Claude کو کسی ورژن کی ضرورت ہو تو وہ اسے دوبارہ ڈاؤن لوڈ کر لیتا ہے۔
+
+en: On the new PC
+ur: نئے PC پر
+
+en: On this PC
+ur: اس PC پر
+
+en: On this PC:
+ur: اس PC پر:
+
+en: Only shown
+ur: صرف دکھانے کے لیے
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+ur: {1} پر صرف {0} GB خالی ہے۔ Claude کی اپ ڈیٹس اور Cowork ورچوئل مشین کو جگہ درکار ہے: "صفائی" ٹیب دکھاتا ہے کہ کیا ہٹایا جا سکتا ہے۔
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+ur: میموری صرف {0} MB خالی ہے۔ بیک اپ سست ہو سکتا ہے، اور دوسرے پروگرام بھی سست ہو سکتے ہیں۔ پھر بھی شروع کرنے کے لیے دوبارہ "بیک اپ لیں" دبائیں۔
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+ur: میموری صرف {0} MB خالی ہے۔ چیک سست ہو سکتا ہے۔ پھر بھی شروع کرنے کے لیے ایک بار اور "دوبارہ چیک کریں" دبائیں۔
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+ur: میموری صرف {0} MB خالی ہے۔ کام سست ہو سکتا ہے، اور دوسرے پروگرام بھی سست ہو سکتے ہیں۔
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+ur: میموری صرف {0} MB خالی ہے۔ کام سست ہو سکتا ہے، اور دوسرے پروگرام بھی سست ہو سکتے ہیں۔ کیا پھر بھی شروع کریں؟
+
+en: Open
+ur: کھولیں
+
+en: Open Claude
+ur: Claude کھولیں
+
+en: Open Claude as {0}
+ur: Claude کو {0} کے طور پر کھولیں
+
+en: Open Claude once, then close it, so it can create its own folder.
+ur: Claude ایک بار کھولیں، پھر اسے بند کریں، تاکہ یہ اپنا فولڈر بنا سکے۔
+
+en: Open Claude once, then look again.
+ur: ایک بار Claude کھولیں، پھر دوبارہ دیکھیں۔
+
+en: Open Claude {0} and sign in
+ur: Claude {0} کھولیں اور سائن ان کریں
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+ur: اپنے سیشنز دیکھنے کے لیے Claude {0} کھولیں اور {1} کے طور پر سائن ان کریں۔
+
+en: Open Claude {0} and sign in to see your sessions.
+ur: اپنے سیشنز دیکھنے کے لیے Claude {0} کھولیں اور سائن ان کریں۔
+
+en: Open Claude {0} to see the restored sessions.
+ur: بحال شدہ سیشنز دیکھنے کے لیے Claude {0} کھولیں۔
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+ur: بحال شدہ سیشنز دیکھنے کے لیے Claude {0} کھولیں۔ اگر یہ ابھی سائن ان نہیں ہے تو {1} کے طور پر سائن ان کریں۔
+
+en: Open a terminal
+ur: ٹرمینل کھولیں
+
+en: Open a terminal as this profile
+ur: اس پروفائل کے طور پر ٹرمینل کھولیں
+
+en: Open and sign in
+ur: کھولیں اور سائن ان کریں
+
+
+en: Open in Claude
+ur: Claude میں کھولیں
+
+en: Open location
+ur: مقام کھولیں
+
+en: Open terminal
+ur: ٹرمینل کھولیں
+
+en: Open the backup folder
+ur: بیک اپ فولڈر کھولیں
+
+en: Open the file with this app (Unpack).
+ur: فائل کو اس ایپ سے کھولیں ("ان پیک کریں")۔
+
+en: Open the official Claude export page
+ur: Claude کے آفیشل ایکسپورٹ کا صفحہ کھولیں
+
+en: Open {0}
+ur: {0} کھولیں
+
+en: Open {0} of {1}
+ur: {1} میں {0} کھولیں
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+ur: {0} کے طور پر ٹرمینل کھولا گیا۔ اکاؤنٹ چیک کرنے کے لیے سائن ان کرنے کے بعد F5 دبائیں۔
+
+en: Opened inside Claude
+ur: Claude کے اندر سے کھولا گیا
+
+en: Opened {0}.
+ur: {0} کھولا گیا۔
+
+en: Other
+ur: دیگر
+
+en: Other programs' data inside Claude
+ur: Claude کے اندر دوسرے پروگراموں کا ڈیٹا
+
+en: PROBLEM
+ur: مسئلہ
+
+en: PROFILES
+ur: پروفائلز
+
+en: Pack
+ur: پیک کریں
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+ur: پروفائلز کو ایک بیک اپ فائل میں پیک کریں۔ پاس ورڈ استعمال کریں: یہ فائل ایک جگہ سے دوسری جگہ جاتی ہے۔
+
+en: Pack the profiles into a file
+ur: پروفائلز کو ایک فائل میں پیک کریں
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+ur: یہاں اپنے پروفائلز کو ایک فائل میں پیک کریں، پھر دوسرے PC پر اسے ان پیک کریں۔
+
+en: Part
+ur: حصہ
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+ur: بیک اپ کا حصہ {0} خراب ہے یا اسے بدلا گیا ہے، اس لیے اس میں موجود فائلوں پر بھروسا نہیں کیا جا سکتا۔
+
+en: Password
+ur: پاس ورڈ
+
+en: Password hint
+ur: پاس ورڈ کا اشارہ
+
+en: Password of the backup
+ur: بیک اپ کا پاس ورڈ
+
+en: Path
+ur: پاتھ
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+ur: یہ دیکھنے کے لیے کہ Claude کیا استعمال کرتا ہے اور کیا خالی کیا جا سکتا ہے، "سائز ناپیں" دبائیں۔ جب تک آپ منتخب کر کے تصدیق نہ کریں، کچھ بھی صاف نہیں ہوتا۔
+
+en: Profile
+ur: پروفائل
+
+en: Profile Manager for Claude
+ur: =
+
+en: Profile name
+ur: پروفائل کا نام
+
+en: Profile shortcuts
+ur: پروفائلز کے شارٹ کٹس
+
+en: Profile to restore {0} into
+ur: وہ پروفائل جس میں {0} بحال کرنا ہے
+
+en: Profiles
+ur: پروفائلز
+
+en: Profiles inside Claude's package folder
+ur: Claude کے پیکج فولڈر کے اندر پروفائلز
+
+en: Profiles made with the old scripts
+ur: پرانے اسکرپٹس سے بنائے گئے پروفائلز
+
+en: Programs
+ur: پروگرام
+
+en: Progress
+ur: پیش رفت
+
+en: Project
+ur: پروجیکٹ
+
+en: Protected with a password
+ur: پاس ورڈ سے محفوظ
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+ur: کیا ان پروفائلز کے لیے وہ مدت بڑھائیں جتنی دیر Claude سیشنز رکھتا ہے؟ ہر پروفائل کا Claude اور Claude Code بند ہونا ضروری ہے۔
+
+en: Refused for safety: {0} ({1})
+ur: حفاظت کے لیے مسترد: {0}  ·  {1}
+
+en: Rename profile
+ur: پروفائل کا نام تبدیل کریں
+
+en: Renamed {0} to {1}.
+ur: {0} کا نام بدل کر {1} کر دیا گیا۔
+
+en: Rename…
+ur: نام تبدیل کریں…
+
+en: Reopen correctly
+ur: صحیح طرح دوبارہ کھولیں
+
+en: Replace a profile on this PC
+ur: اس PC پر کسی پروفائل کی جگہ بحال کریں
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+ur: اس PC پر کسی پروفائل کی جگہ بحال کریں (اس پروفائل کا خودکار بیک اپ 7 دن تک رکھا جاتا ہے)
+
+en: Replace the old launchers with the new shortcuts
+ur: پرانے لانچرز کی جگہ نئے شارٹ کٹس لگائیں
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+ur: پرانے لانچرز کی جگہ نئے شارٹ کٹس لگائیں (جب Windows سے VBScript ہٹا دیا جائے تب بھی یہ کام کرتے رہیں گے)
+
+en: Replaced {0} with a backup
+ur: {0} کو بیک اپ سے بدل دیا گیا
+
+en: Restore
+ur: بحال کریں
+
+en: Restore as
+ur: کس طرح بحال کریں
+
+en: Restore from file
+ur: فائل سے بحال کریں
+
+en: Restore {0}
+ur: {0} بحال کریں
+
+en: Restored as the new profile {0}
+ur: نئے پروفائل {0} کے طور پر بحال کیا گیا
+
+en: Restored into {0}
+ur: {0} میں بحال کیا گیا
+
+en: Restored profile
+ur: بحال شدہ پروفائل
+
+en: Restores you can undo
+ur: بحالیاں جو آپ واپس کر سکتے ہیں
+
+en: Restoring
+ur: بحال کیا جا رہا ہے
+
+en: Restoring files
+ur: فائلیں بحال کی جا رہی ہیں
+
+en: Resume in terminal
+ur: ٹرمینل میں جاری رکھیں
+
+en: Resumed "{0}" in a terminal.
+ur: "{0}" کو ٹرمینل میں جاری رکھا گیا۔
+
+en: Review
+ur: جائزہ
+
+en: Review in Clean up
+ur: "صفائی" میں جائزہ لیں
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+ur: آپ کے منتخب کردہ دنوں سے پرانے سیشنز میں ریوائنڈ کرنا (ترامیم واپس کرنا)۔
+
+en: Running
+ur: چل رہا ہے
+
+en: SAFE
+ur: محفوظ
+
+en: Safe to clean
+ur: صاف کرنے کے لیے محفوظ
+
+en: Save
+ur: محفوظ کریں
+
+en: Save as Markdown
+ur: Markdown کے طور پر محفوظ کریں
+
+en: Saved the notes of {0}.
+ur: {0} کے نوٹس محفوظ کر دیے گئے۔
+
+en: Saved {0}
+ur: {0} محفوظ ہو گیا
+
+en: Search titles and folders
+ur: عنوان اور فولڈر میں تلاش
+
+en: Select a session to see its details.
+ur: تفصیلات دیکھنے کے لیے کوئی سیشن منتخب کریں۔
+
+en: Sep
+ur: ستمبر
+
+en: Sessions
+ur: سیشنز
+
+en: Sessions Claude will delete soon
+ur: وہ سیشنز جنہیں Claude جلد حذف کر دے گا
+
+en: Sessions and settings (recommended)
+ur: سیشنز اور ترتیبات (تجویز کردہ)
+
+en: Sessions in the wrong Claude Code folder
+ur: غلط Claude Code فولڈر میں سیشنز
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+ur: سیشنز اپنے پروجیکٹ فولڈر میں کھلتے ہیں۔ منتخب کریں کہ اس PC پر ہر فولڈر کہاں ہے؛ جو فولڈر نہ ملے وہ بحالی کو روک دیتا ہے۔
+
+en: Sessions that already exist
+ur: پہلے سے موجود سیشنز
+
+en: Sessions used in the last days, and a backup of the old ones.
+ur: پچھلے دنوں میں استعمال ہونے والے سیشنز، اور پرانے سیشنز کا بیک اپ۔
+
+en: Settings that run programs
+ur: پروگرام چلانے والی ترتیبات
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+ur: شیل اسنیپ شاٹس، بھیجے جانے کی منتظر ٹیلی میٹری، کیشے اور ختم ہو چکے سیشنز کے ریکارڈ۔
+
+en: Shortcuts
+ur: شارٹ کٹس
+
+en: Shortcuts and launchers
+ur: شارٹ کٹس اور لانچرز
+
+en: Show folder
+ur: فولڈر دکھائیں
+
+en: Show in folder
+ur: فولڈر میں دکھائیں
+
+en: Show in folder: {0}
+ur: فولڈر میں دکھائیں: {0}
+
+en: Show or hide {0}
+ur: {0} دکھائیں یا چھپائیں
+
+en: Show the password
+ur: پاس ورڈ دکھائیں
+
+en: Sign in to each profile with the account it used.
+ur: ہر پروفائل میں اسی اکاؤنٹ سے سائن ان کریں جو وہ استعمال کرتا تھا۔
+
+en: Signed in as {0}
+ur: {0} کے طور پر سائن ان
+
+en: Size
+ur: سائز
+
+en: Skipped {0}
+ur: {0} چھوڑ دیا گیا
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+ur: اس سیشن کی کچھ فائلیں پڑھی نہیں جا سکیں، اس لیے وہ بیک اپ میں شامل نہیں۔ تھوڑی دیر میں دوبارہ کوشش کریں۔
+
+en: Something is already at the original place: {0}
+ur: اصل جگہ پر پہلے سے کچھ موجود ہے: {0}
+
+en: Sort by
+ur: ترتیب بلحاظ
+
+en: Space needed: {0}
+ur: درکار جگہ: {0}
+
+en: Standalone
+ur: اسٹینڈ الون
+
+en: Start anyway
+ur: پھر بھی شروع کریں
+
+en: Started
+ur: شروع ہوا
+
+en: Status unknown
+ur: حالت نامعلوم
+
+en: Step 1 of 4: Name and colour
+ur: مرحلہ 1 از 4: نام اور رنگ
+
+en: Step 1 of 6: What to back up
+ur: مرحلہ 1 از 6: کس کا بیک اپ لیں
+
+en: Step 2 of 4: Options
+ur: مرحلہ 2 از 4: اختیارات
+
+en: Step 2 of 6: Where to keep it
+ur: مرحلہ 2 از 6: اسے کہاں رکھیں
+
+en: Step 3 of 4: Creating the profile
+ur: مرحلہ 3 از 4: پروفائل بنایا جا رہا ہے
+
+en: Step 3 of 6: Protect it
+ur: مرحلہ 3 از 6: اسے محفوظ بنائیں
+
+en: Step 4 of 4: Sign in
+ur: مرحلہ 4 از 4: سائن ان
+
+en: Step 4 of 6: Check
+ur: مرحلہ 4 از 6: چیک
+
+en: Step 5 of 6: Backing up
+ur: مرحلہ 5 از 6: بیک اپ لیا جا رہا ہے
+
+en: Step 6 of 6: Done
+ur: مرحلہ 6 از 6: مکمل
+
+en: Step {0} of {1}
+ur: مرحلہ {0} از {1}
+
+en: Stop
+ur: روکیں
+
+en: Stop the backup
+ur: بیک اپ روکیں
+
+en: Stopped. Nothing was deleted.
+ur: روک دیا گیا۔ کچھ بھی حذف نہیں ہوا۔
+
+en: Strength: fair
+ur: طاقت: مناسب
+
+en: Strength: good
+ur: طاقت: اچھی
+
+en: Strength: strong
+ur: طاقت: مضبوط
+
+en: Strength: weak
+ur: طاقت: کمزور
+
+en: Suggested folders:
+ur: تجویز کردہ فولڈرز:
+
+en: Temporary files older than the days you choose.
+ur: وہ عارضی فائلیں جو آپ کے منتخب کردہ دنوں سے پرانی ہیں۔
+
+en: Terminal (CLI)
+ur: ٹرمینل  ·  CLI
+
+en: The Claude Code version in use
+ur: زیر استعمال Claude Code ورژن
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+ur: Cowork فائلوں کے فولڈر ({0}) میں Claude کا اپنا ڈیٹا یا بیک اپ فولڈر بھی ہے، اس لیے یہ بیک اپ میں شامل نہیں ہو سکتا۔ Cowork فائلیں شامل نہ کریں، یا Claude کی ترتیبات میں Cowork کو اس کا اپنا الگ فولڈر دیں۔
+
+en: The app asks again at the next start.
+ur: ایپ اگلی بار شروع ہونے پر دوبارہ پوچھے گی۔
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+ur: ایپ یہ نہیں جان سکتی کہ Claude چل رہا ہے یا نہیں۔ کچھ دیر بعد دوبارہ کوشش کریں۔
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+ur: {0} کا ایپ ڈیٹا (Code ٹیب اور Cowork کے سیشنز، ڈیسک ٹاپ ایپ کی ترتیبات) اس بیک اپ میں شامل نہیں۔ اس کے Claude Code کے سیشنز اور ترتیبات اس میں شامل ہیں۔
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+ur: {0} کا ایپ ڈیٹا (Code ٹیب اور Cowork کے سیشنز، ڈیسک ٹاپ کی ترتیبات) شامل نہیں کیا گیا، کیونکہ اس کا Claude کھلا ہے۔ اس کے Claude Code سیشنز اور ترتیبات بیک اپ میں شامل ہیں۔
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+ur: {0} کا ایپ ڈیٹا (Code ٹیب اور Cowork کے سیشنز، ڈیسک ٹاپ کی ترتیبات) شامل نہیں کیا گیا، کیونکہ ان کا Claude کھلا ہے۔ ان کے Claude Code سیشنز اور ترتیبات بیک اپ میں شامل ہیں۔
+
+en: The app's record of the profile
+ur: ایپ میں پروفائل کا ریکارڈ
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+ur: {0} کا خودکار بیک اپ موجود نہیں رہا، اس لیے یہ بحالی اب واپس نہیں کی جا سکتی۔ کچھ بھی تبدیل نہیں کیا گیا۔
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+ur: {0} کا خودکار بیک اپ موجود نہیں، اس لیے اس کا فولڈر واپس نہیں رکھا جا سکتا۔ مزید کچھ تبدیل نہیں کیا گیا۔
+
+en: The backup cannot be read: {0}
+ur: بیک اپ پڑھا نہیں جا سکتا: {0}
+
+en: The backup could not be made, so nothing was deleted.
+ur: بیک اپ نہیں بن سکا، اس لیے کچھ بھی حذف نہیں کیا گیا۔
+
+en: The backup could not be made.
+ur: بیک اپ نہیں بن سکا۔
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+ur: بیک اپ میں <ltr>manifest.json</ltr> نہیں ہے۔ یہ خراب ہے یا اس ایپ نے نہیں بنایا۔
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+ur: بیک اپ میں ایک غیر محفوظ فائل کا نام ({0}) ہے۔ یہ خراب ہے یا نقصان پہنچانے کے لیے بنایا گیا تھا، اس لیے اسے نہیں کھولا جاتا۔
+
+en: The backup holds no profile named {0}.
+ur: بیک اپ میں {0} نام کا کوئی پروفائل نہیں ہے۔
+
+en: The backup is cut short. It is damaged.
+ur: بیک اپ ادھورا رہ گیا ہے۔ یہ خراب ہے۔
+
+en: The backup is damaged at {0}.
+ur: بیک اپ {0} پر خراب ہے۔
+
+en: The backup is missing {0}.
+ur: بیک اپ میں {0} موجود نہیں۔
+
+en: The backup is too large to protect with a password.
+ur: بیک اپ اتنا بڑا ہے کہ اسے پاس ورڈ سے محفوظ نہیں کیا جا سکتا۔
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+ur: پہلے بنایا گیا بیک اپ مکمل نہیں: کچھ فائلیں پڑھی نہیں جا سکیں، یا اس دوران Claude کھولا گیا۔ کچھ بھی حذف نہیں ہوا؛ بیک اپ رکھ لیا گیا۔
+
+en: The backup was restored.
+ur: بیک اپ بحال ہو گیا۔
+
+en: The backup was stopped. Nothing was kept.
+ur: بیک اپ روک دیا گیا۔ کچھ بھی نہیں رکھا گیا۔
+
+en: The backup's format version cannot be read. The backup is damaged.
+ur: بیک اپ کے فارمیٹ کا ورژن پڑھا نہیں جا سکتا۔ بیک اپ خراب ہے۔
+
+en: The backup's header is damaged.
+ur: بیک اپ کا ہیڈر خراب ہے۔
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+ur: بیک اپ کی <ltr>manifest.json</ltr> پڑھی نہیں جا سکتی۔ بیک اپ خراب ہے۔
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+ur: بیک اپ کی <ltr>manifest.json</ltr> نامکمل ہے۔ بیک اپ خراب ہے۔
+
+en: The check could not be done.
+ur: چیک نہیں ہو سکا۔
+
+en: The check was stopped.
+ur: چیک روک دیا گیا۔
+
+en: The checks could not run: {0}
+ur: چیکس نہیں چل سکے: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+ur: منتخب کردہ سیشن اب نہیں ملا۔ سیشنز کو ان کی موجودہ حالت میں دیکھنے کے لیے F5 دبائیں۔
+
+en: The clean could not be done.
+ur: صفائی نہیں ہو سکی۔
+
+en: The clean was stopped.
+ur: صفائی روک دی گئی۔
+
+en: The copies of profiles a restore replaced, older than 7 days.
+ur: پروفائلز کی وہ کاپیاں جنہیں کسی بحالی نے بدل دیا، 7 دن سے پرانی۔
+
+en: The file got shorter while it was copied: {0}
+ur: کاپی کے دوران فائل چھوٹی ہو گئی: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+ur: {0} کی خالی جگہ پڑھی نہیں جا سکتی۔ یقینی بنائیں کہ اس میں تقریباً {1} کی گنجائش ہو۔
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+ur: اشارہ بیک اپ فائل میں بغیر حفاظت کے محفوظ ہوتا ہے۔ اس میں پاس ورڈ نہ لکھیں۔
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+ur: {0} کا آئیکن یا شارٹ کٹس نہیں بنائے جا سکے: {1}
+
+en: The largest sessions
+ur: سب سے بڑے سیشنز
+
+en: The logs of the last days.
+ur: پچھلے دنوں کے لاگز۔
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+ur: مرکزی پروفائل یہاں حذف نہیں کیا جا سکتا۔ اسے نئے سرے سے شروع کرنے کے لیے Claude میں <ltr>Help > Troubleshooting > Reset App Data</ltr> استعمال کریں۔
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+ur: مرکزی پروفائل کو بدلا نہیں جا سکتا، کیونکہ Claude کا مرکزی فولڈر کبھی منتقل نہیں ہونا چاہیے۔ اس کے بجائے "اس PC پر کسی پروفائل میں شامل کریں" منتخب کریں۔
+
+en: The main profile is never deleted.
+ur: مرکزی پروفائل کبھی حذف نہیں ہوتا۔
+
+en: The new backup did not pass its check ({0}). It was not kept.
+ur: نیا بیک اپ اپنی جانچ میں ناکام رہا ({0})۔ اسے نہیں رکھا گیا۔
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+ur: نیا نام کارڈ اور شارٹ کٹس پر نظر آتا ہے۔ فولڈرز کے نام وہی رہتے ہیں۔
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+ur: {0} کا پرانا لانچر اسکرپٹ کچھ نہیں کھولتا۔ "صفائی" اسے ہٹاتا ہے ("حذف شدہ پروفائلز کی باقیات")؛ پروفائل کے کارڈ پر "شارٹ کٹس دوبارہ بنائیں" اسے کام کرنے والا شارٹ کٹ دیتا ہے۔
+
+en: The old scripts that opened the same profiles.
+ur: وہ پرانے اسکرپٹس جو یہی پروفائلز کھولتے تھے۔
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+ur: {0} کے پرانے سیشنز کا بیک اپ {1} میں لے لیا گیا، لیکن انہیں منتقل نہیں کیا گیا: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+ur: {0} کے پرانے سیشنز کا بیک اپ نہیں لیا گیا، اس لیے کچھ بھی نہیں ہٹایا گیا: {1}
+
+en: The password has a character that cannot be used. Type it again.
+ur: پاس ورڈ میں ایک ایسا حرف ہے جو استعمال نہیں کیا جا سکتا۔ اسے دوبارہ ٹائپ کریں۔
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+ur: اس بیک اپ کے لیے پاس ورڈ درست نہیں ہے۔ اگر آپ کو یقین ہے کہ یہ درست ہے تو بیک اپ فائل خراب ہو سکتی ہے۔
+
+en: The password starts or ends with a space. That space is part of the password.
+ur: پاس ورڈ اسپیس سے شروع یا ختم ہوتا ہے۔ وہ اسپیس پاس ورڈ کا حصہ ہے۔
+
+en: The passwords don't match.
+ur: پاس ورڈز مماثل نہیں ہیں۔
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+ur: پروفائل تیار ہے۔ اسے کھولیں اور اس اکاؤنٹ سے سائن ان کریں جو آپ اس پروفائل میں استعمال کرنا چاہتے ہیں۔
+
+en: The profile {0} was not found on this PC.
+ur: پروفائل {0} اس PC پر نہیں ملا۔
+
+en: The profile {0} was not found. Press F5 and try again.
+ur: پروفائل {0} نہیں ملا۔ F5 دبائیں اور دوبارہ کوشش کریں۔
+
+en: The profile's settings.json cannot be read, so it was not changed.
+ur: پروفائل کی <ltr>settings.json</ltr> پڑھی نہیں جا سکتی، اس لیے اسے تبدیل نہیں کیا گیا۔
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+ur: سائز ناپنے کے بعد پروفائلز تبدیل ہو گئے۔ انہیں دوبارہ ناپا گیا: انتخاب چیک کریں، پھر صاف کریں۔
+
+en: The profiles could not be found. Press F5 and try again.
+ur: پروفائلز نہیں مل سکے۔ F5 دبائیں اور دوبارہ کوشش کریں۔
+
+en: The profiles have not been found yet. Try again in a moment.
+ur: پروفائلز ابھی تک نہیں ملے۔ تھوڑی دیر میں دوبارہ کوشش کریں۔
+
+en: The report could not be copied: {0}
+ur: رپورٹ کاپی نہیں ہو سکی: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+ur: رپورٹ کلپ بورڈ پر ہے۔ آپ کا ہوم فولڈر، ای میل پتے اور صارف نام جہاں بھی آئیں، نکال دیے گئے ہیں۔
+
+en: The restore cannot start:
+ur: بحالی شروع نہیں ہو سکتی:
+
+en: The restore could not be done. Everything was put back as it was.
+ur: بحالی نہیں ہو سکی۔ ہر چیز پہلے جیسی واپس کر دی گئی۔
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+ur: {0} میں بحالی واپس کر دی گئی: جو کچھ وہ لائی تھی وہ قرنطینہ میں جاتا ہے (7 دن رکھا جاتا ہے) اور جو کچھ اس نے بدلا تھا وہ واپس آ جاتا ہے۔
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+ur: بحالی رک گئی، لیکن {0} کو واپس اپنی جگہ نہیں لایا جا سکا: {1} یہ مسئلہ ٹھیک ہونے کے بعد "بیک اپ اور منتقلی" ٹیب پر اسے واپس کریں۔
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+ur: جس بحالی نے یہ بیک اپ بنایا تھا اسے اب واپس نہیں کیا جا سکتا۔ یہ بیک اپ 7 دن بعد حذف ہو جاتا ہے۔
+
+en: The restore was cancelled. Nothing was changed.
+ur: بحالی منسوخ کر دی گئی۔ کچھ بھی تبدیل نہیں کیا گیا۔
+
+en: The restore was stopped. Everything was put back as it was.
+ur: بحالی روک دی گئی۔ ہر چیز پہلے جیسی واپس کر دی گئی۔
+
+en: The restore's journal cannot be read.
+ur: بحالی کا جرنل پڑھا نہیں جا سکتا۔
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+ur: بحالی کی ان پیک کی گئی فائلیں موجود نہیں، اس لیے یہ جاری نہیں رہ سکتی۔ اسے واپس کریں اور دوبارہ بحال کریں۔
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+ur: {0} کی محفوظ کاپی خراب ہے، اس لیے اسے واپس نہیں رکھا گیا۔ مزید کچھ تبدیل نہیں کیا گیا۔
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+ur: {0} کی محفوظ کاپی خراب ہے، اس لیے بحالی رک گئی۔ ہر چیز واپس لانے کے لیے اسے واپس کریں۔
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+ur: سیشن {0} Claude Code میں کھلا ہے، اس لیے اسے جیسا تھا ویسا ہی چھوڑ دیا گیا۔
+
+en: The settings file and its newest 3 copies.
+ur: ترتیبات کی فائل اور اس کی 3 سب سے نئی کاپیاں۔
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+ur: {0} کے شارٹ کٹس کچھ نہیں کھولتے (یہ ایپ منتقل کر دی گئی تھی)۔ "ٹھیک کریں" انہیں دوبارہ بناتا ہے۔
+
+en: The shortcuts this app made.
+ur: اس ایپ کے بنائے ہوئے شارٹ کٹس۔
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+ur: شارٹ کٹس ایپ کی یہی کاپی کھولیں گے۔ "تعارف" سے ایپ کو اس PC پر انسٹال کریں، تاکہ یہ فائل منتقل ہو جائے تب بھی شارٹ کٹس کام کرتے رہیں۔
+
+en: The sizes could not be measured.
+ur: سائز ناپے نہیں جا سکے۔
+
+en: The start-up clean-up could not finish: {0}
+ur: شروع ہونے پر ہونے والی صفائی مکمل نہیں ہو سکی: {0}
+
+en: The task was not started: little memory is free.
+ur: کام شروع نہیں کیا گیا: میموری بہت کم خالی ہے۔
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+ur: نشان زدہ حصے قرنطینہ میں منتقل ہو جاتے ہیں۔ آپ 7 دن تک "تعارف" میں اسے واپس کر سکتے ہیں۔
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+ur: حذف شدہ پروفائلز، سیشنز اور صاف کیے گئے آئٹمز کی واپسی: یہ ابھی ہمیشہ کے لیے حذف ہو جاتے ہیں۔
+
+en: The undo was not started.
+ur: واپسی شروع نہیں کی گئی۔
+
+en: The undo was stopped.
+ur: واپسی روک دی گئی۔
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+ur: {0} میں نامکمل بحالی انتظار میں ہے۔ ایپ اگلی بار شروع ہونے پر دوبارہ پوچھے گی۔
+
+en: The unfinished restore into {0} was finished.
+ur: {0} میں نامکمل بحالی مکمل کر دی گئی۔
+
+en: The unfinished restore into {0} was not changed.
+ur: {0} میں نامکمل بحالی میں کوئی تبدیلی نہیں کی گئی۔
+
+en: The unfinished restore into {0} was undone.
+ur: {0} میں نامکمل بحالی واپس کر دی گئی۔
+
+en: The version Claude uses now, and any version a session is pinned to.
+ur: وہ ورژن جو Claude ابھی استعمال کرتا ہے، اور ہر وہ ورژن جس پر کوئی سیشن مقرر ہے۔
+
+en: There are no profiles to bring in.
+ur: درآمد کرنے کے لیے کوئی پروفائل نہیں ہے۔
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+ur: ایسا کوئی Claude پروفائل نہیں جس کا نام "{0}" ہو۔ اپنے پروفائلز دیکھنے کے لیے Profile Manager for Claude کھولیں۔
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+ur: {0} پر کافی خالی جگہ نہیں ہے۔ بیک اپ کو {1} درکار ہے اور {2} خالی ہے۔
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+ur: یہ پروفائلز پرانے اسکرپٹس سے بنائے گئے تھے۔ انہیں یہاں دیکھنے اور نئے شارٹ کٹس سے کھولنے کے لیے درآمد کریں۔ کچھ بھی منتقل یا حذف نہیں ہوتا۔
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+ur: Claude کا یہ ورژن ڈیٹا ایسے طریقے سے محفوظ کرتا ہے جسے یہ ایپ ابھی نہیں جانتی۔ آپ کا ڈیٹا محفوظ رکھنے کے لیے بیک اپ، بحالی اور حذف کرنا بند کر دیے گئے ہیں۔
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+ur: Claude کا یہ ورژن ڈیٹا کو ایسے طریقے سے محفوظ کرتا ہے جسے یہ ایپ ابھی نہیں جانتی۔ آپ کا ڈیٹا محفوظ رکھنے کے لیے بیک اپ، بحالی، صفائی اور حذف کرنا بند کر دیے گئے ہیں۔ اس ایپ کی اپ ڈیٹ تلاش کریں۔
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+ur: یہ ایپ نہیں جانتی کہ Claude اس PC پر اپنی فائلیں کیسے رکھتا ہے، اس لیے یہ کچھ بھی تبدیل نہیں کرتی۔
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+ur: یہ ایپ Claude کے اندر سے کھولی گئی ہے، اس لیے Windows اسے آپ کی فائلوں کا ایک مختلف منظر دکھاتا ہے۔
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+ur: یہ ایپ Claude کے اندر سے کھولی گئی ہے، اس لیے Windows اسے آپ کی فائلوں کا ایک مختلف منظر دکھاتا ہے۔ اسے صحیح طرح دوبارہ کھولیں۔
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+ur: یہ ایپ Claude کے اندر سے کھولی گئی ہے، اس لیے Windows اسے آپ کی فائلوں کا ایک مختلف منظر دکھاتا ہے۔ اسے اسٹارٹ مینیو یا اس کے شارٹ کٹ سے دوبارہ کھولیں، پھر پروفائل دوبارہ شامل کریں۔
+
+en: This backup is protected with a password.
+ur: یہ بیک اپ پاس ورڈ سے محفوظ ہے۔
+
+en: This backup is protected with a password. Enter its password to open it.
+ur: یہ بیک اپ پاس ورڈ سے محفوظ ہے۔ اسے کھولنے کے لیے اس کا پاس ورڈ درج کریں۔
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+ur: یہ بیک اپ پاس ورڈ کے تحفظ کی ایسی قسم استعمال کرتا ہے جسے یہ ورژن نہیں جانتا۔ اسے کھولنے کے لیے ایپ اپ ڈیٹ کریں۔
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+ur: یہ بیک اپ ایپ کے نئے ورژن سے بنایا گیا تھا۔ اس بیک اپ کو کھولنے کے لیے ایپ اپ ڈیٹ کریں۔
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+ur: یہ بیک اپ اس PC پر اس ایپ نے نہیں بنایا۔ یہ ترتیبات آپ کے PC پر پروگرام چلاتی ہیں، اس لیے ان میں سے کوئی بھی بحال نہیں ہوتی جب تک آپ اس پر نشان نہ لگائیں۔
+
+en: This check could not run: {0}
+ur: یہ چیک نہیں چل سکا: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+ur: اس سے {0} ہمیشہ کے لیے حذف ہو جاتا ہے۔ اسے واپس نہیں کیا جا سکتا۔
+
+en: This drive has little free space left.
+ur: اس ڈرائیو پر بہت کم خالی جگہ باقی ہے۔
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+ur: یہ ڈرائیو FAT32 استعمال کرتی ہے، جس میں 4 GB سے بڑی فائل نہیں رکھی جا سکتی۔
+
+en: This file is not a backup made by this app, or it is damaged.
+ur: یہ فائل اس ایپ کا بنایا ہوا بیک اپ نہیں ہے، یا یہ خراب ہے۔
+
+en: This file is not a backup made by this app.
+ur: یہ فائل اس ایپ کا بنایا ہوا بیک اپ نہیں ہے۔
+
+en: This file is not a password-protected backup, or its start is damaged.
+ur: یہ فائل پاس ورڈ سے محفوظ بیک اپ نہیں ہے، یا اس کا ابتدائی حصہ خراب ہے۔
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+ur: یہ فولڈر اسی ڈرائیو پر ہے جس پر Claude کا ڈیٹا ہے۔ اگر وہ ڈرائیو خراب ہو جائے تو بیک اپ بھی اس کے ساتھ ضائع ہو جائے گا۔
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+ur: یہ فولڈر کلاؤڈ سے سنک ہوتا ہے، یعنی OneDrive، Dropbox یا Google Drive سے۔ بیک اپ بھی وہاں اپ لوڈ ہو جائے گا؛ اگر یہ بات اہم ہے تو پاس ورڈ استعمال کریں۔
+
+en: This item is on another drive than the app's data folder: {0}
+ur: یہ آئٹم ایپ کے ڈیٹا فولڈر سے مختلف ڈرائیو پر ہے: {0}
+
+en: This password doesn't open the backup.
+ur: یہ پاس ورڈ بیک اپ نہیں کھولتا۔
+
+en: This profile has no Claude Code folder.
+ur: اس پروفائل کا کوئی Claude Code فولڈر نہیں ہے۔
+
+en: This profile has no Claude desktop folder.
+ur: اس پروفائل کا کوئی Claude ڈیسک ٹاپ فولڈر نہیں ہے۔
+
+en: This profile name cannot be used. Choose another one.
+ur: یہ پروفائل نام استعمال نہیں کیا جا سکتا۔ کوئی دوسرا نام منتخب کریں۔
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+ur: اس پروفائل نے {0} کے طور پر سائن ان کیا ہے، جسے ایک اور پروفائل پہلے سے استعمال کر رہا ہے، اس لیے دونوں ایک جیسی چیٹس دکھائیں گے۔ Claude میں سائن آؤٹ کریں، پھر دوسرے اکاؤنٹ سے سائن ان کریں۔
+
+en: This restore has finished. Undo it from the list of finished restores.
+ur: یہ بحالی مکمل ہو چکی ہے۔ اسے مکمل شدہ بحالیوں کی فہرست سے واپس کریں۔
+
+en: This restore has not finished. Finish or undo it first.
+ur: یہ بحالی مکمل نہیں ہوئی۔ پہلے اسے مکمل کریں یا واپس کریں۔
+
+en: This session is open in Claude Code right now. Close it there first.
+ur: یہ سیشن ابھی Claude Code میں کھلا ہے۔ پہلے اسے وہاں بند کریں۔
+
+en: Tick at least one part to delete.
+ur: حذف کرنے کے لیے کم از کم ایک حصے پر نشان لگائیں۔
+
+en: Title
+ur: عنوان
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+ur: {0} کے شارٹ کٹس شامل کرنے کے لیے اس کے کارڈ پر "شارٹ کٹس دوبارہ بنائیں" استعمال کریں۔
+
+en: Transcript
+ur: گفتگو کا ریکارڈ
+
+en: Transcript missing
+ur: گفتگو کا ریکارڈ موجود نہیں
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+ur: بیک اپ کے دو پروفائلز {0} میں جائیں گے۔ ان میں سے ایک کے لیے کوئی دوسری منزل منتخب کریں۔
+
+en: Type
+ur: قسم
+
+en: Type a full folder path, for example D:\Claude Backups.
+ur: مثلاً <ltr>D:\Claude Backups</ltr> کی طرح، فولڈر کا مکمل پاتھ ٹائپ کریں۔
+
+en: Type a name for the new profile.
+ur: نئے پروفائل کا نام ٹائپ کریں۔
+
+en: Type a number of days from 1 to 3650.
+ur: 1 سے 3650 تک دنوں کی تعداد ٹائپ کریں۔
+
+en: Type the password again
+ur: پاس ورڈ دوبارہ ٹائپ کریں
+
+en: Type {0} to confirm:
+ur: تصدیق کے لیے {0} ٹائپ کریں:
+
+en: Type {0} to delete them for good.
+ur: انہیں ہمیشہ کے لیے حذف کرنے کے لیے {0} ٹائپ کریں۔
+
+en: Undid the restore into {0}.
+ur: {0} میں بحالی واپس کر دی گئی۔
+
+en: Undo
+ur: واپس کریں
+
+en: Undo completes it, so everything is as it was before the restore.
+ur: "بحالی واپس کریں" اسے مکمل کرتا ہے، تاکہ ہر چیز ویسی ہو جائے جیسی بحالی سے پہلے تھی۔
+
+en: Undo history
+ur: واپسی کی سرگزشت
+
+en: Undo history (Claude Code's file history)
+ur: واپسی کی سرگزشت (Claude Code کی فائل سرگزشت)
+
+en: Undo history (Claude Code's file history) · {0}
+ur: واپسی کی سرگزشت (Claude Code کی فائل سرگزشت) · {0}
+
+en: Undo history of the last days.
+ur: پچھلے دنوں کی واپسی کی سرگزشت۔
+
+en: Undo restore
+ur: بحالی واپس کریں
+
+en: Undo the restore
+ur: بحالی واپس کریں
+
+en: Undo the restore that made {0}
+ur: وہ بحالی واپس کریں جس نے {0} بنایا
+
+en: Undo: {0}
+ur: واپس کریں: {0}
+
+en: Undoing
+ur: واپس کیا جا رہا ہے
+
+en: Undoing the restore
+ur: بحالی واپس کی جا رہی ہے
+
+en: Undoing the restore into {0}
+ur: {0} میں بحالی واپس کی جا رہی ہے
+
+en: Undone restore into {0}
+ur: {0} میں واپس کی گئی بحالی
+
+en: Unknown profiles
+ur: نامعلوم پروفائلز
+
+en: Unpack
+ur: ان پیک کریں
+
+en: Unpack a file from another PC
+ur: دوسرے PC کی فائل ان پیک کریں
+
+en: Unpack the file, choose where your project folders are, then sign in.
+ur: فائل ان پیک کریں، منتخب کریں کہ آپ کے پروجیکٹ فولڈرز کہاں ہیں، پھر سائن ان کریں۔
+
+en: Unpacking the backup
+ur: بیک اپ ان پیک کیا جا رہا ہے
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+ur: اس پروفائل میں نہ بھیجے گئے پیغامات اور Code یا Cowork کے جاری کام رک جائیں گے۔
+
+en: Use a password for backups (recommended)
+ur: بیک اپس کے لیے پاس ورڈ استعمال کریں (تجویز کردہ)
+
+en: Use at most 40 characters.
+ur: زیادہ سے زیادہ 40 حروف استعمال کریں۔
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+ur: صرف حروف، ہندسے، اسپیس، - اور _ استعمال کریں، اور نام کسی حرف یا ہندسے سے شروع کریں۔
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+ur: کئی Claude اکاؤنٹس ساتھ ساتھ استعمال کریں، اور اپنے سیشنز کا بیک اپ لیں اور انہیں منتقل کریں۔
+
+en: Use the one in the backup
+ur: بیک اپ والا استعمال کریں
+
+en: Wait until the running task finishes, then change the language.
+ur: جاری کام ختم ہونے تک انتظار کریں، پھر زبان تبدیل کریں۔
+
+en: Waiting for sign-in…
+ur: سائن ان کا انتظار ہے…
+
+en: Was:
+ur: پہلے:
+
+en: Welcome
+ur: خوش آمدید
+
+en: Welcome to Profile Manager for Claude
+ur: Profile Manager for Claude میں خوش آمدید
+
+en: What Claude uses on this PC
+ur: Claude اس PC پر کیا استعمال کرتا ہے
+
+en: What doesn't move
+ur: کیا منتقل نہیں ہوتا
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+ur: بیک اپ میں کیا شامل ہوتا ہے، سائز کے ساتھ۔ کیشے، پروگرام اور Cowork کی ورچوئل مشین کبھی شامل نہیں ہوتے: Claude انہیں دوبارہ ڈاؤن لوڈ کر لیتا ہے۔
+
+en: What moves
+ur: کیا منتقل ہوتا ہے
+
+en: What to keep
+ur: کیا رکھنا ہے
+
+en: What's inside
+ur: اس میں کیا ہے
+
+en: Where Claude keeps each profile
+ur: Claude ہر پروفائل کہاں رکھتا ہے
+
+en: Where is {0} on this PC?
+ur: اس PC پر {0} کہاں ہے؟
+
+en: Where it goes
+ur: کہاں جاتا ہے
+
+en: Where it is
+ur: کہاں ہے
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+ur: Windows اس نام کا پروفائل Claude کے اپنے پیکج فولڈر کے اندر رکھتا ہے۔ کوئی دوسرا نام منتخب کریں۔
+
+en: Windows keeps this profile inside Claude's package folder
+ur: Windows یہ پروفائل Claude کے پیکج فولڈر کے اندر رکھتا ہے
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+ur: Windows {0} کو Claude کے پیکج فولڈر کے اندر رکھتا ہے: Claude ان انسٹال کرنے سے یہ حذف ہو جاتا ہے۔ ابھی اس کا بیک اپ لیں؛ اسے باہر منتقل کرنے کی سہولت بعد کے ورژن میں آئے گی۔
+
+en: YOUR CALL
+ur: آپ کا فیصلہ
+
+en: You decide: each says what you keep and what you lose.
+ur: فیصلہ آپ کا ہے: ہر ایک بتاتا ہے کہ آپ کے پاس کیا رہے گا اور آپ کیا کھو دیں گے۔
+
+en: You have one profile. Add another to use a second Claude account side by side.
+ur: آپ کا ایک پروفائل ہے۔ دوسرا Claude اکاؤنٹ ساتھ ساتھ استعمال کرنے کے لیے ایک اور پروفائل شامل کریں۔
+
+en: You keep
+ur: آپ کے پاس رہے گا
+
+en: You lose
+ur: آپ کھو دیں گے
+
+en: Your Code sessions and their history
+ur: آپ کے Code سیشنز اور ان کی سرگزشت
+
+en: Your call
+ur: آپ کا فیصلہ
+
+en: Your chats, sessions, settings and sign-in.
+ur: آپ کی چیٹس، سیشنز، ترتیبات اور سائن ان۔
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+ur: آپ کی تنظیم طے کرتی ہے کہ Claude Code سیشنز کتنی دیر رکھتا ہے ({0} دن)۔ یہ ایپ اسے تبدیل نہیں کر سکتی۔
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+ur: آپ کی تنظیم طے کرتی ہے کہ Claude Code سیشنز کتنی دیر رکھتا ہے۔ یہ ایپ اسے تبدیل نہیں کر سکتی۔
+
+en: Your profiles are ready.
+ur: آپ کے پروفائلز تیار ہیں۔
+
+en: Your profiles as they are now.
+ur: آپ کے پروفائلز اپنی موجودہ حالت میں۔
+
+en: Your project folders: copy them yourself
+ur: آپ کے پروجیکٹ فولڈرز: انہیں خود کاپی کریں
+
+en: Your sessions, settings, skills and sign-in.
+ur: آپ کے سیشنز، ترتیبات، اسکلز اور سائن ان۔
+
+en: Your sign-in: you sign in again on the new PC
+ur: آپ کا سائن ان: آپ نئے PC پر دوبارہ سائن ان کریں گے
+
+en: a file that is never cleaned
+ur: ایسی فائل جو کبھی صاف نہیں کی جاتی
+
+en: a name Windows cannot use
+ur: ایسا نام جو Windows استعمال نہیں کر سکتا
+
+en: a shortcut that is not ours
+ur: ایسا شارٹ کٹ جو ہمارا نہیں
+
+en: a top-level folder
+ur: اوپری سطح کا فولڈر
+
+en: an existing transcript is never overwritten
+ur: موجودہ گفتگو کا ریکارڈ کبھی اوور رائٹ نہیں کیا جاتا
+
+en: app data skipped
+ur: ایپ ڈیٹا چھوڑ دیا گیا
+
+en: app temp
+ur: ایپ کی عارضی فائلیں
+
+en: browser storage
+ur: براؤزر اسٹوریج
+
+en: build or tool settings in the Cowork folder
+ur: Cowork فولڈر میں بلڈ یا ٹول کی ترتیبات
+
+en: cache
+ur: کیشے
+
+en: caches and logs
+ur: کیشے اور لاگز
+
+en: credential helper
+ur: اسناد کا مددگار
+
+en: days
+ur: دن
+
+en: empty path
+ur: خالی پاتھ
+
+en: environment variables
+ur: ماحولیاتی متغیرات
+
+en: file of a kind that may run programs, in the Cowork folder
+ur: Cowork فولڈر میں ایسی قسم کی فائل جو پروگرام چلا سکتی ہے
+
+en: file suggestion
+ur: فائل کی تجویز
+
+en: files in the Cowork folder are only added, never replaced
+ur: Cowork فولڈر میں فائلیں صرف شامل کی جاتی ہیں، کبھی بدلی نہیں جاتیں
+
+en: folder trust
+ur: فولڈر پر اعتماد
+
+en: global state copies
+ur: عمومی حالت کی کاپیاں
+
+en: hidden or settings file in the Cowork folder
+ur: Cowork فولڈر میں چھپی ہوئی یا ترتیبات کی فائل
+
+en: hook
+ur: ہک
+
+en: hook file
+ur: ہک فائل
+
+en: identity
+ur: شناخت
+
+en: installer
+ur: انسٹالر
+
+en: invalid path
+ur: غلط پاتھ
+
+en: just now
+ur: ابھی ابھی
+
+en: locks
+ur: لاک فائلیں
+
+en: measuring…
+ur: ناپا جا رہا ہے…
+
+en: missing
+ur: موجود نہیں
+
+en: no backup yet
+ur: ابھی تک کوئی بیک اپ نہیں
+
+en: none running
+ur: کوئی نہیں چل رہا
+
+en: not a file the app may write
+ur: ایسی فائل نہیں جس میں ایپ لکھ سکے
+
+en: not a new profile's folder
+ur: نئے پروفائل کا فولڈر نہیں
+
+en: not a place a restore writes to
+ur: ایسی جگہ نہیں جہاں بحالی لکھتی ہے
+
+en: not a registered cleanup item
+ur: صفائی کا رجسٹرڈ آئٹم نہیں
+
+en: not in the allow-list
+ur: اجازت کی فہرست میں نہیں
+
+en: not one of the chosen sessions
+ur: منتخب کردہ سیشنز میں سے نہیں
+
+en: not part of an extra profile
+ur: کسی اضافی پروفائل کا حصہ نہیں
+
+en: not the app's install folder
+ur: ایپ کا انسٹال فولڈر نہیں
+
+en: on this PC
+ur: اس PC پر
+
+en: path contains ..
+ur: پاتھ میں <ltr>..</ltr> شامل ہے
+
+en: permission mode
+ur: اجازت کا موڈ
+
+en: permission rule
+ur: اجازت کا قاعدہ
+
+en: plugin
+ur: پلگ ان
+
+en: plugin file
+ur: پلگ ان فائل
+
+en: program files of Windows apps
+ur: Windows ایپس کی پروگرام فائلیں
+
+en: programs and VM
+ur: پروگرام اور ورچوئل مشین
+
+en: reached through a link
+ur: لنک کے ذریعے پہنچا گیا
+
+en: refused
+ur: مسترد
+
+en: scheduled task
+ur: شیڈول شدہ ٹاسک
+
+en: scheduled tasks
+ur: شیڈول شدہ ٹاسکس
+
+en: settings file that cannot be checked
+ur: ترتیبات کی ایسی فائل جو چیک نہیں ہو سکتی
+
+en: sign-in
+ur: سائن ان
+
+en: sign-in data is never cleaned
+ur: سائن ان کا ڈیٹا کبھی صاف نہیں کیا جاتا
+
+en: skill, agent or command that runs programs
+ur: اسکل، ایجنٹ یا کمانڈ جو پروگرام چلاتی ہے
+
+en: skill, agent or command with settings beyond name and description
+ur: اسکل، ایجنٹ یا کمانڈ جس میں نام اور تفصیل کے علاوہ بھی ترتیبات ہیں
+
+en: status line
+ur: اسٹیٹس لائن
+
+en: text in an encoding that was not checked
+ur: ایسی انکوڈنگ میں متن جو چیک نہیں کی گئی
+
+en: the Cowork folder has no place on this PC
+ur: اس PC پر Cowork فولڈر کی کوئی جگہ نہیں
+
+en: the main profile
+ur: مرکزی پروفائل
+
+en: the main profile is never deleted
+ur: مرکزی پروفائل کبھی حذف نہیں کیا جاتا
+
+en: the main profile's folder is never moved
+ur: مرکزی پروفائل کا فولڈر کبھی منتقل نہیں کیا جاتا
+
+en: the session "{0}"
+ur: سیشن "{0}"
+
+en: too big to read its projects map
+ur: اتنی بڑی کہ اس کے پروجیکٹس کا نقشہ پڑھا نہیں جا سکتا
+
+en: two files of the backup go to the same place
+ur: بیک اپ کی دو فائلیں ایک ہی جگہ جاتی ہیں
+
+en: undo history (not ticked)
+ur: واپسی کی سرگزشت (منتخب نہیں)
+
+en: unknown intent
+ur: نامعلوم مقصد
+
+en: up to {0}
+ur: زیادہ سے زیادہ {0}
+
+en: use this folder
+ur: یہ فولڈر استعمال کریں
+
+en: version unknown
+ur: ورژن نامعلوم
+
+en: yesterday
+ur: گزشتہ کل
+
+en: {0} GB
+ur: {0} GB
+
+en: {0} GB free on {1}
+ur: {1} پر {0} GB خالی
+
+en: {0} KB
+ur: {0} KB
+
+en: {0} MB
+ur: {0} MB
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+ur: {0} پہلے سے موجود ہے اور یہ بحال شدہ فائل نہیں ہے، اس لیے بحالی وہیں رک گئی۔
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+ur: {0} پڑھا نہیں جا سکتا۔ ڈرائیو منسلک کریں، یا کوئی دوسرا فولڈر منتخب کریں۔
+
+en: {0} cannot be read. Is the drive connected?
+ur: {0} کو پڑھا نہیں جا سکتا۔ کیا ڈرائیو منسلک ہے؟
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+ur: {0} کو پروجیکٹ فولڈر کے طور پر استعمال نہیں کیا جا سکتا۔ اس PC کی کسی ڈرائیو پر فولڈر منتخب کریں۔
+
+en: {0} could not be removed: {1}
+ur: {0} ہٹایا نہیں جا سکا: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+ur: {0} حذف شدہ آئٹمز واپسی کے لیے رکھے گئے ہیں۔ یہ ہمیشہ کے لیے حذف ہو جائیں گے اور انہیں واپس نہیں لایا جا سکے گا۔ جاری رکھنے کے لیے {0} ٹائپ کریں۔
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+ur: بیک اپ میں خراب فائلوں کی تعداد {0} ہے، اس لیے کچھ بھی بحال نہیں کیا گیا۔
+
+en: {0} free on {1}
+ur: {1} پر {0} خالی
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+ur: {0} کی بحالی جاری ہے۔ بحالی مکمل ہونے تک انتظار کریں، پھر اسے دوبارہ کھولیں۔
+
+en: {0} is damaged: {1}
+ur: {0} خراب ہے: {1}
+
+en: {0} is missing, so the restore cannot go on.
+ur: {0} موجود نہیں، اس لیے بحالی جاری نہیں رہ سکتی۔
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+ur: {0} ایپ کے ڈیٹا فولڈر سے مختلف ڈرائیو پر ہے، اس لیے اسے قرنطینہ میں نہیں بھیجا جا سکتا۔ مزید کچھ تبدیل نہیں کیا گیا۔
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+ur: {0} ایپ کے ڈیٹا فولڈر سے مختلف ڈرائیو پر ہے، اس لیے اسے قرنطینہ میں نہیں بھیجا جا سکتا۔ کچھ بھی تبدیل نہیں کیا گیا۔
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+ur: {0} ایپ کے ڈیٹا سے مختلف ڈرائیو پر ہے، اس لیے اسے واپسی کے لیے نہیں رکھا جا سکتا۔ وہ سیشن جیسا تھا ویسا ہی چھوڑ دیا گیا۔
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+ur: {0} کھلا ہے۔ اس کے Cowork سیشنز اور ترتیبات شامل کرنے کے لیے اسے بند کریں۔
+
+en: {0} restored
+ur: {0} بحال شدہ
+
+en: {0} running
+ur: {0} چل رہے ہیں
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+ur: {0} سیشنز اس مدت سے پرانے ہیں جتنی دیر Claude سیشنز رکھتا ہے، اس لیے Claude بحالی کے کچھ ہی دیر بعد انہیں حذف کر دے گا۔
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+ur: {1} کے {0} سیشنز مرکزی Claude Code فولڈر میں محفوظ ہوئے (Claude کی اپ ڈیٹ ایسا کر سکتی ہے)، اس لیے پروفائل انہیں نہیں کھول سکتا۔ "ٹھیک کریں" انہیں پروفائل کے اپنے فولڈر میں کاپی کرتا ہے اور اصل سیشنز برقرار رکھتا ہے۔
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+ur: Claude اگلے 7 دن کے اندر {1} کے {0} سیشنز حذف کر دے گا۔ "زیادہ دیر رکھیں" ان پروفائلز کے لیے وہ مدت بڑھا دیتا ہے جتنی دیر Claude سیشنز رکھتا ہے۔
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+ur: {0} سیشنز یا فائلیں اس PC پر بھی ہیں اور بیک اپ میں بھی، مگر ان کا مواد مختلف ہے۔
+
+en: {0} sessions will be deleted within 7 days: back them up.
+ur: {0} سیشنز 7 دنوں کے اندر حذف ہو جائیں گے: ان کا بیک اپ لیں۔
+
+en: {0} skipped.
+ur: {0} چھوڑ دیے گئے۔
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+ur: {0} پر FAT32 ہے، جس میں 4 GB سے بڑی فائل نہیں رکھی جا سکتی، اور یہ بیک اپ {1} تک کی ایک ہی فائل ہے۔ NTFS یا exFAT میں فارمیٹ شدہ ڈرائیو منتخب کریں۔
+
+en: {0} was deleted.
+ur: {0} حذف کر دیا گیا۔
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+ur: {0} قرنطینہ میں منتقل کر دیا گیا۔ آپ 7 دن تک "تعارف" میں اسے واپس کر سکتے ہیں۔
+
+en: {0} · {1}
+ur: {0} · {1}
+
+en: {0} · {1} · {2}
+ur: {0} · {1} · {2}
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+ur: {0} · {1}۔ اس کی کمانڈ (ایپ چلانے کا عرفی نام) بند ہے، اس لیے پروفائلز اسے نہیں کھول سکتے۔ اسے ترتیبات > ایپس > اعلیٰ درجے کی ایپ ترتیبات > ایپ چلانے کے عرفی نام میں آن کریں۔
+
+en: {0} → a new profile, {1}
+ur: {0} ← نیا پروفائل، {1}
+
+en: {0} → added to {1}
+ur: {0} ← {1} میں شامل
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+ur: {0} ← {1} کی جگہ لیتا ہے ({1} کا خودکار بیک اپ 7 دن رکھا جاتا ہے)
+
+en: {0}/s
+ur: {0}/s
+
+en: {0}: {1}
+ur: {0}: {1}
+
+en: {0}: {1} sessions in {2} projects
+ur: {0}: {2} پروجیکٹس میں {1} سیشنز
+
+en: {0}: {1}.
+ur: {0}: {1}۔
+
+en: ✓ {0} selected
+ur: ✓ {0} منتخب
+
+# plural (one: About {0} minute left)
+en: About {0} minutes left
+ur: تقریباً {0} منٹ باقی | تقریباً {0} منٹ باقی
+
+# plural (one: Claude deletes this in {0} day)
+en: Claude deletes this in {0} days
+ur: Claude اسے {0} دن میں حذف کر دے گا | Claude اسے {0} دن میں حذف کر دے گا
+
+# plural (one: Found {0} profile.)
+en: Found {0} profiles.
+ur: {0} پروفائل ملا۔ | {0} پروفائلز ملے۔
+
+# plural (one: {0} day ago)
+en: {0} days ago
+ur: {0} دن پہلے | {0} دن پہلے
+
+# plural (one: {0} file)
+en: {0} files
+ur: {0} فائل | {0} فائلیں
+
+# plural (one: {0} file changed since the restore goes to the quarantine too.)
+en: {0} files changed since the restore go to the quarantine too.
+ur: بحالی کے بعد تبدیل ہونے والی {0} فائل بھی قرنطینہ میں جاتی ہے۔ | بحالی کے بعد تبدیل ہونے والی {0} فائلیں بھی قرنطینہ میں جاتی ہیں۔
+
+# plural (one: {0} file changed since then. Undo moves it to the quarantine with the rest.)
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+ur: اس کے بعد سے {0} فائل تبدیل ہوئی۔ "واپس کریں" اسے باقی کے ساتھ قرنطینہ میں منتقل کر دیتا ہے۔ | اس کے بعد سے {0} فائلیں تبدیل ہوئیں۔ "واپس کریں" انہیں باقی کے ساتھ قرنطینہ میں منتقل کر دیتا ہے۔
+
+# plural (one: {0} folder is left over from a deleted profile.)
+en: {0} folders are left over from deleted profiles.
+ur: {0} فولڈر ایک حذف شدہ پروفائل سے بچا ہوا ہے۔ | {0} فولڈرز حذف شدہ پروفائلز سے بچے ہوئے ہیں۔
+
+# plural (one: {0} hour ago)
+en: {0} hours ago
+ur: {0} گھنٹہ پہلے | {0} گھنٹے پہلے
+
+# plural (one: {0} minute ago)
+en: {0} minutes ago
+ur: {0} منٹ پہلے | {0} منٹ پہلے
+
+# plural (one: {0} session)
+en: {0} sessions
+ur: {0} سیشن | {0} سیشنز
+
+# plural (one: {0} thing needs attention.)
+en: {0} things need attention.
+ur: {0} چیز پر توجہ درکار ہے۔ | {0} چیزوں پر توجہ درکار ہے۔
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+ur: ایک بحالی مکمل نہیں ہوئی۔ ایپ کھولیں، اسے مکمل کریں یا واپس کریں، پھر ان انسٹال کریں۔
+
+en: A task is running. Wait until it finishes, then uninstall.
+ur: ایک کام چل رہا ہے۔ اس کے ختم ہونے تک انتظار کریں، پھر ان انسٹال کریں۔
+
+en: Activity history
+ur: سرگرمی کی سرگزشت
+
+en: Brought back: {0}
+ur: واپس لایا گیا: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+ur: چیٹ کی گفتگو آن لائن آپ کے Claude اکاؤنٹ میں رکھی جاتی ہے، اس PC پر نہیں۔ یہ ہر اس پروفائل میں نظر آتی ہے جو اس اکاؤنٹ میں سائن ان ہے۔ کاپی رکھنے کے لیے Claude کا آفیشل ایکسپورٹ استعمال کریں۔
+
+en: Check for updates
+ur: اپ ڈیٹس چیک کریں
+
+en: Check for updates once a day
+ur: دن میں ایک بار اپ ڈیٹس چیک کریں
+
+en: Checking for updates…
+ur: اپ ڈیٹس چیک کی جا رہی ہیں…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+ur: Cowork کی ورچوئل مشین کا انتظام Claude خود کرتا ہے اور اسے اس کی دوبارہ ضرورت پڑ سکتی ہے، اس لیے یہ ایپ اسے نہیں چھیڑتی۔
+
+en: Could not check for updates: {0}
+ur: اپ ڈیٹس چیک نہیں ہو سکیں: {0}
+
+en: Delete them
+ur: انہیں حذف کریں
+
+en: Delete them for good
+ur: انہیں ہمیشہ کے لیے حذف کریں
+
+en: Deleted items and automatic backups
+ur: حذف شدہ آئٹمز اور خودکار بیک اپس
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+ur: حذف شدہ پروفائلز، سیشنز اور صاف کیے گئے کچھ آئٹمز یہاں 7 دن تک رہتے ہیں، پھر وہ ہمیشہ کے لیے حذف ہو جاتے ہیں۔
+
+en: Downloading the update…
+ur: اپ ڈیٹ ڈاؤن لوڈ ہو رہی ہے…
+
+en: Downloading the update… {0}%
+ur: اپ ڈیٹ ڈاؤن لوڈ ہو رہی ہے… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+ur: ہر پروفائل ایک الگ Claude ہے جس کا اپنا سائن ان ہے۔ اس اکاؤنٹ سے ایک بار سائن ان کریں جو اس پروفائل میں استعمال ہونا چاہیے؛ اس کے بعد یہ سائن ان رہتا ہے۔
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+ur: GNU General Public License v3 کے تحت (صرف ورژن 3) مفت اور اوپن سورس، اضافی شرائط کے ساتھ (دفعہ 7)۔ نام "Claude"، Anthropic کا ٹریڈ مارک ہے۔
+
+en: GitHub did not say which release is the latest.
+ur: GitHub نے یہ نہیں بتایا کہ تازہ ترین ریلیز کون سی ہے۔
+
+en: Install on this PC
+ur: اس PC پر انسٹال کریں
+
+en: Installed for your user in {0}.
+ur: آپ کے صارف اکاؤنٹ کے لیے {0} میں انسٹال ہے۔
+
+en: Installed in {0}.
+ur: ایپ کو {0} میں انسٹال کر دیا گیا۔
+
+en: Installing is for Windows only.
+ur: انسٹال کرنا صرف Windows کے لیے ہے۔
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+ur: اس صورت میں کوئی بھی وہ بیک اپ نہیں کھول سکے گا، یہ ایپ بھی نہیں۔ نیا بیک اپ بنائیں اور اس کا پاس ورڈ کسی محفوظ جگہ رکھیں۔
+
+en: Nothing has happened yet.
+ur: ابھی تک کچھ نہیں ہوا۔
+
+en: Nothing is kept for undo.
+ur: واپسی کے لیے کچھ نہیں رکھا گیا۔
+
+en: Open the log folder
+ur: لاگ فولڈر کھولیں
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+ur: Profile Manager for Claude ابھی بھی کھلا ہے۔ اسے بند کریں، پھر دوبارہ ان انسٹال کریں۔
+
+en: Profile Manager for Claude was removed.
+ur: Profile Manager for Claude ہٹا دیا گیا۔
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+ur: کیا Profile Manager for Claude کو اس PC سے ہٹا دیں؟ آپ کے پروفائلز اور Claude کا ڈیٹا برقرار رہیں گے۔
+
+en: Remove them
+ur: انہیں ہٹا دیں
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+ur: ایپ {0} سے چل رہی ہے۔ اسے انسٹال کریں، تاکہ اگر آپ ڈاؤن لوڈ کی گئی فائل منتقل یا حذف کر دیں تب بھی شارٹ کٹس کام کرتے رہیں۔
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+ur: ایپ نے {0} کے حذف شدہ آئٹمز (واپسی کے لیے) اور {1} کے خودکار بیک اپس رکھے ہوئے ہیں۔ کیا انہیں رکھیں، یا ہمیشہ کے لیے حذف کر دیں؟
+
+en: The download does not match its SHA-256, so it was deleted.
+ur: ڈاؤن لوڈ اپنے SHA-256 سے میل نہیں کھاتا، اس لیے اسے حذف کر دیا گیا۔
+
+en: The download is larger than 200 MB.
+ur: ڈاؤن لوڈ 200 MB سے بڑا ہے۔
+
+en: The download is not on GitHub.
+ur: ڈاؤن لوڈ GitHub پر نہیں ہے۔
+
+en: The download is smaller than 1 MB.
+ur: ڈاؤن لوڈ 1 MB سے چھوٹا ہے۔
+
+en: The download of version {0} has an unexpected size, so it is not used.
+ur: ورژن {0} کے ڈاؤن لوڈ کا سائز غیر متوقع ہے، اس لیے اسے استعمال نہیں کیا جاتا۔
+
+en: The download of version {0} is not on GitHub, so it is not used.
+ur: ورژن {0} کا ڈاؤن لوڈ GitHub پر نہیں ہے، اس لیے اسے استعمال نہیں کیا جاتا۔
+
+en: The downloaded file is not version {0}, so it was deleted.
+ur: ڈاؤن لوڈ کی گئی فائل ورژن {0} نہیں ہے، اس لیے اسے حذف کر دیا گیا۔
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+ur: پروفائلز کے شارٹ کٹس ("Claude <نام>") اس ایپ کے ذریعے Claude کھولتے ہیں، اس لیے اس کے بغیر یہ کام کرنا بند کر دیں گے۔ کیا انہیں بھی ہٹا دیں؟
+
+en: The update could not be downloaded.
+ur: اپ ڈیٹ ڈاؤن لوڈ نہیں ہو سکی۔
+
+en: The update could not be downloaded: {0}
+ur: اپ ڈیٹ ڈاؤن لوڈ نہیں ہو سکی: {0}
+
+en: The update could not be installed: {0}
+ur: اپ ڈیٹ انسٹال نہیں ہو سکی: {0}
+
+en: The update feed must be an https address or a file on this PC.
+ur: ضروری ہے کہ اپ ڈیٹ فیڈ کوئی https پتہ ہو یا اس PC پر موجود کوئی فائل۔
+
+en: The update installs when the running task or restore has finished. Try again then.
+ur: اپ ڈیٹ جاری کام یا بحالی مکمل ہونے کے بعد انسٹال ہوتی ہے۔ اس وقت دوبارہ کوشش کریں۔
+
+en: This copy was built on this PC, so it does not update itself.
+ur: یہ کاپی اسی PC پر بنائی گئی تھی، اس لیے یہ خود کو اپ ڈیٹ نہیں کرتی۔
+
+en: Type the number shown.
+ur: دکھایا گیا نمبر ٹائپ کریں۔
+
+en: Uninstall
+ur: ان انسٹال کریں
+
+en: Uninstall Profile Manager for Claude
+ur: Profile Manager for Claude ان انسٹال کریں
+
+en: Uninstall…
+ur: ان انسٹال کریں…
+
+en: Unofficial – not made by Anthropic.
+ur: غیر سرکاری – اسے Anthropic نے نہیں بنایا۔
+
+en: Update now
+ur: ابھی اپ ڈیٹ کریں
+
+en: Updated to version {0}.
+ur: ایپ کو ورژن {0} پر اپ ڈیٹ کر دیا گیا۔
+
+en: Updates
+ur: اپ ڈیٹس
+
+en: Version {0}
+ur: ورژن {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+ur: ورژن {0} میں SHA-256 والی لائن نہیں ہے، اس لیے اسے استعمال نہیں کیا جاتا۔
+
+en: Version {0} is available.
+ur: ورژن {0} دستیاب ہے۔
+
+en: What if I forget a backup's password?
+ur: اگر میں کسی بیک اپ کا پاس ورڈ بھول جاؤں تو کیا ہوگا؟
+
+en: Where are my Chat conversations?
+ur: میری چیٹ کی گفتگو کہاں ہے؟
+
+en: Why can't the Cowork VM be deleted here?
+ur: Cowork ورچوئل مشین یہاں حذف کیوں نہیں کی جا سکتی؟
+
+en: Why do all profiles share one taskbar icon?
+ur: تمام پروفائلز کا ٹاسک بار آئیکن ایک ہی کیوں ہوتا ہے؟
+
+en: Why must I sign in again in a new profile?
+ur: نئے پروفائل میں مجھے دوبارہ سائن ان کیوں کرنا پڑتا ہے؟
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+ur: Windows ایک ہی پروگرام کی ونڈوز کو ایک گروپ میں رکھتا ہے۔ ہر پروفائل ایک ہی Claude چلاتا ہے، اس لیے سب پروفائلز اس کا ایک ہی ٹاسک بار بٹن استعمال کرتے ہیں۔
+
+en: You have the latest version.
+ur: آپ کے پاس تازہ ترین ورژن ہے۔
+
+en: Your profiles and Claude's data are still there.
+ur: آپ کے پروفائلز اور Claude کا ڈیٹا اب بھی موجود ہیں۔
+
+en: {0}  ·  {1}
+ur: {0}  ·  {1}
+
+# plural (one: 1 item is deleted for good and cannot be brought back. Type 1 to confirm.)
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+ur: ایک آئٹم ہمیشہ کے لیے حذف ہو جائے گا اور اسے واپس نہیں لایا جا سکے گا۔ تصدیق کے لیے 1 ٹائپ کریں۔ | {0} آئٹمز ہمیشہ کے لیے حذف ہو جائیں گے اور انہیں واپس نہیں لایا جا سکے گا۔ تصدیق کے لیے {0} ٹائپ کریں۔
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+ur: ایسا بیک اپ جس میں سائن ان بھی ہوتا ہے، اس لیے اس PC پر بحالی کے بعد دوبارہ سائن ان نہیں کرنا پڑتا۔ اس کے لیے پاس ورڈ ضروری ہے، اور یہ صرف اسی PC پر کام کرتا ہے۔
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+ur: پاس ورڈ بیک اپ فائل کو محفوظ رکھتا ہے۔ پاس ورڈ کے بغیر کوئی بھی اسے نہیں کھول سکتا، یہ ایپ بھی نہیں۔
+
+en: About
+ur: تعارف
+
+en: BACKUP
+ur: بیک اپ
+
+en: Back up before big changes
+ur: بڑی تبدیلیوں سے پہلے بیک اپ لیں
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+ur: کوئی پروفائل حذف کرنے یا نئے PC پر منتقل ہونے سے پہلے "بیک اپ اور منتقلی" ٹیب پر بیک اپ بنائیں۔ اسے Windows ڈرائیو کے علاوہ کسی دوسری ڈرائیو پر رکھیں۔
+
+en: Can I undo a delete or a clean up?
+ur: کیا حذف کرنے یا صفائی کا عمل واپس کیا جا سکتا ہے؟
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+ur: Claude کچھ عرصے بعد پرانے مقامی سیشنز حذف کر دیتا ہے۔ "سیشنز" ٹیب ان سیشنز پر نشان لگاتا ہے جنہیں Claude جلد حذف کر دے گا، تاکہ آپ پہلے ان کا بیک اپ لے سکیں۔
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+ur: Claude کیشے، لاگز اور پرانے ورژن رکھتا ہے۔ "صفائی" ٹیب انہیں ناپتا ہے، اور صرف انہی چیزوں کی جگہ خالی کرتا ہے جن پر آپ نشان لگائیں۔
+
+en: Click a question to see the answer.
+ur: جواب دیکھنے کے لیے کسی سوال پر کلک کریں۔
+
+en: Close Claude before you change a profile
+ur: پروفائل تبدیل کرنے سے پہلے Claude بند کریں
+
+en: Could not open the user guide: {0}
+ur: صارف گائیڈ نہیں کھل سکی: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+ur: حذف شدہ پروفائلز اور سیشنز 7 دن تک "واپسی کے لیے رکھے گئے حذف شدہ آئٹمز" میں رہتے ہیں، تاکہ انہیں واپس لایا جا سکے۔
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+ur: حذف شدہ پروفائلز اور سیشنز، اور صاف کیے گئے کچھ آئٹمز، 7 دن تک "تعارف" میں موجود "واپسی کے لیے رکھے گئے حذف شدہ آئٹمز" میں رہتے ہیں، جہاں "واپس کریں" انہیں واپس لے آتا ہے۔ کیشے، لاگز اور عارضی فائلیں فوراً حذف کر دی جاتی ہیں۔
+
+en: Does the app read my chats or send my data anywhere?
+ur: کیا ایپ میری چیٹس پڑھتی ہے یا میرا ڈیٹا کہیں بھیجتی ہے؟
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+ur: ہر پروفائل کے لیے ڈیسک ٹاپ اور اسٹارٹ مینیو میں ایک شارٹ کٹ ہوتا ہے جس کا نام "Claude <نام>" ہوتا ہے۔ Claude کو کسی اور طریقے سے کھولنے پر مرکزی پروفائل کھلتا ہے۔
+
+en: Free space in Clean up
+ur: "صفائی" میں جگہ خالی کریں
+
+en: Frequently asked questions
+ur: اکثر پوچھے جانے والے سوالات
+
+
+en: How Profile Manager for Claude keeps you safe
+ur: Profile Manager for Claude آپ کو کیسے محفوظ رکھتا ہے
+
+en: How do I add a profile?
+ur: میں پروفائل کیسے شامل کروں؟
+
+en: How do I continue a session?
+ur: میں کسی سیشن کو کیسے جاری رکھوں؟
+
+en: How do I find a session?
+ur: میں کوئی سیشن کیسے تلاش کروں؟
+
+en: How do I move my profiles to a new PC?
+ur: میں اپنے پروفائلز نئے PC پر کیسے منتقل کروں؟
+
+en: How do I remove the app?
+ur: میں ایپ کو کیسے ہٹاؤں؟
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+ur: اگر آپ نے اسے انسٹال کیا ہے تو "تعارف" میں "ان انسٹال کریں…" استعمال کریں، یا Windows کی ترتیبات > ایپس میں جائیں۔ اگر انسٹال نہیں کیا تو ڈاؤن لوڈ کی گئی فائل حذف کر دیں۔ دونوں صورتوں میں آپ کے پروفائلز اور Claude کا ڈیٹا برقرار رہتے ہیں۔
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+ur: <ltr>%LOCALAPPDATA%\ClaudeProfileManager</ltr> میں: ایپ کی ترتیبات، پروفائلز کی فہرست، سرگرمی کی سرگزشت اور واپسی کے لیے رکھے گئے حذف شدہ آئٹمز۔ بیک اپس اس فولڈر میں جاتے ہیں جو آپ منتخب کریں۔
+
+en: It does not change a profile's data while its Claude is open.
+ur: جب کسی پروفائل کا Claude کھلا ہو تو ایپ اس پروفائل کا ڈیٹا تبدیل نہیں کرتی۔
+
+en: It never deletes or moves the main profile's folders.
+ur: ایپ مرکزی پروفائل کے فولڈرز کو کبھی حذف یا منتقل نہیں کرتی۔
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+ur: ایپ آپ کے سائن ان ٹوکنز یا پاس ورڈز کبھی نہیں پڑھتی۔ سائن ان کا ڈیٹا کبھی بیک اپ میں نہیں رکھا جاتا، سوائے "صرف اس PC کے لیے مکمل کاپی" کے، جس کے لیے پاس ورڈ ضروری ہے۔
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+ur: ایپ اس PC پر موجود سیشن فائلیں ان کے عنوان اور سائز دکھانے کے لیے پڑھتی ہے، اور سائن ان ٹوکنز کبھی نہیں پڑھتی۔ یہ کہیں کچھ نہیں بھیجتی: یہ صرف یہ پوچھتی ہے کہ کیا کوئی نیا ورژن موجود ہے، اور آپ یہ چیک بند کر سکتے ہیں۔
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+ur: ایپ آپ کے یا آپ کے PC کے بارے میں کچھ نہیں بھیجتی۔ یہ صرف GitHub سے پوچھتی ہے کہ کیا کوئی نیا ورژن موجود ہے، اور آپ یہ چیک "تعارف" میں بند کر سکتے ہیں۔
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+ur: اس پروفائل کے Claude میں ابھی کوئی اکاؤنٹ نہیں ہے۔ اسے اس کے شارٹ کٹ سے کھولیں اور سائن ان کریں۔
+
+en: Keep backup passwords safe
+ur: بیک اپ کے پاس ورڈ محفوظ رکھیں
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+ur: کسی پروفائل میں زیادہ تر تبدیلیاں اس وقت تک رکی رہتی ہیں جب تک اس کا Claude بند نہ ہو۔ ایپ "بند کریں" بٹن پیش کرتی ہے۔
+
+en: No questions match your search.
+ur: کوئی سوال آپ کی تلاش سے میل نہیں کھاتا۔
+
+en: Nothing changes until you confirm.
+ur: جب تک آپ تصدیق نہ کریں، کچھ بھی تبدیل نہیں ہوتا۔
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+ur: "بیک اپ اور منتقلی" ٹیب پر "دوسرے PC پر منتقل کریں" پر کلک کریں، پھر "پیک کریں" پر۔ فائل نئے PC پر کاپی کریں، وہاں Claude اور یہ ایپ انسٹال کریں، اور "ان پیک کریں" پر کلک کریں۔ پھر ہر پروفائل میں دوبارہ سائن ان کریں۔
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+ur: "پروفائلز" ٹیب پر "پروفائل شامل کریں" پر کلک کریں، اسے ایک نام دیں اور مراحل پر عمل کریں۔ پھر اس اکاؤنٹ سے سائن ان کریں جو اس پروفائل میں استعمال ہونا چاہیے۔ ایپ اس کے ڈیسک ٹاپ اور اسٹارٹ مینیو کے شارٹ کٹس بنا دیتی ہے۔
+
+en: Open each profile from its shortcut
+ur: ہر پروفائل کو اس کے شارٹ کٹ سے کھولیں
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+ur: "سیشنز" ٹیب کھولیں اور "عنوان اور فولڈر میں تلاش" باکس میں سیشن کے عنوان یا فولڈر کے نام کا کچھ حصہ ٹائپ کریں۔ اس کے ساتھ والی فہرستوں سے صرف ایک پروفائل، ایک پروجیکٹ یا ایک قسم کے سیشنز دکھائے جا سکتے ہیں۔
+
+en: Read the user guide
+ur: صارف گائیڈ پڑھیں
+
+en: SAFETY
+ur: حفاظت
+
+en: SPACE
+ur: جگہ
+
+en: Save sessions before Claude deletes them
+ur: Claude کے حذف کرنے سے پہلے سیشنز محفوظ کر لیں
+
+en: Search the questions
+ur: سوالات میں تلاش کریں
+
+en: Search the questions, for example "backup"
+ur: سوالات میں تلاش کریں، مثلاً "بیک اپ"
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+ur: اسے "سیشنز" ٹیب پر منتخب کریں، پھر Code ٹیب کے سیشن کے لیے "Claude میں کھولیں" پر کلک کریں، یا "ٹرمینل میں جاری رکھیں" پر۔
+
+en: Simple habits that keep your profiles and sessions safe.
+ur: آسان عادتیں جو آپ کے پروفائلز اور سیشنز کو محفوظ رکھتی ہیں۔
+
+en: Tips
+ur: تجاویز
+
+en: What does "Full copy for this PC" mean?
+ur: "صرف اس PC کے لیے مکمل کاپی" کا کیا مطلب ہے؟
+
+en: Where does the app keep its own files?
+ur: ایپ اپنی فائلیں کہاں رکھتی ہے؟
+
+en: Why does a profile say "Not signed in"?
+ur: کسی پروفائل پر "سائن ان نہیں" کیوں لکھا ہوتا ہے؟
+
+en: Tips & FAQ
+ur: تجاویز اور عام سوالات
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+ur: آئٹم قرنطینہ میں منتقل ہوگا۔ آپ 7 دن کے اندر تعارف کے ٹیب سے اسے واپس لا سکتے ہیں۔
+
+en: Close Claude and the Claude Code sessions of {0} first.
+ur: پہلے Claude اور {0} کے Claude Code سیشن بند کریں۔
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+ur: واپس کرنے پر نیا پروفائل ہٹ جائے گا اور اس کے فولڈر 7 دن تک قرنطینہ میں رہیں گے۔
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+ur: واپس کرنے پر موجودہ پروفائل کے فولڈر قرنطینہ میں جائیں گے اور خودکار بیک اپ بحال ہوگا۔
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+ur: واپس کرنے پر بحال شدہ باقی فائلیں ({0}) قرنطینہ میں جائیں گی، تبدیل شدہ فائلیں ({1}) واپس آئیں گی اور متعلقہ ترتیبات کی تبدیلیاں واپس ہوں گی۔
+
+en: Last checked: {0}
+ur: آخری جانچ: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+ur: GitHub Releases سے آنے والی Windows اپ ڈیٹس کا SHA256 اور ورژن نمبر جانچا جاتا ہے۔
+
+en: Made by Philip Droubi
+ur: تیار کنندہ: Philip Droubi
+
+en: Portfolio
+ur: پورٹ فولیو
+
+en: Philip Droubi | Software Engineer
+ur: Philip Droubi | سافٹ ویئر انجینئر
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+ur: سافٹ ویئر انجینئر۔ LinkedIn پر Philip Droubi سے رابطہ کریں۔
+
+en: Open chat folder
+ur: چیٹ کا فولڈر کھولیں

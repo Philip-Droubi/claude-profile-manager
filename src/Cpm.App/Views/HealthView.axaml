@@ -1,0 +1,94 @@
+<!--
+  Profile Manager for Claude - Copyright (C) 2026 Philip Droubi - https://github.com/Philip-Droubi
+  Free software under the GNU GPL v3 with additional terms (section 7): see LICENSE and NOTICE.
+
+  Health: the Claude install and layout cards, the checks (OK, or Needs attention with a Fix button), the data map and
+  Copy report.
+-->
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Cpm.App.ViewModels"
+             xmlns:l="using:Cpm.App.Localization"
+             x:Class="Cpm.App.Views.HealthView"
+             x:DataType="vm:HealthViewModel">
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Spacing="12">
+
+      <WrapPanel Orientation="Horizontal">
+        <Button Classes="primary" Content="{l:T 'Check again'}" Command="{Binding CheckAgainCommand}" Margin="0,0,8,6"
+                AutomationProperties.Name="{l:T 'Check again'}"/>
+        <Button Content="{l:T 'Copy report'}" Command="{Binding CopyReportCommand}" Margin="0,0,8,6"
+                AutomationProperties.Name="{l:T 'Copy report'}"/>
+        <TextBlock Classes="muted" Text="{Binding StatusText}" VerticalAlignment="Center" TextWrapping="Wrap" MaxWidth="520" Margin="4,0,0,6"/>
+      </WrapPanel>
+
+      <Grid ColumnDefinitions="*,12,*">
+        <Border Classes="card" Padding="16,12">
+          <StackPanel Spacing="4">
+            <TextBlock Classes="h2" Text="{Binding InstallTitle}" TextWrapping="Wrap"/>
+            <TextBlock Classes="body2" Text="{Binding InstallText}" TextWrapping="Wrap"/>
+          </StackPanel>
+        </Border>
+        <Border Grid.Column="2" Classes="card" Padding="16,12">
+          <StackPanel Spacing="4">
+            <TextBlock Classes="h2" Text="{l:T 'How Claude keeps its files'}" TextWrapping="Wrap"/>
+            <TextBlock Classes="body2" Text="{Binding LayoutText}" TextWrapping="Wrap"/>
+          </StackPanel>
+        </Border>
+      </Grid>
+
+      <Border Classes="card" Padding="14,12">
+        <StackPanel Spacing="8">
+          <TextBlock Classes="h2" Text="{Binding SummaryText}" TextWrapping="Wrap"/>
+          <ItemsControl ItemsSource="{Binding Rows}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:HealthRowViewModel">
+                <Border BorderBrush="{DynamicResource T_E2E8F0}" BorderThickness="0,0,0,1" Padding="2,8">
+                  <Grid ColumnDefinitions="Auto,*,Auto">
+                    <Border Classes="pill" Classes.safe="{Binding IsOk}" Classes.call="{Binding IsAttention}" Classes.problem="{Binding IsProblem}"
+                            Classes.shown="{Binding IsInfo}" VerticalAlignment="Top" Margin="0,2,10,0">
+                      <TextBlock Text="{Binding StatusText}"/>
+                    </Border>
+                    <StackPanel Grid.Column="1" Spacing="2">
+                      <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                      <TextBlock Classes="muted" Text="{Binding Detail}" TextWrapping="Wrap"/>
+                    </StackPanel>
+                    <Button Grid.Column="2" Content="{Binding FixText}" Command="{Binding FixCommand}" IsVisible="{Binding HasFix}"
+                            VerticalAlignment="Top" Margin="10,0,0,0" AutomationProperties.Name="{Binding FixName}"/>
+                  </Grid>
+                </Border>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </StackPanel>
+      </Border>
+
+      <Border Classes="card" Padding="14,12">
+        <StackPanel Spacing="6">
+          <TextBlock Classes="h2" Text="{l:T 'Where Claude keeps each profile'}" TextWrapping="Wrap"/>
+          <TextBlock Classes="muted" Text="{l:T 'Measuring…'}" IsVisible="{Binding IsMapLoading}"/>
+          <Grid ColumnDefinitions="140,150,*,90,Auto" Margin="0,4,0,2">
+            <TextBlock Classes="muted" Text="{l:T 'Profile'}" FontWeight="SemiBold"/>
+            <TextBlock Grid.Column="1" Classes="muted" Text="{l:T 'Part'}" FontWeight="SemiBold"/>
+            <TextBlock Grid.Column="2" Classes="muted" Text="{l:T 'Path'}" FontWeight="SemiBold"/>
+            <TextBlock Grid.Column="3" Classes="muted" Text="{l:T 'Size'}" FontWeight="SemiBold" HorizontalAlignment="Right"/>
+          </Grid>
+          <ItemsControl ItemsSource="{Binding DataMap}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:DataMapRowViewModel">
+                <Grid ColumnDefinitions="140,150,*,90,Auto" Margin="0,3">
+                  <TextBlock Text="{Binding Profile}" TextWrapping="Wrap" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                  <TextBlock Grid.Column="1" Text="{Binding Part}" TextWrapping="Wrap" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                  <TextBlock Grid.Column="2" Classes="muted" Text="{Binding PathText}" TextWrapping="Wrap" VerticalAlignment="Center"/>
+                  <TextBlock Grid.Column="3" Text="{Binding SizeText}" HorizontalAlignment="Right" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                  <Button Grid.Column="4" Content="{l:T 'Open'}" Command="{Binding OpenCommand}" Padding="10,3" Margin="10,0,0,0"
+                          AutomationProperties.Name="{Binding OpenName}"/>
+                </Grid>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

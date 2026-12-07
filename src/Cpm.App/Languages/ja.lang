@@ -1,0 +1,2985 @@
+# Profile Manager for Claude - Japanese. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "ja:" line under it is its translation. "=" keeps the English.
+@name = 日本語
+@rtl = no
+@font = Segoe UI, Yu Gothic UI
+
+en: (untitled)
+ja: (無題)
+
+en: 0 KB
+ja: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+ja: Windows ドライブ以外のドライブなら、Windows の再インストールが必要になってもバックアップは安全です。
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+ja: セッション {0} のファイルをバックアップできなかったため、そのままにしました。
+
+en: A full copy holds your sign-in, so it needs a password.
+ja: 完全なコピーにはサインイン情報が含まれるため、パスワードが必要です。
+
+en: A later restore into {0} must be undone first.
+ja: 先に、{0} へのより新しい復元を元に戻す必要があります。
+
+en: A profile with this name already exists.
+ja: この名前のプロファイルは既に存在します。
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+ja: バックアップの展開中に、この名前のプロファイルが作成されました。何も変更されませんでした。
+
+en: A restore did not finish
+ja: 復元が完了しませんでした
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+ja: {0} への復元が完了していません。ファイルを再び変更できるようになった時点で、アプリが復元の完了または元に戻す操作を提案します。現在できない理由は上部のバーに表示されています。
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ja: {0} への復元が完了しませんでした: 実行中にアプリが閉じられたか、PC の電源が切れました。
+
+en: A restore into {0} has not finished. Finish or undo it first.
+ja: {0} への復元が完了していません。先に完了するか、元に戻してください。
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+ja: コピーするセッションが Claude Code で開かれています。閉じてから、もう一度お試しください。
+
+en: About {0} h {1} min left
+ja: 残り約 {0} 時間 {1} 分
+
+en: About {0} in {1}.
+ja: {1} で約 {0} です。
+
+en: About {0} with everything ticked.
+ja: すべてにチェックを入れた場合、約 {0} です。
+
+en: Activity log
+ja: アクティビティ ログ
+
+en: Add a shortcut in the Start menu
+ja: スタート メニューにショートカットを追加
+
+en: Add a shortcut on the desktop
+ja: デスクトップにショートカットを追加
+
+en: Add profile
+ja: プロファイルを追加
+
+en: Add to a profile on this PC
+ja: この PC のプロファイルに追加
+
+en: All profiles
+ja: すべてのプロファイル
+
+en: All projects
+ja: すべてのプロジェクト
+
+en: All set
+ja: 準備完了
+
+en: All types
+ja: すべての種類
+
+en: An empty Claude Code folder of a deleted profile.
+ja: 削除したプロファイルの空の Claude Code フォルダーです。
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ja: {0} への復元を元に戻す操作が完了しませんでした: 実行中にアプリが閉じられたか、PC の電源が切れました。
+
+en: An unofficial tool. It is not made by Anthropic.
+ja: 非公式のツールです。Anthropic が作成したものではありません。
+
+en: And {0} more.
+ja: ほかに {0} 件あります。
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+ja: {0} への別の復元が完了していません。先に完了するか、元に戻してください。
+
+en: Another task is running. Wait until it finishes.
+ja: 別の処理が実行中です。終わるまでお待ちください。
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+ja: このファイルを入手した人は誰でも、セッション、コード、設定内の API キーを読み取れます。
+
+en: App data
+ja: アプリ データ
+
+en: Apr
+ja: 4月
+
+en: Archived
+ja: アーカイブ済み
+
+en: As a new profile
+ja: 新しいプロファイルとして
+
+en: Aug
+ja: 8月
+
+en: Automatic
+ja: 自動
+
+en: Automatic backup of {0}
+ja: {0} の自動バックアップ
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+ja: 過去 7 日間の自動バックアップ (復元を元に戻すときに必要です)。
+
+en: Back
+ja: 戻る
+
+en: Back up
+ja: バックアップ
+
+en: Back up all
+ja: すべてバックアップ
+
+en: Back up first
+ja: 先にバックアップ
+
+en: Back up now
+ja: 今すぐバックアップ
+
+en: Back up now keeps your sessions and settings safe in a single file.
+ja: 「今すぐバックアップ」で、セッションと設定を 1 つのファイルに安全に保存できます。
+
+en: Back up this session
+ja: このセッションをバックアップ
+
+en: Back up without them
+ja: それらを除いてバックアップ
+
+en: Back up {0}
+ja: {0} をバックアップ
+
+en: Back up {0} into {1}?
+ja: {0} を {1} にバックアップしますか?
+
+en: Backed up first, then kept 7 days for undo
+ja: 先にバックアップしてから、元に戻せるよう 7 日間保持
+
+en: Backed up to {0}
+ja: {0} にバックアップしました
+
+en: Backed up {0}: {1}
+ja: {0} をバックアップしました: {1}
+
+en: Backing up
+ja: バックアップ中
+
+en: Backing up {0}
+ja: {0} をバックアップ中
+
+en: Backing up {0}…
+ja: {0} をバックアップ中…
+
+en: Backup & move
+ja: バックアップと移行
+
+en: Backup folder
+ja: バックアップ フォルダー
+
+en: Backup folders made by the old instructions
+ja: 古い手順で作成されたバックアップ フォルダー
+
+en: Backup made and checked.
+ja: バックアップを作成し、確認しました。
+
+en: Backup made: {0}
+ja: バックアップを作成しました: {0}
+
+en: Backup restored: {0}
+ja: バックアップを復元しました: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+ja: アプリがセーフ モードのとき、または Claude 内から起動されたときは、バックアップと復元はオフになります。理由は上部のバーに表示されています。
+
+en: Backups in the backup folder
+ja: バックアップ フォルダー内のバックアップ
+
+en: Bring in
+ja: 取り込む
+
+en: Bring in your profiles
+ja: プロファイルの取り込み
+
+en: Bring in {0}
+ja: {0} を取り込む
+
+en: Bring your project folders, or choose where they are when you unpack.
+ja: プロジェクト フォルダーを持っていくか、展開するときにその場所を選択してください。
+
+en: CLAUDE USES
+ja: Claude の使用量
+
+en: CLAUDE_CONFIG_DIR for your user
+ja: ユーザーの CLAUDE_CONFIG_DIR
+
+en: Caches
+ja: キャッシュ
+
+en: Cancel
+ja: キャンセル
+
+en: Cancel stops the restore and puts everything back as it was.
+ja: 「キャンセル」を押すと復元が停止し、すべてが元の状態に戻ります。
+
+en: Cancel the backup
+ja: バックアップをキャンセル
+
+en: Cancel the restore
+ja: 復元をキャンセル
+
+en: Cancel the running task
+ja: 実行中の処理をキャンセル
+
+en: Cannot be read now
+ja: 現在読み取れません
+
+en: Change colour
+ja: 色の変更
+
+en: Change colour…
+ja: 色の変更…
+
+en: Change the backup folder
+ja: バックアップ フォルダーを変更
+
+en: Changed the colour of {0}.
+ja: {0} の色を変更しました。
+
+en: Change…
+ja: 変更…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+ja: チャットの会話は、この PC ではなく、オンラインの Claude アカウントに保存されています。コピーを保存するには、Claude の公式エクスポートを使用してください。
+
+en: Check
+ja: 確認
+
+en: Check again
+ja: 再確認
+
+en: Check backup
+ja: バックアップを確認
+
+en: Check {0}
+ja: {0} を確認
+
+en: Checked
+ja: 確認済み
+
+en: Checked again: every file is as it was written.
+ja: 再確認しました: すべてのファイルが書き込まれたときのままです。
+
+en: Checked {0}: every file is as it was written.
+ja: {0} を確認しました: すべてのファイルが書き込まれたときのままです。
+
+en: Checking
+ja: 確認中
+
+en: Checking the backup
+ja: バックアップを確認中
+
+en: Checking {0}
+ja: {0} を確認中
+
+en: Checking…
+ja: 確認中…
+
+en: Choose a backup
+ja: バックアップを選択
+
+en: Choose a backup file
+ja: バックアップ ファイルを選択
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+ja: プロファイルのアバターとショートカット アイコンの色を選択してください。
+
+en: Choose a file…
+ja: ファイルを選択…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+ja: ドライブ文字で指定するフォルダー (例: D:\Claude Backups) か、ネットワーク共有 (\\server\share) 上のフォルダーを選択してください。
+
+en: Choose a row to see what you keep, what you lose and where it is.
+ja: 行を選ぶと、残るもの、失われるもの、場所が表示されます。
+
+en: Choose at least one profile to restore.
+ja: 復元するプロファイルを 1 つ以上選んでください。
+
+en: Choose the backup folder
+ja: バックアップ フォルダーを選択
+
+en: Choose the backup to restore. Nothing changes until the last step.
+ja: 復元するバックアップを選んでください。最後のステップまで何も変更されません。
+
+en: Choose the folder for {0}
+ja: {0} のフォルダーを選択
+
+en: Choose…
+ja: 選択…
+
+en: Chosen backup
+ja: 選択したバックアップ
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+ja: Claude ({0}) が開いていて、このセッションを使用しています。「Claude で開く」を使うか、先に Claude を閉じてください。
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+ja: バックアップ中に Claude ({0}) が開かれたため、そのアプリ データは除外されました。Claude Code のセッションはバックアップに含まれています。残りも含めるには、Claude を閉じた状態でもう一度バックアップしてください。
+
+en: Claude Code
+ja: =
+
+en: Claude Code data
+ja: Claude Code のデータ
+
+en: Claude Code data: found
+ja: Claude Code のデータ: 見つかりました
+
+en: Claude Code data: missing
+ja: Claude Code のデータ: 見つかりません
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+ja: ターミナルの Claude Code は、このプロファイルの Claude とは別のアカウントでサインインしています。
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+ja: ターミナルの Claude Code には、一度だけ専用のサインインが必要です。このプロファイルと同じアカウント ({0}) でサインインしてください。
+
+en: Claude Code is running in {0}. Close it first.
+ja: {0} で Claude Code が実行中です。先に閉じてください。
+
+en: Claude Code running
+ja: Claude Code 実行中
+
+en: Claude Code session (terminal)
+ja: Claude Code のセッション (ターミナル)
+
+en: Claude Code sessions and settings
+ja: Claude Code のセッションと設定
+
+en: Claude Code settings file
+ja: Claude Code の設定ファイル
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+ja: Claude Code の設定、CLAUDE.md、スキル、エージェント、コマンド
+
+en: Claude Code's MCP logs
+ja: Claude Code の MCP ログ
+
+en: Claude Code's temporary files
+ja: Claude Code の一時ファイル
+
+en: Claude Desktop
+ja: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+ja: Claude Desktop がインストールされていません。claude.ai/download または Microsoft Store から入手して一度開き、「再確認」を押してください。
+
+en: Claude Desktop isn't installed for this Windows account.
+ja: この Windows アカウントには Claude Desktop がインストールされていません。
+
+en: Claude app data (Code tab, Cowork, settings)
+ja: Claude のアプリ データ (Code タブ、Cowork、設定)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+ja: ここから Claude を開けませんでした。代わりにプロファイルのショートカットを使ってください。
+
+en: Claude could not be opened: {0}
+ja: Claude を開けませんでした: {0}
+
+en: Claude data
+ja: Claude のデータ
+
+en: Claude data: found
+ja: Claude のデータ: 見つかりました
+
+en: Claude data: missing
+ja: Claude のデータ: 見つかりません
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+ja: Claude は、30 日間アクティビティのない Code セッションを削除します。プロファイルごとに、より長く保持できます (今後のバージョンで利用可能):
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+ja: この PC には Claude がインストールされていません。Claude をインストールしてから、もう一度お試しください。
+
+en: Claude is not installed.
+ja: Claude がインストールされていません。
+
+en: Claude itself and this app: install them there
+ja: Claude 本体とこのアプリ: 新しい PC にインストールしてください
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+ja: これは Claude が管理しています。どちらの方法で解放しても、ほかのものも削除されます。「Settings > This computer > System > Storage」では、選択した非アクティブなチャットと Cowork タスクが削除されます。「Help > Troubleshooting > Delete Cowork Data and Restart」では、ローカルの Cowork セッション、タスク、メモリがすべて削除されます。ローカルの Cowork 履歴はこのコンピューターにしか存在しないため、先にバックアップしてください。
+
+en: Claude moved its main folder to a place this app does not know yet.
+ja: Claude がメイン フォルダーを、このアプリがまだ認識していない場所に移動しました。
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+ja: ここでは、Claude はサードパーティによる展開として実行されています。このアプリは読み取りのみを行います。
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+ja: Claude は、ブラウザーからのサインインを既に開いている Claude ウィンドウに送ります。サインインが新しいプロファイルに届くよう、先に次のものを閉じてください:
+
+en: Claude shows these sessions only to {0}.
+ja: Claude は、これらのセッションを {0} にのみ表示します。
+
+en: Claude updates
+ja: Claude の更新
+
+en: Claude uses this name itself. Choose another one.
+ja: この名前は Claude 自体が使用しています。別の名前を選んでください。
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+ja: バックアップ中に Claude が開かれたため、このセッションの記録はバックアップに含まれていません。Claude を閉じて、もう一度バックアップしてください。
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+ja: Claude が {0} から {1} に更新されました。更新によって、Claude がデータを保存する場所が変わることがあります。「修正」を押すと、プロファイルを再検出し、このバージョンを記録します。
+
+en: Claude {0}, as at the last check.
+ja: Claude {0} (前回の確認時と同じ)。
+
+en: Claude's caches
+ja: Claude のキャッシュ
+
+en: Claude's files in the Windows temporary folder
+ja: Windows の一時フォルダー内の Claude のファイル
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+ja: デスクトップ上の Claude-*-OldBackup-* フォルダー。その中に、削除したプロファイルの唯一のコピーがある可能性があります。
+
+en: Clean
+ja: クリーンアップ
+
+en: Clean selected
+ja: 選択項目をクリーンアップ
+
+en: Clean selected ({0})
+ja: 選択項目をクリーンアップ ({0})
+
+en: Clean up
+ja: クリーンアップ
+
+en: Clean up: {0}
+ja: クリーンアップ: {0}
+
+en: Clean {0}
+ja: {0} をクリーンアップ
+
+en: Clean {0} items: {1}.
+ja: {0} 個の項目をクリーンアップします: {1}。
+
+en: Clean {0} of {1}
+ja: {1} の {0} をクリーンアップ
+
+en: Cleaning up
+ja: クリーンアップ中
+
+en: Cleaning…
+ja: クリーンアップ中…
+
+en: Close
+ja: 閉じる
+
+en: Close Claude
+ja: Claude を閉じる
+
+en: Close Claude ({0})
+ja: Claude ({0}) を閉じる
+
+en: Close Claude ({0}) first
+ja: 先に Claude ({0}) を閉じてください
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+ja: バックアップにすべてを含めるため、先に Claude ({0}) を閉じてください。
+
+en: Close Claude ({0}) first.
+ja: 先に Claude ({0}) を閉じてください。
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+ja: 先に Claude ({0}) を閉じてください: このセッションの記録はアプリ データ内にあります。
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+ja: アプリ データをバックアップするには Claude ({0}) を閉じるか、Claude Code のセッションだけをバックアップするよう選択してください。
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+ja: 続行するには Claude ({0}) を閉じてください。入力中の内容を保存してから、Claude > Quit Claude を選択します。Claude が閉じると自動的に続行されます。
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+ja: 続行するには Claude ({0}) を閉じてください。入力中の内容を保存してから、時計の近くにある Claude アイコンを右クリックし、Quit を選択します。Claude が閉じると自動的に続行されます。
+
+en: Close Claude and Claude Code in {0} first, then try again.
+ja: 先に {0} の Claude と Claude Code を閉じてから、もう一度お試しください。
+
+en: Close every Claude window and Claude Code session first
+ja: 先に Claude のすべてのウィンドウと Claude Code のすべてのセッションを閉じてください
+
+en: Close the Claude Code sessions of {0} first
+ja: 先に {0} の Claude Code のセッションを閉じてください
+
+en: Close {0}…
+ja: {0} を閉じる…
+
+en: Closed
+ja: 停止中
+
+en: Code tab
+ja: Code タブ
+
+en: Code tab session
+ja: Code タブのセッション
+
+en: Colour
+ja: 色
+
+en: Colour {0}
+ja: 色 {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+ja: 設定、CLAUDE.md、スキル、エージェント、コマンドをコピーします。サインイン情報、履歴、セッションがコピーされることはありません。
+
+en: Copy Claude Code settings from
+ja: Claude Code の設定のコピー元
+
+en: Copy report
+ja: レポートをコピー
+
+en: Copy the backup file to the new PC.
+ja: バックアップ ファイルを新しい PC にコピーします。
+
+en: Copy the sessions
+ja: セッションをコピー
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+ja: これらのセッションを、それぞれのプロファイル専用の Claude Code フォルダーにコピーしますか? 元のファイルはそのまま残ります。
+
+en: Could not be read.
+ja: 読み取れませんでした。
+
+en: Could not check whether Claude ({0}) is closed
+ja: Claude ({0}) が閉じているかどうかを確認できませんでした
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+ja: Claude ({0}) が閉じているかどうかを確認できなかったため、そのアプリ データは除外されました。Claude Code のセッションはバックアップに含まれています。残りも含めるには、もう一度バックアップしてください。
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+ja: Claude ({0}) が閉じているかどうかを確認できませんでした。「再確認」を押すか、アプリ データを除いてバックアップしてください。
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+ja: Claude ({0}) が閉じているかどうかを確認できませんでした。しばらくしてから、もう一度お試しください。
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+ja: {0} が閉じているかどうかを確認できませんでした。「再確認」を押すか、アプリ データを除いてバックアップしてください。
+
+en: Could not open a terminal: {0}
+ja: ターミナルを開けませんでした: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+ja: アプリを開き直せませんでした。アプリを閉じて、スタート メニューまたはショートカットから起動してください。
+
+en: Could not start {0}
+ja: {0} を起動できませんでした
+
+en: Cowork
+ja: =
+
+en: Cowork VM
+ja: Cowork VM
+
+en: Cowork documents
+ja: Cowork のドキュメント
+
+en: Cowork files
+ja: Cowork のファイル
+
+en: Cowork files (shared by all profiles)
+ja: Cowork のファイル (すべてのプロファイルで共有)
+
+en: Cowork files · {0}
+ja: Cowork のファイル · {0}
+
+en: Cowork folder
+ja: Cowork フォルダー
+
+en: Cowork session
+ja: Cowork のセッション
+
+en: Cowork skills cache
+ja: Cowork のスキル キャッシュ
+
+en: Cowork's virtual machine
+ja: Cowork の仮想マシン
+
+en: Create
+ja: 作成
+
+en: Customize
+ja: カスタマイズ
+
+en: Customize: show what goes in, with sizes
+ja: カスタマイズ: 含める内容をサイズ付きで表示
+
+en: DARK MODE
+ja: ダーク モード
+
+en: Damaged
+ja: 破損
+
+en: Damaged files: {0}
+ja: 破損したファイル: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+ja: Claude 内で実行したプログラムのデータです。Claude をアンインストールすると、Windows によって削除されます。
+
+en: Dec
+ja: 12月
+
+en: Delete
+ja: 削除
+
+en: Delete for good
+ja: 完全に削除
+
+en: Delete {0}
+ja: {0} を削除
+
+en: Deleted
+ja: 削除されます
+
+en: Deleted for good now
+ja: 今すぐ完全に削除されます
+
+en: Deleted items kept for undo
+ja: 元に戻すために保持されている削除済みの項目
+
+en: Delete…
+ja: 削除…
+
+en: Demo mode started.
+ja: デモ モードを開始しました。
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+ja: デモ モード: 表示されているデータは架空のものです。この PC 上のものは何も読み取られず、変更もされません。
+
+en: Don't copy
+ja: コピーしない
+
+en: Don't use a password
+ja: パスワードを使用しない
+
+en: Done
+ja: 完了
+
+en: Downloads that stopped halfway.
+ja: 途中で止まったダウンロード。
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+ja: 各プロファイルは、それぞれ独自のアカウント、チャット、設定を持つ別々の Claude です。
+
+en: Each profile's name and colour
+ja: 各プロファイルの名前と色
+
+en: Enter a name.
+ja: 名前を入力してください。
+
+en: Enter the password of {0}.
+ja: {0} のパスワードを入力してください。
+
+en: Every Claude Code that works.
+ja: 動作するすべての Claude Code。
+
+en: Every extra profile has a shortcut.
+ja: 追加のプロファイルにはすべてショートカットがあります。
+
+en: Every profile you have.
+ja: すべてのプロファイル。
+
+en: Every profile's launcher works.
+ja: すべてのプロファイルのランチャーが動作しています。
+
+en: Everything looks fine.
+ja: すべて問題ないようです。
+
+en: Everything of the last days.
+ja: 選択した日数以内のすべて。
+
+en: Everything to move to another PC
+ja: 別の PC に移行するためのすべてのデータ
+
+en: Extra copies of Claude Code's settings file
+ja: Claude Code の設定ファイルの余分なコピー
+
+en: Feb
+ja: 2月
+
+en: File {0} of {1}
+ja: ファイル {0} / {1}
+
+en: Find the profiles again
+ja: プロファイルを再検出
+
+en: Finding sessions…
+ja: セッションを検索中…
+
+en: Finding…
+ja: 検索中…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+ja: 「復元を完了」を押すと、停止した箇所から復元を完了します。「復元を元に戻す」を押すと、すべてが復元前の状態に戻ります。
+
+en: Finish the restore
+ja: 復元を完了
+
+en: Finishing the restore
+ja: 復元を完了しています
+
+en: Fix
+ja: 修正
+
+en: Fixed: {0}
+ja: 修正しました: {0}
+
+en: Folder
+ja: フォルダー
+
+en: Folder missing
+ja: フォルダーが見つかりません
+
+en: Folder name: {0}
+ja: フォルダー名: {0}
+
+en: Folders on this PC
+ja: この PC のフォルダー
+
+en: For example: Work
+ja: 例: 仕事
+
+en: Force close
+ja: 強制終了
+
+en: Found
+ja: 見つかりました
+
+en: Free space on the system drive
+ja: システム ドライブの空き領域
+
+en: Free space on {0}: unknown
+ja: {0} の空き領域: 不明
+
+en: Freed or kept for undo: {0}.
+ja: 解放済み、または元に戻せるよう保持: {0}。
+
+en: Full copy for this PC only (includes sign-in)
+ja: この PC 専用の完全なコピー (サインイン情報を含む)
+
+en: Get started
+ja: 開始
+
+en: Getting ready…
+ja: 準備中…
+
+en: Half-written temporary copies and older copies.
+ja: 書き込み途中の一時コピーと古いコピー。
+
+en: Health
+ja: 状態
+
+
+en: Hidden (signed in to another account)
+ja: 非表示 (別のアカウントでサインイン中)
+
+en: Hint (optional)
+ja: ヒント (省略可)
+
+en: Hint: {0}
+ja: ヒント: {0}
+
+en: Hook
+ja: フック
+
+en: How Claude keeps its files
+ja: Claude のファイルの保存方法
+
+en: INFO
+ja: 情報
+
+en: If you forget this password, nobody can open this backup.
+ja: このパスワードを忘れると、誰もこのバックアップを開けなくなります。
+
+en: In the Code tab, type /resume to open this session.
+ja: Code タブで /resume と入力すると、このセッションを開けます。
+
+en: Install Claude, open it once, then close it.
+ja: Claude をインストールし、一度開いてから閉じます。
+
+en: Install this app.
+ja: このアプリをインストールします。
+
+en: Interrupted Claude Code downloads
+ja: 中断された Claude Code のダウンロード
+
+en: It could not be fixed.
+ja: 修正できませんでした。
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+ja: このユーザー全体に対して {0} に設定されているため、このアプリ以外から開いた Claude はそのフォルダーを使用します。このアプリで開いたプロファイルは、引き続きそれぞれ専用のフォルダーを使用します。このアプリは環境を変更しません。意図して設定したものでない場合は、設定 > システム > バージョン情報 > システムの詳細設定 > 環境変数 で削除してください。
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+ja: ファイルが配置される前に停止したため、元に戻すことしかできません。その後で、バックアップをもう一度復元してください。
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+ja: 隔離場所に移動した項目の領域は、7 日後に解放されます。「元に戻すために保持されている削除済みの項目」を使うと、今すぐ解放できます。
+
+en: Jan
+ja: 1月
+
+en: Jul
+ja: 7月
+
+en: Jun
+ja: 6月
+
+en: Keep Code sessions of {0} longer
+ja: {0} の Code セッションをより長く保持
+
+en: Keep both (recommended)
+ja: 両方を保持 (推奨)
+
+en: Keep longer
+ja: より長く保持
+
+en: Keep sessions longer (recommended)
+ja: セッションをより長く保持 (推奨)
+
+en: Keep the one on this PC
+ja: この PC のものを保持
+
+en: Keep your work safe
+ja: 作業内容を守る
+
+en: Keep {0}: {1}
+ja: {0} を保持: {1}
+
+en: Kept 7 days for undo
+ja: 元に戻せるよう 7 日間保持
+
+en: Known: {0}
+ja: 認識済み: {0}
+
+en: LAST BACKUP
+ja: 最終バックアップ
+
+en: LIGHT MODE
+ja: ライト モード
+
+en: Language
+ja: 言語
+
+en: Last activity
+ja: 最終アクティビティ
+
+en: Last backup: never
+ja: 最終バックアップ: なし
+
+en: Last backup: {0}
+ja: 最終バックアップ: {0}
+
+en: Later
+ja: 後で
+
+en: Leave them as they are
+ja: そのままにする
+
+en: Left out (caches, logs, programs, sign-in)
+ja: 除外されるもの (キャッシュ、ログ、プログラム、サインイン情報)
+
+en: Left out because they could not be read:
+ja: 読み取れなかったため除外されたもの:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+ja: サインインの秘密情報を含むため、コピーした設定から除外しました: {0}
+
+en: Leftovers of deleted profiles
+ja: 削除したプロファイルの残り
+
+en: Less than a minute left
+ja: 残り 1 分未満
+
+en: Light or dark theme
+ja: ライト テーマまたはダーク テーマ
+
+en: Little memory free
+ja: 空きメモリ不足
+
+en: Loading the backups
+ja: バックアップを読み込み中
+
+en: Logs
+ja: ログ
+
+en: Logs of MCP servers older than the days you choose.
+ja: 選択した日数より古い MCP サーバーのログ。
+
+en: Logs of a deleted profile.
+ja: 削除したプロファイルのログです。
+
+en: Logs of deleted profiles, and launchers that open nothing.
+ja: 削除したプロファイルのログと、何も開かないランチャー。
+
+en: Logs older than the days you choose.
+ja: 選択した日数より古いログ。
+
+en: Looking for Claude
+ja: Claude の検出
+
+en: MCP server
+ja: MCP サーバー
+
+en: Made by a newer version
+ja: 新しいバージョンで作成
+
+en: Made on {0} on {1}.
+ja: {1} に {0} で作成されました。
+
+en: Made the shortcuts of {0} again.
+ja: {0} のショートカットを再作成しました。
+
+en: Main
+ja: メイン
+
+en: Main profile
+ja: メイン プロファイル
+
+en: Make a backup first
+ja: 先にバックアップを作成
+
+en: Make a desktop and Start menu shortcut
+ja: デスクトップとスタート メニューにショートカットを作成
+
+en: Make a desktop and Start menu shortcut for {0}
+ja: {0} のデスクトップとスタート メニューのショートカットを作成
+
+en: Make a new desktop and Start menu shortcut
+ja: デスクトップとスタート メニューに新しいショートカットを作成
+
+en: Make the shortcuts again
+ja: ショートカットを再作成
+
+en: Make the shortcuts on the desktop and in the Start menu?
+ja: デスクトップとスタート メニューにショートカットを作成しますか?
+
+en: Make your first backup now (recommended).
+ja: 今すぐ最初のバックアップを作成してください (推奨)。
+
+en: Making the backup first… This can take a few minutes.
+ja: 先にバックアップを作成しています… 数分かかることがあります。
+
+en: Making the folders, the icon and the shortcuts…
+ja: フォルダー、アイコン、ショートカットを作成しています…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+ja: Claude のプロファイルを管理し、セッションをバックアップして別の PC に移行し、領域を解放できます。確認するまで何も変更されません。
+
+en: Mar
+ja: 3月
+
+en: Mark them as used today
+ja: 今日使用したことにする
+
+en: Markdown too big to check
+ja: 大きすぎて確認できない Markdown
+
+en: May
+ja: 5月
+
+en: Measure
+ja: 測定
+
+en: Measure sizes
+ja: サイズを測定
+
+en: Measure the size of {0}
+ja: {0} のサイズを測定
+
+en: Measured again in a moment for the new number of days.
+ja: 新しい日数で、まもなく再測定されます。
+
+en: Measured. {0} can be freed.
+ja: 測定しました。{0} を解放できます。
+
+en: Measuring sizes
+ja: サイズを測定中
+
+en: Measuring was stopped.
+ja: 測定は停止されました。
+
+en: Measuring…
+ja: 測定中…
+
+en: Microsoft Store
+ja: =
+
+en: Model
+ja: モデル
+
+en: More actions
+ja: その他の操作
+
+en: More actions for {0}
+ja: {0} のその他の操作
+
+en: Move to another PC
+ja: 別の PC に移行
+
+en: Moving Cowork sessions is not tested yet.
+ja: Cowork のセッションの移行は、まだテストされていません。
+
+en: Moving to the quarantine…
+ja: 隔離場所に移動中…
+
+en: NEEDS ATTENTION
+ja: 注意が必要
+
+en: Name
+ja: 名前
+
+en: Name of the new profile for {0}
+ja: {0} の新しいプロファイル名
+
+en: Needs attention
+ja: 注意が必要
+
+en: Never
+ja: なし
+
+en: Next
+ja: 次へ
+
+en: No backups in this folder yet.
+ja: このフォルダーにはまだバックアップがありません。
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+ja: {0} のショートカットがありません。「修正」を押すと、デスクトップとスタート メニューに作成されます。
+
+en: No sign-in seen yet. Open Claude again to try once more.
+ja: サインインがまだ確認できません。Claude をもう一度開いて、再度お試しください。
+
+en: No version to compare.
+ja: 比較するバージョンがありません。
+
+en: No: the app sees your real files.
+ja: いいえ: アプリは実際のファイルを参照しています。
+
+en: None
+ja: なし
+
+en: None within the next 7 days.
+ja: 今後 7 日以内にはありません。
+
+en: None: every profile is in its own folder.
+ja: なし: すべてのプロファイルがそれぞれのフォルダーにあります。
+
+en: None: every profile's sessions are in its own folder.
+ja: なし: すべてのプロファイルのセッションは、それぞれのフォルダーにあります。
+
+en: Not checked yet
+ja: 未確認
+
+en: Not cleaned here: shown so you know where the space goes.
+ja: ここではクリーンアップされません: 領域が何に使われているかがわかるように表示しています。
+
+en: Not fixed: {0}. {1}
+ja: 修正できませんでした: {0}。{1}
+
+en: Not found
+ja: 見つかりません
+
+en: Not set: each profile uses its own Claude Code folder.
+ja: 未設定: 各プロファイルは専用の Claude Code フォルダーを使用します。
+
+en: Not signed in
+ja: サインインしていません
+
+en: Not used on this PC yet
+ja: この PC ではまだ使用されていません
+
+en: Notes
+ja: メモ
+
+en: Notes for {0}, kept only in this app.
+ja: {0} のメモです。このアプリ内にのみ保存されます。
+
+en: Notes…
+ja: メモ…
+
+en: Nothing of these items.
+ja: これらの項目は何も残りません。
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+ja: 重要なものはありません: Claude が再作成するか、もう必要としないものです。
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+ja: なし: Claude が再作成します (一度だけ起動が少し遅くなることがあります)。
+
+en: Nov
+ja: 11月
+
+en: OK
+ja: 正常
+
+en: ONLY SHOWN
+ja: 表示のみ
+
+en: Oct
+ja: 10月
+
+en: Official export
+ja: 公式エクスポート
+
+en: Old Claude Code versions
+ja: 古い Claude Code のバージョン
+
+en: Old automatic backups
+ja: 古い自動バックアップ
+
+en: Old launcher: found
+ja: 古いランチャー: 見つかりました
+
+en: Old launchers
+ja: 古いランチャー
+
+en: Old launchers replaced by shortcuts
+ja: ショートカットに置き換えられた古いランチャー
+
+en: Old logs
+ja: 古いログ
+
+en: Old session: {0}
+ja: 古いセッション: {0}
+
+en: Old sessions
+ja: 古いセッション
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+ja: Claude の一覧にある古いセッション。先にバックアップされ、元に戻せるよう 7 日間保持されます。
+
+en: Old undo history
+ja: 元に戻す履歴 (古いもの)
+
+en: Older than
+ja: 次より古いもの
+
+en: Older than how many days, for {0}
+ja: {0}: 何日より古いものを対象にするか
+
+en: Older versions. Claude downloads a version again if it needs one.
+ja: 古いバージョン。必要な場合は、Claude がもう一度ダウンロードします。
+
+en: On the new PC
+ja: 新しい PC で
+
+en: On this PC
+ja: この PC で
+
+en: On this PC:
+ja: この PC:
+
+en: Only shown
+ja: 表示のみ
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+ja: {1} の空き領域は {0} GB しかありません。Claude の更新と Cowork VM には領域が必要です。「クリーンアップ」タブで削除できるものを確認できます。
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+ja: 空きメモリが {0} MB しかありません。バックアップに時間がかかり、ほかのプログラムも遅くなる可能性があります。それでも開始するには、もう一度「バックアップ」を押してください。
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+ja: 空きメモリが {0} MB しかありません。確認に時間がかかる可能性があります。それでも開始するには、「再確認」をもう一度押してください。
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+ja: 空きメモリが {0} MB しかありません。処理に時間がかかり、ほかのプログラムも遅くなる可能性があります。
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+ja: 空きメモリが {0} MB しかありません。処理に時間がかかり、ほかのプログラムも遅くなる可能性があります。それでも開始しますか?
+
+en: Open
+ja: 開く
+
+en: Open Claude
+ja: Claude を開く
+
+en: Open Claude as {0}
+ja: Claude を {0} として開く
+
+en: Open Claude once, then close it, so it can create its own folder.
+ja: Claude が自身のフォルダーを作成できるよう、一度 Claude を開いてから閉じてください。
+
+en: Open Claude once, then look again.
+ja: Claude を一度開いてから、もう一度確認してください。
+
+en: Open Claude {0} and sign in
+ja: Claude {0} を開いてサインイン
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+ja: セッションを表示するには、Claude {0} を開き、{1} としてサインインしてください。
+
+en: Open Claude {0} and sign in to see your sessions.
+ja: セッションを表示するには、Claude {0} を開いてサインインしてください。
+
+en: Open Claude {0} to see the restored sessions.
+ja: 復元したセッションを表示するには、Claude {0} を開いてください。
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+ja: 復元したセッションを表示するには、Claude {0} を開いてください。まだサインインしていない場合は、{1} としてサインインしてください。
+
+en: Open a terminal
+ja: ターミナルを開く
+
+en: Open a terminal as this profile
+ja: このプロファイルとしてターミナルを開く
+
+en: Open and sign in
+ja: 開いてサインイン
+
+
+en: Open in Claude
+ja: Claude で開く
+
+en: Open location
+ja: 場所を開く
+
+en: Open terminal
+ja: ターミナルを開く
+
+en: Open the backup folder
+ja: バックアップ フォルダーを開く
+
+en: Open the file with this app (Unpack).
+ja: このアプリでファイルを開きます (「展開」)。
+
+en: Open the official Claude export page
+ja: Claude の公式エクスポート ページを開く
+
+en: Open {0}
+ja: {0} を開く
+
+en: Open {0} of {1}
+ja: {1} の {0} を開く
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+ja: {0} としてターミナルを開きました。サインイン後に F5 キーを押すと、アカウントを確認できます。
+
+en: Opened inside Claude
+ja: Claude 内から起動
+
+en: Opened {0}.
+ja: {0} を開きました。
+
+en: Other
+ja: その他
+
+en: Other programs' data inside Claude
+ja: Claude 内のほかのプログラムのデータ
+
+en: PROBLEM
+ja: 問題あり
+
+en: PROFILES
+ja: プロファイル
+
+en: Pack
+ja: パッケージ化
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+ja: プロファイルをバックアップ ファイルにパッケージ化します。ファイルは持ち運ばれるため、パスワードを使用してください。
+
+en: Pack the profiles into a file
+ja: プロファイルをファイルにパッケージ化
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+ja: ここでプロファイルを 1 つのファイルにパッケージ化し、別の PC で展開します。
+
+en: Part
+ja: 項目
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+ja: バックアップのパート {0} が破損しているか変更されているため、その中のファイルは信頼できません。
+
+en: Password
+ja: パスワード
+
+en: Password hint
+ja: パスワードのヒント
+
+en: Password of the backup
+ja: バックアップのパスワード
+
+en: Path
+ja: パス
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+ja: 「サイズを測定」を押すと、Claude が使用している領域と解放できる領域が表示されます。選択して確認するまで、何もクリーンアップされません。
+
+en: Profile
+ja: プロファイル
+
+en: Profile Manager for Claude
+ja: =
+
+en: Profile name
+ja: プロファイル名
+
+en: Profile shortcuts
+ja: プロファイルのショートカット
+
+en: Profile to restore {0} into
+ja: {0} の復元先プロファイル
+
+en: Profiles
+ja: プロファイル
+
+en: Profiles inside Claude's package folder
+ja: Claude のパッケージ フォルダー内のプロファイル
+
+en: Profiles made with the old scripts
+ja: 古いスクリプトで作成したプロファイル
+
+en: Programs
+ja: プログラム
+
+en: Progress
+ja: 進行状況
+
+en: Project
+ja: プロジェクト
+
+en: Protected with a password
+ja: パスワードで保護
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+ja: これらのプロファイルで Claude がセッションを保持する期間を長くしますか? 各プロファイルの Claude と Claude Code を閉じておく必要があります。
+
+en: Refused for safety: {0} ({1})
+ja: 安全のため拒否されました: {0} ({1})
+
+en: Rename profile
+ja: プロファイル名の変更
+
+en: Renamed {0} to {1}.
+ja: {0} の名前を {1} に変更しました。
+
+en: Rename…
+ja: 名前の変更…
+
+en: Reopen correctly
+ja: 正しく開き直す
+
+en: Replace a profile on this PC
+ja: この PC のプロファイルを置き換え
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+ja: この PC のプロファイルを置き換え (そのプロファイルの自動バックアップが 7 日間保持されます)
+
+en: Replace the old launchers with the new shortcuts
+ja: 古いランチャーを新しいショートカットに置き換える
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+ja: 古いランチャーを新しいショートカットに置き換える (Windows で VBScript が削除されても動作し続けます)
+
+en: Replaced {0} with a backup
+ja: {0} をバックアップで置き換えました
+
+en: Restore
+ja: 復元
+
+en: Restore as
+ja: 復元方法
+
+en: Restore from file
+ja: ファイルから復元
+
+en: Restore {0}
+ja: {0} を復元
+
+en: Restored as the new profile {0}
+ja: 新しいプロファイル {0} として復元しました
+
+en: Restored into {0}
+ja: {0} に復元しました
+
+en: Restored profile
+ja: 復元されたプロファイル
+
+en: Restores you can undo
+ja: 元に戻せる復元
+
+en: Restoring
+ja: 復元中
+
+en: Restoring files
+ja: ファイルを復元中
+
+en: Resume in terminal
+ja: ターミナルで再開
+
+en: Resumed "{0}" in a terminal.
+ja: ターミナルで「{0}」を再開しました。
+
+en: Review
+ja: 最終確認
+
+en: Review in Clean up
+ja: クリーンアップで確認
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+ja: 選択した日数より古いセッションでの巻き戻し (編集の取り消し)。
+
+en: Running
+ja: 実行中
+
+en: SAFE
+ja: 安全
+
+en: Safe to clean
+ja: 安全にクリーンアップ可能
+
+en: Save
+ja: 保存
+
+en: Save as Markdown
+ja: Markdown として保存
+
+en: Saved the notes of {0}.
+ja: {0} のメモを保存しました。
+
+en: Saved {0}
+ja: {0} を保存しました
+
+en: Search titles and folders
+ja: タイトルとフォルダーを検索
+
+en: Select a session to see its details.
+ja: セッションを選ぶと、詳細が表示されます。
+
+en: Sep
+ja: 9月
+
+en: Sessions
+ja: セッション
+
+en: Sessions Claude will delete soon
+ja: Claude がまもなく削除するセッション
+
+en: Sessions and settings (recommended)
+ja: セッションと設定 (推奨)
+
+en: Sessions in the wrong Claude Code folder
+ja: 間違った Claude Code フォルダーにあるセッション
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+ja: セッションはそれぞれのプロジェクト フォルダーで開きます。この PC での各フォルダーの場所を選んでください。見つからないフォルダーがあると復元できません。
+
+en: Sessions that already exist
+ja: 既存のセッション
+
+en: Sessions used in the last days, and a backup of the old ones.
+ja: 選択した日数以内に使用したセッションと、古いセッションのバックアップ。
+
+en: Settings that run programs
+ja: プログラムを実行する設定
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+ja: シェルのスナップショット、送信待ちのテレメトリ、キャッシュ、終了したセッションの記録。
+
+en: Shortcuts
+ja: ショートカット
+
+en: Shortcuts and launchers
+ja: ショートカットとランチャー
+
+en: Show folder
+ja: フォルダーを表示
+
+en: Show in folder
+ja: フォルダーに表示
+
+en: Show in folder: {0}
+ja: フォルダーに表示: {0}
+
+en: Show or hide {0}
+ja: {0} を表示または非表示にする
+
+en: Show the password
+ja: パスワードを表示
+
+en: Sign in to each profile with the account it used.
+ja: 各プロファイルに、以前使っていたアカウントでサインインします。
+
+en: Signed in as {0}
+ja: {0} としてサインイン済み
+
+en: Size
+ja: サイズ
+
+en: Skipped {0}
+ja: {0} をスキップしました
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+ja: このセッションの一部のファイルを読み取れなかったため、それらはバックアップに含まれていません。しばらくしてから、もう一度お試しください。
+
+en: Something is already at the original place: {0}
+ja: 元の場所に既に何かがあります: {0}
+
+en: Sort by
+ja: 並べ替え
+
+en: Space needed: {0}
+ja: 必要な領域: {0}
+
+en: Standalone
+ja: スタンドアロン
+
+en: Start anyway
+ja: それでも開始
+
+en: Started
+ja: 開始日
+
+en: Status unknown
+ja: 状態不明
+
+en: Step 1 of 4: Name and colour
+ja: ステップ 1 / 4: 名前と色
+
+en: Step 1 of 6: What to back up
+ja: ステップ 1 / 6: バックアップする対象
+
+en: Step 2 of 4: Options
+ja: ステップ 2 / 4: オプション
+
+en: Step 2 of 6: Where to keep it
+ja: ステップ 2 / 6: 保存先
+
+en: Step 3 of 4: Creating the profile
+ja: ステップ 3 / 4: プロファイルを作成中
+
+en: Step 3 of 6: Protect it
+ja: ステップ 3 / 6: 保護
+
+en: Step 4 of 4: Sign in
+ja: ステップ 4 / 4: サインイン
+
+en: Step 4 of 6: Check
+ja: ステップ 4 / 6: 確認
+
+en: Step 5 of 6: Backing up
+ja: ステップ 5 / 6: バックアップ中
+
+en: Step 6 of 6: Done
+ja: ステップ 6 / 6: 完了
+
+en: Step {0} of {1}
+ja: ステップ {0} / {1}
+
+en: Stop
+ja: 停止
+
+en: Stop the backup
+ja: バックアップを停止
+
+en: Stopped. Nothing was deleted.
+ja: 停止しました。何も削除されていません。
+
+en: Strength: fair
+ja: 強度: 普通
+
+en: Strength: good
+ja: 強度: 良好
+
+en: Strength: strong
+ja: 強度: 強い
+
+en: Strength: weak
+ja: 強度: 弱い
+
+en: Suggested folders:
+ja: フォルダーの候補:
+
+en: Temporary files older than the days you choose.
+ja: 選択した日数より古い一時ファイル。
+
+en: Terminal (CLI)
+ja: ターミナル (CLI)
+
+en: The Claude Code version in use
+ja: 使用中の Claude Code のバージョン
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+ja: Cowork のファイル フォルダー ({0}) には Claude 自体のデータまたはバックアップ フォルダーも含まれているため、バックアップに含めることはできません。Cowork のファイルを除外するか、Claude の設定で Cowork 専用のフォルダーを指定してください。
+
+en: The app asks again at the next start.
+ja: 次回の起動時にもう一度確認します。
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+ja: Claude が実行中かどうかをアプリで判断できません。しばらくしてから、もう一度お試しください。
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+ja: {0} のアプリ データ (Code タブと Cowork のセッション、デスクトップ アプリの設定) は、このバックアップから除外されます。Claude Code のセッションと設定は含まれます。
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+ja: {0} の Claude が開いているため、そのアプリ データ (Code タブと Cowork のセッション、デスクトップ アプリの設定) は除外されます。その Claude Code のセッションと設定はバックアップに含まれます。
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+ja: {0} の Claude が開いているため、それらのアプリ データ (Code タブと Cowork のセッション、デスクトップ アプリの設定) は除外されます。それらの Claude Code のセッションと設定はバックアップに含まれます。
+
+en: The app's record of the profile
+ja: このアプリ内のプロファイルの記録
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+ja: {0} の自動バックアップがなくなったため、この復元は元に戻せなくなりました。何も変更されませんでした。
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+ja: {0} の自動バックアップが見つからないため、そのフォルダーを元に戻せません。それ以上は何も変更されませんでした。
+
+en: The backup cannot be read: {0}
+ja: バックアップを読み取れません: {0}
+
+en: The backup could not be made, so nothing was deleted.
+ja: バックアップを作成できなかったため、何も削除されていません。
+
+en: The backup could not be made.
+ja: バックアップを作成できませんでした。
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+ja: このバックアップには manifest.json がありません。破損しているか、このアプリで作成されたものではありません。
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+ja: バックアップに安全でないファイル名 ({0}) が含まれています。破損しているか、害を及ぼす目的で作成されたものなので、開きません。
+
+en: The backup holds no profile named {0}.
+ja: バックアップに {0} という名前のプロファイルはありません。
+
+en: The backup is cut short. It is damaged.
+ja: バックアップが途中で途切れています。バックアップは破損しています。
+
+en: The backup is damaged at {0}.
+ja: バックアップの {0} の箇所が破損しています。
+
+en: The backup is missing {0}.
+ja: バックアップに {0} がありません。
+
+en: The backup is too large to protect with a password.
+ja: バックアップが大きすぎるため、パスワードで保護できません。
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+ja: 先に作成したバックアップは完全ではありません: 一部のファイルを読み取れなかったか、その間に Claude が開かれました。何も削除されていません。バックアップは保持されています。
+
+en: The backup was restored.
+ja: バックアップを復元しました。
+
+en: The backup was stopped. Nothing was kept.
+ja: バックアップは停止されました。何も保持されていません。
+
+en: The backup's format version cannot be read. The backup is damaged.
+ja: バックアップの形式バージョンを読み取れません。バックアップは破損しています。
+
+en: The backup's header is damaged.
+ja: バックアップのヘッダーが破損しています。
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+ja: バックアップの manifest.json を読み取れません。バックアップは破損しています。
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+ja: バックアップの manifest.json が不完全です。バックアップは破損しています。
+
+en: The check could not be done.
+ja: 確認を実行できませんでした。
+
+en: The check was stopped.
+ja: 確認は停止されました。
+
+en: The checks could not run: {0}
+ja: チェックを実行できませんでした: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+ja: 選択したセッションが見つからなくなりました。F5 キーを押すと、現在のセッションが表示されます。
+
+en: The clean could not be done.
+ja: クリーンアップを実行できませんでした。
+
+en: The clean was stopped.
+ja: クリーンアップは停止されました。
+
+en: The copies of profiles a restore replaced, older than 7 days.
+ja: 復元によって置き換えられたプロファイルのコピーのうち、7 日より古いもの。
+
+en: The file got shorter while it was copied: {0}
+ja: コピー中にファイルが短くなりました: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+ja: {0} の空き領域を読み取れません。約 {1} の空きがあることを確認してください。
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+ja: ヒントは保護されずにバックアップ ファイルに保存されます。ヒントにパスワードを含めないでください。
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+ja: {0} のアイコンまたはショートカットを作成できませんでした: {1}
+
+en: The largest sessions
+ja: 最も大きいセッション
+
+en: The logs of the last days.
+ja: 選択した日数以内のログ。
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+ja: メイン プロファイルはここでは削除できません。最初からやり直すには、Claude の Help > Troubleshooting > Reset App Data を使ってください。
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+ja: Claude のメイン フォルダーは決して移動してはならないため、メイン プロファイルは置き換えられません。代わりに「この PC のプロファイルに追加」を選んでください。
+
+en: The main profile is never deleted.
+ja: メイン プロファイルが削除されることはありません。
+
+en: The new backup did not pass its check ({0}). It was not kept.
+ja: 新しいバックアップは確認を通過しませんでした ({0})。このバックアップは保持されませんでした。
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+ja: 新しい名前はカードとショートカットに表示されます。フォルダーの名前は変わりません。
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+ja: {0} の古いランチャー スクリプトは何も開きません。「クリーンアップ」で削除できます (「削除したプロファイルの残り」)。プロファイルのカードにある「ショートカットを再作成」で、動作するショートカットが作成されます。
+
+en: The old scripts that opened the same profiles.
+ja: 同じプロファイルを開いていた古いスクリプト。
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+ja: {0} の古いセッションは {1} にバックアップされましたが、移動されませんでした: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+ja: {0} の古いセッションはバックアップされなかったため、何も削除されませんでした: {1}
+
+en: The password has a character that cannot be used. Type it again.
+ja: パスワードに使用できない文字が含まれています。もう一度入力してください。
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+ja: このバックアップのパスワードが正しくありません。パスワードが正しいことが確かな場合は、バックアップ ファイルが破損している可能性があります。
+
+en: The password starts or ends with a space. That space is part of the password.
+ja: パスワードの先頭または末尾にスペースがあります。そのスペースもパスワードの一部です。
+
+en: The passwords don't match.
+ja: パスワードが一致しません。
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+ja: プロファイルの準備ができました。プロファイルを開き、使用するアカウントでサインインしてください。
+
+en: The profile {0} was not found on this PC.
+ja: プロファイル {0} がこの PC に見つかりませんでした。
+
+en: The profile {0} was not found. Press F5 and try again.
+ja: プロファイル {0} が見つかりませんでした。F5 キーを押して、もう一度お試しください。
+
+en: The profile's settings.json cannot be read, so it was not changed.
+ja: プロファイルの settings.json を読み取れないため、変更しませんでした。
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+ja: サイズの測定後にプロファイルが変更されたため、再測定しました: 選択内容を確認してから、クリーンアップしてください。
+
+en: The profiles could not be found. Press F5 and try again.
+ja: プロファイルを検出できませんでした。F5 キーを押して、もう一度お試しください。
+
+en: The profiles have not been found yet. Try again in a moment.
+ja: プロファイルがまだ検出されていません。しばらくしてから、もう一度お試しください。
+
+en: The report could not be copied: {0}
+ja: レポートをコピーできませんでした: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+ja: レポートをクリップボードにコピーしました。ホーム フォルダー、メール アドレス、ユーザー名は、含まれている箇所から除外されています。
+
+en: The restore cannot start:
+ja: 復元を開始できません:
+
+en: The restore could not be done. Everything was put back as it was.
+ja: 復元を実行できませんでした。すべて元の状態に戻しました。
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+ja: {0} への復元を元に戻します: 復元で追加されたものは隔離場所に移動し (7 日間保持)、置き換えられたものが元に戻ります。
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+ja: 復元は停止しましたが、{0} を元の状態に戻せませんでした: {1} 問題が解決したら、「バックアップと移行」タブで復元を元に戻してください。
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+ja: このバックアップを作成した復元は、もう元に戻せません。このバックアップは 7 日後に削除されます。
+
+en: The restore was cancelled. Nothing was changed.
+ja: 復元はキャンセルされました。何も変更されませんでした。
+
+en: The restore was stopped. Everything was put back as it was.
+ja: 復元は停止されました。すべて元の状態に戻しました。
+
+en: The restore's journal cannot be read.
+ja: 復元のジャーナルを読み取れません。
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+ja: 復元用に展開したファイルが見つからないため、続行できません。元に戻してから、もう一度復元してください。
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+ja: {0} の保存済みコピーが破損しているため、元に戻しませんでした。それ以上は何も変更されませんでした。
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+ja: {0} の保存済みコピーが破損しているため、復元を停止しました。すべてを元に戻すには、この復元を元に戻してください。
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+ja: セッション {0} は Claude Code で開かれているため、そのままにしました。
+
+en: The settings file and its newest 3 copies.
+ja: 設定ファイルと、その最新の 3 つのコピー。
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+ja: {0} のショートカットは何も開きません (このアプリが移動されました)。「修正」で再作成されます。
+
+en: The shortcuts this app made.
+ja: このアプリが作成したショートカット。
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+ja: ショートカットは、このアプリのこのコピーを開きます。このファイルを移動してもショートカットが使えるように、アプリをこの PC にインストールしてください (「バージョン情報」)。
+
+en: The sizes could not be measured.
+ja: サイズを測定できませんでした。
+
+en: The start-up clean-up could not finish: {0}
+ja: 起動時のクリーンアップを完了できませんでした: {0}
+
+en: The task was not started: little memory is free.
+ja: 処理は開始されませんでした: 空きメモリが不足しています。
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+ja: チェックを入れた項目は隔離場所に移動します。7 日間は「バージョン情報」で元に戻せます。
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+ja: 削除したプロファイル、セッション、クリーンアップした項目を元に戻す機能: これらは今すぐ完全に削除されます。
+
+en: The undo was not started.
+ja: 元に戻す操作は開始されませんでした。
+
+en: The undo was stopped.
+ja: 元に戻す操作は停止されました。
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+ja: {0} への未完了の復元は保留されています。次回の起動時にもう一度確認します。
+
+en: The unfinished restore into {0} was finished.
+ja: {0} への未完了の復元を完了しました。
+
+en: The unfinished restore into {0} was not changed.
+ja: {0} への未完了の復元は変更されていません。
+
+en: The unfinished restore into {0} was undone.
+ja: {0} への未完了の復元を元に戻しました。
+
+en: The version Claude uses now, and any version a session is pinned to.
+ja: Claude が現在使用しているバージョンと、セッションが固定されているバージョン。
+
+en: There are no profiles to bring in.
+ja: 取り込むプロファイルはありません。
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+ja: 「{0}」という名前の Claude プロファイルはありません。プロファイルを確認するには、Profile Manager for Claude を開いてください。
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+ja: {0} の空き領域が足りません。バックアップには {1} が必要ですが、空きは {2} です。
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+ja: これらのプロファイルは古いスクリプトで作成されました。取り込むと、ここに表示され、新しいショートカットで開けるようになります。何も移動または削除されません。
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+ja: このバージョンの Claude は、このアプリがまだ認識していない方法でデータを保存しています。データを保護するため、バックアップ、復元、削除はオフになっています。
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+ja: この Claude のバージョンは、このアプリがまだ認識していない方法でデータを保存しています。データを守るため、バックアップ、復元、クリーンアップ、削除は無効になっています。このアプリの更新を確認してください。
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+ja: このアプリは、この PC で Claude がファイルをどのように保存しているかを認識できないため、何も変更しません。
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+ja: このアプリは Claude 内から開かれたため、Windows はこのアプリにファイルを通常とは異なる形で見せています。
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+ja: このアプリは Claude 内から開かれたため、Windows はこのアプリにファイルを通常とは異なる形で見せています。正しく開き直してください。
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+ja: このアプリは Claude 内から開かれたため、Windows はこのアプリにファイルを通常とは異なる形で見せています。スタート メニューまたはショートカットから開き直してから、もう一度プロファイルを追加してください。
+
+en: This backup is protected with a password.
+ja: このバックアップはパスワードで保護されています。
+
+en: This backup is protected with a password. Enter its password to open it.
+ja: このバックアップはパスワードで保護されています。開くにはパスワードを入力してください。
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+ja: このバックアップは、このバージョンが認識できない種類のパスワード保護を使用しています。開くにはアプリを更新してください。
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+ja: このバックアップは新しいバージョンのアプリで作成されています。このバックアップを開くには、アプリを更新してください。
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+ja: このバックアップは、この PC 上でこのアプリによって作成されたものではありません。これらの設定は PC 上でプログラムを起動するため、チェックを入れたもの以外は復元されません。
+
+en: This check could not run: {0}
+ja: このチェックを実行できませんでした: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+ja: {0} を完全に削除します。元に戻すことはできません。
+
+en: This drive has little free space left.
+ja: このドライブは空き領域が残り少なくなっています。
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+ja: このドライブは FAT32 を使用しているため、4 GB を超えるファイルを保存できません。
+
+en: This file is not a backup made by this app, or it is damaged.
+ja: このファイルは、このアプリで作成されたバックアップではないか、破損しています。
+
+en: This file is not a backup made by this app.
+ja: このファイルは、このアプリで作成されたバックアップではありません。
+
+en: This file is not a password-protected backup, or its start is damaged.
+ja: このファイルは、パスワードで保護されたバックアップではないか、先頭部分が破損しています。
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+ja: このフォルダーは Claude のデータと同じドライブにあります。そのドライブが故障すると、バックアップも一緒に失われます。
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+ja: このフォルダーはクラウド (OneDrive、Dropbox、Google Drive) と同期されています。バックアップもそこにアップロードされます。それが問題になる場合は、パスワードを使用してください。
+
+en: This item is on another drive than the app's data folder: {0}
+ja: この項目はアプリのデータ フォルダーとは別のドライブにあります: {0}
+
+en: This password doesn't open the backup.
+ja: このパスワードではバックアップを開けません。
+
+en: This profile has no Claude Code folder.
+ja: このプロファイルには Claude Code フォルダーがありません。
+
+en: This profile has no Claude desktop folder.
+ja: このプロファイルには Claude Desktop のフォルダーがありません。
+
+en: This profile name cannot be used. Choose another one.
+ja: このプロファイル名は使用できません。別の名前を選んでください。
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+ja: このプロファイルは {0} でサインインしましたが、このアカウントは別のプロファイルで既に使われているため、両方に同じチャットが表示されてしまいます。Claude でサインアウトしてから、別のアカウントでサインインしてください。
+
+en: This restore has finished. Undo it from the list of finished restores.
+ja: この復元は完了しています。完了した復元の一覧から元に戻してください。
+
+en: This restore has not finished. Finish or undo it first.
+ja: この復元は完了していません。先に完了するか、元に戻してください。
+
+en: This session is open in Claude Code right now. Close it there first.
+ja: このセッションは現在 Claude Code で開かれています。先にそちらで閉じてください。
+
+en: Tick at least one part to delete.
+ja: 削除する項目を 1 つ以上チェックしてください。
+
+en: Title
+ja: タイトル
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+ja: {0} のショートカットを追加するには、そのカードの「ショートカットを再作成」を使ってください。
+
+en: Transcript
+ja: トランスクリプト
+
+en: Transcript missing
+ja: トランスクリプトが見つかりません
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+ja: バックアップ内の 2 つのプロファイルが {0} に復元されることになります。どちらか一方に別の復元先を選んでください。
+
+en: Type
+ja: 種類
+
+en: Type a full folder path, for example D:\Claude Backups.
+ja: フォルダーの完全なパスを入力してください (例: D:\Claude Backups)。
+
+en: Type a name for the new profile.
+ja: 新しいプロファイルの名前を入力してください。
+
+en: Type a number of days from 1 to 3650.
+ja: 1 ～ 3650 の日数を入力してください。
+
+en: Type the password again
+ja: パスワードをもう一度入力
+
+en: Type {0} to confirm:
+ja: 確認のため {0} と入力してください:
+
+en: Type {0} to delete them for good.
+ja: 完全に削除するには {0} と入力してください。
+
+en: Undid the restore into {0}.
+ja: {0} への復元を元に戻しました。
+
+en: Undo
+ja: 元に戻す
+
+en: Undo completes it, so everything is as it was before the restore.
+ja: 「復元を元に戻す」を押すとこの操作が完了し、すべてが復元前の状態に戻ります。
+
+en: Undo history
+ja: 元に戻す履歴
+
+en: Undo history (Claude Code's file history)
+ja: 元に戻す履歴 (Claude Code のファイル履歴)
+
+en: Undo history (Claude Code's file history) · {0}
+ja: 元に戻す履歴 (Claude Code のファイル履歴) · {0}
+
+en: Undo history of the last days.
+ja: 選択した日数以内の元に戻す履歴。
+
+en: Undo restore
+ja: 復元を元に戻す
+
+en: Undo the restore
+ja: 復元を元に戻す
+
+en: Undo the restore that made {0}
+ja: {0} を作成した復元を元に戻す
+
+en: Undo: {0}
+ja: 元に戻す: {0}
+
+en: Undoing
+ja: 元に戻しています
+
+en: Undoing the restore
+ja: 復元を元に戻しています
+
+en: Undoing the restore into {0}
+ja: {0} への復元を元に戻しています
+
+en: Undone restore into {0}
+ja: 元に戻した {0} への復元
+
+en: Unknown profiles
+ja: プロファイル不明
+
+en: Unpack
+ja: 展開
+
+en: Unpack a file from another PC
+ja: 別の PC のファイルを展開
+
+en: Unpack the file, choose where your project folders are, then sign in.
+ja: ファイルを展開し、プロジェクト フォルダーの場所を選んでから、サインインします。
+
+en: Unpacking the backup
+ja: バックアップを展開中
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+ja: このプロファイルの未送信のメッセージと、実行中の Code または Cowork のタスクは停止します。
+
+en: Use a password for backups (recommended)
+ja: バックアップにパスワードを使用 (推奨)
+
+en: Use at most 40 characters.
+ja: 40 文字以内にしてください。
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+ja: 文字、数字、スペース、- と _ のみを使用し、文字または数字で始めてください。
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+ja: 複数の Claude アカウントを並行して使い、セッションをバックアップして移行できます。
+
+en: Use the one in the backup
+ja: バックアップのものを使用
+
+en: Wait until the running task finishes, then change the language.
+ja: 実行中の処理が終わるまで待ってから、言語を変更してください。
+
+en: Waiting for sign-in…
+ja: サインインを待っています…
+
+en: Was:
+ja: 以前:
+
+en: Welcome
+ja: ようこそ
+
+en: Welcome to Profile Manager for Claude
+ja: Profile Manager for Claude へようこそ
+
+en: What Claude uses on this PC
+ja: この PC での Claude の使用量
+
+en: What doesn't move
+ja: 移行されないもの
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+ja: バックアップに含まれる内容とそのサイズです。キャッシュ、プログラム、Cowork の仮想マシンが含まれることはありません。Claude が再ダウンロードします。
+
+en: What moves
+ja: 移行されるもの
+
+en: What to keep
+ja: 保存する内容
+
+en: What's inside
+ja: 内容
+
+en: Where Claude keeps each profile
+ja: Claude が各プロファイルを保存する場所
+
+en: Where is {0} on this PC?
+ja: この PC で {0} はどこにありますか?
+
+en: Where it goes
+ja: 行き先
+
+en: Where it is
+ja: 場所
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+ja: この名前のプロファイルは、Windows によって Claude 自身のパッケージ フォルダー内に保存されます。別の名前を選んでください。
+
+en: Windows keeps this profile inside Claude's package folder
+ja: Windows がこのプロファイルを Claude のパッケージ フォルダー内に保存している
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+ja: Windows は {0} を Claude のパッケージ フォルダー内に保存しています。Claude をアンインストールすると削除されます。今すぐバックアップしてください。外に移動する機能は今後のバージョンで提供されます。
+
+en: YOUR CALL
+ja: ご自身で判断
+
+en: You decide: each says what you keep and what you lose.
+ja: ご自身で判断してください: それぞれに、残るものと失われるものが示されています。
+
+en: You have one profile. Add another to use a second Claude account side by side.
+ja: プロファイルは 1 つです。もう 1 つ追加すると、2 つ目の Claude アカウントを並行して使用できます。
+
+en: You keep
+ja: 残るもの
+
+en: You lose
+ja: 失われるもの
+
+en: Your Code sessions and their history
+ja: Code のセッションとその履歴
+
+en: Your call
+ja: ご自身で判断
+
+en: Your chats, sessions, settings and sign-in.
+ja: チャット、セッション、設定、サインイン情報。
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+ja: Claude Code がセッションを保持する期間は、組織によって設定されています ({0} 日)。このアプリでは変更できません。
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+ja: Claude Code がセッションを保持する期間は、組織によって設定されています。このアプリでは変更できません。
+
+en: Your profiles are ready.
+ja: プロファイルの準備ができました。
+
+en: Your profiles as they are now.
+ja: 現在の状態のプロファイル。
+
+en: Your project folders: copy them yourself
+ja: プロジェクト フォルダー: ご自身でコピーしてください
+
+en: Your sessions, settings, skills and sign-in.
+ja: セッション、設定、スキル、サインイン情報。
+
+en: Your sign-in: you sign in again on the new PC
+ja: サインイン情報: 新しい PC でもう一度サインインします
+
+en: a file that is never cleaned
+ja: クリーンアップされることのないファイル
+
+en: a name Windows cannot use
+ja: Windows で使用できない名前
+
+en: a shortcut that is not ours
+ja: このアプリのものではないショートカット
+
+en: a top-level folder
+ja: 最上位のフォルダー
+
+en: an existing transcript is never overwritten
+ja: 既存のトランスクリプトは上書きされない
+
+en: app data skipped
+ja: スキップしたアプリ データ
+
+en: app temp
+ja: アプリの一時ファイル
+
+en: browser storage
+ja: ブラウザー ストレージ
+
+en: build or tool settings in the Cowork folder
+ja: Cowork フォルダー内のビルドまたはツールの設定
+
+en: cache
+ja: キャッシュ
+
+en: caches and logs
+ja: キャッシュとログ
+
+en: credential helper
+ja: 認証情報ヘルパー
+
+en: days
+ja: 日
+
+en: empty path
+ja: 空のパス
+
+en: environment variables
+ja: 環境変数
+
+en: file of a kind that may run programs, in the Cowork folder
+ja: Cowork フォルダー内の、プログラムを実行する可能性がある種類のファイル
+
+en: file suggestion
+ja: ファイル候補
+
+en: files in the Cowork folder are only added, never replaced
+ja: Cowork フォルダー内のファイルは追加のみで、置き換えられない
+
+en: folder trust
+ja: フォルダーの信頼
+
+en: global state copies
+ja: グローバル状態のコピー
+
+en: hidden or settings file in the Cowork folder
+ja: Cowork フォルダー内の隠しファイルまたは設定ファイル
+
+en: hook
+ja: フック
+
+en: hook file
+ja: フック ファイル
+
+en: identity
+ja: 識別情報
+
+en: installer
+ja: インストーラー
+
+en: invalid path
+ja: 無効なパス
+
+en: just now
+ja: たった今
+
+en: locks
+ja: ロック ファイル
+
+en: measuring…
+ja: 測定中…
+
+en: missing
+ja: 見つかりません
+
+en: no backup yet
+ja: バックアップ未作成
+
+en: none running
+ja: 実行中なし
+
+en: not a file the app may write
+ja: アプリが書き込めるファイルではない
+
+en: not a new profile's folder
+ja: 新しいプロファイルのフォルダーではない
+
+en: not a place a restore writes to
+ja: 復元の書き込み先ではない
+
+en: not a registered cleanup item
+ja: 登録されたクリーンアップ項目ではない
+
+en: not in the allow-list
+ja: 許可リストにない
+
+en: not one of the chosen sessions
+ja: 選択したセッションではない
+
+en: not part of an extra profile
+ja: 追加プロファイルの一部ではない
+
+en: not the app's install folder
+ja: アプリのインストール フォルダーではない
+
+en: on this PC
+ja: この PC 上
+
+en: path contains ..
+ja: パスに .. が含まれている
+
+en: permission mode
+ja: 権限モード
+
+en: permission rule
+ja: 権限ルール
+
+en: plugin
+ja: プラグイン
+
+en: plugin file
+ja: プラグイン ファイル
+
+en: program files of Windows apps
+ja: Windows アプリのプログラム ファイル
+
+en: programs and VM
+ja: プログラムと VM
+
+en: reached through a link
+ja: リンク経由のパス
+
+en: refused
+ja: 拒否
+
+en: scheduled task
+ja: スケジュール済みタスク
+
+en: scheduled tasks
+ja: スケジュール済みタスク
+
+en: settings file that cannot be checked
+ja: 確認できない設定ファイル
+
+en: sign-in
+ja: サインイン情報
+
+en: sign-in data is never cleaned
+ja: サインイン データはクリーンアップされない
+
+en: skill, agent or command that runs programs
+ja: プログラムを実行するスキル、エージェント、またはコマンド
+
+en: skill, agent or command with settings beyond name and description
+ja: 名前と説明以外の設定を持つスキル、エージェント、またはコマンド
+
+en: status line
+ja: ステータス ライン
+
+en: text in an encoding that was not checked
+ja: 確認されていないエンコードのテキスト
+
+en: the Cowork folder has no place on this PC
+ja: この PC に Cowork フォルダーの場所がない
+
+en: the main profile
+ja: メイン プロファイル
+
+en: the main profile is never deleted
+ja: メイン プロファイルは削除されない
+
+en: the main profile's folder is never moved
+ja: メイン プロファイルのフォルダーは移動されない
+
+en: the session "{0}"
+ja: セッション「{0}」
+
+en: too big to read its projects map
+ja: 大きすぎてプロジェクト マップを読み取れない
+
+en: two files of the backup go to the same place
+ja: バックアップ内の 2 つのファイルの復元先が同じ
+
+en: undo history (not ticked)
+ja: 元に戻す履歴 (未選択)
+
+en: unknown intent
+ja: 不明な操作
+
+en: up to {0}
+ja: 最大 {0}
+
+en: use this folder
+ja: このフォルダーを使用
+
+en: version unknown
+ja: バージョン不明
+
+en: yesterday
+ja: 昨日
+
+en: {0} GB
+ja: =
+
+en: {0} GB free on {1}
+ja: {1} の空き領域: {0} GB
+
+en: {0} KB
+ja: =
+
+en: {0} MB
+ja: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+ja: {0} は既に存在し、復元されたファイルではないため、復元はそこで停止しました。
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+ja: {0} を読み取れません。ドライブを接続するか、別のフォルダーを選んでください。
+
+en: {0} cannot be read. Is the drive connected?
+ja: {0} を読み取れません。ドライブは接続されていますか?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+ja: {0} はプロジェクト フォルダーとして使用できません。この PC のドライブ上のフォルダーを選択してください。
+
+en: {0} could not be removed: {1}
+ja: {0} を削除できませんでした: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+ja: 元に戻すために {0} 個の削除済み項目が保持されています。これらは完全に削除され、元に戻すことはできません。続行するには {0} と入力してください。
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+ja: バックアップ内の {0} 個のファイルが破損しているため、何も復元されませんでした。
+
+en: {0} free on {1}
+ja: {1} の空き領域: {0}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+ja: {0} は復元中です。復元が終わるまで待ってから、もう一度開いてください。
+
+en: {0} is damaged: {1}
+ja: {0} は破損しています: {1}
+
+en: {0} is missing, so the restore cannot go on.
+ja: {0} が見つからないため、復元を続行できません。
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+ja: {0} はアプリのデータ フォルダーとは別のドライブにあるため、隔離場所に移動できません。それ以上は何も変更されませんでした。
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+ja: {0} はアプリのデータ フォルダーとは別のドライブにあるため、隔離場所に移動できません。何も変更されませんでした。
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+ja: {0} はアプリのデータとは別のドライブにあるため、元に戻せるように保持できません。そのセッションはそのままにしました。
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+ja: {0} が開いています。その Cowork のセッションと設定を含めるには、閉じてください。
+
+en: {0} restored
+ja: {0} 復元済み
+
+en: {0} running
+ja: {0} 個が実行中
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+ja: {0} 件のセッションは Claude がセッションを保持する期間より古いため、復元後まもなく Claude によって削除されます。
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+ja: {1} の {0} 件のセッションがメインの Claude Code フォルダーに保存されたため (Claude の更新でこうなることがあります)、プロファイルからは開けません。「修正」を押すと、プロファイル専用のフォルダーにコピーされ、元のセッションはそのまま残ります。
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+ja: {1} の {0} 件のセッションが、7 日以内に Claude によって削除されます。「より長く保持」を使うと、これらのプロファイルで Claude がセッションを保持する期間が長くなります。
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+ja: {0} 件のセッションまたはファイルが、この PC とバックアップの両方に異なる内容で存在します。
+
+en: {0} sessions will be deleted within 7 days: back them up.
+ja: {0} 件のセッションが 7 日以内に削除されます。バックアップしてください。
+
+en: {0} skipped.
+ja: {0} 個をスキップしました。
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+ja: {0} は FAT32 を使用しています。FAT32 には 4 GB を超えるファイルを保存できませんが、このバックアップは最大 {1} の 1 つのファイルになります。NTFS または exFAT でフォーマットされたドライブを選んでください。
+
+en: {0} was deleted.
+ja: {0} を削除しました。
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+ja: {0} を隔離場所に移動しました。7 日間は「バージョン情報」で元に戻せます。
+
+en: {0} · {1}
+ja: {0} · {1}
+
+en: {0} · {1} · {2}
+ja: {0} · {1} · {2}
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+ja: {0} · {1}。コマンド (アプリ実行エイリアス) がオフになっているため、プロファイルから開けません。設定 > アプリ > アプリの詳細設定 > アプリ実行エイリアス でオンにしてください。
+
+en: {0} → a new profile, {1}
+ja: {0} → 新しいプロファイル {1}
+
+en: {0} → added to {1}
+ja: {0} → {1} に追加
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+ja: {0} → {1} を置き換え ({1} の自動バックアップは 7 日間保持されます)
+
+en: {0}/s
+ja: =
+
+en: {0}: {1}
+ja: {0}: {1}
+
+en: {0}: {1} sessions in {2} projects
+ja: {0}: {2} 個のプロジェクトに {1} 件のセッション
+
+en: {0}: {1}.
+ja: {0}: {1}。
+
+en: ✓ {0} selected
+ja: ✓ {0} 個を選択
+
+# plural (one: About {0} minute left)
+en: About {0} minutes left
+ja: 残り約 {0} 分 | 残り約 {0} 分
+
+# plural (one: Claude deletes this in {0} day)
+en: Claude deletes this in {0} days
+ja: {0} 日後に Claude が削除します | {0} 日後に Claude が削除します
+
+# plural (one: Found {0} profile.)
+en: Found {0} profiles.
+ja: {0} 個のプロファイルが見つかりました。 | {0} 個のプロファイルが見つかりました。
+
+# plural (one: {0} day ago)
+en: {0} days ago
+ja: {0} 日前 | {0} 日前
+
+# plural (one: {0} file)
+en: {0} files
+ja: {0} 個のファイル | {0} 個のファイル
+
+# plural (one: {0} file changed since the restore goes to the quarantine too.)
+en: {0} files changed since the restore go to the quarantine too.
+ja: 復元後に変更された {0} 個のファイルも隔離場所に移動します。 | 復元後に変更された {0} 個のファイルも隔離場所に移動します。
+
+# plural (one: {0} file changed since then. Undo moves it to the quarantine with the rest.)
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+ja: その後 {0} 個のファイルが変更されています。「元に戻す」を使うと、そのファイルもほかのものと一緒に隔離場所に移動します。 | その後 {0} 個のファイルが変更されています。「元に戻す」を使うと、それらのファイルもほかのものと一緒に隔離場所に移動します。
+
+# plural (one: {0} folder is left over from a deleted profile.)
+en: {0} folders are left over from deleted profiles.
+ja: 削除したプロファイルのフォルダーが {0} 個残っています。 | 削除したプロファイルのフォルダーが {0} 個残っています。
+
+# plural (one: {0} hour ago)
+en: {0} hours ago
+ja: {0} 時間前 | {0} 時間前
+
+# plural (one: {0} minute ago)
+en: {0} minutes ago
+ja: {0} 分前 | {0} 分前
+
+# plural (one: {0} session)
+en: {0} sessions
+ja: {0} 件のセッション | {0} 件のセッション
+
+# plural (one: {0} thing needs attention.)
+en: {0} things need attention.
+ja: {0} 件の項目に注意が必要です。 | {0} 件の項目に注意が必要です。
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+ja: 復元が完了しませんでした。アプリを開いて復元を完了するか元に戻してから、アンインストールしてください。
+
+en: A task is running. Wait until it finishes, then uninstall.
+ja: 処理が実行中です。終わるまで待ってから、アンインストールしてください。
+
+en: Activity history
+ja: アクティビティ履歴
+
+en: Brought back: {0}
+ja: 元に戻しました: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+ja: チャットの会話は、この PC ではなく、オンラインの Claude アカウントに保存されています。そのアカウントでサインインしているすべてのプロファイルに表示されます。コピーを保存するには、Claude の公式エクスポートを使用してください。
+
+en: Check for updates
+ja: 更新を確認
+
+en: Check for updates once a day
+ja: 1 日に 1 回、更新を確認
+
+en: Checking for updates…
+ja: 更新を確認中…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+ja: Cowork の仮想マシンは Claude 自身が管理していて、再び必要になる可能性があるため、このアプリでは手を加えません。
+
+en: Could not check for updates: {0}
+ja: 更新を確認できませんでした: {0}
+
+en: Delete them
+ja: 削除
+
+en: Delete them for good
+ja: 完全に削除
+
+en: Deleted items and automatic backups
+ja: 削除済みの項目と自動バックアップ
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+ja: 削除したプロファイル、セッション、クリーンアップした項目の一部は、ここに 7 日間置かれた後、完全に削除されます。
+
+en: Downloading the update…
+ja: 更新をダウンロード中…
+
+en: Downloading the update… {0}%
+ja: 更新をダウンロード中… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+ja: 各プロファイルは、それぞれ専用のサインイン情報を持つ独立した Claude です。そのプロファイルで使うアカウントで一度サインインしてください。その後は、サインインしたままになります。
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+ja: GNU General Public License v3 (バージョン 3 のみ) に基づく無料のオープン ソースで、追加条項 (第 7 条) があります。「Claude」は Anthropic の商標です。
+
+en: GitHub did not say which release is the latest.
+ja: どのリリースが最新かを GitHub が示しませんでした。
+
+en: Install on this PC
+ja: この PC にインストール
+
+en: Installed for your user in {0}.
+ja: 現在のユーザー用に {0} にインストールされています。
+
+en: Installed in {0}.
+ja: {0} にインストールしました。
+
+en: Installing is for Windows only.
+ja: インストールは Windows でのみ行えます。
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+ja: その場合、誰もそのバックアップを開けなくなります。このアプリでも開けません。新しいバックアップを作成し、そのパスワードを安全な場所に保管してください。
+
+en: Nothing has happened yet.
+ja: まだ何も行われていません。
+
+en: Nothing is kept for undo.
+ja: 元に戻すために保持されている項目はありません。
+
+en: Open the log folder
+ja: ログ フォルダーを開く
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+ja: Profile Manager for Claude がまだ開いています。閉じてから、もう一度アンインストールしてください。
+
+en: Profile Manager for Claude was removed.
+ja: Profile Manager for Claude を削除しました。
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+ja: この PC から Profile Manager for Claude を削除しますか? プロファイルと Claude のデータはそのまま残ります。
+
+en: Remove them
+ja: 削除
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+ja: {0} から実行しています。ダウンロードしたファイルを移動または削除してもショートカットが引き続き動作するように、インストールしてください。
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+ja: アプリは、削除済みの項目 (元に戻すため) を {0}、自動バックアップを {1} 保持しています。これらを保持しますか、それとも完全に削除しますか?
+
+en: The download does not match its SHA-256, so it was deleted.
+ja: ダウンロードしたファイルの SHA-256 が一致しないため、削除しました。
+
+en: The download is larger than 200 MB.
+ja: ダウンロードのサイズが 200 MB を超えています。
+
+en: The download is not on GitHub.
+ja: ダウンロード元が GitHub ではありません。
+
+en: The download is smaller than 1 MB.
+ja: ダウンロードのサイズが 1 MB 未満です。
+
+en: The download of version {0} has an unexpected size, so it is not used.
+ja: バージョン {0} のダウンロードのサイズが想定外のため、使用しません。
+
+en: The download of version {0} is not on GitHub, so it is not used.
+ja: バージョン {0} のダウンロード元が GitHub ではないため、使用しません。
+
+en: The downloaded file is not version {0}, so it was deleted.
+ja: ダウンロードしたファイルはバージョン {0} ではないため、削除しました。
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+ja: プロファイルのショートカット (「Claude <名前>」) は、このアプリを通じて Claude を開くため、このアプリがないと動作しなくなります。これらも削除しますか?
+
+en: The update could not be downloaded.
+ja: 更新をダウンロードできませんでした。
+
+en: The update could not be downloaded: {0}
+ja: 更新をダウンロードできませんでした: {0}
+
+en: The update could not be installed: {0}
+ja: 更新をインストールできませんでした: {0}
+
+en: The update feed must be an https address or a file on this PC.
+ja: 更新フィードは、https のアドレスか、この PC 上のファイルである必要があります。
+
+en: The update installs when the running task or restore has finished. Try again then.
+ja: 更新は、実行中の処理または復元が終わってからインストールされます。終わったら、もう一度お試しください。
+
+en: This copy was built on this PC, so it does not update itself.
+ja: このコピーはこの PC でビルドされたため、自動では更新されません。
+
+en: Type the number shown.
+ja: 表示されている数字を入力してください。
+
+en: Uninstall
+ja: アンインストール
+
+en: Uninstall Profile Manager for Claude
+ja: Profile Manager for Claude をアンインストール
+
+en: Uninstall…
+ja: アンインストール…
+
+en: Unofficial – not made by Anthropic.
+ja: 非公式 – Anthropic が作成したものではありません。
+
+en: Update now
+ja: 今すぐ更新
+
+en: Updated to version {0}.
+ja: バージョン {0} に更新しました。
+
+en: Updates
+ja: 更新
+
+en: Version {0}
+ja: バージョン {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+ja: バージョン {0} には SHA-256 の行がないため、使用しません。
+
+en: Version {0} is available.
+ja: バージョン {0} を利用できます。
+
+en: What if I forget a backup's password?
+ja: バックアップのパスワードを忘れたらどうなりますか?
+
+en: Where are my Chat conversations?
+ja: チャットの会話はどこにありますか?
+
+en: Why can't the Cowork VM be deleted here?
+ja: ここで Cowork VM を削除できないのはなぜですか?
+
+en: Why do all profiles share one taskbar icon?
+ja: すべてのプロファイルで 1 つのタスク バー アイコンを共有しているのはなぜですか?
+
+en: Why must I sign in again in a new profile?
+ja: 新しいプロファイルでもう一度サインインする必要があるのはなぜですか?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+ja: Windows は、同じプログラムのウィンドウをグループ化します。どのプロファイルも同じ Claude を実行するため、そのタスク バー ボタンを共有します。
+
+en: You have the latest version.
+ja: 最新バージョンを使用しています。
+
+en: Your profiles and Claude's data are still there.
+ja: プロファイルと Claude のデータはそのまま残っています。
+
+en: {0}  ·  {1}
+ja: {0}  ·  {1}
+
+# plural (one: 1 item is deleted for good and cannot be brought back. Type 1 to confirm.)
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+ja: 1 個の項目が完全に削除され、元に戻すことはできません。確認のため 1 と入力してください。 | {0} 個の項目が完全に削除され、元に戻すことはできません。確認のため {0} と入力してください。
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+ja: サインイン情報も保存するバックアップです。そのため、この PC で復元すると、もう一度サインインする必要はありません。パスワードが必要で、この PC でのみ使えます。
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+ja: バックアップ ファイルはパスワードで保護されます。パスワードがなければ、誰もそのファイルを開けません。このアプリでも開けません。
+
+en: About
+ja: バージョン情報
+
+en: BACKUP
+ja: バックアップ
+
+en: Back up before big changes
+ja: 大きな変更の前にバックアップする
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+ja: プロファイルを削除する前や新しい PC に移行する前に、「バックアップと移行」タブでバックアップを作成してください。バックアップは Windows ドライブ以外のドライブに保管してください。
+
+en: Can I undo a delete or a clean up?
+ja: 削除やクリーンアップを元に戻せますか?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+ja: Claude は、しばらくするとローカルの古いセッションを削除します。「セッション」タブでは、Claude がまもなく削除するセッションに印が付くので、先にバックアップできます。
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+ja: Claude は、キャッシュ、ログ、古いバージョンを保持しています。「クリーンアップ」タブでそれらのサイズを測定し、チェックを入れた項目の領域だけを解放します。
+
+en: Click a question to see the answer.
+ja: 質問をクリックすると答えが表示されます。
+
+en: Close Claude before you change a profile
+ja: プロファイルを変更する前に Claude を閉じる
+
+en: Could not open the user guide: {0}
+ja: ユーザー ガイドを開けませんでした: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+ja: 削除したプロファイルとセッションは、「元に戻すために保持されている削除済みの項目」に 7 日間置かれるため、元に戻すことができます。
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+ja: 削除したプロファイルとセッション、およびクリーンアップした項目の一部は、「バージョン情報」の「元に戻すために保持されている削除済みの項目」に 7 日間置かれ、そこで「元に戻す」を使うと元に戻せます。キャッシュ、ログ、一時ファイルはすぐに削除されます。
+
+en: Does the app read my chats or send my data anywhere?
+ja: このアプリはチャットを読み取ったり、データをどこかに送信したりしますか?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+ja: 各プロファイルには、「Claude <名前>」という名前のデスクトップとスタート メニューのショートカットがあります。それ以外の方法で Claude を開くと、メイン プロファイルが開きます。
+
+en: Free space in Clean up
+ja: 「クリーンアップ」で領域を解放する
+
+en: Frequently asked questions
+ja: よく寄せられる質問
+
+
+en: How Profile Manager for Claude keeps you safe
+ja: Profile Manager for Claude の安全対策
+
+en: How do I add a profile?
+ja: プロファイルを追加するにはどうすればよいですか?
+
+en: How do I continue a session?
+ja: セッションを再開するにはどうすればよいですか?
+
+en: How do I find a session?
+ja: セッションを見つけるにはどうすればよいですか?
+
+en: How do I move my profiles to a new PC?
+ja: プロファイルを新しい PC に移行するにはどうすればよいですか?
+
+en: How do I remove the app?
+ja: アプリを削除するにはどうすればよいですか?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+ja: インストールした場合は、「バージョン情報」の「アンインストール…」、または Windows の 設定 > アプリ を使用してください。インストールしていない場合は、ダウンロードしたファイルを削除してください。どちらの場合も、プロファイルと Claude のデータはそのまま残ります。
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+ja: %LOCALAPPDATA%\ClaudeProfileManager です。アプリの設定、プロファイルの一覧、アクティビティ履歴、元に戻すために保持されている削除済みの項目が保存されています。バックアップは、選択したフォルダーに保存されます。
+
+en: It does not change a profile's data while its Claude is open.
+ja: プロファイルの Claude が開いている間は、そのプロファイルのデータを変更しません。
+
+en: It never deletes or moves the main profile's folders.
+ja: メイン プロファイルのフォルダーを削除したり移動したりすることは決してありません。
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+ja: サインイン トークンやパスワードを読み取ることは決してありません。サインイン情報がバックアップに含まれることも決してありません。ただし、「この PC 専用の完全なコピー」は例外で、これにはパスワードが必要です。
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+ja: タイトルとサイズを表示するために、この PC 上のセッション ファイルを読み取りますが、サインイン トークンを読み取ることは決してありません。どこにも何も送信しません。新しいバージョンがあるかどうかを確認するだけで、これはオフにできます。
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+ja: ユーザーや PC に関する情報は何も送信しません。新しいバージョンがあるかどうかを GitHub に確認するだけで、これは「バージョン情報」でオフにできます。
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+ja: そのプロファイルの Claude には、まだアカウントが設定されていません。ショートカットから開いて、サインインしてください。
+
+en: Keep backup passwords safe
+ja: バックアップのパスワードを安全に保管する
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+ja: プロファイルに対するほとんどの変更は、そのプロファイルの Claude が閉じるまで保留されます。アプリに「閉じる」ボタンが表示されます。
+
+en: No questions match your search.
+ja: 検索に一致する質問はありません。
+
+en: Nothing changes until you confirm.
+ja: 確認するまで何も変更されません。
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+ja: 「バックアップと移行」タブで「別の PC に移行」をクリックし、「パッケージ化」をクリックします。ファイルを新しい PC にコピーし、そこに Claude とこのアプリをインストールして、「展開」をクリックします。その後、各プロファイルにもう一度サインインしてください。
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+ja: 「プロファイル」タブで「プロファイルを追加」をクリックし、名前を付けて、手順に従ってください。次に、そのプロファイルで使うアカウントでサインインします。デスクトップとスタート メニューのショートカットは、アプリが作成します。
+
+en: Open each profile from its shortcut
+ja: 各プロファイルはそのショートカットから開く
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+ja: 「セッション」タブを開き、「タイトルとフォルダーを検索」ボックスに、セッションのタイトルまたはフォルダー名の一部を入力します。その横にあるリストを使うと、1 つのプロファイル、1 つのプロジェクト、または 1 種類のセッションだけを表示できます。
+
+en: Read the user guide
+ja: ユーザー ガイドを読む
+
+en: SAFETY
+ja: 安全性
+
+en: SPACE
+ja: 空き領域
+
+en: Save sessions before Claude deletes them
+ja: Claude が削除する前にセッションを保存する
+
+en: Search the questions
+ja: 質問を検索
+
+en: Search the questions, for example "backup"
+ja: 質問を検索 (例: 「バックアップ」)
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+ja: 「セッション」タブでセッションを選択し、「Claude で開く」(Code タブのセッションの場合) または「ターミナルで再開」をクリックします。
+
+en: Simple habits that keep your profiles and sessions safe.
+ja: プロファイルとセッションを安全に保つための簡単な習慣です。
+
+en: Tips
+ja: ヒント
+
+en: What does "Full copy for this PC" mean?
+ja: 「この PC 専用の完全なコピー」とは何ですか?
+
+en: Where does the app keep its own files?
+ja: アプリ自体のファイルはどこに保存されますか?
+
+en: Why does a profile say "Not signed in"?
+ja: プロファイルに「サインインしていません」と表示されるのはなぜですか?
+
+en: Tips & FAQ
+ja: ヒントとよくある質問
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+ja: 項目を隔離します。「このアプリについて」から 7 日以内に元に戻せます。
+
+en: Close Claude and the Claude Code sessions of {0} first.
+ja: 先に Claude と {0} の Claude Code セッションを閉じてください。
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+ja: 元に戻すと新しいプロファイルが削除され、そのフォルダーは 7 日間隔離されます。
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+ja: 元に戻すと現在のプロファイルフォルダーが隔離され、自動バックアップが復元されます。
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+ja: 元に戻すと復元済みの残り {0} ファイルが隔離され、置き換えられた {1} ファイルと対象の設定が元に戻ります。
+
+en: Last checked: {0}
+ja: 最終確認: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+ja: GitHub Releases から取得した Windows 更新の SHA256 とバージョン番号を検証します。
+
+en: Made by Philip Droubi
+ja: 開発者: Philip Droubi
+
+en: Portfolio
+ja: ポートフォリオ
+
+en: Philip Droubi | Software Engineer
+ja: Philip Droubi | ソフトウェア エンジニア
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+ja: ソフトウェア エンジニア。LinkedIn で Philip Droubi とつながりましょう。
+
+en: Open chat folder
+ja: チャットのフォルダーを開く

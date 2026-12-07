@@ -1,0 +1,43 @@
+{
+  "sessionId": "local_r1",
+  "cliSessionId": "s1",
+  "cwd": "C:\\Users\\Alex Smith\\Projects\\shop",
+  "originCwd": "C:\\Users\\Alex Smith\\Projects\\shop",
+  "title": "Shop checkout in C:\\Users\\Alex Smith\\Projects\\shop",
+  "createdAt": 1763100000000,
+  "lastActivityAt": 1763700000000,
+  "model": "claude-opus-5-5",
+  "isArchived": false,
+  "worktreePath": "C:\\Users\\Alex Smith\\Projects\\shop\\.claude\\worktrees\\w1",
+  "gitAnchorsFolderRealpath": "C:\\Users\\Alex Smith\\Projects\\shop",
+  "folderPlace": {
+    "cwd": "C:\\Users\\Alex Smith\\Projects\\shop",
+    "realPath": "C:\\Users\\Alex Smith\\Projects\\shop",
+    "origin": {
+      "kind": "picked",
+      "path": "C:\\Users\\Alex Smith\\Projects\\shop"
+    }
+  },
+  "gitAnchors": [
+    {
+      "gitRoot": "C:\\Users\\Alex Smith\\Projects\\shop",
+      "commonDir": "C:\\Users\\Alex Smith\\Projects\\shop\\.git",
+      "gitDir": "C:\\Users\\Alex Smith\\Projects\\shop\\.git"
+    }
+  ],
+  "shellFolders": [
+    "C:\\Users\\Alex Smith\\Projects\\shop",
+    "C:/Users/Alex Smith/Projects/shop/web"
+  ],
+  "sessionPermissionUpdates": [
+    {
+      "directories": [
+        "C:\\Users\\Alex Smith\\Projects\\shop\\src"
+      ]
+    }
+  ],
+  "spawnSeed": 12345,
+  "nested": {
+    "note": "é stays as typed"
+  }
+}

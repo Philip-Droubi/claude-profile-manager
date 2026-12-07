@@ -1,0 +1,2985 @@
+# Profile Manager for Claude - Korean. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "ko:" line under it is its translation. "=" keeps the English.
+@name = 한국어
+@rtl = no
+@font = Segoe UI, Malgun Gothic
+
+en: (untitled)
+ko: (제목 없음)
+
+en: 0 KB
+ko: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+ko: Windows 드라이브가 아닌 다른 드라이브에 두면 Windows를 다시 설치해야 할 때도 백업이 안전하게 보존됩니다.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+ko: 세션 {0}의 파일 하나를 백업할 수 없어서 세션을 그대로 두었습니다.
+
+en: A full copy holds your sign-in, so it needs a password.
+ko: 전체 사본에는 로그인 정보가 들어 있으므로 암호가 필요합니다.
+
+en: A later restore into {0} must be undone first.
+ko: {0}에 대한 이후 복원을 먼저 되돌려야 합니다.
+
+en: A profile with this name already exists.
+ko: 이 이름의 프로필이 이미 있습니다.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+ko: 백업 압축을 푸는 동안 이 이름의 프로필이 만들어졌습니다. 아무것도 변경되지 않았습니다.
+
+en: A restore did not finish
+ko: 복원이 완료되지 않았습니다
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+ko: {0}에 대한 복원이 완료되지 않았습니다. 앱이 다시 파일을 변경할 수 있게 되면 복원을 마치거나 되돌리도록 안내합니다. 지금 변경할 수 없는 이유는 위쪽 표시줄에 나와 있습니다.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ko: {0}에 대한 복원이 완료되지 않았습니다: 진행 중에 앱이 닫혔거나 PC가 꺼졌습니다.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+ko: {0}에 대한 복원이 완료되지 않았습니다. 먼저 복원을 마치거나 되돌리세요.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+ko: 복사할 세션이 Claude Code에서 열려 있습니다. 세션을 닫은 다음 다시 시도하세요.
+
+en: About {0} h {1} min left
+ko: 약 {0}시간 {1}분 남음
+
+en: About {0} in {1}.
+ko: {1}, 약 {0}.
+
+en: About {0} with everything ticked.
+ko: 모두 선택하면 약 {0}입니다.
+
+en: Activity log
+ko: 활동 로그
+
+en: Add a shortcut in the Start menu
+ko: 시작 메뉴에 바로 가기 추가
+
+en: Add a shortcut on the desktop
+ko: 바탕 화면에 바로 가기 추가
+
+en: Add profile
+ko: 프로필 추가
+
+en: Add to a profile on this PC
+ko: 이 PC의 프로필에 추가
+
+en: All profiles
+ko: 모든 프로필
+
+en: All projects
+ko: 모든 프로젝트
+
+en: All set
+ko: 준비 완료
+
+en: All types
+ko: 모든 유형
+
+en: An empty Claude Code folder of a deleted profile.
+ko: 삭제한 프로필의 빈 Claude Code 폴더입니다.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ko: {0}에 대한 복원 되돌리기가 완료되지 않았습니다: 진행 중에 앱이 닫혔거나 PC가 꺼졌습니다.
+
+en: An unofficial tool. It is not made by Anthropic.
+ko: 비공식 도구입니다. Anthropic에서 만든 것이 아닙니다.
+
+en: And {0} more.
+ko: 외 {0}개.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+ko: {0}에 대한 다른 복원이 완료되지 않았습니다. 먼저 마치거나 되돌리세요.
+
+en: Another task is running. Wait until it finishes.
+ko: 다른 작업이 실행 중입니다. 끝날 때까지 기다리세요.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+ko: 이 파일을 가진 사람은 누구나 세션, 코드, 설정에 있는 API 키를 읽을 수 있습니다.
+
+en: App data
+ko: 앱 데이터
+
+en: Apr
+ko: 4월
+
+en: Archived
+ko: 보관됨
+
+en: As a new profile
+ko: 새 프로필로
+
+en: Aug
+ko: 8월
+
+en: Automatic
+ko: 자동
+
+en: Automatic backup of {0}
+ko: {0} 자동 백업
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+ko: 최근 7일간의 자동 백업(복원을 되돌릴 때 필요).
+
+en: Back
+ko: 뒤로
+
+en: Back up
+ko: 백업
+
+en: Back up all
+ko: 모두 백업
+
+en: Back up first
+ko: 먼저 백업
+
+en: Back up now
+ko: 지금 백업
+
+en: Back up now keeps your sessions and settings safe in a single file.
+ko: "지금 백업"은 세션과 설정을 하나의 파일에 안전하게 보관합니다.
+
+en: Back up this session
+ko: 이 세션 백업
+
+en: Back up without them
+ko: 제외하고 백업
+
+en: Back up {0}
+ko: {0} 백업
+
+en: Back up {0} into {1}?
+ko: {0}을(를) {1}에 백업할까요?
+
+en: Backed up first, then kept 7 days for undo
+ko: 먼저 백업한 다음 되돌리기용으로 7일간 보관
+
+en: Backed up to {0}
+ko: {0}에 백업했습니다
+
+en: Backed up {0}: {1}
+ko: {0} 백업 완료: {1}
+
+en: Backing up
+ko: 백업 중
+
+en: Backing up {0}
+ko: {0} 백업 중
+
+en: Backing up {0}…
+ko: {0} 백업하는 중…
+
+en: Backup & move
+ko: 백업 및 이동
+
+en: Backup folder
+ko: 백업 폴더
+
+en: Backup folders made by the old instructions
+ko: 이전 안내에 따라 만든 백업 폴더
+
+en: Backup made and checked.
+ko: 백업을 만들고 확인했습니다.
+
+en: Backup made: {0}
+ko: 백업 만듦: {0}
+
+en: Backup restored: {0}
+ko: 백업 복원됨: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+ko: 앱이 안전 모드이거나 Claude 안에서 열린 동안에는 백업과 복원이 꺼집니다. 이유는 위쪽 표시줄에 나와 있습니다.
+
+en: Backups in the backup folder
+ko: 백업 폴더의 백업
+
+en: Bring in
+ko: 가져오기
+
+en: Bring in your profiles
+ko: 프로필 가져오기
+
+en: Bring in {0}
+ko: {0} 가져오기
+
+en: Bring your project folders, or choose where they are when you unpack.
+ko: 프로젝트 폴더를 가져가거나, 압축을 풀 때 위치를 선택하세요.
+
+en: CLAUDE USES
+ko: Claude 사용 공간
+
+en: CLAUDE_CONFIG_DIR for your user
+ko: 사용자 변수 CLAUDE_CONFIG_DIR
+
+en: Caches
+ko: 캐시
+
+en: Cancel
+ko: 취소
+
+en: Cancel stops the restore and puts everything back as it was.
+ko: "취소"는 복원을 중지하고 모든 것을 원래대로 되돌립니다.
+
+en: Cancel the backup
+ko: 백업 취소
+
+en: Cancel the restore
+ko: 복원 취소
+
+en: Cancel the running task
+ko: 실행 중인 작업 취소
+
+en: Cannot be read now
+ko: 지금은 읽을 수 없음
+
+en: Change colour
+ko: 색 변경
+
+en: Change colour…
+ko: 색 변경…
+
+en: Change the backup folder
+ko: 백업 폴더 변경
+
+en: Changed the colour of {0}.
+ko: {0}의 색을 변경했습니다.
+
+en: Change…
+ko: 변경…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+ko: 채팅 대화는 이 PC가 아니라 온라인 Claude 계정에 저장됩니다. 사본을 보관하려면 Claude 공식 내보내기를 사용하세요.
+
+en: Check
+ko: 확인
+
+en: Check again
+ko: 다시 확인
+
+en: Check backup
+ko: 백업 확인
+
+en: Check {0}
+ko: {0} 확인
+
+en: Checked
+ko: 확인됨
+
+en: Checked again: every file is as it was written.
+ko: 다시 확인 완료: 모든 파일이 기록된 그대로입니다.
+
+en: Checked {0}: every file is as it was written.
+ko: {0} 확인 완료: 모든 파일이 기록된 그대로입니다.
+
+en: Checking
+ko: 확인 중
+
+en: Checking the backup
+ko: 백업 확인 중
+
+en: Checking {0}
+ko: {0} 확인 중
+
+en: Checking…
+ko: 확인하는 중…
+
+en: Choose a backup
+ko: 백업 선택
+
+en: Choose a backup file
+ko: 백업 파일 선택
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+ko: 프로필 아바타와 바로 가기 아이콘의 색을 선택하세요.
+
+en: Choose a file…
+ko: 파일 선택…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+ko: 드라이브 문자가 있는 폴더(예: D:\Claude Backups) 또는 네트워크 공유(\\server\share)의 폴더를 선택하세요.
+
+en: Choose a row to see what you keep, what you lose and where it is.
+ko: 행을 선택하면 유지되는 것, 잃게 되는 것, 위치를 볼 수 있습니다.
+
+en: Choose at least one profile to restore.
+ko: 복원할 프로필을 하나 이상 선택하세요.
+
+en: Choose the backup folder
+ko: 백업 폴더 선택
+
+en: Choose the backup to restore. Nothing changes until the last step.
+ko: 복원할 백업을 선택하세요. 마지막 단계 전에는 아무것도 변경되지 않습니다.
+
+en: Choose the folder for {0}
+ko: {0}의 폴더 선택
+
+en: Choose…
+ko: 선택…
+
+en: Chosen backup
+ko: 선택한 백업
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+ko: Claude({0})가 열려 있고 이 세션을 사용하고 있습니다. "Claude에서 열기"를 사용하거나 먼저 Claude를 닫으세요.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+ko: 백업 중에 Claude({0})가 열려서 앱 데이터가 제외되었습니다. Claude Code 세션은 백업에 포함되어 있습니다. 나머지도 포함하려면 Claude를 닫은 상태에서 다시 백업하세요.
+
+en: Claude Code
+ko: =
+
+en: Claude Code data
+ko: Claude Code 데이터
+
+en: Claude Code data: found
+ko: Claude Code 데이터: 찾음
+
+en: Claude Code data: missing
+ko: Claude Code 데이터: 없음
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+ko: 터미널의 Claude Code가 이 프로필의 Claude와 다른 계정으로 로그인되어 있습니다.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+ko: 터미널의 Claude Code는 한 번 따로 로그인해야 합니다. 이 프로필과 같은 계정({0})으로 로그인하세요.
+
+en: Claude Code is running in {0}. Close it first.
+ko: {0}에서 Claude Code가 실행 중입니다. 먼저 닫으세요.
+
+en: Claude Code running
+ko: Claude Code 실행 중
+
+en: Claude Code session (terminal)
+ko: Claude Code 세션 (터미널)
+
+en: Claude Code sessions and settings
+ko: Claude Code 세션 및 설정
+
+en: Claude Code settings file
+ko: Claude Code 설정 파일
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+ko: Claude Code 설정, CLAUDE.md, 스킬, 에이전트, 명령
+
+en: Claude Code's MCP logs
+ko: Claude Code의 MCP 로그
+
+en: Claude Code's temporary files
+ko: Claude Code의 임시 파일
+
+en: Claude Desktop
+ko: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+ko: Claude Desktop이 설치되어 있지 않습니다. claude.ai/download 또는 Microsoft Store에서 받아 한 번 연 다음 "다시 확인"을 누르세요.
+
+en: Claude Desktop isn't installed for this Windows account.
+ko: 이 Windows 계정에는 Claude Desktop이 설치되어 있지 않습니다.
+
+en: Claude app data (Code tab, Cowork, settings)
+ko: Claude 앱 데이터 (Code 탭, Cowork, 설정)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+ko: 여기에서 Claude를 열 수 없습니다. 대신 프로필의 바로 가기를 사용하세요.
+
+en: Claude could not be opened: {0}
+ko: Claude를 열 수 없습니다: {0}
+
+en: Claude data
+ko: Claude 데이터
+
+en: Claude data: found
+ko: Claude 데이터: 찾음
+
+en: Claude data: missing
+ko: Claude 데이터: 없음
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+ko: Claude는 30일 동안 활동이 없는 Code 세션을 삭제합니다. 프로필마다 더 오래 유지할 수 있습니다(이후 버전에서 제공):
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+ko: 이 PC에 Claude가 설치되어 있지 않습니다. Claude를 설치한 다음 다시 시도하세요.
+
+en: Claude is not installed.
+ko: Claude가 설치되어 있지 않습니다.
+
+en: Claude itself and this app: install them there
+ko: Claude 자체와 이 앱: 그곳에 설치하세요
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+ko: Claude가 관리하는 항목입니다. 공간을 확보하는 두 방법 모두 다른 것도 함께 삭제합니다. "Settings > This computer > System > Storage"에서는 선택한 비활성 채팅과 Cowork 작업이 삭제되고, "Help > Troubleshooting > Delete Cowork Data and Restart"에서는 모든 로컬 Cowork 세션, 작업, 메모리가 삭제됩니다. 로컬 Cowork 기록은 이 컴퓨터에만 있으므로 먼저 백업하세요.
+
+en: Claude moved its main folder to a place this app does not know yet.
+ko: Claude가 기본 폴더를 이 앱이 아직 모르는 위치로 옮겼습니다.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+ko: 여기에서 Claude는 타사 배포 방식으로 실행됩니다. 이 앱은 읽기만 합니다.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+ko: Claude는 브라우저에서 한 로그인을 이미 열려 있는 Claude 창으로 보냅니다. 로그인이 새 프로필에 전달되도록 먼저 다음 창을 닫으세요:
+
+en: Claude shows these sessions only to {0}.
+ko: Claude는 이 세션을 {0} 계정에만 표시합니다.
+
+en: Claude updates
+ko: Claude 업데이트
+
+en: Claude uses this name itself. Choose another one.
+ko: Claude에서 이 이름을 자체적으로 사용합니다. 다른 이름을 선택하세요.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+ko: 백업 중에 Claude가 열려서 이 세션의 기록이 백업에 포함되지 않았습니다. Claude를 닫고 다시 백업하세요.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+ko: Claude가 {0}에서 {1}(으)로 업데이트되었습니다. 업데이트로 Claude의 저장 위치가 바뀔 수 있습니다. "해결"은 프로필을 다시 찾고 이 버전을 기억합니다.
+
+en: Claude {0}, as at the last check.
+ko: Claude {0}, 마지막 확인 때와 같습니다.
+
+en: Claude's caches
+ko: Claude의 캐시
+
+en: Claude's files in the Windows temporary folder
+ko: Windows 임시 폴더의 Claude 파일
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+ko: 바탕 화면의 Claude-*-OldBackup-* 폴더입니다. 이 중 하나가 삭제한 프로필의 유일한 사본일 수 있습니다.
+
+en: Clean
+ko: 정리
+
+en: Clean selected
+ko: 선택 항목 정리
+
+en: Clean selected ({0})
+ko: 선택 항목 정리 ({0})
+
+en: Clean up
+ko: 정리
+
+en: Clean up: {0}
+ko: 정리: {0}
+
+en: Clean {0}
+ko: {0} 정리
+
+en: Clean {0} items: {1}.
+ko: 항목 {0}개 정리: {1}.
+
+en: Clean {0} of {1}
+ko: {1}의 {0} 정리
+
+en: Cleaning up
+ko: 정리 중
+
+en: Cleaning…
+ko: 정리하는 중…
+
+en: Close
+ko: 닫기
+
+en: Close Claude
+ko: Claude 닫기
+
+en: Close Claude ({0})
+ko: Claude ({0}) 닫기
+
+en: Close Claude ({0}) first
+ko: 먼저 Claude ({0})를 닫으세요
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+ko: 백업에 모두 포함되도록 먼저 Claude ({0})를 닫으세요.
+
+en: Close Claude ({0}) first.
+ko: 먼저 Claude({0})를 닫으세요.
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+ko: 먼저 Claude ({0})를 닫으세요: 이 세션의 기록이 해당 앱 데이터에 있습니다.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+ko: 앱 데이터를 백업하려면 Claude ({0})를 닫으세요. 또는 Claude Code 세션만 백업하도록 선택하세요.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+ko: 계속하려면 Claude ({0})를 닫으세요. 입력 중인 내용을 저장한 다음 Claude > Quit Claude를 선택하세요. Claude가 닫히면 자동으로 계속됩니다.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+ko: 계속하려면 Claude ({0})를 닫으세요. 입력 중인 내용을 저장한 다음 시계 옆의 Claude 아이콘을 마우스 오른쪽 단추로 클릭하고 Quit을 선택하세요. Claude가 닫히면 자동으로 계속됩니다.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+ko: {0}의 Claude와 Claude Code를 먼저 닫은 다음 다시 시도하세요.
+
+en: Close every Claude window and Claude Code session first
+ko: 먼저 모든 Claude 창과 Claude Code 세션을 닫으세요
+
+en: Close the Claude Code sessions of {0} first
+ko: 먼저 {0}의 Claude Code 세션을 닫으세요
+
+en: Close {0}…
+ko: {0} 닫기…
+
+en: Closed
+ko: 닫힘
+
+en: Code tab
+ko: Code 탭
+
+en: Code tab session
+ko: Code 탭 세션
+
+en: Colour
+ko: 색
+
+en: Colour {0}
+ko: 색 {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+ko: 설정, CLAUDE.md, 스킬, 에이전트, 명령을 복사합니다. 로그인 정보, 기록, 세션은 절대 복사되지 않습니다.
+
+en: Copy Claude Code settings from
+ko: 다음에서 Claude Code 설정 복사:
+
+en: Copy report
+ko: 보고서 복사
+
+en: Copy the backup file to the new PC.
+ko: 백업 파일을 새 PC로 복사하세요.
+
+en: Copy the sessions
+ko: 세션 복사
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+ko: 이 세션을 해당 프로필의 자체 Claude Code 폴더로 복사할까요? 원본은 그대로 남아 있습니다.
+
+en: Could not be read.
+ko: 읽을 수 없습니다.
+
+en: Could not check whether Claude ({0}) is closed
+ko: Claude({0})가 닫혀 있는지 확인할 수 없습니다
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+ko: Claude({0})가 닫혀 있는지 확인할 수 없어서 앱 데이터가 제외되었습니다. Claude Code 세션은 백업에 포함되어 있습니다. 나머지도 포함하려면 다시 백업하세요.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+ko: Claude({0})가 닫혀 있는지 확인할 수 없습니다. 다시 확인하거나 앱 데이터 없이 백업하세요.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+ko: Claude ({0})가 닫혔는지 확인할 수 없습니다. 잠시 후 다시 시도하세요.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+ko: {0}이(가) 닫혔는지 확인할 수 없습니다. 다시 확인하거나 앱 데이터 없이 백업하세요.
+
+en: Could not open a terminal: {0}
+ko: 터미널을 열 수 없습니다: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+ko: 앱을 다시 열 수 없습니다. 앱을 닫고 시작 메뉴나 바로 가기에서 시작하세요.
+
+en: Could not start {0}
+ko: {0}을(를) 시작할 수 없습니다
+
+en: Cowork
+ko: =
+
+en: Cowork VM
+ko: Cowork VM
+
+en: Cowork documents
+ko: Cowork 문서
+
+en: Cowork files
+ko: Cowork 파일
+
+en: Cowork files (shared by all profiles)
+ko: Cowork 파일 (모든 프로필이 공유)
+
+en: Cowork files · {0}
+ko: Cowork 파일 · {0}
+
+en: Cowork folder
+ko: Cowork 폴더
+
+en: Cowork session
+ko: Cowork 세션
+
+en: Cowork skills cache
+ko: Cowork 스킬 캐시
+
+en: Cowork's virtual machine
+ko: Cowork의 가상 머신
+
+en: Create
+ko: 만들기
+
+en: Customize
+ko: 사용자 지정
+
+en: Customize: show what goes in, with sizes
+ko: 사용자 지정: 포함되는 항목을 크기와 함께 표시
+
+en: DARK MODE
+ko: 다크 모드
+
+en: Damaged
+ko: 손상됨
+
+en: Damaged files: {0}
+ko: 손상된 파일: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+ko: Claude 안에서 실행한 프로그램의 데이터입니다. Claude를 제거하면 Windows가 이 데이터를 삭제합니다.
+
+en: Dec
+ko: 12월
+
+en: Delete
+ko: 삭제
+
+en: Delete for good
+ko: 영구 삭제
+
+en: Delete {0}
+ko: {0} 삭제
+
+en: Deleted
+ko: 삭제됨
+
+en: Deleted for good now
+ko: 즉시 영구 삭제됨
+
+en: Deleted items kept for undo
+ko: 되돌리기용으로 보관된 삭제 항목
+
+en: Delete…
+ko: 삭제…
+
+en: Demo mode started.
+ko: 데모 모드를 시작했습니다.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+ko: 데모 모드: 표시되는 데이터는 가상입니다. 이 PC의 어떤 것도 읽거나 변경하지 않습니다.
+
+en: Don't copy
+ko: 복사 안 함
+
+en: Don't use a password
+ko: 암호 사용 안 함
+
+en: Done
+ko: 완료
+
+en: Downloads that stopped halfway.
+ko: 중간에 멈춘 다운로드입니다.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+ko: 각 프로필은 자체 계정, 채팅, 설정을 가진 별도의 Claude입니다.
+
+en: Each profile's name and colour
+ko: 각 프로필의 이름 및 색
+
+en: Enter a name.
+ko: 이름을 입력하세요.
+
+en: Enter the password of {0}.
+ko: {0}의 암호를 입력하세요.
+
+en: Every Claude Code that works.
+ko: 작동하는 모든 Claude Code.
+
+en: Every extra profile has a shortcut.
+ko: 모든 추가 프로필에 바로 가기가 있습니다.
+
+en: Every profile you have.
+ko: 가지고 있는 모든 프로필.
+
+en: Every profile's launcher works.
+ko: 모든 프로필의 런처가 작동합니다.
+
+en: Everything looks fine.
+ko: 모두 정상입니다.
+
+en: Everything of the last days.
+ko: 최근 며칠간의 모든 항목.
+
+en: Everything to move to another PC
+ko: 다른 PC로 옮길 모든 항목
+
+en: Extra copies of Claude Code's settings file
+ko: Claude Code 설정 파일의 추가 사본
+
+en: Feb
+ko: 2월
+
+en: File {0} of {1}
+ko: 파일 {0}/{1}
+
+en: Find the profiles again
+ko: 프로필 다시 찾기
+
+en: Finding sessions…
+ko: 세션을 찾는 중…
+
+en: Finding…
+ko: 찾는 중…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+ko: "복원 마치기"는 멈춘 지점부터 마무리합니다. "복원 되돌리기"는 모든 것을 복원 전 상태로 되돌립니다.
+
+en: Finish the restore
+ko: 복원 마치기
+
+en: Finishing the restore
+ko: 복원 마치는 중
+
+en: Fix
+ko: 해결
+
+en: Fixed: {0}
+ko: 해결됨: {0}
+
+en: Folder
+ko: 폴더
+
+en: Folder missing
+ko: 폴더 없음
+
+en: Folder name: {0}
+ko: 폴더 이름: {0}
+
+en: Folders on this PC
+ko: 이 PC의 폴더
+
+en: For example: Work
+ko: 예: 업무
+
+en: Force close
+ko: 강제 종료
+
+en: Found
+ko: 찾음
+
+en: Free space on the system drive
+ko: 시스템 드라이브의 여유 공간
+
+en: Free space on {0}: unknown
+ko: {0}의 여유 공간: 알 수 없음
+
+en: Freed or kept for undo: {0}.
+ko: 확보했거나 되돌리기용으로 보관함: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+ko: 이 PC 전용 전체 사본 (로그인 정보 포함)
+
+en: Get started
+ko: 시작하기
+
+en: Getting ready…
+ko: 준비하는 중…
+
+en: Half-written temporary copies and older copies.
+ko: 쓰다 만 임시 사본과 이전 사본입니다.
+
+en: Health
+ko: 상태
+
+
+en: Hidden (signed in to another account)
+ko: 숨겨짐 (다른 계정으로 로그인됨)
+
+en: Hint (optional)
+ko: 힌트 (선택 사항)
+
+en: Hint: {0}
+ko: 힌트: {0}
+
+en: Hook
+ko: 훅
+
+en: How Claude keeps its files
+ko: Claude의 파일 저장 방식
+
+en: INFO
+ko: 정보
+
+en: If you forget this password, nobody can open this backup.
+ko: 이 암호를 잊어버리면 누구도 이 백업을 열 수 없습니다.
+
+en: In the Code tab, type /resume to open this session.
+ko: Code 탭에서 /resume을 입력하면 이 세션이 열립니다.
+
+en: Install Claude, open it once, then close it.
+ko: Claude를 설치하고 한 번 연 다음 닫으세요.
+
+en: Install this app.
+ko: 이 앱을 설치하세요.
+
+en: Interrupted Claude Code downloads
+ko: 중단된 Claude Code 다운로드
+
+en: It could not be fixed.
+ko: 해결할 수 없었습니다.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+ko: 사용자 전체에 대해 {0}(으)로 설정되어 있으므로, 이 앱 밖에서 연 Claude는 그 폴더를 사용합니다. 이 앱으로 연 프로필은 여전히 각자의 폴더를 사용합니다. 이 앱은 환경을 변경하지 않습니다. 의도적으로 설정한 것이 아니라면 설정 > 시스템 > 정보 > 고급 시스템 설정 > 환경 변수에서 제거하세요.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+ko: 파일을 제자리에 넣기 전에 멈췄으므로 되돌리기만 할 수 있습니다. 그런 다음 백업을 다시 복원하세요.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+ko: 격리 보관함으로 이동하는 항목은 7일 후에 공간이 확보되며, '되돌리기용으로 보관된 삭제 항목'을 정리하면 지금 확보할 수 있습니다.
+
+en: Jan
+ko: 1월
+
+en: Jul
+ko: 7월
+
+en: Jun
+ko: 6월
+
+en: Keep Code sessions of {0} longer
+ko: {0}의 Code 세션 더 오래 유지
+
+en: Keep both (recommended)
+ko: 둘 다 유지 (권장)
+
+en: Keep longer
+ko: 더 오래 유지
+
+en: Keep sessions longer (recommended)
+ko: 세션 더 오래 유지 (권장)
+
+en: Keep the one on this PC
+ko: 이 PC에 있는 것 유지
+
+en: Keep your work safe
+ko: 작업 안전하게 지키기
+
+en: Keep {0}: {1}
+ko: {0} 유지: {1}
+
+en: Kept 7 days for undo
+ko: 되돌리기용으로 7일간 보관
+
+en: Known: {0}
+ko: 알려진 방식: {0}
+
+en: LAST BACKUP
+ko: 마지막 백업
+
+en: LIGHT MODE
+ko: 라이트 모드
+
+en: Language
+ko: 언어
+
+en: Last activity
+ko: 마지막 활동
+
+en: Last backup: never
+ko: 마지막 백업: 없음
+
+en: Last backup: {0}
+ko: 마지막 백업: {0}
+
+en: Later
+ko: 나중에
+
+en: Leave them as they are
+ko: 그대로 두기
+
+en: Left out (caches, logs, programs, sign-in)
+ko: 제외됨 (캐시, 로그, 프로그램, 로그인 정보)
+
+en: Left out because they could not be read:
+ko: 읽을 수 없어서 제외된 항목:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+ko: 로그인 비밀 정보가 들어 있으므로 복사한 설정에서 제외했습니다: {0}
+
+en: Leftovers of deleted profiles
+ko: 삭제한 프로필의 남은 항목
+
+en: Less than a minute left
+ko: 1분 미만 남음
+
+en: Light or dark theme
+ko: 밝은 테마 또는 어두운 테마
+
+en: Little memory free
+ko: 여유 메모리 부족
+
+en: Loading the backups
+ko: 백업 불러오는 중
+
+en: Logs
+ko: 로그
+
+en: Logs of MCP servers older than the days you choose.
+ko: 선택한 일수보다 오래된 MCP 서버 로그입니다.
+
+en: Logs of a deleted profile.
+ko: 삭제한 프로필의 로그입니다.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+ko: 삭제한 프로필의 로그와 아무것도 열지 않는 런처입니다.
+
+en: Logs older than the days you choose.
+ko: 선택한 일수보다 오래된 로그입니다.
+
+en: Looking for Claude
+ko: Claude 찾기
+
+en: MCP server
+ko: MCP 서버
+
+en: Made by a newer version
+ko: 더 새로운 버전에서 만듦
+
+en: Made on {0} on {1}.
+ko: {1}에 {0}에서 만들었습니다.
+
+en: Made the shortcuts of {0} again.
+ko: {0}의 바로 가기를 다시 만들었습니다.
+
+en: Main
+ko: 기본
+
+en: Main profile
+ko: 기본 프로필
+
+en: Make a backup first
+ko: 먼저 백업 만들기
+
+en: Make a desktop and Start menu shortcut
+ko: 바탕 화면 및 시작 메뉴 바로 가기 만들기
+
+en: Make a desktop and Start menu shortcut for {0}
+ko: {0}의 바탕 화면 및 시작 메뉴 바로 가기 만들기
+
+en: Make a new desktop and Start menu shortcut
+ko: 새 바탕 화면 및 시작 메뉴 바로 가기 만들기
+
+en: Make the shortcuts again
+ko: 바로 가기 다시 만들기
+
+en: Make the shortcuts on the desktop and in the Start menu?
+ko: 바탕 화면과 시작 메뉴에 바로 가기를 만들까요?
+
+en: Make your first backup now (recommended).
+ko: 지금 첫 백업을 만드세요(권장).
+
+en: Making the backup first… This can take a few minutes.
+ko: 먼저 백업을 만드는 중… 몇 분 정도 걸릴 수 있습니다.
+
+en: Making the folders, the icon and the shortcuts…
+ko: 폴더, 아이콘, 바로 가기를 만드는 중…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+ko: Claude 프로필을 관리하고, 세션을 백업하고, 다른 PC로 옮기고, 공간을 확보하세요. 확인하기 전에는 아무것도 변경되지 않습니다.
+
+en: Mar
+ko: 3월
+
+en: Mark them as used today
+ko: 오늘 사용한 것으로 표시
+
+en: Markdown too big to check
+ko: 너무 커서 확인할 수 없는 Markdown
+
+en: May
+ko: 5월
+
+en: Measure
+ko: 측정
+
+en: Measure sizes
+ko: 크기 측정
+
+en: Measure the size of {0}
+ko: {0} 크기 측정
+
+en: Measured again in a moment for the new number of days.
+ko: 새 일수에 맞춰 잠시 후 다시 측정합니다.
+
+en: Measured. {0} can be freed.
+ko: 측정 완료. {0}을(를) 확보할 수 있습니다.
+
+en: Measuring sizes
+ko: 크기 측정 중
+
+en: Measuring was stopped.
+ko: 측정이 중지되었습니다.
+
+en: Measuring…
+ko: 측정하는 중…
+
+en: Microsoft Store
+ko: =
+
+en: Model
+ko: 모델
+
+en: More actions
+ko: 추가 작업
+
+en: More actions for {0}
+ko: {0} 추가 작업
+
+en: Move to another PC
+ko: 다른 PC로 이동
+
+en: Moving Cowork sessions is not tested yet.
+ko: Cowork 세션 이동은 아직 테스트되지 않았습니다.
+
+en: Moving to the quarantine…
+ko: 격리 보관함으로 이동하는 중…
+
+en: NEEDS ATTENTION
+ko: 주의 필요
+
+en: Name
+ko: 이름
+
+en: Name of the new profile for {0}
+ko: {0}의 새 프로필 이름
+
+en: Needs attention
+ko: 주의 필요
+
+en: Never
+ko: 없음
+
+en: Next
+ko: 다음
+
+en: No backups in this folder yet.
+ko: 이 폴더에 아직 백업이 없습니다.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+ko: {0}의 바로 가기가 없습니다. "해결"을 누르면 바탕 화면과 시작 메뉴에 바로 가기를 만듭니다.
+
+en: No sign-in seen yet. Open Claude again to try once more.
+ko: 아직 로그인이 확인되지 않았습니다. Claude를 다시 열어 한 번 더 시도하세요.
+
+en: No version to compare.
+ko: 비교할 버전이 없습니다.
+
+en: No: the app sees your real files.
+ko: 아니요: 앱이 실제 파일을 봅니다.
+
+en: None
+ko: 없음
+
+en: None within the next 7 days.
+ko: 앞으로 7일 안에는 없습니다.
+
+en: None: every profile is in its own folder.
+ko: 없음: 모든 프로필이 각자의 폴더에 있습니다.
+
+en: None: every profile's sessions are in its own folder.
+ko: 없음: 모든 프로필의 세션이 각 프로필의 폴더에 있습니다.
+
+en: Not checked yet
+ko: 아직 확인 안 됨
+
+en: Not cleaned here: shown so you know where the space goes.
+ko: 여기서는 정리하지 않음: 공간이 어디에 쓰이는지 알 수 있도록 표시합니다.
+
+en: Not fixed: {0}. {1}
+ko: 해결되지 않음: {0}. {1}
+
+en: Not found
+ko: 찾지 못함
+
+en: Not set: each profile uses its own Claude Code folder.
+ko: 설정 안 됨: 각 프로필이 자체 Claude Code 폴더를 사용합니다.
+
+en: Not signed in
+ko: 로그인 안 됨
+
+en: Not used on this PC yet
+ko: 이 PC에서 아직 사용하지 않음
+
+en: Notes
+ko: 메모
+
+en: Notes for {0}, kept only in this app.
+ko: {0}에 대한 메모입니다. 이 앱에만 보관됩니다.
+
+en: Notes…
+ko: 메모…
+
+en: Nothing of these items.
+ko: 이 항목 중 아무것도 유지되지 않습니다.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+ko: 중요한 내용 없음: Claude가 다시 만들거나 더 이상 필요하지 않은 항목입니다.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+ko: 없음: Claude가 다시 만듭니다(한 번은 조금 느리게 시작될 수 있음).
+
+en: Nov
+ko: 11월
+
+en: OK
+ko: 정상
+
+en: ONLY SHOWN
+ko: 표시만
+
+en: Oct
+ko: 10월
+
+en: Official export
+ko: 공식 내보내기
+
+en: Old Claude Code versions
+ko: 이전 Claude Code 버전
+
+en: Old automatic backups
+ko: 오래된 자동 백업
+
+en: Old launcher: found
+ko: 이전 런처: 찾음
+
+en: Old launchers
+ko: 이전 런처
+
+en: Old launchers replaced by shortcuts
+ko: 바로 가기로 대체된 이전 런처
+
+en: Old logs
+ko: 오래된 로그
+
+en: Old session: {0}
+ko: 오래된 세션: {0}
+
+en: Old sessions
+ko: 오래된 세션
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+ko: Claude 목록에 있는 오래된 세션입니다. 먼저 백업되고 되돌리기용으로 7일 동안 보관됩니다.
+
+en: Old undo history
+ko: 오래된 되돌리기 기록
+
+en: Older than
+ko: 다음 기간보다 오래됨:
+
+en: Older than how many days, for {0}
+ko: {0}: 며칠보다 오래된 항목
+
+en: Older versions. Claude downloads a version again if it needs one.
+ko: 이전 버전입니다. 필요하면 Claude가 해당 버전을 다시 다운로드합니다.
+
+en: On the new PC
+ko: 새 PC에서
+
+en: On this PC
+ko: 이 PC에서
+
+en: On this PC:
+ko: 이 PC에서:
+
+en: Only shown
+ko: 표시만
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+ko: {1}에 여유 공간이 {0} GB밖에 없습니다. Claude 업데이트와 Cowork VM에는 공간이 필요합니다. 정리 탭에 제거할 수 있는 항목이 표시됩니다.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+ko: 여유 메모리가 {0} MB뿐입니다. 백업이 느릴 수 있으며 다른 프로그램도 느려질 수 있습니다. 그래도 시작하려면 "백업"을 다시 누르세요.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+ko: 여유 메모리가 {0} MB뿐입니다. 확인이 느릴 수 있습니다. 그래도 시작하려면 "다시 확인"을 한 번 더 누르세요.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+ko: 여유 메모리가 {0} MB뿐입니다. 작업이 느릴 수 있으며 다른 프로그램도 느려질 수 있습니다.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+ko: 여유 메모리가 {0} MB뿐입니다. 작업이 느릴 수 있으며 다른 프로그램도 느려질 수 있습니다. 그래도 시작할까요?
+
+en: Open
+ko: 열기
+
+en: Open Claude
+ko: Claude 열기
+
+en: Open Claude as {0}
+ko: {0}(으)로 Claude 열기
+
+en: Open Claude once, then close it, so it can create its own folder.
+ko: Claude가 자체 폴더를 만들 수 있도록 Claude를 한 번 연 다음 닫으세요.
+
+en: Open Claude once, then look again.
+ko: Claude를 한 번 연 다음 다시 찾아보세요.
+
+en: Open Claude {0} and sign in
+ko: Claude {0} 열고 로그인
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+ko: 세션을 보려면 Claude {0}을(를) 열고 {1}(으)로 로그인하세요.
+
+en: Open Claude {0} and sign in to see your sessions.
+ko: 세션을 보려면 Claude {0}을(를) 열고 로그인하세요.
+
+en: Open Claude {0} to see the restored sessions.
+ko: 복원된 세션을 보려면 Claude {0}을(를) 여세요.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+ko: 복원된 세션을 보려면 Claude {0}을(를) 여세요. 아직 로그인되어 있지 않으면 {1}(으)로 로그인하세요.
+
+en: Open a terminal
+ko: 터미널 열기
+
+en: Open a terminal as this profile
+ko: 이 프로필로 터미널 열기
+
+en: Open and sign in
+ko: 열고 로그인
+
+
+en: Open in Claude
+ko: Claude에서 열기
+
+en: Open location
+ko: 위치 열기
+
+en: Open terminal
+ko: 터미널 열기
+
+en: Open the backup folder
+ko: 백업 폴더 열기
+
+en: Open the file with this app (Unpack).
+ko: 이 앱으로 파일을 여세요(압축 풀기).
+
+en: Open the official Claude export page
+ko: Claude 공식 내보내기 페이지 열기
+
+en: Open {0}
+ko: {0} 열기
+
+en: Open {0} of {1}
+ko: {1}의 {0} 열기
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+ko: {0}(으)로 터미널을 열었습니다. 로그인한 후 F5를 눌러 계정을 확인하세요.
+
+en: Opened inside Claude
+ko: Claude 안에서 열림
+
+en: Opened {0}.
+ko: {0}을(를) 열었습니다.
+
+en: Other
+ko: 기타
+
+en: Other programs' data inside Claude
+ko: Claude 안의 다른 프로그램 데이터
+
+en: PROBLEM
+ko: 문제
+
+en: PROFILES
+ko: 프로필
+
+en: Pack
+ko: 압축
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+ko: 프로필을 백업 파일로 압축합니다. 파일이 다른 곳으로 옮겨지므로 암호를 사용하세요.
+
+en: Pack the profiles into a file
+ko: 프로필을 파일로 압축
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+ko: 여기에서 프로필을 파일 하나로 압축한 다음 다른 PC에서 압축을 푸세요.
+
+en: Part
+ko: 구분
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+ko: 백업의 {0}번 부분이 손상되었거나 변경되었으므로 그 안의 파일을 신뢰할 수 없습니다.
+
+en: Password
+ko: 암호
+
+en: Password hint
+ko: 암호 힌트
+
+en: Password of the backup
+ko: 백업 암호
+
+en: Path
+ko: 경로
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+ko: "크기 측정"을 누르면 Claude가 사용하는 공간과 확보할 수 있는 공간을 볼 수 있습니다. 직접 선택하고 확인하기 전에는 아무것도 정리되지 않습니다.
+
+en: Profile
+ko: 프로필
+
+en: Profile Manager for Claude
+ko: =
+
+en: Profile name
+ko: 프로필 이름
+
+en: Profile shortcuts
+ko: 프로필 바로 가기
+
+en: Profile to restore {0} into
+ko: {0}을(를) 복원할 프로필
+
+en: Profiles
+ko: 프로필
+
+en: Profiles inside Claude's package folder
+ko: Claude 패키지 폴더 안의 프로필
+
+en: Profiles made with the old scripts
+ko: 이전 스크립트로 만든 프로필
+
+en: Programs
+ko: 프로그램
+
+en: Progress
+ko: 진행 상황
+
+en: Project
+ko: 프로젝트
+
+en: Protected with a password
+ko: 암호로 보호됨
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+ko: 이 프로필에서 Claude가 세션을 보관하는 기간을 늘릴까요? 각 프로필의 Claude와 Claude Code를 닫아야 합니다.
+
+en: Refused for safety: {0} ({1})
+ko: 안전을 위해 거부됨: {0} ({1})
+
+en: Rename profile
+ko: 프로필 이름 바꾸기
+
+en: Renamed {0} to {1}.
+ko: {0}의 이름을 {1}(으)로 바꿨습니다.
+
+en: Rename…
+ko: 이름 바꾸기…
+
+en: Reopen correctly
+ko: 올바르게 다시 열기
+
+en: Replace a profile on this PC
+ko: 이 PC의 프로필 바꾸기
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+ko: 이 PC의 프로필 바꾸기 (자동 백업이 7일 동안 보관됨)
+
+en: Replace the old launchers with the new shortcuts
+ko: 이전 런처를 새 바로 가기로 바꾸기
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+ko: 이전 런처를 새 바로 가기로 바꾸기 (Windows에서 VBScript를 제거해도 계속 작동합니다)
+
+en: Replaced {0} with a backup
+ko: {0}을(를) 백업으로 바꿈
+
+en: Restore
+ko: 복원
+
+en: Restore as
+ko: 복원 방식
+
+en: Restore from file
+ko: 파일에서 복원
+
+en: Restore {0}
+ko: {0} 복원
+
+en: Restored as the new profile {0}
+ko: 새 프로필 {0}(으)로 복원함
+
+en: Restored into {0}
+ko: {0}에 복원함
+
+en: Restored profile
+ko: 복원된 프로필
+
+en: Restores you can undo
+ko: 되돌릴 수 있는 복원
+
+en: Restoring
+ko: 복원 중
+
+en: Restoring files
+ko: 파일 복원 중
+
+en: Resume in terminal
+ko: 터미널에서 계속
+
+en: Resumed "{0}" in a terminal.
+ko: "{0}"을(를) 터미널에서 계속했습니다.
+
+en: Review
+ko: 검토
+
+en: Review in Clean up
+ko: 정리 탭에서 검토
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+ko: 선택한 일수보다 오래된 세션의 되감기(편집 되돌리기).
+
+en: Running
+ko: 실행 중
+
+en: SAFE
+ko: 안전
+
+en: Safe to clean
+ko: 안전하게 정리 가능
+
+en: Save
+ko: 저장
+
+en: Save as Markdown
+ko: Markdown으로 저장
+
+en: Saved the notes of {0}.
+ko: {0}의 메모를 저장했습니다.
+
+en: Saved {0}
+ko: 저장했습니다: {0}
+
+en: Search titles and folders
+ko: 제목 및 폴더 검색
+
+en: Select a session to see its details.
+ko: 세션을 선택하면 세부 정보를 볼 수 있습니다.
+
+en: Sep
+ko: 9월
+
+en: Sessions
+ko: 세션
+
+en: Sessions Claude will delete soon
+ko: Claude가 곧 삭제할 세션
+
+en: Sessions and settings (recommended)
+ko: 세션 및 설정 (권장)
+
+en: Sessions in the wrong Claude Code folder
+ko: 잘못된 Claude Code 폴더에 있는 세션
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+ko: 세션은 해당 프로젝트 폴더에서 열립니다. 이 PC에서 각 폴더의 위치를 선택하세요. 찾을 수 없는 폴더가 있으면 복원할 수 없습니다.
+
+en: Sessions that already exist
+ko: 이미 있는 세션
+
+en: Sessions used in the last days, and a backup of the old ones.
+ko: 최근 며칠 동안 사용한 세션과 오래된 세션의 백업입니다.
+
+en: Settings that run programs
+ko: 프로그램을 실행하는 설정
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+ko: 셸 스냅샷, 전송 대기 중인 원격 분석 데이터, 캐시, 종료된 세션의 기록입니다.
+
+en: Shortcuts
+ko: 바로 가기
+
+en: Shortcuts and launchers
+ko: 바로 가기 및 런처
+
+en: Show folder
+ko: 폴더 표시
+
+en: Show in folder
+ko: 폴더에서 보기
+
+en: Show in folder: {0}
+ko: 폴더에서 보기: {0}
+
+en: Show or hide {0}
+ko: {0} 표시 또는 숨기기
+
+en: Show the password
+ko: 암호 표시
+
+en: Sign in to each profile with the account it used.
+ko: 각 프로필에서 사용하던 계정으로 로그인하세요.
+
+en: Signed in as {0}
+ko: {0}(으)로 로그인됨
+
+en: Size
+ko: 크기
+
+en: Skipped {0}
+ko: 건너뜀: {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+ko: 이 세션의 일부 파일을 읽을 수 없어 백업에 포함되지 않았습니다. 잠시 후 다시 시도하세요.
+
+en: Something is already at the original place: {0}
+ko: 원래 위치에 이미 다른 항목이 있습니다: {0}
+
+en: Sort by
+ko: 정렬 기준
+
+en: Space needed: {0}
+ko: 필요한 공간: {0}
+
+en: Standalone
+ko: 독립 실행형
+
+en: Start anyway
+ko: 그래도 시작
+
+en: Started
+ko: 시작일
+
+en: Status unknown
+ko: 상태 알 수 없음
+
+en: Step 1 of 4: Name and colour
+ko: 1/4단계: 이름 및 색
+
+en: Step 1 of 6: What to back up
+ko: 1/6단계: 백업할 항목
+
+en: Step 2 of 4: Options
+ko: 2/4단계: 옵션
+
+en: Step 2 of 6: Where to keep it
+ko: 2/6단계: 보관할 위치
+
+en: Step 3 of 4: Creating the profile
+ko: 3/4단계: 프로필 만드는 중
+
+en: Step 3 of 6: Protect it
+ko: 3/6단계: 보호
+
+en: Step 4 of 4: Sign in
+ko: 4/4단계: 로그인
+
+en: Step 4 of 6: Check
+ko: 4/6단계: 확인
+
+en: Step 5 of 6: Backing up
+ko: 5/6단계: 백업 중
+
+en: Step 6 of 6: Done
+ko: 6/6단계: 완료
+
+en: Step {0} of {1}
+ko: {0}/{1}단계
+
+en: Stop
+ko: 중지
+
+en: Stop the backup
+ko: 백업 중지
+
+en: Stopped. Nothing was deleted.
+ko: 중지되었습니다. 아무것도 삭제되지 않았습니다.
+
+en: Strength: fair
+ko: 강도: 보통
+
+en: Strength: good
+ko: 강도: 좋음
+
+en: Strength: strong
+ko: 강도: 강함
+
+en: Strength: weak
+ko: 강도: 약함
+
+en: Suggested folders:
+ko: 추천 폴더:
+
+en: Temporary files older than the days you choose.
+ko: 선택한 일수보다 오래된 임시 파일입니다.
+
+en: Terminal (CLI)
+ko: 터미널 (CLI)
+
+en: The Claude Code version in use
+ko: 사용 중인 Claude Code 버전
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+ko: Cowork 파일 폴더({0})에 Claude 자체 데이터나 백업 폴더도 들어 있으므로 백업에 포함할 수 없습니다. Cowork 파일을 제외하거나 Claude 설정에서 Cowork 전용 폴더를 지정하세요.
+
+en: The app asks again at the next start.
+ko: 다음에 시작할 때 앱이 다시 묻습니다.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+ko: 앱에서 Claude가 실행 중인지 알 수 없습니다. 잠시 후 다시 시도하세요.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+ko: {0}의 앱 데이터(Code 탭 및 Cowork 세션, 데스크톱 설정)는 이 백업에서 제외됩니다. 이 프로필의 Claude Code 세션과 설정은 포함됩니다.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+ko: Claude가 열려 있어 {0}의 앱 데이터(Code 탭 및 Cowork 세션, 데스크톱 설정)가 제외되었습니다. 해당 프로필의 Claude Code 세션 및 설정은 백업에 포함되어 있습니다.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+ko: 각 프로필의 Claude가 열려 있어 {0}의 앱 데이터(Code 탭 및 Cowork 세션, 데스크톱 설정)가 제외되었습니다. 해당 프로필들의 Claude Code 세션 및 설정은 백업에 포함되어 있습니다.
+
+en: The app's record of the profile
+ko: 앱의 프로필 기록
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+ko: {0}의 자동 백업이 없어져서 이 복원을 더 이상 되돌릴 수 없습니다. 아무것도 변경되지 않았습니다.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+ko: {0}의 자동 백업이 없어서 폴더를 되돌릴 수 없습니다. 더 이상 아무것도 변경되지 않았습니다.
+
+en: The backup cannot be read: {0}
+ko: 백업을 읽을 수 없습니다: {0}
+
+en: The backup could not be made, so nothing was deleted.
+ko: 백업을 만들 수 없어 아무것도 삭제하지 않았습니다.
+
+en: The backup could not be made.
+ko: 백업을 만들 수 없었습니다.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+ko: 백업에 manifest.json이 없습니다. 손상되었거나 이 앱으로 만든 백업이 아닙니다.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+ko: 백업에 안전하지 않은 파일 이름({0})이 있습니다. 손상되었거나 해를 끼치려고 만든 백업이므로 열지 않습니다.
+
+en: The backup holds no profile named {0}.
+ko: 백업에 {0}(이)라는 프로필이 없습니다.
+
+en: The backup is cut short. It is damaged.
+ko: 백업이 중간에 잘렸습니다. 손상된 백업입니다.
+
+en: The backup is damaged at {0}.
+ko: 백업이 {0}에서 손상되었습니다.
+
+en: The backup is missing {0}.
+ko: 백업에 {0}이(가) 없습니다.
+
+en: The backup is too large to protect with a password.
+ko: 백업이 너무 커서 암호로 보호할 수 없습니다.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+ko: 먼저 만든 백업이 완전하지 않습니다: 일부 파일을 읽을 수 없었거나 그사이 Claude가 열렸습니다. 아무것도 삭제되지 않았으며 백업은 보관되었습니다.
+
+en: The backup was restored.
+ko: 백업을 복원했습니다.
+
+en: The backup was stopped. Nothing was kept.
+ko: 백업이 중지되었습니다. 아무것도 보관되지 않았습니다.
+
+en: The backup's format version cannot be read. The backup is damaged.
+ko: 백업의 형식 버전을 읽을 수 없습니다. 백업이 손상되었습니다.
+
+en: The backup's header is damaged.
+ko: 백업의 헤더가 손상되었습니다.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+ko: 백업의 manifest.json을 읽을 수 없습니다. 백업이 손상되었습니다.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+ko: 백업의 manifest.json이 불완전합니다. 백업이 손상되었습니다.
+
+en: The check could not be done.
+ko: 확인을 할 수 없었습니다.
+
+en: The check was stopped.
+ko: 확인이 중지되었습니다.
+
+en: The checks could not run: {0}
+ko: 검사를 실행할 수 없습니다: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+ko: 선택한 세션을 더 이상 찾을 수 없습니다. 현재 상태의 세션을 보려면 F5 키를 누르세요.
+
+en: The clean could not be done.
+ko: 정리를 할 수 없었습니다.
+
+en: The clean was stopped.
+ko: 정리가 중지되었습니다.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+ko: 복원으로 대체된 프로필 사본 중 7일보다 오래된 것입니다.
+
+en: The file got shorter while it was copied: {0}
+ko: 복사하는 동안 파일이 짧아졌습니다: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+ko: {0}의 여유 공간을 읽을 수 없습니다. 약 {1}의 공간이 있는지 확인하세요.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+ko: 힌트는 백업 파일에 보호되지 않은 상태로 저장됩니다. 힌트에 암호를 넣지 마세요.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+ko: {0}의 아이콘 또는 바로 가기를 만들 수 없었습니다: {1}
+
+en: The largest sessions
+ko: 가장 큰 세션
+
+en: The logs of the last days.
+ko: 최근 며칠간의 로그입니다.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+ko: 기본 프로필은 여기에서 삭제할 수 없습니다. 처음부터 다시 시작하려면 Claude의 Help > Troubleshooting > Reset App Data를 사용하세요.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+ko: Claude의 기본 폴더는 절대 이동하면 안 되므로 기본 프로필은 바꿀 수 없습니다. 대신 "이 PC의 프로필에 추가"를 선택하세요.
+
+en: The main profile is never deleted.
+ko: 기본 프로필은 절대 삭제되지 않습니다.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+ko: 새 백업이 확인을 통과하지 못했습니다({0}). 이 백업은 보관되지 않았습니다.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+ko: 새 이름은 카드와 바로 가기에 표시됩니다. 폴더 이름은 그대로 유지됩니다.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+ko: {0}의 이전 런처 스크립트는 아무것도 열지 않습니다. 정리 탭에서 제거할 수 있으며(삭제한 프로필의 남은 항목), 프로필 카드의 "바로 가기 다시 만들기"를 사용하면 작동하는 바로 가기가 생깁니다.
+
+en: The old scripts that opened the same profiles.
+ko: 같은 프로필을 열던 이전 스크립트입니다.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+ko: {0}의 오래된 세션을 {1}에 백업했지만 이동하지는 못했습니다: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+ko: {0}의 오래된 세션을 백업하지 못해서 아무것도 제거하지 않았습니다: {1}
+
+en: The password has a character that cannot be used. Type it again.
+ko: 암호에 사용할 수 없는 문자가 있습니다. 다시 입력하세요.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+ko: 이 백업의 암호가 올바르지 않습니다. 암호가 맞다고 확신한다면 백업 파일이 손상되었을 수 있습니다.
+
+en: The password starts or ends with a space. That space is part of the password.
+ko: 암호가 공백으로 시작하거나 끝납니다. 그 공백도 암호의 일부입니다.
+
+en: The passwords don't match.
+ko: 암호가 일치하지 않습니다.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+ko: 프로필이 준비되었습니다. 프로필을 열고 이 프로필에서 사용할 계정으로 로그인하세요.
+
+en: The profile {0} was not found on this PC.
+ko: 이 PC에서 프로필 {0}을(를) 찾을 수 없습니다.
+
+en: The profile {0} was not found. Press F5 and try again.
+ko: 프로필 {0}을(를) 찾지 못했습니다. F5를 누른 다음 다시 시도하세요.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+ko: 프로필의 settings.json을 읽을 수 없어서 변경하지 않았습니다.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+ko: 크기를 측정한 후 프로필이 변경되었습니다. 다시 측정했으니 선택 항목을 확인한 다음 정리하세요.
+
+en: The profiles could not be found. Press F5 and try again.
+ko: 프로필을 찾을 수 없습니다. F5를 누른 다음 다시 시도하세요.
+
+en: The profiles have not been found yet. Try again in a moment.
+ko: 아직 프로필을 찾지 못했습니다. 잠시 후 다시 시도하세요.
+
+en: The report could not be copied: {0}
+ko: 보고서를 복사할 수 없습니다: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+ko: 보고서를 클립보드에 복사했습니다. 홈 폴더, 이메일 주소, 사용자 이름은 나타나는 곳에서 제외되었습니다.
+
+en: The restore cannot start:
+ko: 복원을 시작할 수 없습니다:
+
+en: The restore could not be done. Everything was put back as it was.
+ko: 복원을 할 수 없었습니다. 모든 것을 원래대로 되돌렸습니다.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+ko: {0}에 복원한 내용이 되돌려집니다: 복원으로 가져온 항목은 격리 보관함으로 이동하고(7일간 보관) 복원으로 대체된 항목은 다시 돌아옵니다.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+ko: 복원이 중지되었지만 {0}을(를) 원래대로 되돌릴 수 없었습니다: {1} 이 문제가 해결되면 백업 및 이동 탭에서 복원을 되돌리세요.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+ko: 이 백업을 만든 복원은 더 이상 되돌릴 수 없습니다. 이 백업은 7일 후 삭제됩니다.
+
+en: The restore was cancelled. Nothing was changed.
+ko: 복원이 취소되었습니다. 아무것도 변경되지 않았습니다.
+
+en: The restore was stopped. Everything was put back as it was.
+ko: 복원이 중지되었습니다. 모든 것을 원래대로 되돌렸습니다.
+
+en: The restore's journal cannot be read.
+ko: 복원 저널을 읽을 수 없습니다.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+ko: 압축을 푼 복원 파일이 없어서 계속할 수 없습니다. 복원을 되돌린 다음 다시 복원하세요.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+ko: 저장된 {0}의 사본이 손상되어 되돌리지 않았습니다. 더 이상 아무것도 변경되지 않았습니다.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+ko: 저장된 {0}의 사본이 손상되어 복원이 중지되었습니다. 모든 것을 원래대로 되돌리려면 복원을 되돌리세요.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+ko: 세션 {0}이(가) Claude Code에서 열려 있어서 그대로 두었습니다.
+
+en: The settings file and its newest 3 copies.
+ko: 설정 파일과 가장 최근 사본 3개입니다.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+ko: {0}의 바로 가기가 아무것도 열지 않습니다(이 앱이 이동됨). "해결"을 누르면 다시 만듭니다.
+
+en: The shortcuts this app made.
+ko: 이 앱이 만든 바로 가기입니다.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+ko: 바로 가기는 이 앱 사본을 엽니다. 이 파일을 옮겨도 바로 가기가 계속 작동하도록 이 PC에 앱을 설치하세요(정보).
+
+en: The sizes could not be measured.
+ko: 크기를 측정할 수 없었습니다.
+
+en: The start-up clean-up could not finish: {0}
+ko: 시작 시 정리를 완료할 수 없었습니다: {0}
+
+en: The task was not started: little memory is free.
+ko: 작업을 시작하지 않았습니다: 여유 메모리가 부족합니다.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+ko: 선택한 항목은 격리 보관함으로 이동합니다. 7일 동안 정보에서 되돌릴 수 있습니다.
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+ko: 삭제한 프로필, 세션, 정리한 항목을 되돌릴 수 없게 됩니다. 이 항목은 지금 바로 영구 삭제됩니다.
+
+en: The undo was not started.
+ko: 되돌리기를 시작하지 않았습니다.
+
+en: The undo was stopped.
+ko: 되돌리기가 중지되었습니다.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+ko: {0}에 대한 완료되지 않은 복원이 대기 중입니다. 다음에 시작할 때 앱이 다시 묻습니다.
+
+en: The unfinished restore into {0} was finished.
+ko: {0}에 대한 완료되지 않은 복원을 마쳤습니다.
+
+en: The unfinished restore into {0} was not changed.
+ko: {0}에 대한 완료되지 않은 복원은 변경되지 않았습니다.
+
+en: The unfinished restore into {0} was undone.
+ko: {0}에 대한 완료되지 않은 복원을 되돌렸습니다.
+
+en: The version Claude uses now, and any version a session is pinned to.
+ko: Claude가 현재 사용하는 버전과 세션에 고정된 모든 버전입니다.
+
+en: There are no profiles to bring in.
+ko: 가져올 프로필이 없습니다.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+ko: "{0}"(이)라는 Claude 프로필이 없습니다. 프로필을 보려면 Profile Manager for Claude를 여세요.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+ko: {0}에 여유 공간이 부족합니다. 백업에 {1}이(가) 필요하며 여유 공간은 {2}입니다.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+ko: 이 프로필은 이전 스크립트로 만들어졌습니다. 가져오면 여기에 표시되고 새 바로 가기로 열 수 있습니다. 아무것도 이동하거나 삭제하지 않습니다.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+ko: 이 Claude 버전은 이 앱이 아직 모르는 방식으로 데이터를 저장합니다. 데이터를 안전하게 지키기 위해 백업, 복원, 삭제가 꺼져 있습니다.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+ko: 이 Claude 버전은 이 앱이 아직 모르는 방식으로 데이터를 저장합니다. 데이터를 안전하게 지키기 위해 백업, 복원, 정리, 삭제가 꺼져 있습니다. 이 앱의 업데이트를 확인하세요.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+ko: 이 앱은 이 PC에서 Claude가 파일을 저장하는 방식을 알 수 없으므로 아무것도 변경하지 않습니다.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+ko: 이 앱은 Claude 안에서 열렸기 때문에 Windows가 이 앱에 파일을 다르게 보여 줍니다.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+ko: 이 앱은 Claude 안에서 열렸기 때문에 Windows가 이 앱에 파일을 다르게 보여 줍니다. 앱을 올바르게 다시 여세요.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+ko: 이 앱은 Claude 안에서 열렸기 때문에 Windows가 이 앱에 파일을 다르게 보여 줍니다. 시작 메뉴나 바로 가기에서 앱을 다시 연 다음 프로필을 다시 추가하세요.
+
+en: This backup is protected with a password.
+ko: 이 백업은 암호로 보호되어 있습니다.
+
+en: This backup is protected with a password. Enter its password to open it.
+ko: 이 백업은 암호로 보호되어 있습니다. 열려면 암호를 입력하세요.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+ko: 이 백업은 이 버전에서 알 수 없는 방식의 암호 보호를 사용합니다. 열려면 앱을 업데이트하세요.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+ko: 이 백업은 더 새로운 버전의 앱에서 만들었습니다. 이 백업을 열려면 앱을 업데이트하세요.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+ko: 이 백업은 이 PC에서 이 앱으로 만든 것이 아닙니다. 이 설정은 PC에서 프로그램을 시작하므로, 직접 선택하지 않은 설정은 하나도 복원되지 않습니다.
+
+en: This check could not run: {0}
+ko: 이 검사를 실행할 수 없습니다: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+ko: {0}이(가) 영구 삭제됩니다. 되돌릴 수 없습니다.
+
+en: This drive has little free space left.
+ko: 이 드라이브의 여유 공간이 얼마 남지 않았습니다.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+ko: 이 드라이브는 FAT32를 사용하므로 4 GB가 넘는 파일을 저장할 수 없습니다.
+
+en: This file is not a backup made by this app, or it is damaged.
+ko: 이 파일은 이 앱으로 만든 백업이 아니거나 손상되었습니다.
+
+en: This file is not a backup made by this app.
+ko: 이 파일은 이 앱으로 만든 백업이 아닙니다.
+
+en: This file is not a password-protected backup, or its start is damaged.
+ko: 이 파일은 암호로 보호된 백업이 아니거나 시작 부분이 손상되었습니다.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+ko: 이 폴더는 Claude 데이터와 같은 드라이브에 있습니다. 그 드라이브가 고장 나면 백업도 함께 잃게 됩니다.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+ko: 이 폴더는 클라우드(OneDrive, Dropbox 또는 Google Drive)와 동기화됩니다. 백업도 그곳에 업로드되므로, 이것이 중요하다면 암호를 사용하세요.
+
+en: This item is on another drive than the app's data folder: {0}
+ko: 이 항목은 앱 데이터 폴더와 다른 드라이브에 있습니다: {0}
+
+en: This password doesn't open the backup.
+ko: 이 암호로는 백업을 열 수 없습니다.
+
+en: This profile has no Claude Code folder.
+ko: 이 프로필에는 Claude Code 폴더가 없습니다.
+
+en: This profile has no Claude desktop folder.
+ko: 이 프로필에는 Claude 데스크톱 폴더가 없습니다.
+
+en: This profile name cannot be used. Choose another one.
+ko: 이 프로필 이름은 사용할 수 없습니다. 다른 이름을 선택하세요.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+ko: 이 프로필은 {0}(으)로 로그인했지만 이 계정은 다른 프로필에서 이미 사용하고 있으므로, 두 프로필에 같은 채팅이 표시됩니다. Claude에서 로그아웃한 다음 다른 계정으로 로그인하세요.
+
+en: This restore has finished. Undo it from the list of finished restores.
+ko: 이 복원은 완료되었습니다. 완료된 복원 목록에서 되돌리세요.
+
+en: This restore has not finished. Finish or undo it first.
+ko: 이 복원은 완료되지 않았습니다. 먼저 마치거나 되돌리세요.
+
+en: This session is open in Claude Code right now. Close it there first.
+ko: 이 세션은 지금 Claude Code에서 열려 있습니다. 먼저 그곳에서 닫으세요.
+
+en: Tick at least one part to delete.
+ko: 삭제할 항목을 하나 이상 선택하세요.
+
+en: Title
+ko: 제목
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+ko: {0}의 바로 가기를 추가하려면 해당 카드에서 "바로 가기 다시 만들기"를 사용하세요.
+
+en: Transcript
+ko: 대화 기록
+
+en: Transcript missing
+ko: 대화 기록 없음
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+ko: 백업의 프로필 두 개가 {0}(으)로 들어가게 됩니다. 둘 중 하나는 다른 대상을 선택하세요.
+
+en: Type
+ko: 유형
+
+en: Type a full folder path, for example D:\Claude Backups.
+ko: 전체 폴더 경로를 입력하세요(예: D:\Claude Backups).
+
+en: Type a name for the new profile.
+ko: 새 프로필의 이름을 입력하세요.
+
+en: Type a number of days from 1 to 3650.
+ko: 1에서 3650 사이의 일수를 입력하세요.
+
+en: Type the password again
+ko: 암호 다시 입력
+
+en: Type {0} to confirm:
+ko: 확인하려면 {0}을(를) 입력하세요:
+
+en: Type {0} to delete them for good.
+ko: 영구 삭제하려면 {0}을(를) 입력하세요.
+
+en: Undid the restore into {0}.
+ko: {0}에 복원한 내용을 되돌렸습니다.
+
+en: Undo
+ko: 되돌리기
+
+en: Undo completes it, so everything is as it was before the restore.
+ko: "복원 되돌리기"를 하면 되돌리기가 마무리되어 모든 것이 복원 전 상태가 됩니다.
+
+en: Undo history
+ko: 되돌리기 기록
+
+en: Undo history (Claude Code's file history)
+ko: 되돌리기 기록 (Claude Code의 파일 기록)
+
+en: Undo history (Claude Code's file history) · {0}
+ko: 되돌리기 기록 (Claude Code의 파일 기록) · {0}
+
+en: Undo history of the last days.
+ko: 최근 며칠간의 되돌리기 기록입니다.
+
+en: Undo restore
+ko: 복원 되돌리기
+
+en: Undo the restore
+ko: 복원 되돌리기
+
+en: Undo the restore that made {0}
+ko: {0}을(를) 만든 복원 되돌리기
+
+en: Undo: {0}
+ko: 되돌리기: {0}
+
+en: Undoing
+ko: 되돌리는 중
+
+en: Undoing the restore
+ko: 복원 되돌리는 중
+
+en: Undoing the restore into {0}
+ko: {0}에 복원한 내용을 되돌리는 중
+
+en: Undone restore into {0}
+ko: {0}에 대해 되돌린 복원
+
+en: Unknown profiles
+ko: 알 수 없는 프로필
+
+en: Unpack
+ko: 압축 풀기
+
+en: Unpack a file from another PC
+ko: 다른 PC의 파일 압축 풀기
+
+en: Unpack the file, choose where your project folders are, then sign in.
+ko: 파일의 압축을 풀고 프로젝트 폴더 위치를 선택한 다음 로그인하세요.
+
+en: Unpacking the backup
+ko: 백업 압축 푸는 중
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+ko: 이 프로필에서 보내지 않은 메시지와 실행 중인 Code 또는 Cowork 작업이 중지됩니다.
+
+en: Use a password for backups (recommended)
+ko: 백업에 암호 사용 (권장)
+
+en: Use at most 40 characters.
+ko: 40자 이하로 입력하세요.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+ko: 문자, 숫자, 공백, - 및 _만 사용하고 문자나 숫자로 시작하세요.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+ko: 여러 Claude 계정을 나란히 사용하고, 세션을 백업하고 옮기세요.
+
+en: Use the one in the backup
+ko: 백업에 있는 것 사용
+
+en: Wait until the running task finishes, then change the language.
+ko: 실행 중인 작업이 끝날 때까지 기다린 다음 언어를 변경하세요.
+
+en: Waiting for sign-in…
+ko: 로그인 기다리는 중…
+
+en: Was:
+ko: 이전:
+
+en: Welcome
+ko: 환영합니다
+
+en: Welcome to Profile Manager for Claude
+ko: Profile Manager for Claude에 오신 것을 환영합니다
+
+en: What Claude uses on this PC
+ko: 이 PC에서 Claude가 사용하는 공간
+
+en: What doesn't move
+ko: 이동되지 않는 항목
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+ko: 백업에 포함되는 항목과 크기입니다. 캐시, 프로그램, Cowork 가상 머신은 절대 포함되지 않습니다. Claude가 다시 다운로드합니다.
+
+en: What moves
+ko: 이동되는 항목
+
+en: What to keep
+ko: 보관할 항목
+
+en: What's inside
+ko: 포함된 내용
+
+en: Where Claude keeps each profile
+ko: Claude가 각 프로필을 저장하는 위치
+
+en: Where is {0} on this PC?
+ko: 이 PC에서 {0}은(는) 어디에 있나요?
+
+en: Where it goes
+ko: 처리 방식
+
+en: Where it is
+ko: 위치
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+ko: Windows는 이 이름의 프로필을 Claude 자체 패키지 폴더 안에 보관합니다. 다른 이름을 선택하세요.
+
+en: Windows keeps this profile inside Claude's package folder
+ko: Windows가 이 프로필을 Claude 패키지 폴더 안에 보관함
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+ko: Windows는 {0}을(를) Claude 패키지 폴더 안에 보관합니다. Claude를 제거하면 함께 삭제됩니다. 지금 백업하세요. 밖으로 옮기는 기능은 이후 버전에서 제공됩니다.
+
+en: YOUR CALL
+ko: 직접 판단
+
+en: You decide: each says what you keep and what you lose.
+ko: 직접 판단하세요: 각 항목에 유지되는 것과 잃게 되는 것이 나와 있습니다.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+ko: 프로필이 하나 있습니다. 프로필을 하나 더 추가하면 두 번째 Claude 계정을 나란히 사용할 수 있습니다.
+
+en: You keep
+ko: 유지되는 것
+
+en: You lose
+ko: 잃게 되는 것
+
+en: Your Code sessions and their history
+ko: Code 세션 및 기록
+
+en: Your call
+ko: 직접 판단
+
+en: Your chats, sessions, settings and sign-in.
+ko: 채팅, 세션, 설정, 로그인 정보입니다.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+ko: Claude Code의 세션 보관 기간({0}일)은 조직에서 설정합니다. 이 앱에서는 변경할 수 없습니다.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+ko: Claude Code의 세션 보관 기간은 조직에서 설정합니다. 이 앱에서는 변경할 수 없습니다.
+
+en: Your profiles are ready.
+ko: 프로필이 준비되었습니다.
+
+en: Your profiles as they are now.
+ko: 현재 상태의 프로필입니다.
+
+en: Your project folders: copy them yourself
+ko: 프로젝트 폴더: 직접 복사하세요
+
+en: Your sessions, settings, skills and sign-in.
+ko: 세션, 설정, 스킬, 로그인 정보입니다.
+
+en: Your sign-in: you sign in again on the new PC
+ko: 로그인 정보: 새 PC에서 다시 로그인합니다
+
+en: a file that is never cleaned
+ko: 절대 정리하지 않는 파일
+
+en: a name Windows cannot use
+ko: Windows에서 사용할 수 없는 이름
+
+en: a shortcut that is not ours
+ko: 이 앱의 것이 아닌 바로 가기
+
+en: a top-level folder
+ko: 최상위 폴더
+
+en: an existing transcript is never overwritten
+ko: 기존 대화 기록은 절대 덮어쓰지 않음
+
+en: app data skipped
+ko: 건너뛴 앱 데이터
+
+en: app temp
+ko: 앱 임시 파일
+
+en: browser storage
+ko: 브라우저 저장소
+
+en: build or tool settings in the Cowork folder
+ko: Cowork 폴더의 빌드 또는 도구 설정
+
+en: cache
+ko: 캐시
+
+en: caches and logs
+ko: 캐시 및 로그
+
+en: credential helper
+ko: 자격 증명 도우미
+
+en: days
+ko: 일
+
+en: empty path
+ko: 빈 경로
+
+en: environment variables
+ko: 환경 변수
+
+en: file of a kind that may run programs, in the Cowork folder
+ko: Cowork 폴더에 있는, 프로그램을 실행할 수 있는 종류의 파일
+
+en: file suggestion
+ko: 파일 제안
+
+en: files in the Cowork folder are only added, never replaced
+ko: Cowork 폴더의 파일은 추가만 하고 절대 바꾸지 않음
+
+en: folder trust
+ko: 폴더 신뢰
+
+en: global state copies
+ko: 전역 상태 사본
+
+en: hidden or settings file in the Cowork folder
+ko: Cowork 폴더의 숨김 파일 또는 설정 파일
+
+en: hook
+ko: 훅
+
+en: hook file
+ko: 훅 파일
+
+en: identity
+ko: 식별 정보
+
+en: installer
+ko: 설치 프로그램
+
+en: invalid path
+ko: 잘못된 경로
+
+en: just now
+ko: 방금
+
+en: locks
+ko: 잠금 파일
+
+en: measuring…
+ko: 측정하는 중…
+
+en: missing
+ko: 없음
+
+en: no backup yet
+ko: 아직 백업 없음
+
+en: none running
+ko: 실행 중인 프로필 없음
+
+en: not a file the app may write
+ko: 앱이 쓸 수 있는 파일이 아님
+
+en: not a new profile's folder
+ko: 새 프로필의 폴더가 아님
+
+en: not a place a restore writes to
+ko: 복원이 쓰는 위치가 아님
+
+en: not a registered cleanup item
+ko: 등록된 정리 항목이 아님
+
+en: not in the allow-list
+ko: 허용 목록에 없음
+
+en: not one of the chosen sessions
+ko: 선택한 세션이 아님
+
+en: not part of an extra profile
+ko: 추가 프로필의 일부가 아님
+
+en: not the app's install folder
+ko: 앱 설치 폴더가 아님
+
+en: on this PC
+ko: 이 PC에서
+
+en: path contains ..
+ko: 경로에 ..이 포함됨
+
+en: permission mode
+ko: 권한 모드
+
+en: permission rule
+ko: 권한 규칙
+
+en: plugin
+ko: 플러그인
+
+en: plugin file
+ko: 플러그인 파일
+
+en: program files of Windows apps
+ko: Windows 앱의 프로그램 파일
+
+en: programs and VM
+ko: 프로그램 및 VM
+
+en: reached through a link
+ko: 링크를 통한 경로
+
+en: refused
+ko: 거부됨
+
+en: scheduled task
+ko: 예약된 작업
+
+en: scheduled tasks
+ko: 예약된 작업
+
+en: settings file that cannot be checked
+ko: 확인할 수 없는 설정 파일
+
+en: sign-in
+ko: 로그인 정보
+
+en: sign-in data is never cleaned
+ko: 로그인 데이터는 절대 정리하지 않음
+
+en: skill, agent or command that runs programs
+ko: 프로그램을 실행하는 스킬, 에이전트 또는 명령
+
+en: skill, agent or command with settings beyond name and description
+ko: 이름과 설명 외의 설정이 있는 스킬, 에이전트 또는 명령
+
+en: status line
+ko: 상태 표시줄
+
+en: text in an encoding that was not checked
+ko: 확인되지 않은 인코딩의 텍스트
+
+en: the Cowork folder has no place on this PC
+ko: 이 PC에 Cowork 폴더 위치가 없음
+
+en: the main profile
+ko: 기본 프로필
+
+en: the main profile is never deleted
+ko: 기본 프로필은 절대 삭제하지 않음
+
+en: the main profile's folder is never moved
+ko: 기본 프로필의 폴더는 절대 이동하지 않음
+
+en: the session "{0}"
+ko: 세션 "{0}"
+
+en: too big to read its projects map
+ko: 너무 커서 프로젝트 맵을 읽을 수 없음
+
+en: two files of the backup go to the same place
+ko: 백업의 파일 두 개가 같은 위치에 들어감
+
+en: undo history (not ticked)
+ko: 되돌리기 기록 (선택 안 함)
+
+en: unknown intent
+ko: 알 수 없는 작업
+
+en: up to {0}
+ko: 최대 {0}
+
+en: use this folder
+ko: 이 폴더 사용
+
+en: version unknown
+ko: 버전 알 수 없음
+
+en: yesterday
+ko: 어제
+
+en: {0} GB
+ko: {0} GB
+
+en: {0} GB free on {1}
+ko: {1}의 여유 공간 {0} GB
+
+en: {0} KB
+ko: {0} KB
+
+en: {0} MB
+ko: {0} MB
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+ko: {0}이(가) 이미 있고 복원된 파일이 아니므로 복원이 그 지점에서 중지되었습니다.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+ko: {0}을(를) 읽을 수 없습니다. 드라이브를 연결하거나 다른 폴더를 선택하세요.
+
+en: {0} cannot be read. Is the drive connected?
+ko: {0}을(를) 읽을 수 없습니다. 드라이브가 연결되어 있나요?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+ko: {0}은(는) 프로젝트 폴더로 사용할 수 없습니다. 이 PC의 드라이브에 있는 폴더를 선택하세요.
+
+en: {0} could not be removed: {1}
+ko: {0}을(를) 제거할 수 없습니다: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+ko: 되돌리기용으로 보관된 삭제 항목이 {0}개 있습니다. 이 항목은 영구 삭제되며 다시 복원할 수 없습니다. 계속하려면 {0}을(를) 입력하세요.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+ko: 백업의 파일 {0}개가 손상되어 아무것도 복원하지 않았습니다.
+
+en: {0} free on {1}
+ko: {1}의 여유 공간 {0}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+ko: {0}을(를) 복원하는 중입니다. 복원이 끝날 때까지 기다린 다음 다시 여세요.
+
+en: {0} is damaged: {1}
+ko: {0}이(가) 손상되었습니다: {1}
+
+en: {0} is missing, so the restore cannot go on.
+ko: {0}이(가) 없어서 복원을 계속할 수 없습니다.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+ko: {0}은(는) 앱 데이터 폴더와 다른 드라이브에 있어서 격리 보관함으로 이동할 수 없습니다. 더 이상 아무것도 변경되지 않았습니다.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+ko: {0}은(는) 앱 데이터 폴더와 다른 드라이브에 있어서 격리 보관함으로 이동할 수 없습니다. 아무것도 변경되지 않았습니다.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+ko: {0}은(는) 앱 데이터와 다른 드라이브에 있어서 되돌리기용으로 보관할 수 없습니다. 해당 세션은 그대로 두었습니다.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+ko: {0}이(가) 열려 있습니다. Cowork 세션 및 설정을 포함하려면 닫으세요.
+
+en: {0} restored
+ko: {0} 복원됨
+
+en: {0} running
+ko: {0}개 실행 중
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+ko: 세션 {0}개가 Claude의 세션 보관 기간보다 오래되어, 복원 후 곧 Claude가 삭제하게 됩니다.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+ko: {1}의 세션 {0}개가 기본 Claude Code 폴더에 저장되어 있어서(Claude 업데이트로 이렇게 될 수 있음) 프로필에서 열 수 없습니다. "해결"은 세션을 프로필 자체 폴더로 복사하고 원본은 그대로 둡니다.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+ko: Claude가 7일 안에 {1}의 세션 {0}개를 삭제합니다. "더 오래 유지"는 해당 프로필에서 Claude가 세션을 보관하는 기간을 늘립니다.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+ko: 세션 또는 파일 {0}개가 이 PC와 백업에 모두 있지만 내용이 다릅니다.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+ko: 7일 안에 세션 {0}개가 삭제됩니다. 백업하세요.
+
+en: {0} skipped.
+ko: {0}개 건너뜀.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+ko: {0}은(는) 4 GB가 넘는 파일을 저장할 수 없는 FAT32를 사용하는데, 이 백업은 최대 {1} 크기의 파일 하나입니다. NTFS 또는 exFAT로 포맷된 드라이브를 선택하세요.
+
+en: {0} was deleted.
+ko: {0}이(가) 삭제되었습니다.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+ko: {0}이(가) 격리 보관함으로 이동되었습니다. 7일 동안 정보에서 되돌릴 수 있습니다.
+
+en: {0} · {1}
+ko: {0} · {1}
+
+en: {0} · {1} · {2}
+ko: {0} · {1} · {2}
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+ko: {0} · {1}. 명령(앱 실행 별칭)이 꺼져 있어서 프로필에서 열 수 없습니다. 설정 > 앱 > 고급 앱 설정 > 앱 실행 별칭에서 켜세요.
+
+en: {0} → a new profile, {1}
+ko: {0} → 새 프로필, {1}
+
+en: {0} → added to {1}
+ko: {0} → {1}에 추가
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+ko: {0} → {1} 대체 ({1}의 자동 백업이 7일간 보관됨)
+
+en: {0}/s
+ko: {0}/s
+
+en: {0}: {1}
+ko: {0}: {1}
+
+en: {0}: {1} sessions in {2} projects
+ko: {0}: 프로젝트 {2}개의 세션 {1}개
+
+en: {0}: {1}.
+ko: {0}: {1}.
+
+en: ✓ {0} selected
+ko: ✓ {0} 선택됨
+
+# plural (one: About {0} minute left)
+en: About {0} minutes left
+ko: 약 {0}분 남음 | 약 {0}분 남음
+
+# plural (one: Claude deletes this in {0} day)
+en: Claude deletes this in {0} days
+ko: {0}일 후 Claude가 삭제함 | {0}일 후 Claude가 삭제함
+
+# plural (one: Found {0} profile.)
+en: Found {0} profiles.
+ko: 프로필 {0}개를 찾았습니다. | 프로필 {0}개를 찾았습니다.
+
+# plural (one: {0} day ago)
+en: {0} days ago
+ko: {0}일 전 | {0}일 전
+
+# plural (one: {0} file)
+en: {0} files
+ko: 파일 {0}개 | 파일 {0}개
+
+# plural (one: {0} file changed since the restore goes to the quarantine too.)
+en: {0} files changed since the restore go to the quarantine too.
+ko: 복원 이후 변경된 파일 {0}개도 격리 보관함으로 이동합니다. | 복원 이후 변경된 파일 {0}개도 격리 보관함으로 이동합니다.
+
+# plural (one: {0} file changed since then. Undo moves it to the quarantine with the rest.)
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+ko: 그 이후 파일 {0}개가 변경되었습니다. 되돌리기를 하면 나머지와 함께 격리 보관함으로 이동합니다. | 그 이후 파일 {0}개가 변경되었습니다. 되돌리기를 하면 나머지와 함께 격리 보관함으로 이동합니다.
+
+# plural (one: {0} folder is left over from a deleted profile.)
+en: {0} folders are left over from deleted profiles.
+ko: 삭제한 프로필에서 남은 폴더가 {0}개 있습니다. | 삭제한 프로필에서 남은 폴더가 {0}개 있습니다.
+
+# plural (one: {0} hour ago)
+en: {0} hours ago
+ko: {0}시간 전 | {0}시간 전
+
+# plural (one: {0} minute ago)
+en: {0} minutes ago
+ko: {0}분 전 | {0}분 전
+
+# plural (one: {0} session)
+en: {0} sessions
+ko: 세션 {0}개 | 세션 {0}개
+
+# plural (one: {0} thing needs attention.)
+en: {0} things need attention.
+ko: 주의가 필요한 항목이 {0}개 있습니다. | 주의가 필요한 항목이 {0}개 있습니다.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+ko: 복원이 완료되지 않았습니다. 앱을 열어 복원을 마치거나 되돌린 다음 제거하세요.
+
+en: A task is running. Wait until it finishes, then uninstall.
+ko: 작업이 실행 중입니다. 작업이 끝날 때까지 기다린 다음 제거하세요.
+
+en: Activity history
+ko: 활동 기록
+
+en: Brought back: {0}
+ko: 되돌림: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+ko: 채팅 대화는 이 PC가 아니라 온라인 Claude 계정에 저장됩니다. 해당 계정으로 로그인한 모든 프로필에 표시됩니다. 사본을 보관하려면 Claude 공식 내보내기를 사용하세요.
+
+en: Check for updates
+ko: 업데이트 확인
+
+en: Check for updates once a day
+ko: 하루에 한 번 업데이트 확인
+
+en: Checking for updates…
+ko: 업데이트를 확인하는 중…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+ko: Cowork 가상 머신은 Claude가 직접 관리하며 다시 필요할 수도 있으므로 이 앱은 건드리지 않습니다.
+
+en: Could not check for updates: {0}
+ko: 업데이트를 확인할 수 없었습니다: {0}
+
+en: Delete them
+ko: 삭제
+
+en: Delete them for good
+ko: 영구 삭제
+
+en: Deleted items and automatic backups
+ko: 삭제 항목 및 자동 백업
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+ko: 삭제한 프로필과 세션, 정리한 일부 항목은 여기에 7일 동안 보관된 다음 영구 삭제됩니다.
+
+en: Downloading the update…
+ko: 업데이트를 다운로드하는 중…
+
+en: Downloading the update… {0}%
+ko: 업데이트를 다운로드하는 중… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+ko: 각 프로필은 자체 로그인 정보를 가진 별도의 Claude입니다. 해당 프로필에서 사용할 계정으로 한 번 로그인하면 그 후로는 로그인 상태가 유지됩니다.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+ko: GNU General Public License v3(버전 3만 해당)에 따른 무료 오픈 소스 소프트웨어이며, 추가 조건(제7조)이 적용됩니다. "Claude"는 Anthropic의 상표입니다.
+
+en: GitHub did not say which release is the latest.
+ko: GitHub에서 어떤 릴리스가 최신인지 알려 주지 않았습니다.
+
+en: Install on this PC
+ko: 이 PC에 설치
+
+en: Installed for your user in {0}.
+ko: 현재 사용자용으로 {0}에 설치되어 있습니다.
+
+en: Installed in {0}.
+ko: {0}에 설치했습니다.
+
+en: Installing is for Windows only.
+ko: 설치는 Windows에서만 할 수 있습니다.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+ko: 그러면 이 앱을 포함해 누구도 그 백업을 열 수 없습니다. 새 백업을 만들고 암호를 안전한 곳에 보관하세요.
+
+en: Nothing has happened yet.
+ko: 아직 아무 활동도 없습니다.
+
+en: Nothing is kept for undo.
+ko: 되돌리기용으로 보관된 항목이 없습니다.
+
+en: Open the log folder
+ko: 로그 폴더 열기
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+ko: Profile Manager for Claude가 아직 열려 있습니다. 앱을 닫은 다음 다시 제거하세요.
+
+en: Profile Manager for Claude was removed.
+ko: Profile Manager for Claude를 제거했습니다.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+ko: 이 PC에서 Profile Manager for Claude를 제거할까요? 프로필과 Claude의 데이터는 그대로 남습니다.
+
+en: Remove them
+ko: 제거
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+ko: {0}에서 실행 중입니다. 다운로드한 파일을 옮기거나 삭제해도 바로 가기가 계속 작동하도록 앱을 설치하세요.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+ko: 앱에 보관된 삭제 항목(되돌리기용)은 {0}, 자동 백업은 {1}입니다. 계속 보관할까요, 아니면 영구 삭제할까요?
+
+en: The download does not match its SHA-256, so it was deleted.
+ko: 다운로드 파일이 SHA-256 값과 일치하지 않아서 삭제했습니다.
+
+en: The download is larger than 200 MB.
+ko: 다운로드 파일이 200 MB보다 큽니다.
+
+en: The download is not on GitHub.
+ko: 다운로드 위치가 GitHub가 아닙니다.
+
+en: The download is smaller than 1 MB.
+ko: 다운로드 파일이 1 MB보다 작습니다.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+ko: 버전 {0}의 다운로드 파일 크기가 예상과 달라서 사용하지 않습니다.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+ko: 버전 {0}의 다운로드 위치가 GitHub가 아니어서 사용하지 않습니다.
+
+en: The downloaded file is not version {0}, so it was deleted.
+ko: 다운로드한 파일이 버전 {0} 파일이 아니어서 삭제했습니다.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+ko: 프로필 바로 가기("Claude <이름>")는 이 앱을 통해 Claude를 열기 때문에 이 앱이 없으면 더 이상 작동하지 않습니다. 바로 가기도 제거할까요?
+
+en: The update could not be downloaded.
+ko: 업데이트를 다운로드할 수 없었습니다.
+
+en: The update could not be downloaded: {0}
+ko: 업데이트를 다운로드할 수 없었습니다: {0}
+
+en: The update could not be installed: {0}
+ko: 업데이트를 설치할 수 없었습니다: {0}
+
+en: The update feed must be an https address or a file on this PC.
+ko: 업데이트 피드는 https 주소이거나 이 PC의 파일이어야 합니다.
+
+en: The update installs when the running task or restore has finished. Try again then.
+ko: 업데이트는 실행 중인 작업이나 복원이 끝난 후에 설치할 수 있습니다. 그때 다시 시도하세요.
+
+en: This copy was built on this PC, so it does not update itself.
+ko: 이 사본은 이 PC에서 빌드되었으므로 스스로 업데이트하지 않습니다.
+
+en: Type the number shown.
+ko: 표시된 숫자를 입력하세요.
+
+en: Uninstall
+ko: 제거
+
+en: Uninstall Profile Manager for Claude
+ko: Profile Manager for Claude 제거
+
+en: Uninstall…
+ko: 제거…
+
+en: Unofficial – not made by Anthropic.
+ko: 비공식 – Anthropic에서 만든 것이 아닙니다.
+
+en: Update now
+ko: 지금 업데이트
+
+en: Updated to version {0}.
+ko: 버전 {0}(으)로 업데이트되었습니다.
+
+en: Updates
+ko: 업데이트
+
+en: Version {0}
+ko: 버전 {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+ko: 버전 {0}에 SHA-256 줄이 없어서 사용하지 않습니다.
+
+en: Version {0} is available.
+ko: 버전 {0}을(를) 사용할 수 있습니다.
+
+en: What if I forget a backup's password?
+ko: 백업 암호를 잊어버리면 어떻게 되나요?
+
+en: Where are my Chat conversations?
+ko: 채팅 대화는 어디에 있나요?
+
+en: Why can't the Cowork VM be deleted here?
+ko: 왜 여기서 Cowork VM을 삭제할 수 없나요?
+
+en: Why do all profiles share one taskbar icon?
+ko: 왜 모든 프로필이 작업 표시줄 아이콘 하나를 함께 사용하나요?
+
+en: Why must I sign in again in a new profile?
+ko: 왜 새 프로필에서 다시 로그인해야 하나요?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+ko: Windows는 같은 프로그램의 창을 하나로 묶습니다. 모든 프로필이 같은 Claude를 실행하므로 Claude의 작업 표시줄 단추를 함께 사용합니다.
+
+en: You have the latest version.
+ko: 최신 버전을 사용하고 있습니다.
+
+en: Your profiles and Claude's data are still there.
+ko: 프로필과 Claude의 데이터는 그대로 남아 있습니다.
+
+en: {0}  ·  {1}
+ko: {0}  ·  {1}
+
+# plural (one: 1 item is deleted for good and cannot be brought back. Type 1 to confirm.)
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+ko: 항목 1개가 영구 삭제되며 다시 복원할 수 없습니다. 확인하려면 1을 입력하세요. | 항목 {0}개가 영구 삭제되며 다시 복원할 수 없습니다. 확인하려면 {0}을(를) 입력하세요.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+ko: 로그인 정보도 함께 보관하는 백업으로, 이 PC에서 복원하면 다시 로그인할 필요가 없습니다. 암호가 필요하며 이 PC에서만 작동합니다.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+ko: 암호가 백업 파일을 보호합니다. 암호가 없으면 이 앱을 포함해 누구도 백업 파일을 열 수 없습니다.
+
+en: About
+ko: 정보
+
+en: BACKUP
+ko: 백업
+
+en: Back up before big changes
+ko: 큰 변경 전에 백업하기
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+ko: 프로필을 삭제하거나 새 PC로 옮기기 전에 백업 및 이동 탭에서 백업을 만드세요. 백업은 Windows 드라이브가 아닌 다른 드라이브에 보관하세요.
+
+en: Can I undo a delete or a clean up?
+ko: 삭제나 정리를 되돌릴 수 있나요?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+ko: Claude는 일정 기간이 지나면 오래된 로컬 세션을 삭제합니다. 세션 탭에 Claude가 곧 삭제할 세션이 표시되므로 먼저 백업할 수 있습니다.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+ko: Claude는 캐시, 로그, 이전 버전을 보관합니다. 정리 탭은 이 항목들의 크기를 측정하고, 선택한 항목의 공간만 확보합니다.
+
+en: Click a question to see the answer.
+ko: 질문을 클릭하면 답변을 볼 수 있습니다.
+
+en: Close Claude before you change a profile
+ko: 프로필을 변경하기 전에 Claude 닫기
+
+en: Could not open the user guide: {0}
+ko: 사용 설명서를 열 수 없습니다: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+ko: 삭제한 프로필과 세션은 "되돌리기용으로 보관된 삭제 항목"에 7일 동안 보관되므로 되돌릴 수 있습니다.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+ko: 삭제한 프로필과 세션, 정리한 일부 항목은 정보 페이지의 "되돌리기용으로 보관된 삭제 항목"에 7일 동안 보관되며, 그곳에서 "되돌리기"를 누르면 다시 돌아옵니다. 캐시, 로그, 임시 파일은 즉시 삭제됩니다.
+
+en: Does the app read my chats or send my data anywhere?
+ko: 앱이 내 채팅을 읽거나 내 데이터를 어딘가로 보내나요?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+ko: 각 프로필에는 "Claude <이름>"이라는 바탕 화면 및 시작 메뉴 바로 가기가 있습니다. 다른 방법으로 Claude를 열면 기본 프로필이 열립니다.
+
+en: Free space in Clean up
+ko: 정리 탭에서 공간 확보하기
+
+en: Frequently asked questions
+ko: 자주 묻는 질문
+
+
+en: How Profile Manager for Claude keeps you safe
+ko: Profile Manager for Claude가 안전을 지키는 방법
+
+en: How do I add a profile?
+ko: 프로필은 어떻게 추가하나요?
+
+en: How do I continue a session?
+ko: 세션은 어떻게 계속하나요?
+
+en: How do I find a session?
+ko: 세션은 어떻게 찾나요?
+
+en: How do I move my profiles to a new PC?
+ko: 프로필을 새 PC로 어떻게 옮기나요?
+
+en: How do I remove the app?
+ko: 앱은 어떻게 제거하나요?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+ko: 앱을 설치했다면 정보 페이지의 "제거…" 또는 Windows 설정 > 앱을 사용하세요. 설치하지 않았다면 다운로드한 파일을 삭제하세요. 어느 경우든 프로필과 Claude의 데이터는 그대로 남습니다.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+ko: %LOCALAPPDATA%\ClaudeProfileManager에 앱의 설정, 프로필 목록, 활동 기록, 되돌리기용으로 보관된 삭제 항목을 보관합니다. 백업은 선택한 폴더에 저장됩니다.
+
+en: It does not change a profile's data while its Claude is open.
+ko: 프로필의 Claude가 열려 있는 동안에는 해당 프로필의 데이터를 변경하지 않습니다.
+
+en: It never deletes or moves the main profile's folders.
+ko: 기본 프로필의 폴더는 절대 삭제하거나 옮기지 않습니다.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+ko: 로그인 토큰이나 암호를 절대 읽지 않습니다. 로그인 정보는 절대 백업에 넣지 않습니다. 단, 암호가 필요한 "이 PC 전용 전체 사본"은 예외입니다.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+ko: 세션의 제목과 크기를 표시하기 위해 이 PC의 세션 파일을 읽지만, 로그인 토큰은 절대 읽지 않습니다. 어디로도 아무것도 보내지 않습니다. 새 버전이 있는지 묻기만 하며, 이 기능은 끌 수 있습니다.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+ko: 사용자나 PC에 관한 데이터는 전혀 보내지 않습니다. GitHub에 새 버전이 있는지 묻기만 하며, 이 기능은 정보 페이지에서 끌 수 있습니다.
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+ko: 이 프로필의 Claude에 아직 로그인한 계정이 없습니다. 프로필의 바로 가기로 Claude를 열고 로그인하세요.
+
+en: Keep backup passwords safe
+ko: 백업 암호를 안전하게 보관하기
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+ko: 프로필에 대한 대부분의 변경은 해당 프로필의 Claude가 닫힌 후에 진행됩니다. 앱에 닫기 단추가 표시됩니다.
+
+en: No questions match your search.
+ko: 검색과 일치하는 질문이 없습니다.
+
+en: Nothing changes until you confirm.
+ko: 확인하기 전에는 아무것도 변경되지 않습니다.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+ko: 백업 및 이동 탭에서 "다른 PC로 이동"을 누른 다음 "압축"을 누르세요. 파일을 새 PC로 복사하고, 새 PC에 Claude와 이 앱을 설치한 다음 "압축 풀기"를 누르세요. 그런 다음 각 프로필에 다시 로그인하세요.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+ko: 프로필 탭에서 "프로필 추가"를 누르고 이름을 지정한 뒤 단계를 따르세요. 그런 다음 해당 프로필에서 사용할 계정으로 로그인하세요. 바탕 화면 및 시작 메뉴 바로 가기는 앱이 만듭니다.
+
+en: Open each profile from its shortcut
+ko: 각 프로필은 해당 바로 가기로 열기
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+ko: 세션 탭을 열고 "제목 및 폴더 검색" 상자에 세션 제목이나 폴더 이름의 일부를 입력하세요. 옆에 있는 목록으로 한 프로필, 한 프로젝트 또는 한 종류의 세션만 표시할 수 있습니다.
+
+en: Read the user guide
+ko: 사용 설명서 읽기
+
+en: SAFETY
+ko: 안전
+
+en: SPACE
+ko: 공간
+
+en: Save sessions before Claude deletes them
+ko: Claude가 삭제하기 전에 세션 보관하기
+
+en: Search the questions
+ko: 질문 검색
+
+en: Search the questions, for example "backup"
+ko: 질문 검색 (예: "백업")
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+ko: 세션 탭에서 세션을 선택한 다음 "Claude에서 열기"(Code 탭 세션의 경우) 또는 "터미널에서 계속"을 누르세요.
+
+en: Simple habits that keep your profiles and sessions safe.
+ko: 프로필과 세션을 안전하게 지키는 간단한 습관입니다.
+
+en: Tips
+ko: 팁
+
+en: What does "Full copy for this PC" mean?
+ko: "이 PC 전용 전체 사본"은 무엇을 뜻하나요?
+
+en: Where does the app keep its own files?
+ko: 앱 자체 파일은 어디에 보관되나요?
+
+en: Why does a profile say "Not signed in"?
+ko: 왜 프로필에 "로그인 안 됨"이라고 표시되나요?
+
+en: Tips & FAQ
+ko: 팁 및 자주 묻는 질문
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+ko: 항목을 격리합니다. 7일 동안 정보 탭에서 되돌릴 수 있습니다.
+
+en: Close Claude and the Claude Code sessions of {0} first.
+ko: 먼저 Claude와 {0}의 Claude Code 세션을 닫으세요.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+ko: 되돌리면 새 프로필이 삭제되고 해당 폴더가 7일 동안 격리됩니다.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+ko: 되돌리면 현재 프로필 폴더를 격리하고 자동 백업을 복원합니다.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+ko: 되돌리면 남아 있는 복원 파일 {0}개를 격리하고 교체된 파일 {1}개와 해당 설정을 원래대로 되돌립니다.
+
+en: Last checked: {0}
+ko: 마지막 확인: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+ko: GitHub Releases에서 받은 Windows 업데이트의 SHA256과 버전 번호를 확인합니다.
+
+en: Made by Philip Droubi
+ko: 개발자 Philip Droubi
+
+en: Portfolio
+ko: 포트폴리오
+
+en: Philip Droubi | Software Engineer
+ko: Philip Droubi | 소프트웨어 엔지니어
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+ko: 소프트웨어 엔지니어. LinkedIn에서 Philip Droubi와 연결하세요.
+
+en: Open chat folder
+ko: 채팅 폴더 열기

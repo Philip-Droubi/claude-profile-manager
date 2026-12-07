@@ -1,0 +1,2968 @@
+# Profile Manager for Claude - Polish. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "pl:" line under it is its translation. "=" keeps the English.
+@name = Polski
+@rtl = no
+
+en: (untitled)
+pl: (bez tytułu)
+
+en: 0 KB
+pl: =
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+pl: Jeśli trzeba będzie ponownie zainstalować Windows, kopie zapasowe na innym dysku pozostaną bezpieczne.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+pl: Nie udało się utworzyć kopii jednego z plików sesji {0}. Sesję pozostawiono bez zmian.
+
+en: A full copy holds your sign-in, so it needs a password.
+pl: Pełna kopia zawiera dane logowania, dlatego wymaga hasła.
+
+en: A later restore into {0} must be undone first.
+pl: Najpierw cofnij późniejsze przywracanie do {0}.
+
+en: A profile with this name already exists.
+pl: Profil o tej nazwie już istnieje.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+pl: Podczas rozpakowywania kopii utworzono profil o takiej nazwie. Nic nie zmieniono.
+
+en: A restore did not finish
+pl: Nieukończone przywracanie
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+pl: Nie ukończono przywracania do {0}. Gdy aplikacja znów będzie mogła zmieniać pliki, zaproponuje dokończenie lub cofnięcie przywracania. Pasek u góry wyjaśnia przyczynę ograniczenia.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+pl: Przywracanie do {0} nie zostało ukończone, ponieważ w trakcie operacji zamknięto aplikację lub wyłączono komputer.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+pl: Nie ukończono przywracania do {0}. Najpierw je dokończ lub cofnij.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+pl: Sesja do skopiowania jest otwarta w Claude Code. Zamknij i spróbuj jeszcze raz.
+
+en: About {0} h {1} min left
+pl: Pozostało około {0} godz. {1} min
+
+en: About {0} in {1}.
+pl: Około {0} w {1}.
+
+en: About {0} with everything ticked.
+pl: Około {0}, jeśli zaznaczysz wszystko.
+
+en: Activity log
+pl: Dziennik aktywności
+
+en: Add a shortcut in the Start menu
+pl: Dodaj skrót w menu Start
+
+en: Add a shortcut on the desktop
+pl: Dodaj skrót na pulpicie
+
+en: Add profile
+pl: Dodaj profil
+
+en: Add to a profile on this PC
+pl: Dodaj do profilu na tym komputerze
+
+en: All profiles
+pl: Wszystkie profile
+
+en: All projects
+pl: Wszystkie projekty
+
+en: All set
+pl: Gotowe
+
+en: All types
+pl: Wszystkie typy
+
+en: An empty Claude Code folder of a deleted profile.
+pl: Pusty folder Claude Code usuniętego profilu.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+pl: Nie ukończono cofania przywracania do {0}, ponieważ zamknięto aplikację lub wyłączono komputer.
+
+en: An unofficial tool. It is not made by Anthropic.
+pl: Nieoficjalne narzędzie. Jego twórcą nie jest Anthropic.
+
+en: And {0} more.
+pl: I jeszcze {0}.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+pl: Inne przywracanie do {0} jest niedokończone. Najpierw je dokończ lub cofnij.
+
+en: Another task is running. Wait until it finishes.
+pl: Trwa inne zadanie. Poczekaj, aż się zakończy.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+pl: Każdy, kto uzyska dostęp do tego pliku, może odczytać Twoje sesje, kod i klucze API zapisane w ustawieniach.
+
+en: App data
+pl: Dane aplikacji
+
+en: Apr
+pl: kwi
+
+en: Archived
+pl: Zarchiwizowano
+
+en: As a new profile
+pl: Jako nowy profil
+
+en: Aug
+pl: sie
+
+en: Automatic
+pl: Automatycznie
+
+en: Automatic backup of {0}
+pl: Automatyczna kopia zapasowa {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+pl: Automatyczne kopie z ostatnich 7 dni (potrzebne do cofnięcia przywracania).
+
+en: Back
+pl: Wstecz
+
+en: Back up
+pl: Utwórz kopię zapasową
+
+en: Back up all
+pl: Utwórz kopię wszystkiego
+
+en: Back up first
+pl: Najpierw utwórz kopię
+
+en: Back up now
+pl: Utwórz kopię teraz
+
+en: Back up now keeps your sessions and settings safe in a single file.
+pl: „Utwórz kopię teraz” zapisuje sesje i ustawienia w jednym pliku.
+
+en: Back up this session
+pl: Utwórz kopię tej sesji
+
+en: Back up without them
+pl: Utwórz kopię bez tych elementów
+
+en: Back up {0}
+pl: Utwórz kopię zapasową {0}
+
+en: Back up {0} into {1}?
+pl: Zapisać kopię zapasową {0} w {1}?
+
+en: Backed up first, then kept 7 days for undo
+pl: Najpierw tworzona jest kopia, potem element można odzyskać przez 7 dni
+
+en: Backed up to {0}
+pl: Zapisano kopię zapasową w {0}
+
+en: Backed up {0}: {1}
+pl: Utworzono kopię {0}: {1}
+
+en: Backing up
+pl: Tworzenie kopii
+
+en: Backing up {0}
+pl: Tworzenie kopii: {0}
+
+en: Backing up {0}…
+pl: Tworzenie kopii: {0}…
+
+en: Backup & move
+pl: Kopie i przenoszenie
+
+en: Backup folder
+pl: Folder kopii zapasowych
+
+en: Backup folders made by the old instructions
+pl: Foldery kopii zapasowych utworzone według starych instrukcji
+
+en: Backup made and checked.
+pl: Utworzono i sprawdzono kopię.
+
+en: Backup made: {0}
+pl: Utworzono kopię: {0}
+
+en: Backup restored: {0}
+pl: Przywrócono kopię: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+pl: Tworzenie i przywracanie kopii jest wyłączone w trybie awaryjnym i po uruchomieniu aplikacji z Claude. Pasek u góry podaje przyczynę.
+
+en: Backups in the backup folder
+pl: Kopie w folderze kopii zapasowych
+
+en: Bring in
+pl: Importuj
+
+en: Bring in your profiles
+pl: Importuj swoje profile
+
+en: Bring in {0}
+pl: Importuj {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+pl: Przenieś foldery projektów lub wskaż ich położenie podczas rozpakowywania.
+
+en: CLAUDE USES
+pl: MIEJSCE ZAJĘTE PRZEZ CLAUDE
+
+en: CLAUDE_CONFIG_DIR for your user
+pl: CLAUDE_CONFIG_DIR użytkownika
+
+en: Caches
+pl: Pamięć podręczna
+
+en: Cancel
+pl: Anuluj
+
+en: Cancel stops the restore and puts everything back as it was.
+pl: Anulowanie zatrzyma przywracanie i przywróci poprzedni stan.
+
+en: Cancel the backup
+pl: Anuluj tworzenie kopii
+
+en: Cancel the restore
+pl: Anuluj przywracanie
+
+en: Cancel the running task
+pl: Anuluj bieżące zadanie
+
+en: Cannot be read now
+pl: Teraz nie można odczytać
+
+en: Change colour
+pl: Zmień kolor
+
+en: Change colour…
+pl: Zmień kolor…
+
+en: Change the backup folder
+pl: Zmień folder kopii zapasowych
+
+en: Changed the colour of {0}.
+pl: Zmieniono kolor {0}.
+
+en: Change…
+pl: Zmień…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+pl: Rozmowy są przechowywane na koncie Claude w internecie. Aby zapisać ich kopię na tym komputerze, użyj oficjalnej funkcji eksportu Claude.
+
+en: Check
+pl: Sprawdź
+
+en: Check again
+pl: Sprawdź ponownie
+
+en: Check backup
+pl: Sprawdź kopię
+
+en: Check {0}
+pl: Sprawdź {0}
+
+en: Checked
+pl: Zweryfikowane
+
+en: Checked again: every file is as it was written.
+pl: Sprawdzono ponownie. Wszystkie pliki są zgodne z tym, co zapisano.
+
+en: Checked {0}: every file is as it was written.
+pl: Sprawdzono {0}. Wszystkie pliki są zgodne z tym, co zapisano.
+
+en: Checking
+pl: Sprawdzanie
+
+en: Checking the backup
+pl: Sprawdzanie kopii zapasowej
+
+en: Checking {0}
+pl: Sprawdzanie {0}
+
+en: Checking…
+pl: Sprawdzanie…
+
+en: Choose a backup
+pl: Wybierz kopię zapasową
+
+en: Choose a backup file
+pl: Wybierz plik kopii zapasowej
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+pl: Wybierz kolor awatara profilu i ikony skrótu.
+
+en: Choose a file…
+pl: Wybierz plik…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+pl: Wybierz folder na dysku z przypisaną literą (np. D:\Claude Backups) lub w udziale sieciowym (\\server\share).
+
+en: Choose a row to see what you keep, what you lose and where it is.
+pl: Wybierz wiersz, aby zobaczyć, co zachowasz, co stracisz i gdzie znajdują się te dane.
+
+en: Choose at least one profile to restore.
+pl: Wybierz co najmniej jeden profil, aby przywrócić.
+
+en: Choose the backup folder
+pl: Wybierz folder kopii zapasowej
+
+en: Choose the backup to restore. Nothing changes until the last step.
+pl: Wybierz kopię do przywrócenia. Nic nie zmieni się aż do ostatniego kroku.
+
+en: Choose the folder for {0}
+pl: Wybierz folder dla {0}
+
+en: Choose…
+pl: Wybierz…
+
+en: Chosen backup
+pl: Wybrana kopia zapasowa
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+pl: Ta sesja należy do otwartej aplikacji Claude ({0}). Wybierz „Otwórz w Claude” lub najpierw zamknij Claude.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+pl: Podczas tworzenia kopii otwarto Claude ({0}), więc pominięto dane aplikacji. Kopia zawiera sesje Claude Code. Zamknij Claude i utwórz kopię ponownie, aby uwzględnić pozostałe dane.
+
+en: Claude Code
+pl: =
+
+en: Claude Code data
+pl: Dane Claude Code
+
+en: Claude Code data: found
+pl: Znaleziono dane Claude Code
+
+en: Claude Code data: missing
+pl: Brak danych Claude Code
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+pl: Claude Code w terminalu korzysta z innego konta niż Claude w tym profilu.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+pl: W Claude Code w terminalu trzeba raz zalogować się osobno. Użyj tego samego konta, co w profilu {0}.
+
+en: Claude Code is running in {0}. Close it first.
+pl: Claude Code działa w {0}. Najpierw zamknij.
+
+en: Claude Code running
+pl: Claude Code jest uruchomiony
+
+en: Claude Code session (terminal)
+pl: Sesja Claude Code (terminal)
+
+en: Claude Code sessions and settings
+pl: Sesje i ustawienia Claude Code
+
+en: Claude Code settings file
+pl: Plik ustawień Claude Code
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+pl: Ustawienia Claude Code, CLAUDE.md, umiejętności, agenci i polecenia
+
+en: Claude Code's MCP logs
+pl: Dzienniki MCP programu Claude Code
+
+en: Claude Code's temporary files
+pl: Pliki tymczasowe Claude Code
+
+en: Claude Desktop
+pl: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+pl: Nie zainstalowano Claude Desktop. Pobierz aplikację ze strony claude.ai/download lub ze sklepu Microsoft Store, uruchom ją raz i kliknij „Sprawdź ponownie”.
+
+en: Claude Desktop isn't installed for this Windows account.
+pl: Claude Desktop nie jest zainstalowany dla tego konta Windows.
+
+en: Claude app data (Code tab, Cowork, settings)
+pl: Dane aplikacji Claude (karta Code, Cowork, ustawienia)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+pl: Nie udało się otworzyć stąd Claude. Użyj skrótu do profilu.
+
+en: Claude could not be opened: {0}
+pl: Claude nie mógł zostać otwarty: {0}
+
+en: Claude data
+pl: Dane Claude
+
+en: Claude data: found
+pl: Znaleziono dane Claude
+
+en: Claude data: missing
+pl: Brak danych Claude
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+pl: Claude usuwa sesje Code po 30 dniach bezczynności. W późniejszej wersji będzie można wydłużyć ten okres dla każdego profilu:
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+pl: Na tym komputerze nie zainstalowano Claude. Zainstaluj Claude i spróbuj ponownie.
+
+en: Claude is not installed.
+pl: Claude nie jest zainstalowany.
+
+en: Claude itself and this app: install them there
+pl: Claude i ta aplikacja: zainstaluj je na nowym komputerze
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+pl: Tym miejscem zarządza Claude. Obie metody jego zwalniania usuwają dane. Wybierz Settings > This computer > System > Storage, aby usunąć wybrane nieaktywne rozmowy i zadania Cowork. Polecenie Help > Troubleshooting > Delete Cowork Data and Restart usuwa wszystkie lokalne sesje, zadania i pamięć Cowork. Lokalna historia Cowork istnieje tylko na tym komputerze. Najpierw zrób kopię.
+
+en: Claude moved its main folder to a place this app does not know yet.
+pl: Claude przeniósł swój główny folder w miejsce, którego ta aplikacja jeszcze nie rozpoznaje.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+pl: Tutaj działa wdrożenie Claude innego dostawcy. Ta aplikacja ma do niego dostęp tylko do odczytu.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+pl: Claude przekazuje logowanie z przeglądarki do otwartego okna Claude. Aby zalogować się w nowym profilu, najpierw zamknij te okna:
+
+en: Claude shows these sessions only to {0}.
+pl: Claude pokazuje te sesje tylko profilowi {0}.
+
+en: Claude updates
+pl: Aktualizacje Claude
+
+en: Claude uses this name itself. Choose another one.
+pl: Ta nazwa jest już używana przez Claude. Wybierz inną.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+pl: Podczas tworzenia kopii otwarto Claude, dlatego w kopii nie ma wpisu tej sesji. Zamknij Claude i ponownie utwórz kopię.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+pl: Zaktualizowano Claude z {0} do {1}. Aktualizacja może zmienić położenie danych. Opcja „Napraw” ponownie wyszuka profile i zapamięta tę wersję.
+
+en: Claude {0}, as at the last check.
+pl: Claude {0}, według ostatniego sprawdzenia.
+
+en: Claude's caches
+pl: Pamięć podręczna Claude
+
+en: Claude's files in the Windows temporary folder
+pl: Pliki Claude w folderze tymczasowym Windows
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+pl: Foldery Claude-*-OldBackup-* na pulpicie. Jeden z nich może zawierać jedyną kopię usuniętego profilu.
+
+en: Clean
+pl: Wyczyść
+
+en: Clean selected
+pl: Wyczyść wybrane
+
+en: Clean selected ({0})
+pl: Wyczyść wybrane ({0})
+
+en: Clean up
+pl: Czyszczenie
+
+en: Clean up: {0}
+pl: Czyszczenie: {0}
+
+en: Clean {0}
+pl: Wyczyść {0}
+
+en: Clean {0} items: {1}.
+pl: Wyczyść elementy ({0}): {1}.
+
+en: Clean {0} of {1}
+pl: Wyczyść {0} w profilu {1}
+
+en: Cleaning up
+pl: Czyszczenie
+
+en: Cleaning…
+pl: Czyszczenie…
+
+en: Close
+pl: Zamknij
+
+en: Close Claude
+pl: Zamknij Claude
+
+en: Close Claude ({0})
+pl: Zamknij Claude ({0})
+
+en: Close Claude ({0}) first
+pl: Najpierw zamknij Claude ({0})
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+pl: Najpierw zamknij Claude ({0}), aby wszystkie dane znalazły się w kopii.
+
+en: Close Claude ({0}) first.
+pl: Najpierw zamknij Claude ({0}).
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+pl: Najpierw zamknij Claude ({0}): zapis tej sesji jest w danych aplikacji.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+pl: Zamknij Claude ({0}), aby utworzyć kopię danych aplikacji, lub wybierz kopię samych sesji Claude Code.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+pl: Zamknij Claude ({0}), aby kontynuować. Zapisz wpisywany tekst i wybierz Claude > Zakończ Claude. Operacja będzie kontynuowana automatycznie po zamknięciu Claude.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+pl: Zamknij Claude ({0}), aby kontynuować. Zapisz wpisywany tekst, kliknij prawym przyciskiem ikonę Claude obok zegara i wybierz „Zakończ”. Operacja będzie kontynuowana automatycznie po zamknięciu Claude.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+pl: Najpierw zamknij Claude i Claude Code w {0}, a następnie spróbuj ponownie.
+
+en: Close every Claude window and Claude Code session first
+pl: Najpierw zamknij wszystkie okna Claude i sesje Claude Code
+
+en: Close the Claude Code sessions of {0} first
+pl: Najpierw zamknij sesje Claude Code profilu {0}
+
+en: Close {0}…
+pl: Zamknij {0}…
+
+en: Closed
+pl: Zamknięto
+
+en: Code tab
+pl: Karta Code
+
+en: Code tab session
+pl: Sesja z karty Code
+
+en: Colour
+pl: Kolor
+
+en: Colour {0}
+pl: Kolor {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+pl: Kopiuje ustawienia, CLAUDE.md, umiejętności, agentów i polecenia. Dane logowania, historia i sesje nigdy nie są kopiowane.
+
+en: Copy Claude Code settings from
+pl: Skopiuj ustawienia Claude Code z
+
+en: Copy report
+pl: Kopiuj raport
+
+en: Copy the backup file to the new PC.
+pl: Skopiuj plik kopii zapasowej na nowy komputer.
+
+en: Copy the sessions
+pl: Kopiuj sesje
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+pl: Skopiować te sesje do folderu Claude Code właściwego profilu? Oryginały pozostaną na miejscu.
+
+en: Could not be read.
+pl: Nie udało się odczytać.
+
+en: Could not check whether Claude ({0}) is closed
+pl: Nie udało się sprawdzić, czy zamknięto Claude ({0})
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+pl: Nie udało się sprawdzić, czy Claude ({0}) jest zamknięty, więc pominięto dane aplikacji. Sesje Claude Code są w kopii. Aby dołączyć pozostałe dane, utwórz kopię ponownie.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+pl: Nie udało się sprawdzić, czy zamknięto Claude ({0}). Sprawdź ponownie lub utwórz kopię bez danych aplikacji.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+pl: Nie udało się sprawdzić, czy zamknięto Claude ({0}). Spróbuj ponownie za chwilę.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+pl: Nie udało się sprawdzić, czy zamknięto {0}. Sprawdź ponownie lub utwórz kopię bez danych aplikacji.
+
+en: Could not open a terminal: {0}
+pl: Nie można otworzyć terminala: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+pl: Nie udało się ponownie otworzyć aplikacji. Zamknij ją i uruchom z menu Start lub ze skrótu.
+
+en: Could not start {0}
+pl: Nie można uruchomić {0}
+
+en: Cowork
+pl: =
+
+en: Cowork VM
+pl: Maszyna wirtualna Cowork
+
+en: Cowork documents
+pl: Dokumenty Cowork
+
+en: Cowork files
+pl: Pliki Cowork
+
+en: Cowork files (shared by all profiles)
+pl: Pliki Cowork (wspólne dla wszystkich profili)
+
+en: Cowork files · {0}
+pl: Pliki Cowork · {0}
+
+en: Cowork folder
+pl: Folder Cowork
+
+en: Cowork session
+pl: Sesja Cowork
+
+en: Cowork skills cache
+pl: Pamięć podręczna umiejętności Cowork
+
+en: Cowork's virtual machine
+pl: Maszyna wirtualna Cowork
+
+en: Create
+pl: Utwórz
+
+en: Customize
+pl: Dostosuj
+
+en: Customize: show what goes in, with sizes
+pl: Dostosuj: pokaż zawartość i rozmiary
+
+en: DARK MODE
+pl: TRYB CIEMNY
+
+en: Damaged
+pl: Uszkodzone
+
+en: Damaged files: {0}
+pl: Uszkodzone pliki: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+pl: Dane programów uruchamianych w Claude. Windows usuwa je po odinstalowaniu Claude.
+
+en: Dec
+pl: gru
+
+en: Delete
+pl: Usuń
+
+en: Delete for good
+pl: Usuń trwale
+
+en: Delete {0}
+pl: Usuń {0}
+
+en: Deleted
+pl: Usunięty
+
+en: Deleted for good now
+pl: Od razu usuwane trwale
+
+en: Deleted items kept for undo
+pl: Usunięte elementy do odzyskania
+
+en: Delete…
+pl: Usuń…
+
+en: Demo mode started.
+pl: Tryb demo uruchomiony.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+pl: Tryb demonstracyjny: pokazane dane są fikcyjne. Aplikacja nie odczytuje ani nie zmienia niczego na tym komputerze.
+
+en: Don't copy
+pl: Nie kopiuj
+
+en: Don't use a password
+pl: Nie używaj hasła
+
+en: Done
+pl: Gotowe
+
+en: Downloads that stopped halfway.
+pl: Przerwane pobieranie plików.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+pl: Każdy profil jest oddzielnym Claude z własnym kontem, czaty i ustawienia.
+
+en: Each profile's name and colour
+pl: Nazwa i kolor każdego profilu
+
+en: Enter a name.
+pl: Wpisz nazwę.
+
+en: Enter the password of {0}.
+pl: Wprowadź hasło {0}.
+
+en: Every Claude Code that works.
+pl: Wszystkie działające instalacje Claude Code.
+
+en: Every extra profile has a shortcut.
+pl: Każdy dodatkowy profil ma skrót.
+
+en: Every profile you have.
+pl: Każdy twój profil.
+
+en: Every profile's launcher works.
+pl: Program uruchamiający każdego profilu działa.
+
+en: Everything looks fine.
+pl: Wszystko w porządku.
+
+en: Everything of the last days.
+pl: Wszystkie dane z ostatnich dni.
+
+en: Everything to move to another PC
+pl: Wszystko potrzebne do przeniesienia na inny komputer
+
+en: Extra copies of Claude Code's settings file
+pl: Dodatkowe kopie pliku ustawień Claude Code
+
+en: Feb
+pl: lut
+
+en: File {0} of {1}
+pl: Plik {0} z {1}
+
+en: Find the profiles again
+pl: Wyszukaj profile ponownie
+
+en: Finding sessions…
+pl: Wyszukiwanie sesji…
+
+en: Finding…
+pl: Wyszukiwanie…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+pl: Dokończenie wznawia operację od miejsca przerwania. Cofnięcie przywraca stan sprzed rozpoczęcia operacji.
+
+en: Finish the restore
+pl: Dokończ przywracanie
+
+en: Finishing the restore
+pl: Kończenie przywracania
+
+en: Fix
+pl: Napraw
+
+en: Fixed: {0}
+pl: Naprawiono: {0}
+
+en: Folder
+pl: =
+
+en: Folder missing
+pl: Brak folderu
+
+en: Folder name: {0}
+pl: Nazwa folderu: {0}
+
+en: Folders on this PC
+pl: Foldery na tym komputerze
+
+en: For example: Work
+pl: Na przykład: Praca
+
+en: Force close
+pl: Wymuś zamknięcie
+
+en: Found
+pl: Znaleziono
+
+en: Free space on the system drive
+pl: Wolne miejsce na dysku systemowym
+
+en: Free space on {0}: unknown
+pl: Nieznana ilość wolnego miejsca na {0}
+
+en: Freed or kept for undo: {0}.
+pl: Zwolniono lub zachowano do odzyskania: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+pl: Pełna kopia tylko dla tego komputera (z danymi logowania)
+
+en: Get started
+pl: Rozpocznij
+
+en: Getting ready…
+pl: Przygotowywanie…
+
+en: Half-written temporary copies and older copies.
+pl: Niekompletne kopie tymczasowe i starsze kopie.
+
+en: Health
+pl: Diagnostyka
+
+en: Hidden (signed in to another account)
+pl: Ukryte (zalogowano się na inne konto)
+
+en: Hint (optional)
+pl: Podpowiedź (opcjonalnie)
+
+en: Hint: {0}
+pl: Podpowiedź: {0}
+
+en: Hook
+pl: Skrypt zdarzenia
+
+en: How Claude keeps its files
+pl: Jak Claude przechowuje swoje pliki
+
+en: INFO
+pl: INFORMACJA
+
+en: If you forget this password, nobody can open this backup.
+pl: Jeśli zapomnisz tego hasła, nikt nie otworzy tej kopii.
+
+en: In the Code tab, type /resume to open this session.
+pl: Aby otworzyć tę sesję, wpisz /resume na karcie Code.
+
+en: Install Claude, open it once, then close it.
+pl: Zainstaluj Claude 'a, otwórz raz, a potem zamknij.
+
+en: Install this app.
+pl: Zainstaluj tę aplikację.
+
+en: Interrupted Claude Code downloads
+pl: Przerwane pobieranie plików Claude Code
+
+en: It could not be fixed.
+pl: Nie udało się naprawić.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+pl: Jest ustawiony na {0} dla całego użytkownika, więc Claude otwarty poza tą aplikacją korzysta z tego folderu. Profile otwarte przez tę aplikację nadal mają swoje własne. Ta aplikacja nie zmienia środowiska; usuwa go w Ustawieniach > System > O > Zaawansowane ustawienia systemu > Zmienne środowiska, jeśli nie ustawiono go celowo.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+pl: Operacja zatrzymała się przed umieszczeniem plików na miejscu, więc można ją tylko cofnąć. Następnie ponownie przywróć kopię.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+pl: Elementy w kwarantannie zwolnią miejsce po 7 dniach. Możesz zwolnić je wcześniej w sekcji „Usunięte elementy do odzyskania”.
+
+en: Jan
+pl: sty
+
+en: Jul
+pl: lip
+
+en: Jun
+pl: cze
+
+en: Keep Code sessions of {0} longer
+pl: Przechowuj sesje Code profilu {0} dłużej
+
+en: Keep both (recommended)
+pl: Zachowaj oba (zalecane)
+
+en: Keep longer
+pl: Zachowaj dłużej
+
+en: Keep sessions longer (recommended)
+pl: Przechowuj sesje dłużej (zalecane)
+
+en: Keep the one on this PC
+pl: Zachowaj wersję z tego komputera
+
+en: Keep your work safe
+pl: Zadbaj o bezpieczeństwo swojej pracy
+
+en: Keep {0}: {1}
+pl: Zachowaj {0}: {1}
+
+en: Kept 7 days for undo
+pl: Do odzyskania przez 7 dni
+
+en: Known: {0}
+pl: Znane: {0}
+
+en: LAST BACKUP
+pl: OSTATNIA KOPIA
+
+en: LIGHT MODE
+pl: TRYB JASNY
+
+en: Language
+pl: Język
+
+en: Last activity
+pl: Ostatnia aktywność
+
+en: Last backup: never
+pl: Ostatnia kopia zapasowa: nigdy
+
+en: Last backup: {0}
+pl: Ostatnia kopia zapasowa: {0}
+
+en: Later
+pl: Później
+
+en: Leave them as they are
+pl: Pozostaw bez zmian
+
+en: Left out (caches, logs, programs, sign-in)
+pl: Pominięto pamięć podręczną, dzienniki, programy i dane logowania
+
+en: Left out because they could not be read:
+pl: Pominięto, ponieważ nie udało się odczytać:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+pl: Pominięto przy kopiowaniu ustawień, ponieważ zawierają poufne dane logowania: {0}
+
+en: Leftovers of deleted profiles
+pl: Pozostałości usuniętych profili
+
+en: Less than a minute left
+pl: Została niecała minuta
+
+en: Light or dark theme
+pl: Jasny lub ciemny motyw
+
+en: Little memory free
+pl: Mało wolnej pamięci
+
+en: Loading the backups
+pl: Wczytywanie kopii zapasowych
+
+en: Logs
+pl: Dzienniki
+
+en: Logs of MCP servers older than the days you choose.
+pl: Dzienniki serwerów MCP starsze niż wskazana liczba dni.
+
+en: Logs of a deleted profile.
+pl: Logi skasowanego profilu.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+pl: Dzienniki usuniętych profili oraz programy uruchamiające, które już niczego nie otwierają.
+
+en: Logs older than the days you choose.
+pl: Dzienniki starsze niż wskazana liczba dni.
+
+en: Looking for Claude
+pl: Wyszukiwanie Claude
+
+en: MCP server
+pl: Serwer MCP
+
+en: Made by a newer version
+pl: Utworzone przez nowszą wersję
+
+en: Made on {0} on {1}.
+pl: Utworzono na {0}, data: {1}.
+
+en: Made the shortcuts of {0} again.
+pl: Utworzono ponownie skróty do {0}.
+
+en: Main
+pl: Główny
+
+en: Main profile
+pl: Profil główny
+
+en: Make a backup first
+pl: Najpierw utwórz kopię
+
+en: Make a desktop and Start menu shortcut
+pl: Utwórz skróty na pulpicie i w menu Start
+
+en: Make a desktop and Start menu shortcut for {0}
+pl: Utwórz skróty do {0} na pulpicie i w menu Start
+
+en: Make a new desktop and Start menu shortcut
+pl: Utwórz nowe skróty na pulpicie i w menu Start
+
+en: Make the shortcuts again
+pl: Utwórz skróty ponownie
+
+en: Make the shortcuts on the desktop and in the Start menu?
+pl: Utworzyć skróty na pulpicie i w menu Start?
+
+en: Make your first backup now (recommended).
+pl: Utwórz teraz pierwszą kopię zapasową (zalecane).
+
+en: Making the backup first… This can take a few minutes.
+pl: Najpierw powstaje kopia zapasowa… Może to potrwać kilka minut.
+
+en: Making the folders, the icon and the shortcuts…
+pl: Tworzenie folderów, ikony i skrótów…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+pl: Zarządzaj profilami Claude, twórz kopie sesji, przenoś je na inny komputer i zwalniaj miejsce. Nic nie zmieni się bez Twojego potwierdzenia.
+
+en: Mar
+pl: mar
+
+en: Mark them as used today
+pl: Oznacz jako użyte dzisiaj
+
+en: Markdown too big to check
+pl: Markdown zbyt duży, by sprawdzić
+
+en: May
+pl: maj
+
+en: Measure
+pl: Zmierz
+
+en: Measure sizes
+pl: Zmierz rozmiary
+
+en: Measure the size of {0}
+pl: Zmierz rozmiar {0}
+
+en: Measured again in a moment for the new number of days.
+pl: Za chwilę nastąpi ponowny pomiar z nową liczbą dni.
+
+en: Measured. {0} can be freed.
+pl: Pomiar ukończony. Można zwolnić {0}.
+
+en: Measuring sizes
+pl: Pomiar rozmiarów
+
+en: Measuring was stopped.
+pl: Pomiar został zatrzymany.
+
+en: Measuring…
+pl: Mierzenie…
+
+en: Microsoft Store
+pl: =
+
+en: Model
+pl: =
+
+en: More actions
+pl: Więcej działań
+
+en: More actions for {0}
+pl: Więcej działań dla {0}
+
+en: Move to another PC
+pl: Przenieś na inny komputer
+
+en: Moving Cowork sessions is not tested yet.
+pl: Przenoszenie sesji Cowork nie zostało jeszcze przetestowane.
+
+en: Moving to the quarantine…
+pl: Przechodzimy do kwarantanny…
+
+en: NEEDS ATTENTION
+pl: WYMAGA UWAGI
+
+en: Name
+pl: Nazwa
+
+en: Name of the new profile for {0}
+pl: Nazwa nowego profilu dla {0}
+
+en: Needs attention
+pl: Wymaga uwagi
+
+en: Never
+pl: Nigdy
+
+en: Next
+pl: Dalej
+
+en: No backups in this folder yet.
+pl: W tym folderze nie ma jeszcze kopii zapasowych.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+pl: Brak skrótu do {0}. Opcja „Napraw” utworzy skróty na pulpicie i w menu Start.
+
+en: No sign-in seen yet. Open Claude again to try once more.
+pl: Nie wykryto jeszcze logowania. Otwórz Claude ponownie i spróbuj jeszcze raz.
+
+en: No version to compare.
+pl: Nie ma wersji do porównania.
+
+en: No: the app sees your real files.
+pl: Nie: aplikacja widzi Twoje rzeczywiste pliki.
+
+en: None
+pl: Brak
+
+en: None within the next 7 days.
+pl: Brak w ciągu najbliższych 7 dni.
+
+en: None: every profile is in its own folder.
+pl: Brak: każdy profil znajduje się we własnym folderze.
+
+en: None: every profile's sessions are in its own folder.
+pl: Brak: sesje każdego profilu znajdują się we właściwym dla niego folderze.
+
+en: Not checked yet
+pl: Jeszcze nie sprawdzono
+
+en: Not cleaned here: shown so you know where the space goes.
+pl: Ta pozycja nie podlega tutaj czyszczeniu. Jest wyświetlana, aby pokazać, co zajmuje miejsce.
+
+en: Not fixed: {0}. {1}
+pl: Nie naprawiono: {0}. {1}
+
+en: Not found
+pl: Nie znaleziono
+
+en: Not set: each profile uses its own Claude Code folder.
+pl: Nie ustawiono: każdy profil używa własnego folderu Claude Code.
+
+en: Not signed in
+pl: Nie zalogowano
+
+en: Not used on this PC yet
+pl: Jeszcze nie używano na tym komputerze
+
+en: Notes
+pl: Notatki
+
+en: Notes for {0}, kept only in this app.
+pl: Notatki do {0}, przechowywane tylko w tej aplikacji.
+
+en: Notes…
+pl: Notatki…
+
+en: Nothing of these items.
+pl: Żadnego z tych elementów.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+pl: Nic istotnego: Claude utworzy te elementy ponownie lub już ich nie potrzebuje.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+pl: Nic: Claude utworzy je ponownie. Pierwsze uruchomienie może potrwać nieco dłużej.
+
+en: Nov
+pl: lis
+
+en: OK
+pl: =
+
+en: ONLY SHOWN
+pl: TYLKO DO WGLĄDU
+
+en: Oct
+pl: paź
+
+en: Official export
+pl: Oficjalny eksport
+
+en: Old Claude Code versions
+pl: Stare wersje Claude Code
+
+en: Old automatic backups
+pl: Stare automatyczne kopie zapasowe
+
+en: Old launcher: found
+pl: Znaleziono stary program uruchamiający
+
+en: Old launchers
+pl: Stare programy uruchamiające
+
+en: Old launchers replaced by shortcuts
+pl: Stare programy uruchamiające zastąpione skrótami
+
+en: Old logs
+pl: Stare dzienniki
+
+en: Old session: {0}
+pl: Stara sesja: {0}
+
+en: Old sessions
+pl: Stare sesje
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+pl: Stare sesje z list Claude. Najpierw powstaje ich kopia, a po usunięciu można je odzyskać przez 7 dni.
+
+en: Old undo history
+pl: Stara historia cofania
+
+en: Older than
+pl: Starsze niż
+
+en: Older than how many days, for {0}
+pl: Wiek w dniach, powyżej którego uwzględnić {0}
+
+en: Older versions. Claude downloads a version again if it needs one.
+pl: Starsze wersje. W razie potrzeby Claude ponownie pobierze daną wersję.
+
+en: On the new PC
+pl: Na nowym komputerze
+
+en: On this PC
+pl: Na tym komputerze
+
+en: On this PC:
+pl: Na tym komputerze:
+
+en: Only shown
+pl: Tylko do wglądu
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+pl: Na {1} pozostało tylko {0} GB. Aktualizacje Claude i maszyna wirtualna Cowork potrzebują miejsca. Karta czyszczenia pokazuje, co można usunąć.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+pl: Pozostało tylko {0} MB wolnej pamięci. Tworzenie kopii i inne programy mogą działać wolniej. Aby mimo to rozpocząć, ponownie naciśnij przycisk tworzenia kopii.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+pl: Pozostało tylko {0} MB wolnej pamięci. Sprawdzanie może potrwać dłużej. Aby mimo to rozpocząć, ponownie naciśnij przycisk ponownego sprawdzenia.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+pl: Pozostało tylko {0} MB wolnej pamięci. Zadanie i inne programy mogą działać wolniej.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+pl: Pozostało tylko {0} MB wolnej pamięci. Zadanie i inne programy mogą działać wolniej. Rozpocząć mimo to?
+
+en: Open
+pl: Otwórz
+
+en: Open Claude
+pl: Otwórz Claude
+
+en: Open Claude as {0}
+pl: Otwórz Claude z profilem {0}
+
+en: Open Claude once, then close it, so it can create its own folder.
+pl: Otwórz raz Claude, aby aplikacja utworzyła swój folder, a następnie ją zamknij.
+
+en: Open Claude once, then look again.
+pl: Otwórz raz Claude i sprawdź ponownie.
+
+en: Open Claude {0} and sign in
+pl: Otwórz Claude {0} i zaloguj się
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+pl: Otwórz Claude {0} i zaloguj się jako {1}, aby zobaczyć swoje sesje.
+
+en: Open Claude {0} and sign in to see your sessions.
+pl: Otwórz Claude {0} i zaloguj się, aby zobaczyć swoje sesje.
+
+en: Open Claude {0} to see the restored sessions.
+pl: Otwórz Claude {0} by zobaczyć odrestaurowane sesje.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+pl: Otwórz Claude {0}, aby zobaczyć przywrócone sesje. Jeśli nie zalogowano się jeszcze, zaloguj się jako {1}.
+
+en: Open a terminal
+pl: Otwórz terminal
+
+en: Open a terminal as this profile
+pl: Otwórz terminal z tym profilem
+
+en: Open and sign in
+pl: Otwórz i zaloguj się
+
+en: Open in Claude
+pl: Otwórz w Claude
+
+en: Open location
+pl: Otwórz lokalizację
+
+en: Open terminal
+pl: Otwórz terminal
+
+en: Open the backup folder
+pl: Otwórz folder kopii
+
+en: Open the file with this app (Unpack).
+pl: Otwórz plik w tej aplikacji i wybierz rozpakowanie.
+
+en: Open the official Claude export page
+pl: Otwórz oficjalną stronę wywozu Claude 'a
+
+en: Open {0}
+pl: Otwórz {0}
+
+en: Open {0} of {1}
+pl: Otwórz {0} w profilu {1}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+pl: Otwarto terminal z profilem {0}. Po zalogowaniu naciśnij F5, aby sprawdzić konto.
+
+en: Opened inside Claude
+pl: Uruchomiono z poziomu Claude
+
+en: Opened {0}.
+pl: Otworzyłem {0}.
+
+en: Other
+pl: Inne
+
+en: Other programs' data inside Claude
+pl: Dane innych programów wewnątrz Claude
+
+en: PROBLEM
+pl: =
+
+en: PROFILES
+pl: PROFILE
+
+en: Pack
+pl: Spakuj
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+pl: Spakuj profile do pliku kopii zapasowej. Zabezpiecz go hasłem na czas przenoszenia.
+
+en: Pack the profiles into a file
+pl: Spakuj profile do jednego pliku
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+pl: Spakuj profile do jednego pliku na tym komputerze, a następnie rozpakuj go na drugim.
+
+en: Part
+pl: Część
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+pl: Część {0} kopii zapasowej jest uszkodzona lub została zmieniona. Nie można ufać zawartym w niej plikom.
+
+en: Password
+pl: Hasło
+
+en: Password hint
+pl: Podpowiedź hasła
+
+en: Password of the backup
+pl: Hasło do kopii zapasowej
+
+en: Path
+pl: Ścieżka
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+pl: Kliknij „Zmierz rozmiary”, aby sprawdzić, ile miejsca zajmuje Claude i ile można zwolnić. Czyszczenie nastąpi dopiero po wybraniu elementów i potwierdzeniu.
+
+en: Profile
+pl: Profil
+
+en: Profile Manager for Claude
+pl: =
+
+en: Profile name
+pl: Nazwa profilu
+
+en: Profile shortcuts
+pl: Skróty do profili
+
+en: Profile to restore {0} into
+pl: Profil docelowy dla {0}
+
+en: Profiles
+pl: Profile
+
+en: Profiles inside Claude's package folder
+pl: Profile wewnątrz folderu pakietu Claude 'a
+
+en: Profiles made with the old scripts
+pl: Profile utworzone za pomocą starych skryptów
+
+en: Programs
+pl: Programy
+
+en: Progress
+pl: Postępy
+
+en: Project
+pl: Projekt
+
+en: Protected with a password
+pl: Chroniony hasłem
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+pl: Wydłużyć okres przechowywania sesji Claude tych profili? Najpierw zamknij Claude i Claude Code dla każdego z nich.
+
+en: Refused for safety: {0} ({1})
+pl: Zablokowano ze względów bezpieczeństwa: {0} ({1})
+
+en: Rename profile
+pl: Zmień nazwę profilu
+
+en: Renamed {0} to {1}.
+pl: Zmieniono nazwę z {0} na {1}.
+
+en: Rename…
+pl: Zmień nazwę…
+
+en: Reopen correctly
+pl: Otwórz ponownie poprawnie
+
+en: Replace a profile on this PC
+pl: Zastąp profil na tym komputerze
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+pl: Zastąp profil na tym komputerze (jego automatyczna kopia będzie przechowywana przez 7 dni)
+
+en: Replace the old launchers with the new shortcuts
+pl: Zastąp stare programy uruchamiające nowymi skrótami
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+pl: Zastąp stare programy uruchamiające nowymi skrótami. Skróty będą działać również po usunięciu VBScript z Windows.
+
+en: Replaced {0} with a backup
+pl: Zastąpiono profil {0} kopią zapasową
+
+en: Restore
+pl: Przywróć
+
+en: Restore as
+pl: Przywróć jako
+
+en: Restore from file
+pl: Przywróć z pliku
+
+en: Restore {0}
+pl: Przywróć {0}
+
+en: Restored as the new profile {0}
+pl: Przywrócono jako nowy profil {0}
+
+en: Restored into {0}
+pl: Przywrócono do {0}
+
+en: Restored profile
+pl: Przywrócony profil
+
+en: Restores you can undo
+pl: Przywracania, które można cofnąć
+
+en: Restoring
+pl: Przywracanie w toku
+
+en: Restoring files
+pl: Przywracanie plików
+
+en: Resume in terminal
+pl: Wznów w terminalu
+
+en: Resumed "{0}" in a terminal.
+pl: Wznowiono sesję „{0}” w terminalu.
+
+en: Review
+pl: Sprawdź
+
+en: Review in Clean up
+pl: Sprawdź w sekcji Czyszczenie
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+pl: Możliwość cofania zmian w sesjach starszych niż wybrana liczba dni.
+
+en: Running
+pl: Uruchomiono
+
+en: SAFE
+pl: BEZPIECZNE
+
+en: Safe to clean
+pl: Można bezpiecznie wyczyścić
+
+en: Save
+pl: Zapisz
+
+en: Save as Markdown
+pl: Zapisz jako Markdown
+
+en: Saved the notes of {0}.
+pl: Zapisano notatki do {0}.
+
+en: Saved {0}
+pl: Uratowana {0}
+
+en: Search titles and folders
+pl: Szukaj tytułów i folderów
+
+en: Select a session to see its details.
+pl: Wybierz sesję, aby zobaczyć jej szczegóły.
+
+en: Sep
+pl: wrz
+
+en: Sessions
+pl: Sesje
+
+en: Sessions Claude will delete soon
+pl: Sesje, które Claude wkrótce usunie
+
+en: Sessions and settings (recommended)
+pl: Sesje i ustawienia (zalecane)
+
+en: Sessions in the wrong Claude Code folder
+pl: Sesje w niewłaściwym folderze Claude Code
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+pl: Sesje otwierają się w folderach projektów. Wskaż położenie każdego folderu na tym komputerze. Brak folderu uniemożliwia przywracanie.
+
+en: Sessions that already exist
+pl: Istniejące sesje
+
+en: Sessions used in the last days, and a backup of the old ones.
+pl: Sesje używane w ostatnich dniach oraz kopia zapasowa starszych sesji.
+
+en: Settings that run programs
+pl: Ustawienia uruchamiające programy
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+pl: Migawki powłoki, telemetria oczekująca na wysłanie, pamięć podręczna i wpisy zakończonych sesji.
+
+en: Shortcuts
+pl: Skróty
+
+en: Shortcuts and launchers
+pl: Skróty i programy uruchamiające
+
+en: Show folder
+pl: Pokaż folder
+
+en: Show in folder
+pl: Pokaż w folderze
+
+en: Show in folder: {0}
+pl: Pokaż w folderze: {0}
+
+en: Show or hide {0}
+pl: Pokaż lub ukryj {0}
+
+en: Show the password
+pl: Pokaż hasło
+
+en: Sign in to each profile with the account it used.
+pl: Zaloguj się w każdym profilu na przypisane do niego wcześniej konto.
+
+en: Signed in as {0}
+pl: Zalogowano jako {0}
+
+en: Size
+pl: Rozmiar
+
+en: Skipped {0}
+pl: Pominięto {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+pl: Nie udało się odczytać niektórych plików tej sesji, więc nie ma ich w kopii. Spróbuj ponownie za chwilę.
+
+en: Something is already at the original place: {0}
+pl: W pierwotnym miejscu znajduje się już inny element: {0}
+
+en: Sort by
+pl: Sortuj według
+
+en: Space needed: {0}
+pl: Potrzebne miejsce: {0}
+
+en: Standalone
+pl: Wersja samodzielna
+
+en: Start anyway
+pl: Rozpocznij mimo to
+
+en: Started
+pl: Rozpoczęto
+
+en: Status unknown
+pl: Stan nieznany
+
+en: Step 1 of 4: Name and colour
+pl: Krok 1 z 4: Nazwa i kolor
+
+en: Step 1 of 6: What to back up
+pl: Krok 1 z 6: Co zapisać w kopii
+
+en: Step 2 of 4: Options
+pl: Krok 2 z 4: Opcje
+
+en: Step 2 of 6: Where to keep it
+pl: Krok 2 z 6: Gdzie zapisać kopię
+
+en: Step 3 of 4: Creating the profile
+pl: Krok 3 z 4: Tworzenie profilu
+
+en: Step 3 of 6: Protect it
+pl: Krok 3 z 6: Ochrona kopii
+
+en: Step 4 of 4: Sign in
+pl: Krok 4 z 4: Logowanie
+
+en: Step 4 of 6: Check
+pl: Krok 4 z 6: Sprawdzanie
+
+en: Step 5 of 6: Backing up
+pl: Krok 5 z 6: Tworzenie kopii
+
+en: Step 6 of 6: Done
+pl: Krok 6 z 6: Gotowe
+
+en: Step {0} of {1}
+pl: Krok {0} z {1}
+
+en: Stop
+pl: Zatrzymaj
+
+en: Stop the backup
+pl: Zatrzymaj tworzenie kopii
+
+en: Stopped. Nothing was deleted.
+pl: Zatrzymano. Niczego nie usunięto.
+
+en: Strength: fair
+pl: Siła hasła: umiarkowana
+
+en: Strength: good
+pl: Siła hasła: dobra
+
+en: Strength: strong
+pl: Siła hasła: wysoka
+
+en: Strength: weak
+pl: Siła hasła: niska
+
+en: Suggested folders:
+pl: Sugerowane foldery:
+
+en: Temporary files older than the days you choose.
+pl: Pliki tymczasowe starsze niż wybrana liczba dni.
+
+en: Terminal (CLI)
+pl: =
+
+en: The Claude Code version in use
+pl: Używana wersja Claude Code
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+pl: Folder plików Cowork ({0}) zawiera także dane Claude lub folder kopii zapasowych, więc nie można go dodać do kopii. Pomiń pliki Cowork albo wybierz dla Cowork osobny folder w ustawieniach Claude.
+
+en: The app asks again at the next start.
+pl: Aplikacja zapyta ponownie przy następnym uruchomieniu.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+pl: Nie udało się ustalić, czy Claude jest uruchomiony. Spróbuj ponownie za chwilę.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+pl: Ta kopia pomija dane aplikacji profilu {0} (sesje z karty Code i Cowork oraz ustawienia aplikacji). Zawiera natomiast sesje i ustawienia Claude Code.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+pl: Pominięto dane aplikacji {0} (kartę Code, sesje Cowork i ustawienia aplikacji komputerowej), ponieważ Claude jest otwarty. Kopia zawiera sesje i ustawienia Claude Code.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+pl: Pominięto dane aplikacji {0} (kartę Code, sesje Cowork i ustawienia aplikacji komputerowej), ponieważ Claude tych profili jest otwarty. Kopia zawiera sesje i ustawienia Claude Code.
+
+en: The app's record of the profile
+pl: Wpis profilu w tej aplikacji
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+pl: Brakuje automatycznej kopii {0}, więc tego przywrócenia nie można już cofnąć. Nic nie zostało zmienione.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+pl: Brakuje automatycznej kopii {0}, więc nie można przywrócić folderu. Nie wprowadzono dalszych zmian.
+
+en: The backup cannot be read: {0}
+pl: Nie można odczytać kopii zapasowej: {0}
+
+en: The backup could not be made, so nothing was deleted.
+pl: Nie udało się utworzyć kopii zapasowej, więc niczego nie usunięto.
+
+en: The backup could not be made.
+pl: Nie udało się utworzyć kopii zapasowej.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+pl: Kopia zapasowa nie zawiera pliku manifest.json. Jest uszkodzona lub utworzono ją w innej aplikacji.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+pl: Kopia zapasowa zawiera niebezpieczną nazwę pliku ({0}). Jest uszkodzona lub została przygotowana w szkodliwym celu, dlatego nie została otwarta.
+
+en: The backup holds no profile named {0}.
+pl: W kopii zapasowej nie ma profilu o nazwie {0}.
+
+en: The backup is cut short. It is damaged.
+pl: Plik kopii zapasowej jest ucięty. Kopia jest uszkodzona.
+
+en: The backup is damaged at {0}.
+pl: Kopia zapasowa jest uszkodzona w miejscu {0}.
+
+en: The backup is missing {0}.
+pl: W kopii zapasowej brakuje {0}.
+
+en: The backup is too large to protect with a password.
+pl: Kopia zapasowa jest zbyt duża, aby zabezpieczyć ją hasłem.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+pl: Wstępna kopia jest niepełna: nie udało się odczytać części plików lub w trakcie otwarto Claude. Niczego nie usunięto. Kopię zachowano.
+
+en: The backup was restored.
+pl: Przywrócono kopię zapasową.
+
+en: The backup was stopped. Nothing was kept.
+pl: Zatrzymano tworzenie kopii. Niczego nie zapisano.
+
+en: The backup's format version cannot be read. The backup is damaged.
+pl: Nie można odczytać wersji formatu kopii zapasowej. Kopia jest uszkodzona.
+
+en: The backup's header is damaged.
+pl: Nagłówek kopii zapasowej jest uszkodzony.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+pl: Nie można odczytać pliku manifest.json w kopii zapasowej. Kopia jest uszkodzona.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+pl: Plik manifest.json w kopii zapasowej jest niepełny. Kopia jest uszkodzona.
+
+en: The check could not be done.
+pl: Nie udało się przeprowadzić sprawdzenia.
+
+en: The check was stopped.
+pl: Sprawdzanie zatrzymano.
+
+en: The checks could not run: {0}
+pl: Nie udało się wykonać sprawdzeń: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+pl: Nie znaleziono już wybranej sesji. Naciśnij F5, aby odświeżyć listę sesji.
+
+en: The clean could not be done.
+pl: Nie udało się zakończyć czyszczenia.
+
+en: The clean was stopped.
+pl: Zatrzymano czyszczenie.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+pl: Kopie profili zastąpionych podczas przywracania, starsze niż 7 dni.
+
+en: The file got shorter while it was copied: {0}
+pl: Rozmiar pliku zmniejszył się podczas kopiowania: {0}
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+pl: Nie można odczytać wolnego miejsca na {0}. Upewnij się, że jest go około {1}.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+pl: Podpowiedź jest zapisana bez ochrony w pliku kopii. Nie umieszczaj w niej hasła.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+pl: Nie udało się utworzyć ikony lub skrótów do {0}: {1}
+
+en: The largest sessions
+pl: Sesje wykorzystujące najwięcej miejsca na dysku
+
+en: The logs of the last days.
+pl: Zapisy z ostatnich dni.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+pl: Nie można tu usunąć głównego profilu. Aby zacząć od nowa, w Claude wybierz Help > Troubleshooting > Reset App Data.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+pl: Nie można zastąpić głównego profilu, ponieważ główny folder Claude musi pozostać na miejscu. Wybierz „Dodaj do”.
+
+en: The main profile is never deleted.
+pl: Główny profil nigdy nie jest usuwany.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+pl: Nowa kopia zapasowa nie przeszła sprawdzenia ({0}). Nie została zachowana.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+pl: Nowa nazwa pojawi się na karcie i w skrótach. Nazwy folderów pozostaną bez zmian.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+pl: Stary skrypt uruchamiający profil {0} już niczego nie otwiera. Możesz usunąć go w sekcji Czyszczenie, w pozostałościach usuniętych profili. Na karcie profilu wybierz „Utwórz skróty ponownie”, aby dodać działający skrót.
+
+en: The old scripts that opened the same profiles.
+pl: Stare skrypty, które otwierały te same profile.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+pl: Stare sesje {0} zapisano w kopii w {1}, ale ich nie przeniesiono: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+pl: Nie utworzono kopii starych sesji {0}, dlatego niczego nie usunięto: {1}
+
+en: The password has a character that cannot be used. Type it again.
+pl: Hasło zawiera niedozwolony znak. Wpisz je ponownie.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+pl: Hasło nie pasuje do tej kopii. Jeśli masz pewność, że jest poprawne, plik kopii może być uszkodzony.
+
+en: The password starts or ends with a space. That space is part of the password.
+pl: Na początku lub końcu hasła jest spacja. Stanowi ona część hasła.
+
+en: The passwords don't match.
+pl: Hasła nie są jednakowe.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+pl: Profil jest gotowy. Otwórz go i zaloguj się na konto, którego chcesz w nim używać.
+
+en: The profile {0} was not found on this PC.
+pl: Profil {0} nie został znaleziony na tym komputerze.
+
+en: The profile {0} was not found. Press F5 and try again.
+pl: Nie znaleziono profilu {0}. Naciśnij F5 i spróbuj ponownie.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+pl: Nie można odczytać pliku settings.json profilu, więc pozostawiono go bez zmian.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+pl: Po pomiarze profile się zmieniły. Rozmiary zmierzono ponownie. Przed czyszczeniem sprawdź zaznaczone pozycje.
+
+en: The profiles could not be found. Press F5 and try again.
+pl: Nie udało się znaleźć profili. Naciśnij F5 i spróbuj ponownie.
+
+en: The profiles have not been found yet. Try again in a moment.
+pl: Profile nie zostały jeszcze znalezione. Spróbuj jeszcze raz za chwilę.
+
+en: The report could not be copied: {0}
+pl: Nie udało się skopiować raportu: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+pl: Raport jest w schowku. Pominięto w nim wszystkie wystąpienia ścieżki do folderu domowego, adresów e-mail i nazwy użytkownika.
+
+en: The restore cannot start:
+pl: Nie można rozpocząć przywracania:
+
+en: The restore could not be done. Everything was put back as it was.
+pl: Przywracanie się nie powiodło. Wszystko wróciło do poprzedniego stanu.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+pl: Cofnięcie przywrócenia do {0} przenosi dodane pliki do kwarantanny na 7 dni i przywraca poprzednie wersje zastąpionych plików.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+pl: Przywracanie zostało zatrzymane, ale nie udało się przywrócić poprzedniego stanu {0}: {1} Po rozwiązaniu problemu cofnij operację na karcie kopii zapasowych.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+pl: Nie można już cofnąć przywrócenia, które utworzyło tę kopię. Kopia jest usuwana po 7 dniach.
+
+en: The restore was cancelled. Nothing was changed.
+pl: Anulowano przywracanie. Nic nie zostało zmienione.
+
+en: The restore was stopped. Everything was put back as it was.
+pl: Zatrzymano przywracanie. Przywrócono poprzedni stan wszystkich elementów.
+
+en: The restore's journal cannot be read.
+pl: Nie można odczytać dziennika przywracania.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+pl: Brakuje rozpakowanych plików, więc nie można kontynuować przywracania. Cofnij operację i ponownie przywróć kopię.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+pl: Zapisana kopia {0} jest uszkodzona, więc jej nie przywrócono. Nie wprowadzono dalszych zmian.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+pl: Zapisana kopia {0} jest uszkodzona, więc zatrzymano przywracanie. Cofnij je, aby odzyskać poprzedni stan.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+pl: Sesję {0} pozostawiono bez zmian, ponieważ jest otwarta w Claude Code.
+
+en: The settings file and its newest 3 copies.
+pl: Plik ustawień i jego najnowsze 3 kopie.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+pl: Skróty do {0} niczego nie otwierają, ponieważ przeniesiono aplikację. Opcja „Napraw” utworzy je ponownie.
+
+en: The shortcuts this app made.
+pl: Skróty utworzone przez tę aplikację.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+pl: Skróty będą otwierać tę kopię aplikacji. Zainstaluj aplikację na tym komputerze (O programie), aby skróty działały także po przeniesieniu pliku.
+
+en: The sizes could not be measured.
+pl: Nie udało się zmierzyć rozmiarów.
+
+en: The start-up clean-up could not finish: {0}
+pl: Nie udało się dokończyć czyszczenia przy uruchamianiu: {0}
+
+en: The task was not started: little memory is free.
+pl: Nie uruchomiono zadania z powodu małej ilości wolnej pamięci.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+pl: Zaznaczone elementy trafią do kwarantanny. Przez 7 dni możesz cofnąć tę operację w sekcji „O programie”.
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+pl: Elementy zachowane do odzyskania po usunięciu profili, sesji lub po czyszczeniu. Teraz zostaną trwale usunięte.
+
+en: The undo was not started.
+pl: Nie rozpoczęto cofania.
+
+en: The undo was stopped.
+pl: Zatrzymano cofanie.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+pl: Niedokończone przywracanie do {0} czeka. Aplikacja zapyta o nie przy następnym uruchomieniu.
+
+en: The unfinished restore into {0} was finished.
+pl: Dokończono przerwane przywracanie do {0}.
+
+en: The unfinished restore into {0} was not changed.
+pl: Pozostawiono bez zmian niedokończone przywracanie do {0}.
+
+en: The unfinished restore into {0} was undone.
+pl: Cofnięto niedokończone przywracanie do {0}.
+
+en: The version Claude uses now, and any version a session is pinned to.
+pl: Wersja używana obecnie przez Claude oraz wszystkie wersje przypisane do sesji.
+
+en: There are no profiles to bring in.
+pl: Nie ma tu żadnych profili.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+pl: Brak profilu Claude o nazwie „{0}”. Otwórz Profile Manager for Claude, aby zobaczyć swoje profile.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+pl: Za mało wolnego miejsca na {0}. Kopia wymaga {1}, a dostępne jest {2}.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+pl: Te profile utworzono za pomocą starych skryptów. Zaimportuj je, aby zobaczyć je tutaj i otwierać nowymi skrótami. Nic nie zostanie przeniesione ani usunięte.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+pl: Ta wersja Claude przechowuje dane w sposób, którego aplikacja jeszcze nie obsługuje. Dla ochrony danych wyłączono tworzenie i przywracanie kopii oraz usuwanie.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+pl: Ta wersja Claude przechowuje dane w sposób, którego aplikacja jeszcze nie rozpoznaje. Aby je chronić, wyłączono tworzenie kopii, przywracanie, czyszczenie i usuwanie. Sprawdź dostępność aktualizacji tej aplikacji.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+pl: Aplikacja nie rozpoznaje sposobu przechowywania plików Claude na tym komputerze, więc niczego nie zmienia.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+pl: Aplikację uruchomiono z poziomu Claude, więc Windows pokazuje jej inny widok Twoich plików.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+pl: Aplikację uruchomiono z poziomu Claude, więc Windows pokazuje jej inny widok Twoich plików. Uruchom ją ponownie we właściwy sposób.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+pl: Aplikację uruchomiono z poziomu Claude, więc Windows pokazuje jej inny widok Twoich plików. Uruchom ją z menu Start lub ze skrótu i dodaj profil ponownie.
+
+en: This backup is protected with a password.
+pl: Ta kopia zapasowa jest zabezpieczona hasłem.
+
+en: This backup is protected with a password. Enter its password to open it.
+pl: Ta kopia zapasowa jest chroniona hasłem. Aby ją otworzyć, wpisz jej hasło.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+pl: Ta wersja aplikacji nie obsługuje zabezpieczenia hasłem użytego w kopii. Aby ją otworzyć, zaktualizuj aplikację.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+pl: Tę kopię utworzono w nowszej wersji aplikacji. Aby ją otworzyć, zaktualizuj aplikację.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+pl: Tej kopii nie utworzono za pomocą tej aplikacji na tym komputerze. Ponieważ te ustawienia uruchamiają programy, przywrócone zostaną tylko pozycje, które zaznaczysz.
+
+en: This check could not run: {0}
+pl: Nie udało się wykonać tego sprawdzenia: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+pl: Spowoduje to trwałe usunięcie {0}. Tej operacji nie można cofnąć.
+
+en: This drive has little free space left.
+pl: Ten dysk ma niewiele wolnego miejsca.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+pl: Ten dysk używa FAT32, który nie obsługuje plików większych niż 4 GB.
+
+en: This file is not a backup made by this app, or it is damaged.
+pl: Ten plik jest uszkodzony lub nie jest kopią zapasową utworzoną przez tę aplikację.
+
+en: This file is not a backup made by this app.
+pl: Ten plik nie jest kopią zapasową utworzoną przez tę aplikację.
+
+en: This file is not a password-protected backup, or its start is damaged.
+pl: Ten plik nie jest kopią zapasową chronioną hasłem lub jego początek jest uszkodzony.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+pl: Ten folder i dane Claude znajdują się na tym samym dysku. Awaria dysku oznacza też utratę kopii zapasowej.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+pl: Ten folder jest synchronizowany z chmurą (OneDrive, Dropbox lub Google Drive). Kopia również zostanie tam przesłana. W razie potrzeby zabezpiecz ją hasłem.
+
+en: This item is on another drive than the app's data folder: {0}
+pl: Ten element jest na innym dysku niż folder danych aplikacji: {0}
+
+en: This password doesn't open the backup.
+pl: To hasło nie otwiera kopii.
+
+en: This profile has no Claude Code folder.
+pl: Ten profil nie ma folderu Claude Code.
+
+en: This profile has no Claude desktop folder.
+pl: Ten profil nie ma folderu Claude Desktop.
+
+en: This profile name cannot be used. Choose another one.
+pl: Nie można użyć tej nazwy profilu. Wybierz inną.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+pl: W tym profilu zalogowano się jako {0}. Inny profil używa już tego konta, więc oba będą pokazywać te same rozmowy. Wyloguj się w Claude i zaloguj na inne konto.
+
+en: This restore has finished. Undo it from the list of finished restores.
+pl: To przywracanie zostało zakończone. Możesz je cofnąć na liście zakończonych operacji przywracania.
+
+en: This restore has not finished. Finish or undo it first.
+pl: To przywracanie nie zostało ukończone. Najpierw je dokończ lub cofnij.
+
+en: This session is open in Claude Code right now. Close it there first.
+pl: Ta sesja jest otwarta w Claude Code. Najpierw ją tam zamknij.
+
+en: Tick at least one part to delete.
+pl: Zaznacz co najmniej jedną część do usunięcia.
+
+en: Title
+pl: Tytuł
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+pl: Aby dodać skróty do {0}, wybierz ponowne utworzenie skrótów na karcie profilu.
+
+en: Transcript
+pl: Zapis rozmowy
+
+en: Transcript missing
+pl: Brak zapisu rozmowy
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+pl: Dwa profile z kopii trafiłyby do {0}. Wybierz inne miejsce docelowe dla jednego z nich.
+
+en: Type
+pl: Typ
+
+en: Type a full folder path, for example D:\Claude Backups.
+pl: Wpisz pełną ścieżkę folderu, na przykład D:\Claude Backups.
+
+en: Type a name for the new profile.
+pl: Wpisz nazwę nowego profilu.
+
+en: Type a number of days from 1 to 3650.
+pl: Wpisz liczbę dni od 1 do 3650.
+
+en: Type the password again
+pl: Wpisz jeszcze raz hasło
+
+en: Type {0} to confirm:
+pl: Wpisz {0}, aby potwierdzić:
+
+en: Type {0} to delete them for good.
+pl: Wpisz {0}, aby je trwale usunąć.
+
+en: Undid the restore into {0}.
+pl: Cofnięto przywracanie do {0}.
+
+en: Undo
+pl: Cofnij
+
+en: Undo completes it, so everything is as it was before the restore.
+pl: Cofnięcie dokończy operację, przywracając stan sprzed rozpoczęcia przywracania.
+
+en: Undo history
+pl: Historia cofania
+
+en: Undo history (Claude Code's file history)
+pl: Historia cofania zmian (historia plików Claude Code)
+
+en: Undo history (Claude Code's file history) · {0}
+pl: Historia cofania zmian (historia plików Claude Code) · {0}
+
+en: Undo history of the last days.
+pl: Historia cofania zmian z ostatnich dni.
+
+en: Undo restore
+pl: Cofnij przywracanie
+
+en: Undo the restore
+pl: Cofnij przywracanie
+
+en: Undo the restore that made {0}
+pl: Cofnij przywracanie, podczas którego utworzono {0}
+
+en: Undo: {0}
+pl: Cofnij: {0}
+
+en: Undoing
+pl: Cofanie
+
+en: Undoing the restore
+pl: Cofanie przywracania
+
+en: Undoing the restore into {0}
+pl: Cofanie przywracania do {0}
+
+en: Undone restore into {0}
+pl: Cofnięto przywracanie do {0}
+
+en: Unknown profiles
+pl: Nieznane profile
+
+en: Unpack
+pl: Rozpakuj
+
+en: Unpack a file from another PC
+pl: Rozpakuj plik z innego komputera
+
+en: Unpack the file, choose where your project folders are, then sign in.
+pl: Rozpakuj plik, wskaż foldery projektów, a następnie się zaloguj.
+
+en: Unpacking the backup
+pl: Rozpakowywanie kopii zapasowej
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+pl: Wysyłanie niewysłanych wiadomości oraz działające zadania Code lub Cowork w tym profilu zostaną przerwane.
+
+en: Use a password for backups (recommended)
+pl: Chroń kopie zapasowe hasłem (zalecane)
+
+en: Use at most 40 characters.
+pl: Wpisz najwyżej 40 znaków.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+pl: Używaj tylko liter, cyfr, spacji oraz znaków - i _. Zacznij od litery lub cyfry.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+pl: Korzystaj równocześnie z kilku kont Claude, twórz kopie sesji i przenoś je.
+
+en: Use the one in the backup
+pl: Użyj wersji z kopii
+
+en: Wait until the running task finishes, then change the language.
+pl: Poczekaj na zakończenie bieżącego zadania, a potem zmień język.
+
+en: Waiting for sign-in…
+pl: Oczekiwanie na zalogowanie…
+
+en: Was:
+pl: Poprzednio:
+
+en: Welcome
+pl: Witamy
+
+en: Welcome to Profile Manager for Claude
+pl: Witamy w Profile Manager for Claude
+
+en: What Claude uses on this PC
+pl: Co zajmuje miejsce na tym komputerze w Claude
+
+en: What doesn't move
+pl: Co zostaje na miejscu
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+pl: Zawartość kopii wraz z rozmiarami. Kopia nigdy nie zawiera pamięci podręcznej, programów ani maszyny wirtualnej Cowork. Claude pobiera je ponownie.
+
+en: What moves
+pl: Co zostanie przeniesione
+
+en: What to keep
+pl: Co zachować
+
+en: What's inside
+pl: Zawartość
+
+en: Where Claude keeps each profile
+pl: Gdzie Claude trzyma każdy profil
+
+en: Where is {0} on this PC?
+pl: Gdzie jest {0} na tym komputerze?
+
+en: Where it goes
+pl: Dokąd trafi
+
+en: Where it is
+pl: Lokalizacja
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+pl: Windows przechowuje profil o tej nazwie wewnątrz własnego folderu pakietów Claude 'a. Wybierz inną nazwę.
+
+en: Windows keeps this profile inside Claude's package folder
+pl: Windows przechowuje ten profil w folderze pakietowym Claude 'a
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+pl: Windows przechowuje {0} w folderze pakietu Claude. Odinstalowanie Claude spowoduje usunięcie tych danych. Utwórz kopię już teraz. Przeniesienie danych poza ten folder będzie możliwe w przyszłej wersji.
+
+en: YOUR CALL
+pl: TWÓJ WYBÓR
+
+en: You decide: each says what you keep and what you lose.
+pl: Ty decydujesz. Każda pozycja wskazuje, co zachowasz, a co utracisz.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+pl: Masz jeden profil. Dodaj kolejny, aby równocześnie korzystać z drugiego konta Claude.
+
+en: You keep
+pl: Co zachowujesz
+
+en: You lose
+pl: Co tracisz
+
+en: Your Code sessions and their history
+pl: Twoje sesje Code i ich historia
+
+en: Your call
+pl: Twój wybór
+
+en: Your chats, sessions, settings and sign-in.
+pl: Twoje rozmowy, sesje, ustawienia i dane logowania.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+pl: Twoja organizacja ustaliła okres przechowywania sesji Claude Code na {0} dni. Ta aplikacja nie może go zmienić.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+pl: Twoja organizacja ustala okres przechowywania sesji Claude Code. Ta aplikacja nie może go zmienić.
+
+en: Your profiles are ready.
+pl: Twoje profile są gotowe.
+
+en: Your profiles as they are now.
+pl: Twoje profile w obecnym stanie.
+
+en: Your project folders: copy them yourself
+pl: Foldery projektów: skopiuj je samodzielnie.
+
+en: Your sessions, settings, skills and sign-in.
+pl: Twoje sesje, ustawienia, umiejętności i dane logowania.
+
+en: Your sign-in: you sign in again on the new PC
+pl: Dane logowania: na nowym komputerze trzeba zalogować się ponownie.
+
+en: a file that is never cleaned
+pl: plik, który nigdy nie jest czyszczony
+
+en: a name Windows cannot use
+pl: nazwa niedozwolona w Windows
+
+en: a shortcut that is not ours
+pl: skrót utworzony przez inną aplikację
+
+en: a top-level folder
+pl: folder najwyższego poziomu
+
+en: an existing transcript is never overwritten
+pl: istniejący zapis rozmowy nigdy nie jest nadpisywany
+
+en: app data skipped
+pl: pominięto dane aplikacji
+
+en: app temp
+pl: pliki tymczasowe aplikacji
+
+en: browser storage
+pl: dane przechowywane przez przeglądarkę
+
+en: build or tool settings in the Cowork folder
+pl: ustawienia kompilacji lub narzędzi w folderze Cowork
+
+en: cache
+pl: pamięć podręczna
+
+en: caches and logs
+pl: pamięć podręczna i dzienniki
+
+en: credential helper
+pl: narzędzie do obsługi poświadczeń
+
+en: days
+pl: dni
+
+en: empty path
+pl: pusta ścieżka
+
+en: environment variables
+pl: zmienne środowiskowe
+
+en: file of a kind that may run programs, in the Cowork folder
+pl: plik w folderze Cowork typu, który może uruchamiać programy
+
+en: file suggestion
+pl: sugestia pliku
+
+en: files in the Cowork folder are only added, never replaced
+pl: pliki w folderze Cowork są wyłącznie dodawane i nigdy nie są zastępowane
+
+en: folder trust
+pl: zaufanie do folderu
+
+en: global state copies
+pl: kopie globalnego stanu
+
+en: hidden or settings file in the Cowork folder
+pl: ukryty plik lub plik ustawień w folderze Cowork
+
+en: hook
+pl: procedura obsługi zdarzenia
+
+en: hook file
+pl: plik procedury obsługi zdarzenia
+
+en: identity
+pl: tożsamość
+
+en: installer
+pl: instalator
+
+en: invalid path
+pl: niepoprawna ścieżka
+
+en: just now
+pl: przed chwilą
+
+en: locks
+pl: blokady
+
+en: measuring…
+pl: pomiar…
+
+en: missing
+pl: brak
+
+en: no backup yet
+pl: jeszcze nie utworzono kopii
+
+en: none running
+pl: brak uruchomionych
+
+en: not a file the app may write
+pl: plik, w którym aplikacja nie może zapisywać
+
+en: not a new profile's folder
+pl: to nie jest folder nowego profilu
+
+en: not a place a restore writes to
+pl: to nie jest miejsce zapisu przy przywracaniu
+
+en: not a registered cleanup item
+pl: pozycja nie jest zarejestrowana do czyszczenia
+
+en: not in the allow-list
+pl: poza listą dozwolonych
+
+en: not one of the chosen sessions
+pl: sesja nie należy do wybranych
+
+en: not part of an extra profile
+pl: element nie należy do dodatkowego profilu
+
+en: not the app's install folder
+pl: to nie jest folder instalacyjny aplikacji
+
+en: on this PC
+pl: na tym komputerze
+
+en: path contains ..
+pl: ścieżka zawiera ..
+
+en: permission mode
+pl: tryb uprawnień
+
+en: permission rule
+pl: reguła uprawnień
+
+en: plugin
+pl: wtyczka
+
+en: plugin file
+pl: plik wtyczki
+
+en: program files of Windows apps
+pl: pliki programowe aplikacji Windows
+
+en: programs and VM
+pl: programy i VM
+
+en: reached through a link
+pl: dostęp przez łącze
+
+en: refused
+pl: odmowa
+
+en: scheduled task
+pl: zaplanowane zadanie
+
+en: scheduled tasks
+pl: zaplanowane zadania
+
+en: settings file that cannot be checked
+pl: plik ustawień, którego nie można sprawdzić
+
+en: sign-in
+pl: logowanie
+
+en: sign-in data is never cleaned
+pl: dane logowania nigdy nie są usuwane podczas czyszczenia
+
+en: skill, agent or command that runs programs
+pl: umiejętność, agent lub polecenie uruchamiające programy
+
+en: skill, agent or command with settings beyond name and description
+pl: umiejętność, agent lub polecenie z ustawieniami poza nazwą i opisem
+
+en: status line
+pl: wiersz stanu
+
+en: text in an encoding that was not checked
+pl: tekst w niesprawdzonym kodowaniu
+
+en: the Cowork folder has no place on this PC
+pl: folder Cowork nie ma przypisanej lokalizacji na tym komputerze
+
+en: the main profile
+pl: profil główny
+
+en: the main profile is never deleted
+pl: główny profil nigdy nie jest usuwany
+
+en: the main profile's folder is never moved
+pl: folder głównego profilu nigdy nie jest przenoszony
+
+en: the session "{0}"
+pl: sesja "{0}"
+
+en: too big to read its projects map
+pl: plik jest zbyt duży, aby odczytać mapę projektów
+
+en: two files of the backup go to the same place
+pl: dwa pliki z kopii mają to samo miejsce docelowe
+
+en: undo history (not ticked)
+pl: historia cofania zmian (nie zaznaczono)
+
+en: unknown intent
+pl: nieznany cel operacji
+
+en: up to {0}
+pl: do {0}
+
+en: use this folder
+pl: użyj tego folderu
+
+en: version unknown
+pl: wersja nieznana
+
+en: yesterday
+pl: wczoraj
+
+en: {0} GB
+pl: =
+
+en: {0} GB free on {1}
+pl: {0} GB wolnego miejsca na {1}
+
+en: {0} KB
+pl: =
+
+en: {0} MB
+pl: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+pl: {0} już istnieje i nie jest przywracanym plikiem. Przywracanie zatrzymano w tym miejscu.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+pl: Nie można odczytać {0}. Podłącz dysk lub wybierz inny folder.
+
+en: {0} cannot be read. Is the drive connected?
+pl: Nie można odczytać {0}. Czy dysk jest podłączony?
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+pl: Nie można użyć {0} jako folderu projektu. Wybierz folder na dysku tego komputera.
+
+en: {0} could not be removed: {1}
+pl: Nie można usunąć {0}: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+pl: Liczba usuniętych elementów zachowanych do odzyskania: {0}. Zostaną trwale usunięte i nie będzie można ich odzyskać. Wpisz {0}, aby kontynuować.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+pl: Liczba uszkodzonych plików w kopii: {0}. Niczego nie przywrócono.
+
+en: {0} free on {1}
+pl: {0} wolnego miejsca na {1}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+pl: Trwa przywracanie {0}. Poczekaj na zakończenie i otwórz ponownie.
+
+en: {0} is damaged: {1}
+pl: {0} jest uszkodzony: {1}
+
+en: {0} is missing, so the restore cannot go on.
+pl: Brakuje {0}. Nie można kontynuować przywracania.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+pl: {0} znajduje się na innym dysku niż folder danych aplikacji, więc nie można przenieść tego elementu do kwarantanny. Nie wprowadzono dalszych zmian.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+pl: {0} znajduje się na innym dysku niż folder danych aplikacji, więc nie można przenieść tego elementu do kwarantanny. Nic nie zmieniono.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+pl: {0} znajduje się na innym dysku niż dane aplikacji, więc sesji nie można zachować do odzyskania. Pozostawiono ją bez zmian.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+pl: {0} jest otwarty. Zamknij go, aby uwzględnić sesje i ustawienia Cowork.
+
+en: {0} restored
+pl: Przywrócono {0}
+
+en: {0} running
+pl: Uruchomione: {0}
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+pl: Dla {0} sesji minął już okres przechowywania w Claude. Claude usunąłby je wkrótce po przywróceniu.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+pl: Sesje profilu {1} ({0}) zapisano w głównym folderze Claude Code, co może się zdarzyć po aktualizacji Claude. Profil nie może ich otworzyć. Opcja „Napraw” skopiuje je do folderu profilu, pozostawiając oryginały na miejscu.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+pl: W ciągu 7 dni Claude usunie sesje ({0}) profili: {1}. „Zachowaj dłużej” wydłuża okres przechowywania sesji tych profili.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+pl: Na tym komputerze i w kopii istnieją sesje lub pliki o różnej zawartości. Liczba pozycji: {0}.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+pl: Liczba sesji do usunięcia w ciągu 7 dni: {0}. Utwórz ich kopię.
+
+en: {0} skipped.
+pl: Pominięto: {0}.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+pl: {0} używa FAT32, który nie obsługuje plików większych niż 4 GB. Ta kopia to jeden plik o rozmiarze do {1}. Wybierz dysk z systemem NTFS lub exFAT.
+
+en: {0} was deleted.
+pl: Usunięto {0}.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+pl: Przeniesiono {0} do kwarantanny. Przez 7 dni możesz cofnąć tę operację w sekcji „O programie”.
+
+en: {0} · {1}
+pl: =
+
+en: {0} · {1} · {2}
+pl: =
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+pl: {0} · {1}. Polecenie uruchamiania (alias wykonywania aplikacji) jest wyłączone, więc profile nie mogą go otworzyć. Włącz je w Ustawienia > Aplikacje > Zaawansowane ustawienia aplikacji > Aliasy wykonywania aplikacji.
+
+en: {0} → a new profile, {1}
+pl: {0} → nowy profil, {1}
+
+en: {0} → added to {1}
+pl: {0} → dodane do {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+pl: {0} → zastępuje {1} (automatyczna kopia {1} jest przechowywana przez 7 dni)
+
+en: {0}/s
+pl: {0} / s
+
+en: {0}: {1}
+pl: =
+
+en: {0}: {1} sessions in {2} projects
+pl: {0}: sesje: {1}, projekty: {2}
+
+en: {0}: {1}.
+pl: =
+
+en: ✓ {0} selected
+pl: ✓ {0} wybrany
+
+en: About {0} minutes left
+pl: Pozostała około {0} minuta | Pozostały około {0} minuty | Pozostało około {0} minut
+
+en: Claude deletes this in {0} days
+pl: Claude usunie ten element za {0} dzień | Claude usunie ten element za {0} dni | Claude usunie ten element za {0} dni
+
+en: Found {0} profiles.
+pl: Znaleziono {0} profil. | Znaleziono {0} profile. | Znaleziono {0} profili.
+
+en: {0} days ago
+pl: {0} dzień temu | {0} dni temu | {0} dni temu
+
+en: {0} files
+pl: {0} plik | {0} pliki | {0} plików
+
+en: {0} files changed since the restore go to the quarantine too.
+pl: Do kwarantanny trafi też {0} plik zmieniony po przywróceniu. | Do kwarantanny trafią też {0} pliki zmienione po przywróceniu. | Do kwarantanny trafi też {0} plików zmienionych po przywróceniu.
+
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+pl: Od tego czasu zmienił się {0} plik. Cofnięcie operacji przeniesie go do kwarantanny z pozostałymi. | Od tego czasu zmieniły się {0} pliki. Cofnięcie operacji przeniesie je do kwarantanny z pozostałymi. | Od tego czasu zmieniło się {0} plików. Cofnięcie operacji przeniesie je do kwarantanny z pozostałymi.
+
+en: {0} folders are left over from deleted profiles.
+pl: Po usuniętych profilach pozostał {0} folder. | Po usuniętych profilach pozostały {0} foldery. | Po usuniętych profilach pozostało {0} folderów.
+
+en: {0} hours ago
+pl: {0} godzinę temu | {0} godziny temu | {0} godzin temu
+
+en: {0} minutes ago
+pl: {0} minutę temu | {0} minuty temu | {0} minut temu
+
+en: {0} sessions
+pl: {0} sesja | {0} sesje | {0} sesji
+
+en: {0} things need attention.
+pl: {0} element wymaga uwagi. | {0} elementy wymagają uwagi. | {0} elementów wymaga uwagi.
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+pl: Przywracanie nie zostało zakończone. Otwórz aplikację, dokończ lub cofnij przywracanie, a następnie odinstaluj aplikację.
+
+en: A task is running. Wait until it finishes, then uninstall.
+pl: Trwa zadanie. Zaczekaj, aż się zakończy, a następnie odinstaluj aplikację.
+
+en: Activity history
+pl: Historia aktywności
+
+en: Brought back: {0}
+pl: Odzyskano: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+pl: Rozmowy są przechowywane w internecie na Twoim koncie Claude. Widać je w każdym profilu zalogowanym na to konto. Użyj oficjalnej funkcji eksportu Claude, aby zapisać lokalną kopię.
+
+en: Check for updates
+pl: Sprawdź aktualizacje
+
+en: Check for updates once a day
+pl: Sprawdź aktualizacje raz na dobę
+
+en: Checking for updates…
+pl: Sprawdzam aktualizacje…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+pl: Claude sam zarządza maszyną wirtualną Cowork i może znów jej potrzebować. Dlatego ta aplikacja pozostawia ją bez zmian.
+
+en: Could not check for updates: {0}
+pl: Nie można sprawdzić aktualizacji: {0}
+
+en: Delete them
+pl: Usuń te elementy
+
+en: Delete them for good
+pl: Usuń te elementy trwale
+
+en: Deleted items and automatic backups
+pl: Usunięte elementy i automatyczne kopie
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+pl: Usunięte profile, sesje i niektóre elementy poddane czyszczeniu pozostają tu przez 7 dni. Potem są trwale usuwane.
+
+en: Downloading the update…
+pl: Pobieranie aktualizacji…
+
+en: Downloading the update… {0}%
+pl: Pobieranie aktualizacji... {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+pl: Każdy profil uruchamia osobny Claude z własnym logowaniem. Zaloguj się raz na konto przeznaczone dla tego profilu. Potem profil pozostanie zalogowany.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+pl: Wolne oprogramowanie o otwartym kodzie źródłowym na licencji GNU General Public License v3 (wyłącznie wersja 3) z dodatkowymi warunkami (sekcja 7). „Claude” jest znakiem towarowym Anthropic.
+
+en: GitHub did not say which release is the latest.
+pl: GitHub nie wskazał, które wydanie jest najnowsze.
+
+en: Install on this PC
+pl: Zainstaluj na tym komputerze
+
+en: Installed for your user in {0}.
+pl: Zainstalowano dla bieżącego użytkownika w {0}.
+
+en: Installed in {0}.
+pl: Zainstalowano w {0}.
+
+en: Installing is for Windows only.
+pl: Instalacja jest dostępna tylko w Windows.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+pl: Nikt nie będzie wtedy mógł otworzyć tej kopii, nawet ta aplikacja. Utwórz nową kopię i zachowaj hasło w bezpiecznym miejscu.
+
+en: Nothing has happened yet.
+pl: Nic się jeszcze nie stało.
+
+en: Nothing is kept for undo.
+pl: Brak elementów zachowanych do odzyskania.
+
+en: Open the log folder
+pl: Otwórz folder dziennika
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+pl: Profile Manager for Claude jest nadal otwarty. Zamknij go i ponów odinstalowanie.
+
+en: Profile Manager for Claude was removed.
+pl: Profile Manager for Claude został usunięty.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+pl: Usunąć Profile Manager for Claude z tego komputera? Twoje profile i dane Claude pozostaną.
+
+en: Remove them
+pl: Usuń je
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+pl: Uruchomiono z {0}. Zainstaluj aplikację, aby skróty działały także po przeniesieniu lub usunięciu pobranego pliku.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+pl: Usunięte elementy zachowane do odzyskania zajmują {0}, a automatyczne kopie zapasowe {1}. Zachować je czy trwale usunąć?
+
+en: The download does not match its SHA-256, so it was deleted.
+pl: Pobrany plik został usunięty, ponieważ jego SHA-256 nie zgadza się z oczekiwanym.
+
+en: The download is larger than 200 MB.
+pl: Pobieranie jest większe niż 200 MB.
+
+en: The download is not on GitHub.
+pl: Plik do pobrania nie pochodzi z GitHub.
+
+en: The download is smaller than 1 MB.
+pl: Pobieranie jest mniejsze niż 1 MB.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+pl: Plik wersji {0} ma nieoczekiwany rozmiar, dlatego nie został użyty.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+pl: Plik wersji {0} nie pochodzi z GitHub, dlatego nie został użyty.
+
+en: The downloaded file is not version {0}, so it was deleted.
+pl: Ściągnięty plik nie jest wersją {0}, więc został usunięty.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+pl: Skróty profili („Claude <nazwa>”) otwierają Claude przez tę aplikację. Po jej usunięciu przestaną działać. Czy je również usunąć?
+
+en: The update could not be downloaded.
+pl: Aktualizacja nie mogła zostać pobrana.
+
+en: The update could not be downloaded: {0}
+pl: Nie można pobrać aktualizacji: {0}
+
+en: The update could not be installed: {0}
+pl: Nie można zainstalować aktualizacji: {0}
+
+en: The update feed must be an https address or a file on this PC.
+pl: Źródło aktualizacji musi mieć adres https lub wskazywać na plik na tym komputerze.
+
+en: The update installs when the running task or restore has finished. Try again then.
+pl: Aktualizację można zainstalować po zakończeniu bieżącego zadania lub przywracania. Spróbuj ponownie po jego zakończeniu.
+
+en: This copy was built on this PC, so it does not update itself.
+pl: Tę kopię aplikacji zbudowano na tym komputerze. Nie aktualizuje się automatycznie.
+
+en: Type the number shown.
+pl: Wpisz podany numer.
+
+en: Uninstall
+pl: Odinstaluj
+
+en: Uninstall Profile Manager for Claude
+pl: Odinstaluj Profile Manager for Claude
+
+en: Uninstall…
+pl: Odinstaluj…
+
+en: Unofficial – not made by Anthropic.
+pl: Nieoficjalna aplikacja. Jej twórcą nie jest Anthropic.
+
+en: Update now
+pl: Aktualizuj teraz
+
+en: Updated to version {0}.
+pl: Zaktualizowano do wersji {0}.
+
+en: Updates
+pl: Aktualizacje
+
+en: Version {0}
+pl: Wersja {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+pl: Brak wiersza z sumą SHA-256 dla wersji {0}, więc aplikacja jej nie użyje.
+
+en: Version {0} is available.
+pl: Dostępna jest wersja {0}.
+
+en: What if I forget a backup's password?
+pl: Co zrobić, jeśli zapomnę hasła do kopii zapasowej?
+
+en: Where are my Chat conversations?
+pl: Gdzie są moje rozmowy na czacie?
+
+en: Why can't the Cowork VM be deleted here?
+pl: Dlaczego nie można tu usunąć maszyny wirtualnej Cowork?
+
+en: Why do all profiles share one taskbar icon?
+pl: Dlaczego wszystkie profile mają wspólną ikonę na pasku zadań?
+
+en: Why must I sign in again in a new profile?
+pl: Dlaczego muszę ponownie zalogować się w nowym profilu?
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+pl: Windows grupuje okna tej samej aplikacji. Wszystkie profile uruchamiają ten sam program Claude, więc mają wspólny przycisk na pasku zadań.
+
+en: You have the latest version.
+pl: Masz najnowszą wersję.
+
+en: Your profiles and Claude's data are still there.
+pl: Twoje profile i dane Claude nadal są dostępne.
+
+en: {0}  ·  {1}
+pl: =
+
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+pl: {0} element zostanie trwale usunięty. Nie można go odzyskać. Wpisz {0}, aby potwierdzić. | {0} elementy zostaną trwale usunięte. Nie można ich odzyskać. Wpisz {0}, aby potwierdzić. | {0} elementów zostanie trwale usuniętych. Nie można ich odzyskać. Wpisz {0}, aby potwierdzić.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+pl: Ta kopia zawiera także dane logowania, więc po przywróceniu na tym komputerze nie trzeba logować się ponownie. Wymaga hasła i działa tylko na tym komputerze.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+pl: Plik kopii jest chroniony hasłem. Bez niego nikt go nie otworzy, nawet ta aplikacja.
+
+en: About
+pl: O programie
+
+en: BACKUP
+pl: KOPIA ZAPASOWA
+
+en: Back up before big changes
+pl: Twórz kopię zapasową przed większymi zmianami
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+pl: Przed usunięciem profilu lub przeniesieniem na nowy komputer utwórz kopię na karcie „Kopie i przenoszenie”. Zapisz ją na dysku innym niż dysk systemu Windows.
+
+en: Can I undo a delete or a clean up?
+pl: Czy można cofnąć usunięcie lub czyszczenie?
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+pl: Po pewnym czasie Claude usuwa stare sesje lokalne. Karta „Sesje” oznacza te, które wkrótce zostaną usunięte, aby można było wcześniej utworzyć ich kopię.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+pl: Claude przechowuje pamięć podręczną, dzienniki i stare wersje. Karta czyszczenia mierzy ich rozmiar i zwalnia miejsce tylko dla zaznaczonych pozycji.
+
+en: Click a question to see the answer.
+pl: Kliknij pytanie, aby zobaczyć odpowiedź.
+
+en: Close Claude before you change a profile
+pl: Zamknij Claude przed zmianą profilu
+
+en: Could not open the user guide: {0}
+pl: Nie można otworzyć poradnika użytkownika: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+pl: Usunięte profile i sesje przez 7 dni można odzyskać w sekcji „Usunięte elementy do odzyskania”.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+pl: Usunięte profile, sesje i część elementów po czyszczeniu czekają 7 dni w sekcji „O programie” > „Usunięte elementy do odzyskania”. Można je odzyskać przyciskiem „Cofnij”. Pamięć podręczna, dzienniki i pliki tymczasowe są usuwane natychmiast.
+
+en: Does the app read my chats or send my data anywhere?
+pl: Czy aplikacja czyta moje rozmowy lub wysyła gdzieś moje dane?
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+pl: Każdy profil ma skrót „Claude <nazwa>” na pulpicie i w menu Start. Uruchomienie Claude w inny sposób otwiera profil główny.
+
+en: Free space in Clean up
+pl: Zwolnij miejsce na karcie czyszczenia
+
+en: Frequently asked questions
+pl: Często zadawane pytania
+
+en: How Profile Manager for Claude keeps you safe
+pl: Jak Profile Manager for Claude chroni twoje dane
+
+en: How do I add a profile?
+pl: Jak dodać profil?
+
+en: How do I continue a session?
+pl: Jak mam kontynuować sesję?
+
+en: How do I find a session?
+pl: Jak znaleźć sesję?
+
+en: How do I move my profiles to a new PC?
+pl: Jak przenieść moje profile na nowy komputer?
+
+en: How do I remove the app?
+pl: Jak usunąć aplikację?
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+pl: Jeśli aplikacja jest zainstalowana, wybierz „Odinstaluj…” w sekcji „O programie” lub otwórz Ustawienia systemu Windows > Aplikacje. Jeśli używasz pobranego pliku bez instalacji, usuń go. W obu przypadkach profile i dane Claude pozostaną na miejscu.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+pl: W folderze %LOCALAPPDATA%\ClaudeProfileManager znajdują się ustawienia aplikacji, lista profili, historia aktywności i usunięte elementy zachowane do odzyskania. Kopie trafiają do wybranego przez ciebie folderu.
+
+en: It does not change a profile's data while its Claude is open.
+pl: Aplikacja nie zmienia danych profilu, gdy działa w nim Claude.
+
+en: It never deletes or moves the main profile's folders.
+pl: Aplikacja nigdy nie usuwa ani nie przenosi folderów głównego profilu.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+pl: Aplikacja nigdy nie odczytuje tokenów logowania ani haseł. Dane logowania trafiają wyłącznie do „Pełnej kopii tylko dla tego komputera”, która wymaga hasła.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+pl: Aplikacja odczytuje pliki sesji na tym komputerze, aby pokazać ich tytuły i rozmiary. Nigdy nie odczytuje tokenów logowania ani nigdzie nie wysyła danych. Jedynie sprawdza dostępność nowej wersji, co możesz wyłączyć.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+pl: Aplikacja nie wysyła informacji o Tobie ani o komputerze. Pyta jedynie GitHub o nową wersję. Możesz to wyłączyć w informacjach o aplikacji.
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+pl: W tym profilu nie zalogowano się jeszcze w Claude. Otwórz go ze skrótu i zaloguj się.
+
+en: Keep backup passwords safe
+pl: Przechowuj hasła do kopii w bezpiecznym miejscu
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+pl: Większość zmian wymaga wcześniejszego zamknięcia Claude w danym profilu. Aplikacja udostępnia przycisk zamknięcia.
+
+en: No questions match your search.
+pl: Żadne pytanie nie pasuje do wyszukiwania.
+
+en: Nothing changes until you confirm.
+pl: Do chwili potwierdzenia nic się nie zmieni.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+pl: Na karcie kopii i przenoszenia wybierz przeniesienie na inny komputer, a następnie spakuj profile. Skopiuj plik na nowy komputer, zainstaluj tam Claude i tę aplikację, po czym rozpakuj plik. Na koniec zaloguj się ponownie w każdym profilu.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+pl: Na karcie profili wybierz dodawanie profilu, nadaj mu nazwę i wykonaj kolejne kroki. Następnie zaloguj się na konto przeznaczone dla tego profilu. Aplikacja utworzy skróty na pulpicie i w menu Start.
+
+en: Open each profile from its shortcut
+pl: Otwórz każdy profil z jego skrótu
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+pl: Na karcie sesji wpisz fragment tytułu lub nazwy folderu w polu wyszukiwania. Sąsiednie listy pozwalają ograniczyć wyniki do jednego profilu, projektu lub typu sesji.
+
+en: Read the user guide
+pl: Przeczytaj poradnik użytkownika
+
+en: SAFETY
+pl: BEZPIECZEŃSTWO
+
+en: SPACE
+pl: MIEJSCE
+
+en: Save sessions before Claude deletes them
+pl: Zapisz sesje, zanim Claude je usunie
+
+en: Search the questions
+pl: Szukaj w pytaniach
+
+en: Search the questions, for example "backup"
+pl: Szukaj w pytaniach, na przykład „kopia zapasowa”
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+pl: Wybierz sesję na karcie „Sesje”. Dla sesji z karty Code kliknij „Otwórz w Claude” lub wybierz „Wznów w terminalu”.
+
+en: Simple habits that keep your profiles and sessions safe.
+pl: Proste nawyki, które pomagają chronić profile i sesje.
+
+en: Tips
+pl: Porady
+
+en: What does "Full copy for this PC" mean?
+pl: Co oznacza "Pełna kopia dla tego komputera"?
+
+en: Where does the app keep its own files?
+pl: Gdzie aplikacja przechowuje własne pliki?
+
+en: Why does a profile say "Not signed in"?
+pl: Dlaczego w profilu widać informację o braku logowania?
+
+en: Tips & FAQ
+pl: Porady i pytania
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+pl: Element trafi do kwarantanny. Przez 7 dni możesz cofnąć tę operację w sekcji „O programie”.
+
+en: Close Claude and the Claude Code sessions of {0} first.
+pl: Najpierw zamknij Claude i sesje Claude Code profilu {0}.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+pl: Cofnięcie operacji usuwa nowy profil. Jego foldery pozostają w kwarantannie przez 7 dni.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+pl: Cofnięcie operacji przeniesie obecne foldery profilu do kwarantanny i przywróci automatyczną kopię zapasową.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+pl: Po cofnięciu operacji pozostałe przywrócone pliki ({0}) trafią do kwarantanny, zastąpione pliki ({1}) zostaną odzyskane, a odpowiednie zmiany ustawień cofnięte.
+
+en: Last checked: {0}
+pl: Ostatnio sprawdzono: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+pl: Aplikacja sprawdza sumę SHA256 i numer wersji aktualizacji dla Windows pobranych z GitHub Releases.
+
+en: Made by Philip Droubi
+pl: Autor: Philip Droubi
+
+en: Portfolio
+pl: Strona internetowa portfolio
+
+en: Philip Droubi | Software Engineer
+pl: Philip Droubi | Inżynier oprogramowania
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+pl: Inżynier oprogramowania. Nawiąż kontakt z Philip Droubi na LinkedIn.
+
+en: Open chat folder
+pl: Otwórz folder rozmowy

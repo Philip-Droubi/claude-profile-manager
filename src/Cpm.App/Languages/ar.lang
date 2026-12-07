@@ -1,0 +1,2984 @@
+# Profile Manager for Claude - Arabic. Format: docs/DEVELOPING.md (Languages).
+# Each "en:" line is the exact English text; the "ar:" line under it is its translation. "=" keeps the English.
+@name = العربية
+@rtl = yes
+
+en: (untitled)
+ar: (بلا عنوان)
+
+en: 0 KB
+ar: 0 KB
+
+en: A drive other than the Windows drive keeps backups safe if Windows has to be reinstalled.
+ar: يحافظ محرك أقراص غير محرك Windows على النسخ الاحتياطية آمنةً إذا لزمت إعادة تثبيت Windows.
+
+en: A file of the session {0} could not be backed up, so it was left as it is.
+ar: تعذّر النسخ الاحتياطي لأحد ملفات الجلسة {0}، لذا تُركت كما هي.
+
+en: A full copy holds your sign-in, so it needs a password.
+ar: تحتوي النسخة الكاملة على بيانات تسجيل الدخول، لذا تحتاج إلى كلمة مرور.
+
+en: A later restore into {0} must be undone first.
+ar: يجب أولًا التراجع عن استعادة لاحقة إلى {0}.
+
+en: A profile with this name already exists.
+ar: يوجد ملف شخصي بهذا الاسم بالفعل.
+
+en: A profile with this name was created while the backup was being unpacked. Nothing was changed.
+ar: أُنشئ ملف شخصي بهذا الاسم أثناء فك حزم النسخة الاحتياطية. لم يتغير أي شيء.
+
+en: A restore did not finish
+ar: لم تكتمل عملية استعادة
+
+en: A restore into {0} did not finish. The app offers to finish or undo it once it can change files again; the bar at the top says why it cannot now.
+ar: لم تكتمل استعادة إلى {0}. سيعرض التطبيق إكمالها أو التراجع عنها حين يتمكن من تغيير الملفات مجددًا؛ ويوضح الشريط في الأعلى سبب عدم تمكنه من ذلك الآن.
+
+en: A restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ar: لم تكتمل استعادة إلى {0}: أُغلق التطبيق أو أُطفئ الجهاز أثناء تشغيلها.
+
+en: A restore into {0} has not finished. Finish or undo it first.
+ar: لم تكتمل استعادة إلى {0} بعد. يجب إكمالها أو التراجع عنها أولًا.
+
+en: A session to copy is open in Claude Code. Close it, then try again.
+ar: إحدى الجلسات المطلوب نسخها مفتوحة في Claude Code. يجب إغلاقها ثم المحاولة مجددًا.
+
+en: About {0} h {1} min left
+ar: بقي حوالي {0} س و{1} د
+
+en: About {0} in {1}.
+ar: حوالي {0} في {1}.
+
+en: About {0} with everything ticked.
+ar: حوالي {0} عند تحديد كل شيء.
+
+en: Activity log
+ar: سجل النشاط
+
+en: Add a shortcut in the Start menu
+ar: إضافة اختصار في قائمة ابدأ
+
+en: Add a shortcut on the desktop
+ar: إضافة اختصار على سطح المكتب
+
+en: Add profile
+ar: إضافة ملف شخصي
+
+en: Add to a profile on this PC
+ar: إضافة إلى ملف شخصي على هذا الجهاز
+
+en: All profiles
+ar: كل الملفات الشخصية
+
+en: All projects
+ar: كل المشاريع
+
+en: All set
+ar: كل شيء جاهز
+
+en: All types
+ar: كل الأنواع
+
+en: An empty Claude Code folder of a deleted profile.
+ar: مجلد Claude Code فارغ لملف شخصي محذوف.
+
+en: An undo of the restore into {0} did not finish: the app was closed or the PC turned off while it ran.
+ar: لم يكتمل التراجع عن الاستعادة إلى {0}: أُغلق التطبيق أو أُطفئ الجهاز أثناء تشغيله.
+
+en: An unofficial tool. It is not made by Anthropic.
+ar: أداة غير رسمية. ليست من صنع Anthropic.
+
+en: And {0} more.
+ar: و{0} أخرى.
+
+en: Another restore into {0} has not finished. Finish or undo it first.
+ar: لم تكتمل استعادة أخرى إلى {0} بعد. يجب إكمالها أو التراجع عنها أولًا.
+
+en: Another task is running. Wait until it finishes.
+ar: توجد مهمة أخرى قيد التشغيل. يجب الانتظار حتى تنتهي.
+
+en: Anyone who gets the file can read your sessions, your code and any API keys in your settings.
+ar: يمكن لأي شخص يحصل على الملف قراءة الجلسات والشيفرة البرمجية وأي مفاتيح API في الإعدادات.
+
+en: App data
+ar: بيانات التطبيق
+
+en: Apr
+ar: أبريل
+
+en: Archived
+ar: مؤرشفة
+
+en: As a new profile
+ar: كملف شخصي جديد
+
+en: Aug
+ar: أغسطس
+
+en: Automatic
+ar: تلقائية
+
+en: Automatic backup of {0}
+ar: نسخة احتياطية تلقائية لـ {0}
+
+en: Automatic backups of the last 7 days (an undo of a restore needs them).
+ar: النسخ الاحتياطية التلقائية لآخر 7 أيام (يحتاج إليها التراجع عن الاستعادة).
+
+en: Back
+ar: رجوع
+
+en: Back up
+ar: نسخ احتياطي
+
+en: Back up all
+ar: نسخ احتياطي للكل
+
+en: Back up first
+ar: نسخ احتياطي أولًا
+
+en: Back up now
+ar: نسخ احتياطي الآن
+
+en: Back up now keeps your sessions and settings safe in a single file.
+ar: يحفظ «نسخ احتياطي الآن» الجلسات والإعدادات بأمان في ملف واحد.
+
+en: Back up this session
+ar: نسخ احتياطي لهذه الجلسة
+
+en: Back up without them
+ar: نسخ احتياطي بدونها
+
+en: Back up {0}
+ar: نسخ احتياطي لـ {0}
+
+en: Back up {0} into {1}?
+ar: نسخ احتياطي لـ {0} إلى {1}؟
+
+en: Backed up first, then kept 7 days for undo
+ar: يُنسخ احتياطيًا أولًا، ثم يُحفظ 7 أيام للتراجع
+
+en: Backed up to {0}
+ar: تم النسخ الاحتياطي إلى {0}
+
+en: Backed up {0}: {1}
+ar: تم النسخ الاحتياطي لـ {0}: {1}
+
+en: Backing up
+ar: جارٍ النسخ الاحتياطي
+
+en: Backing up {0}
+ar: جارٍ النسخ الاحتياطي لـ {0}
+
+en: Backing up {0}…
+ar: جارٍ النسخ الاحتياطي لـ {0}…
+
+en: Backup & move
+ar: النسخ الاحتياطي والنقل
+
+en: Backup folder
+ar: مجلد النسخ الاحتياطية
+
+en: Backup folders made by the old instructions
+ar: مجلدات نسخ احتياطية أنشأتها التعليمات القديمة
+
+en: Backup made and checked.
+ar: تم إنشاء النسخة الاحتياطية وفحصها.
+
+en: Backup made: {0}
+ar: تم إنشاء نسخة احتياطية: {0}
+
+en: Backup restored: {0}
+ar: تمت استعادة نسخة احتياطية: {0}
+
+en: Backups and restores are turned off while the app is in safe mode or was opened inside Claude. The bar at the top says why.
+ar: النسخ الاحتياطي والاستعادة متوقفان ما دام التطبيق في الوضع الآمن أو فُتح داخل Claude. يوضح الشريط في الأعلى السبب.
+
+en: Backups in the backup folder
+ar: النسخ الاحتياطية في مجلد النسخ الاحتياطية
+
+en: Bring in
+ar: استيراد
+
+en: Bring in your profiles
+ar: استيراد الملفات الشخصية
+
+en: Bring in {0}
+ar: استيراد {0}
+
+en: Bring your project folders, or choose where they are when you unpack.
+ar: يجب نقل مجلدات المشاريع أيضًا، أو اختيار مكانها عند فك الحزم.
+
+en: CLAUDE USES
+ar: مساحة Claude
+
+en: CLAUDE_CONFIG_DIR for your user
+ar: <ltr>CLAUDE_CONFIG_DIR</ltr> للمستخدم الحالي
+
+en: Caches
+ar: ذاكرة التخزين المؤقت
+
+en: Cancel
+ar: إلغاء
+
+en: Cancel stops the restore and puts everything back as it was.
+ar: يوقف «إلغاء» الاستعادة ويعيد كل شيء كما كان.
+
+en: Cancel the backup
+ar: إلغاء النسخ الاحتياطي
+
+en: Cancel the restore
+ar: إلغاء الاستعادة
+
+en: Cancel the running task
+ar: إلغاء المهمة الجارية
+
+en: Cannot be read now
+ar: تتعذر قراءتها الآن
+
+en: Change colour
+ar: تغيير اللون
+
+en: Change colour…
+ar: تغيير اللون…
+
+en: Change the backup folder
+ar: تغيير مجلد النسخ الاحتياطية
+
+en: Changed the colour of {0}.
+ar: تم تغيير لون {0}.
+
+en: Change…
+ar: تغيير…
+
+en: Chat conversations are saved in your Claude account online, not on this PC. To keep a copy of them, use the official Claude export.
+ar: تُحفظ المحادثات في حساب Claude عبر الإنترنت، لا على هذا الجهاز. للاحتفاظ بنسخة منها، يمكن استخدام ميزة التصدير الرسمية في Claude.
+
+en: Check
+ar: فحص
+
+en: Check again
+ar: فحص مجددًا
+
+en: Check backup
+ar: فحص النسخة الاحتياطية
+
+en: Check {0}
+ar: فحص {0}
+
+en: Checked
+ar: تم الفحص
+
+en: Checked again: every file is as it was written.
+ar: تم الفحص مجددًا: كل ملف كما كُتب تمامًا.
+
+en: Checked {0}: every file is as it was written.
+ar: تم فحص {0}: كل ملف كما كُتب تمامًا.
+
+en: Checking
+ar: جارٍ الفحص
+
+en: Checking the backup
+ar: جارٍ فحص النسخة الاحتياطية
+
+en: Checking {0}
+ar: جارٍ فحص {0}
+
+en: Checking…
+ar: جارٍ الفحص…
+
+en: Choose a backup
+ar: اختيار نسخة احتياطية
+
+en: Choose a backup file
+ar: اختيار ملف نسخة احتياطية
+
+en: Choose a colour for the profile's avatar and shortcut icon.
+ar: يمكن اختيار لون للصورة الرمزية للملف الشخصي ولأيقونة الاختصار.
+
+en: Choose a file…
+ar: اختيار ملف…
+
+en: Choose a folder on a drive letter (for example D:\Claude Backups) or on a network share (\\server\share).
+ar: يجب اختيار مجلد على محرك أقراص له حرف (مثل <ltr>D:\Claude Backups</ltr>) أو على مجلد مشترك في الشبكة (<ltr>\\server\share</ltr>).
+
+en: Choose a row to see what you keep, what you lose and where it is.
+ar: يمكن اختيار صف لمعرفة ما سيبقى وما سيُفقد وأين يوجد.
+
+en: Choose at least one profile to restore.
+ar: يجب اختيار ملف شخصي واحد على الأقل لاستعادته.
+
+en: Choose the backup folder
+ar: اختيار مجلد النسخ الاحتياطية
+
+en: Choose the backup to restore. Nothing changes until the last step.
+ar: يجب اختيار النسخة الاحتياطية المطلوب استعادتها. لن يتغير أي شيء حتى الخطوة الأخيرة.
+
+en: Choose the folder for {0}
+ar: اختيار المجلد لـ {0}
+
+en: Choose…
+ar: اختيار…
+
+en: Chosen backup
+ar: النسخة الاحتياطية المختارة
+
+en: Claude ({0}) is open and owns this session. Use Open in Claude, or close Claude first.
+ar: Claude ({0}) مفتوح ويملك هذه الجلسة. يجب استخدام «فتح في Claude»، أو إغلاق Claude أولًا.
+
+en: Claude ({0}) was opened during the backup, so its app data was left out. The Claude Code sessions are in the backup. Back up again with Claude closed to include the rest.
+ar: فُتح Claude ({0}) أثناء النسخ الاحتياطي، لذا استُبعدت بيانات التطبيق الخاصة به. جلسات Claude Code موجودة في النسخة الاحتياطية. لتضمين الباقي، يجب النسخ الاحتياطي مجددًا بعد إغلاق Claude.
+
+en: Claude Code
+ar: =
+
+en: Claude Code data
+ar: بيانات Claude Code
+
+en: Claude Code data: found
+ar: بيانات Claude Code: موجودة
+
+en: Claude Code data: missing
+ar: بيانات Claude Code: مفقودة
+
+en: Claude Code in a terminal is signed in to a different account than Claude in this profile.
+ar: تم تسجيل الدخول إلى Claude Code في الطرفية بحساب غير حساب Claude في هذا الملف الشخصي.
+
+en: Claude Code in a terminal needs its own sign-in once. Sign in with the same account as this profile ({0}).
+ar: يحتاج Claude Code في الطرفية إلى تسجيل دخول خاص به مرة واحدة. يجب تسجيل الدخول بحساب هذا الملف الشخصي نفسه ({0}).
+
+en: Claude Code is running in {0}. Close it first.
+ar: Claude Code قيد التشغيل في {0}. يجب إغلاقه أولًا.
+
+en: Claude Code running
+ar: Claude Code قيد التشغيل
+
+en: Claude Code session (terminal)
+ar: جلسة Claude Code (الطرفية)
+
+en: Claude Code sessions and settings
+ar: جلسات Claude Code وإعداداته
+
+en: Claude Code settings file
+ar: ملف إعدادات Claude Code
+
+en: Claude Code settings, CLAUDE.md, skills, agents and commands
+ar: إعدادات Claude Code والملف <ltr>CLAUDE.md</ltr> والمهارات والوكلاء والأوامر
+
+en: Claude Code's MCP logs
+ar: سجلات MCP الخاصة بـ Claude Code
+
+en: Claude Code's temporary files
+ar: الملفات المؤقتة لـ Claude Code
+
+en: Claude Desktop
+ar: =
+
+en: Claude Desktop is not installed. Get it from claude.ai/download or the Microsoft Store, open it once, then press Check again.
+ar: Claude Desktop غير مثبّت. يمكن الحصول عليه من <ltr>claude.ai/download</ltr> أو من Microsoft Store، ثم فتحه مرة واحدة، ثم الضغط على «فحص مجددًا».
+
+en: Claude Desktop isn't installed for this Windows account.
+ar: Claude Desktop غير مثبّت لحساب Windows هذا.
+
+en: Claude app data (Code tab, Cowork, settings)
+ar: بيانات تطبيق Claude (تبويب Code، وCowork، والإعدادات)
+
+en: Claude could not be opened from here. Use the profile's shortcut instead.
+ar: تعذّر فتح Claude من هنا. يجب استخدام اختصار الملف الشخصي بدلًا من ذلك.
+
+en: Claude could not be opened: {0}
+ar: تعذّر فتح Claude: {0}
+
+en: Claude data
+ar: بيانات Claude
+
+en: Claude data: found
+ar: بيانات Claude: موجودة
+
+en: Claude data: missing
+ar: بيانات Claude: مفقودة
+
+en: Claude deletes Code sessions after 30 days without activity. You can keep them longer for each profile (available in a later version):
+ar: يحذف Claude جلسات Code بعد 30 يومًا دون نشاط. يمكن الاحتفاظ بها لمدة أطول لكل ملف شخصي (متاح في إصدار لاحق):
+
+en: Claude is not installed on this PC. Install Claude, then try again.
+ar: Claude غير مثبّت على هذا الجهاز. يجب تثبيت Claude ثم المحاولة مجددًا.
+
+en: Claude itself and this app: install them there
+ar: Claude نفسه وهذا التطبيق: يجب تثبيتهما هناك
+
+en: Claude manages this. Both ways to free it also delete things: Settings > This computer > System > Storage removes inactive chats and Cowork tasks you choose; Help > Troubleshooting > Delete Cowork Data and Restart removes all local Cowork sessions, tasks and memory. Local Cowork history exists only on this computer, so back up first.
+ar: يدير Claude هذا بنفسه. كلتا طريقتي تحرير مساحته تحذفان أشياء أيضًا: <ltr>Settings > This computer > System > Storage</ltr> يزيل المحادثات غير النشطة ومهام Cowork المختارة؛ و<ltr>Help > Troubleshooting > Delete Cowork Data and Restart</ltr> يزيل كل جلسات Cowork المحلية ومهامها وذاكرتها. سجل Cowork المحلي موجود على هذا الجهاز فقط، لذا يجب النسخ الاحتياطي أولًا.
+
+en: Claude moved its main folder to a place this app does not know yet.
+ar: نقل Claude مجلده الرئيسي إلى مكان لا يعرفه هذا التطبيق بعد.
+
+en: Claude runs as a third-party deployment here. This app only reads it.
+ar: يعمل Claude هنا عبر نشر لدى جهة خارجية. ويكتفي هذا التطبيق بقراءته.
+
+en: Claude sends a sign-in from the browser to a Claude window that is already open. Close these first, so the sign-in reaches the new profile:
+ar: يرسل Claude تسجيل الدخول من المتصفح إلى نافذة Claude مفتوحة بالفعل. يجب إغلاق ما يلي أولًا، لكي يصل تسجيل الدخول إلى الملف الشخصي الجديد:
+
+en: Claude shows these sessions only to {0}.
+ar: يعرض Claude هذه الجلسات لـ {0} فقط.
+
+en: Claude updates
+ar: تحديثات Claude
+
+en: Claude uses this name itself. Choose another one.
+ar: يستخدم Claude هذا الاسم بنفسه. يجب اختيار اسم آخر.
+
+en: Claude was opened during the backup, so this session's record is not in it. Close Claude and back up again.
+ar: فُتح Claude أثناء النسخ الاحتياطي، لذا لا تتضمن النسخة الاحتياطية قيد هذه الجلسة. يجب إغلاق Claude والنسخ الاحتياطي مجددًا.
+
+en: Claude was updated from {0} to {1}. An update can change where Claude keeps things: Fix finds the profiles again and remembers this version.
+ar: تم تحديث Claude من {0} إلى {1}. قد يغيّر التحديث الأماكن التي يحفظ فيها Claude بياناته: يعثر «إصلاح» على الملفات الشخصية مجددًا ويتذكر هذا الإصدار.
+
+en: Claude {0}, as at the last check.
+ar: Claude {0}، كما في آخر فحص.
+
+en: Claude's caches
+ar: ذاكرة التخزين المؤقت لـ Claude
+
+en: Claude's files in the Windows temporary folder
+ar: ملفات Claude في مجلد Windows المؤقت
+
+en: Claude-*-OldBackup-* folders on the desktop. One may be the only copy of a deleted profile.
+ar: مجلدات <ltr>Claude-*-OldBackup-*</ltr> على سطح المكتب. قد يكون أحدها النسخة الوحيدة من ملف شخصي محذوف.
+
+en: Clean
+ar: تنظيف
+
+en: Clean selected
+ar: تنظيف المحدد
+
+en: Clean selected ({0})
+ar: تنظيف المحدد ({0})
+
+en: Clean up
+ar: تنظيف
+
+en: Clean up: {0}
+ar: تنظيف: {0}
+
+en: Clean {0}
+ar: تنظيف {0}
+
+en: Clean {0} items: {1}.
+ar: تنظيف {0} من العناصر: {1}.
+
+en: Clean {0} of {1}
+ar: تنظيف {0} لـ {1}
+
+en: Cleaning up
+ar: جارٍ التنظيف
+
+en: Cleaning…
+ar: جارٍ التنظيف…
+
+en: Close
+ar: إغلاق
+
+en: Close Claude
+ar: إغلاق Claude
+
+en: Close Claude ({0})
+ar: إغلاق Claude ({0})
+
+en: Close Claude ({0}) first
+ar: يجب إغلاق Claude ({0}) أولًا
+
+en: Close Claude ({0}) first, so the backup holds all of it.
+ar: يجب إغلاق Claude ({0}) أولًا، لكي تشمل النسخة الاحتياطية كل بياناته.
+
+en: Close Claude ({0}) first.
+ar: يجب إغلاق Claude ({0}) أولًا.
+
+en: Close Claude ({0}) first: this session's record is in its app data.
+ar: يجب إغلاق Claude ({0}) أولًا: قيد هذه الجلسة موجود في بيانات التطبيق الخاصة به.
+
+en: Close Claude ({0}) to back up its app data, or choose to back up only the Claude Code sessions.
+ar: يجب إغلاق Claude ({0}) للنسخ الاحتياطي لبيانات التطبيق الخاصة به، أو اختيار النسخ الاحتياطي لجلسات Claude Code فقط.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then choose Claude > Quit Claude. This continues by itself when Claude has closed.
+ar: يجب إغلاق Claude ({0}) للمتابعة. يجب حفظ أي نص قيد الكتابة، ثم اختيار <ltr>Claude > Quit Claude</ltr>. تستمر العملية تلقائيًا بعد إغلاق Claude.
+
+en: Close Claude ({0}) to continue. Save anything you are typing, then right-click the Claude icon near the clock and choose Quit. This continues by itself when Claude has closed.
+ar: يجب إغلاق Claude ({0}) للمتابعة. يجب حفظ أي نص قيد الكتابة، ثم النقر بزر الماوس الأيمن على أيقونة Claude بجوار الساعة واختيار «Quit». تستمر العملية تلقائيًا بعد إغلاق Claude.
+
+en: Close Claude and Claude Code in {0} first, then try again.
+ar: يجب إغلاق Claude وClaude Code في {0} أولًا، ثم المحاولة مجددًا.
+
+en: Close every Claude window and Claude Code session first
+ar: يجب إغلاق كل نوافذ Claude وجلسات Claude Code أولًا
+
+en: Close the Claude Code sessions of {0} first
+ar: يجب إغلاق جلسات Claude Code الخاصة بـ {0} أولًا
+
+en: Close {0}…
+ar: إغلاق {0}…
+
+en: Closed
+ar: مغلق
+
+en: Code tab
+ar: تبويب Code
+
+en: Code tab session
+ar: جلسة تبويب Code
+
+en: Colour
+ar: اللون
+
+en: Colour {0}
+ar: اللون {0}
+
+en: Copies settings, CLAUDE.md, skills, agents and commands. Sign-in, history and sessions are never copied.
+ar: تُنسخ الإعدادات والملف <ltr>CLAUDE.md</ltr> والمهارات والوكلاء والأوامر. لا تُنسخ بيانات تسجيل الدخول والسجل والجلسات أبدًا.
+
+en: Copy Claude Code settings from
+ar: نسخ إعدادات Claude Code من
+
+en: Copy report
+ar: نسخ التقرير
+
+en: Copy the backup file to the new PC.
+ar: يجب نسخ ملف النسخة الاحتياطية إلى الجهاز الجديد.
+
+en: Copy the sessions
+ar: نسخ الجلسات
+
+en: Copy these sessions into their profile's own Claude Code folder? The originals stay where they are.
+ar: نسخ هذه الجلسات إلى مجلد Claude Code الخاص بملفها الشخصي؟ تبقى الملفات الأصلية في مكانها.
+
+en: Could not be read.
+ar: تعذّرت القراءة.
+
+en: Could not check whether Claude ({0}) is closed
+ar: تعذّر التحقق مما إذا كان Claude ({0}) مغلقًا
+
+en: Could not check whether Claude ({0}) is closed, so its app data was left out. The Claude Code sessions are in the backup. Back up again to include the rest.
+ar: تعذّر التحقق مما إذا كان Claude ({0}) مغلقًا، لذا استُبعدت بيانات التطبيق الخاصة به. جلسات Claude Code موجودة في النسخة الاحتياطية. لتضمين الباقي، يجب النسخ الاحتياطي مجددًا.
+
+en: Could not check whether Claude ({0}) is closed. Check again, or back up without its app data.
+ar: تعذّر التحقق مما إذا كان Claude ({0}) مغلقًا. يمكن الفحص مجددًا، أو النسخ الاحتياطي بدون بيانات التطبيق الخاصة به.
+
+en: Could not check whether Claude ({0}) is closed. Try again in a moment.
+ar: تعذّر التحقق مما إذا كان Claude ({0}) مغلقًا. يجب المحاولة مجددًا بعد لحظات.
+
+en: Could not check whether {0} is closed. Check again, or back up without its app data.
+ar: تعذّر التحقق مما إذا كان {0} مغلقًا. يمكن الفحص مجددًا، أو النسخ الاحتياطي بدون بيانات التطبيق الخاصة به.
+
+en: Could not open a terminal: {0}
+ar: تعذّر فتح طرفية: {0}
+
+en: Could not reopen the app. Close it and start it from the Start menu or its shortcut.
+ar: تعذّرت إعادة فتح التطبيق. يجب إغلاقه وتشغيله من قائمة ابدأ أو من اختصاره.
+
+en: Cowork
+ar: =
+
+en: Cowork VM
+ar: جهاز Cowork الافتراضي
+
+en: Cowork documents
+ar: مستندات Cowork
+
+en: Cowork files
+ar: ملفات Cowork
+
+en: Cowork files (shared by all profiles)
+ar: ملفات Cowork (مشتركة بين كل الملفات الشخصية)
+
+en: Cowork files · {0}
+ar: ملفات Cowork · {0}
+
+en: Cowork session
+ar: جلسة Cowork
+
+en: Cowork's virtual machine
+ar: الجهاز الافتراضي لـ Cowork
+
+en: Create
+ar: إنشاء
+
+en: Customize
+ar: تخصيص
+
+en: Customize: show what goes in, with sizes
+ar: تخصيص: عرض ما سيُضمَّن، مع الأحجام
+
+en: DARK MODE
+ar: الوضع الداكن
+
+en: Damaged
+ar: تالفة
+
+en: Damaged files: {0}
+ar: الملفات التالفة: {0}
+
+en: Data of programs you ran inside Claude. Windows deletes it if Claude is uninstalled.
+ar: بيانات البرامج التي شُغّلت داخل Claude. يحذفها Windows عند إلغاء تثبيت Claude.
+
+en: Dec
+ar: ديسمبر
+
+en: Delete
+ar: حذف
+
+en: Delete for good
+ar: حذف نهائي
+
+en: Delete {0}
+ar: حذف {0}
+
+en: Deleted
+ar: يُحذف
+
+en: Deleted for good now
+ar: يُحذف نهائيًا الآن
+
+en: Deleted items kept for undo
+ar: العناصر المحذوفة المحفوظة للتراجع
+
+en: Delete…
+ar: حذف…
+
+en: Demo mode started.
+ar: بدأ وضع العرض التوضيحي.
+
+en: Demo mode: the data shown is made up. Nothing on this PC is read or changed.
+ar: وضع العرض التوضيحي: البيانات المعروضة وهمية. لا يُقرأ أي شيء على هذا الجهاز ولا يُغيَّر.
+
+en: Don't copy
+ar: عدم النسخ
+
+en: Don't use a password
+ar: عدم استخدام كلمة مرور
+
+en: Done
+ar: تم
+
+en: Downloads that stopped halfway.
+ar: تنزيلات توقفت في منتصفها.
+
+en: Each profile is a separate Claude with its own account, chats and settings.
+ar: كل ملف شخصي هو Claude مستقل بحسابه ومحادثاته وإعداداته الخاصة.
+
+en: Each profile's name and colour
+ar: اسم كل ملف شخصي ولونه
+
+en: Enter a name.
+ar: يجب إدخال اسم.
+
+en: Enter the password of {0}.
+ar: يجب إدخال كلمة مرور {0}.
+
+en: Every Claude Code that works.
+ar: كل إصدارات Claude Code التي تعمل.
+
+en: Every extra profile has a shortcut.
+ar: لكل ملف شخصي إضافي اختصار.
+
+en: Every profile you have.
+ar: كل الملفات الشخصية الموجودة.
+
+en: Every profile's launcher works.
+ar: يعمل مُشغِّل كل ملف شخصي.
+
+en: Everything looks fine.
+ar: يبدو كل شيء على ما يرام.
+
+en: Everything of the last days.
+ar: كل ما يخص الأيام الأخيرة.
+
+en: Everything to move to another PC
+ar: كل ما يلزم للنقل إلى جهاز آخر
+
+en: Extra copies of Claude Code's settings file
+ar: نسخ إضافية من ملف إعدادات Claude Code
+
+en: Feb
+ar: فبراير
+
+en: File {0} of {1}
+ar: الملف {0} من {1}
+
+en: Find the profiles again
+ar: العثور على الملفات الشخصية مجددًا
+
+en: Finding sessions…
+ar: جارٍ البحث عن الجلسات…
+
+en: Finding…
+ar: جارٍ البحث…
+
+en: Finish completes it from where it stopped. Undo puts everything back as it was before the restore.
+ar: يُكمل «إكمال» العملية من حيث توقفت. ويعيد «تراجع» كل شيء كما كان قبل الاستعادة.
+
+en: Finish the restore
+ar: إكمال الاستعادة
+
+en: Finishing the restore
+ar: جارٍ إكمال الاستعادة
+
+en: Fix
+ar: إصلاح
+
+en: Fixed: {0}
+ar: تم الإصلاح: {0}
+
+en: Folder
+ar: المجلد
+
+en: Folder missing
+ar: المجلد مفقود
+
+en: Folder name: {0}
+ar: اسم المجلد: {0}
+
+en: Folders on this PC
+ar: المجلدات على هذا الجهاز
+
+en: For example: Work
+ar: مثلًا: العمل
+
+en: Force close
+ar: إغلاق إجباري
+
+en: Found
+ar: موجود
+
+en: Free space on the system drive
+ar: المساحة الفارغة على محرك أقراص النظام
+
+en: Free space on {0}: unknown
+ar: المساحة الفارغة على {0}: غير معروفة
+
+en: Freed or kept for undo: {0}.
+ar: المساحة المحررة أو المحفوظة للتراجع: {0}.
+
+en: Full copy for this PC only (includes sign-in)
+ar: نسخة كاملة لهذا الجهاز فقط (تتضمن بيانات تسجيل الدخول)
+
+en: Get started
+ar: البدء
+
+en: Getting ready…
+ar: جارٍ التحضير…
+
+en: Half-written temporary copies and older copies.
+ar: النسخ المؤقتة غير المكتملة والنسخ الأقدم.
+
+en: Health
+ar: السلامة
+
+
+en: Hidden (signed in to another account)
+ar: مخفية (تم تسجيل الدخول بحساب آخر)
+
+en: Hint (optional)
+ar: التلميح (اختياري)
+
+en: Hint: {0}
+ar: التلميح: {0}
+
+en: Hook
+ar: خطاف
+
+en: How Claude keeps its files
+ar: طريقة حفظ Claude لملفاته
+
+en: INFO
+ar: معلومة
+
+en: If you forget this password, nobody can open this backup.
+ar: إذا نُسيت كلمة المرور هذه، فلن يتمكن أي أحد من فتح هذه النسخة الاحتياطية.
+
+en: In the Code tab, type /resume to open this session.
+ar: في تبويب Code، يجب كتابة <ltr>/resume</ltr> لفتح هذه الجلسة.
+
+en: Install Claude, open it once, then close it.
+ar: يجب تثبيت Claude، وفتحه مرة واحدة، ثم إغلاقه.
+
+en: Install this app.
+ar: يجب تثبيت هذا التطبيق.
+
+en: Interrupted Claude Code downloads
+ar: تنزيلات Claude Code غير المكتملة
+
+en: It could not be fixed.
+ar: تعذّر الإصلاح.
+
+en: It is set to {0} for your whole user, so a Claude opened outside this app uses that folder. The profiles opened by this app still get their own. This app does not change your environment; remove it in Settings > System > About > Advanced system settings > Environment Variables if you did not set it on purpose.
+ar: مضبوط على {0} لكامل حساب المستخدم، لذا يستخدم أي Claude يُفتح خارج هذا التطبيق ذلك المجلد. أما الملفات الشخصية التي يفتحها هذا التطبيق فتظل تحصل على مجلداتها الخاصة. لا يغيّر هذا التطبيق متغيرات البيئة؛ يمكن إزالته من <ltr>Settings > System > About > Advanced system settings > Environment Variables</ltr> إذا لم يكن ضبطه مقصودًا.
+
+en: It stopped before the files were put in place, so it can only be undone. Restore the backup again after that.
+ar: توقفت العملية قبل وضع الملفات في مكانها، لذا لا يمكن إلا التراجع عنها. يجب استعادة النسخة الاحتياطية مجددًا بعد ذلك.
+
+en: Items that go to quarantine free their space after 7 days, or now with 'Deleted items kept for undo'.
+ar: العناصر التي تُنقل إلى الحجر تحرّر مساحتها بعد 7 أيام، أو فورًا عبر «العناصر المحذوفة المحفوظة للتراجع».
+
+en: Jan
+ar: يناير
+
+en: Jul
+ar: يوليو
+
+en: Jun
+ar: يونيو
+
+en: Keep Code sessions of {0} longer
+ar: الاحتفاظ بجلسات Code الخاصة بـ {0} لمدة أطول
+
+en: Keep both (recommended)
+ar: الاحتفاظ بالنسختين (موصى به)
+
+en: Keep longer
+ar: الاحتفاظ لمدة أطول
+
+en: Keep sessions longer (recommended)
+ar: الاحتفاظ بالجلسات لمدة أطول (موصى به)
+
+en: Keep the one on this PC
+ar: الاحتفاظ بنسخة هذا الجهاز
+
+en: Keep your work safe
+ar: الحفاظ على أمان العمل
+
+en: Keep {0}: {1}
+ar: الاحتفاظ بـ {0}: {1}
+
+en: Kept 7 days for undo
+ar: يُحفظ 7 أيام للتراجع
+
+en: Known: {0}
+ar: معروفة: {0}
+
+en: LAST BACKUP
+ar: آخر نسخة احتياطية
+
+en: LIGHT MODE
+ar: الوضع الفاتح
+
+en: Language
+ar: اللغة
+
+en: Last activity
+ar: آخر نشاط
+
+en: Last backup: never
+ar: آخر نسخة احتياطية: لم تُنشأ أبدًا
+
+en: Last backup: {0}
+ar: آخر نسخة احتياطية: {0}
+
+en: Later
+ar: لاحقًا
+
+en: Leave them as they are
+ar: تركها كما هي
+
+en: Left out (caches, logs, programs, sign-in)
+ar: مستبعد (ذاكرة التخزين المؤقت والسجلات والبرامج وبيانات تسجيل الدخول)
+
+en: Left out because they could not be read:
+ar: استُبعدت لتعذّر قراءتها:
+
+en: Left out of the copied settings, because they hold sign-in secrets: {0}
+ar: استُبعدت من الإعدادات المنسوخة لأنها تحتوي على أسرار تسجيل الدخول: {0}
+
+en: Leftovers of deleted profiles
+ar: بقايا الملفات الشخصية المحذوفة
+
+en: Less than a minute left
+ar: بقي أقل من دقيقة
+
+en: Light or dark theme
+ar: المظهر الفاتح أو الداكن
+
+en: Little memory free
+ar: الذاكرة الفارغة قليلة
+
+en: Loading the backups
+ar: جارٍ تحميل النسخ الاحتياطية
+
+en: Logs
+ar: السجلات
+
+en: Logs of MCP servers older than the days you choose.
+ar: سجلات خوادم MCP الأقدم من عدد الأيام المختار.
+
+en: Logs of a deleted profile.
+ar: سجلات ملف شخصي محذوف.
+
+en: Logs of deleted profiles, and launchers that open nothing.
+ar: سجلات الملفات الشخصية المحذوفة، والمُشغِّلات التي لا تفتح شيئًا.
+
+en: Logs older than the days you choose.
+ar: السجلات الأقدم من عدد الأيام المختار.
+
+en: Looking for Claude
+ar: جارٍ البحث عن Claude
+
+en: MCP server
+ar: خادم MCP
+
+en: Made by a newer version
+ar: أُنشئت بإصدار أحدث
+
+en: Made on {0} on {1}.
+ar: أُنشئت على الجهاز {0} في {1}.
+
+en: Made the shortcuts of {0} again.
+ar: تمت إعادة إنشاء اختصارات {0}.
+
+en: Main
+ar: الرئيسي
+
+en: Main profile
+ar: الملف الشخصي الرئيسي
+
+en: Make a backup first
+ar: إنشاء نسخة احتياطية أولًا
+
+en: Make a desktop and Start menu shortcut
+ar: إنشاء اختصار على سطح المكتب وفي قائمة ابدأ
+
+en: Make a desktop and Start menu shortcut for {0}
+ar: إنشاء اختصار لـ {0} على سطح المكتب وفي قائمة ابدأ
+
+en: Make a new desktop and Start menu shortcut
+ar: إنشاء اختصار جديد على سطح المكتب وفي قائمة ابدأ
+
+en: Make the shortcuts again
+ar: إعادة إنشاء الاختصارات
+
+en: Make the shortcuts on the desktop and in the Start menu?
+ar: إنشاء الاختصارات على سطح المكتب وفي قائمة ابدأ؟
+
+en: Make your first backup now (recommended).
+ar: إنشاء أول نسخة احتياطية الآن (موصى به).
+
+en: Making the backup first… This can take a few minutes.
+ar: جارٍ إنشاء النسخة الاحتياطية أولًا… قد يستغرق ذلك بضع دقائق.
+
+en: Making the folders, the icon and the shortcuts…
+ar: جارٍ إنشاء المجلدات والأيقونة والاختصارات…
+
+en: Manage your Claude profiles, back up your sessions, move them to another PC, and free up space. Nothing changes until you confirm.
+ar: إدارة ملفات Claude الشخصية، والنسخ الاحتياطي للجلسات، ونقلها إلى جهاز آخر، وتحرير المساحة. لن يتغير أي شيء حتى التأكيد.
+
+en: Mar
+ar: مارس
+
+en: Mark them as used today
+ar: تمييزها كمستخدمة اليوم
+
+en: May
+ar: مايو
+
+en: Measure
+ar: قياس
+
+en: Measure sizes
+ar: قياس الأحجام
+
+en: Measure the size of {0}
+ar: قياس حجم {0}
+
+en: Measured again in a moment for the new number of days.
+ar: سيُعاد القياس بعد لحظات وفق العدد الجديد من الأيام.
+
+en: Measured. {0} can be freed.
+ar: تم القياس. يمكن تحرير {0}.
+
+en: Measuring sizes
+ar: جارٍ قياس الأحجام
+
+en: Measuring was stopped.
+ar: تم إيقاف القياس.
+
+en: Measuring…
+ar: جارٍ القياس…
+
+en: Microsoft Store
+ar: =
+
+en: Model
+ar: النموذج
+
+en: More actions
+ar: إجراءات أخرى
+
+en: More actions for {0}
+ar: إجراءات أخرى لـ {0}
+
+en: Move to another PC
+ar: النقل إلى جهاز آخر
+
+en: Moving Cowork sessions is not tested yet.
+ar: لم يُختبر نقل جلسات Cowork بعد.
+
+en: Moving to the quarantine…
+ar: جارٍ النقل إلى الحجر…
+
+en: NEEDS ATTENTION
+ar: يحتاج إلى انتباه
+
+en: Name
+ar: الاسم
+
+en: Name of the new profile for {0}
+ar: اسم الملف الشخصي الجديد لـ {0}
+
+en: Needs attention
+ar: يحتاج إلى انتباه
+
+en: Never
+ar: أبدًا
+
+en: Next
+ar: التالي
+
+en: No backups in this folder yet.
+ar: لا توجد نسخ احتياطية في هذا المجلد بعد.
+
+en: No shortcut for {0}. Fix makes one on the desktop and in the Start menu.
+ar: لا يوجد اختصار لـ {0}. ينشئ «إصلاح» اختصارًا على سطح المكتب وفي قائمة ابدأ.
+
+en: No sign-in seen yet. Open Claude again to try once more.
+ar: لم يُرصد أي تسجيل دخول بعد. يمكن فتح Claude مجددًا للمحاولة مرة أخرى.
+
+en: No version to compare.
+ar: لا يوجد إصدار للمقارنة.
+
+en: No: the app sees your real files.
+ar: لا: يرى التطبيق الملفات الحقيقية.
+
+en: None
+ar: لا يوجد
+
+en: None within the next 7 days.
+ar: لا شيء خلال الأيام الـ 7 القادمة.
+
+en: None: every profile is in its own folder.
+ar: لا يوجد: كل ملف شخصي في مجلده الخاص.
+
+en: None: every profile's sessions are in its own folder.
+ar: لا يوجد: جلسات كل ملف شخصي في مجلده الخاص.
+
+en: Not checked yet
+ar: لم تُفحص بعد
+
+en: Not cleaned here: shown so you know where the space goes.
+ar: لا يُنظَّف هنا: يُعرض فقط لمعرفة أين تذهب المساحة.
+
+en: Not fixed: {0}. {1}
+ar: لم يتم الإصلاح: {0}. {1}
+
+en: Not found
+ar: غير موجود
+
+en: Not set: each profile uses its own Claude Code folder.
+ar: غير مضبوط: يستخدم كل ملف شخصي مجلد Claude Code الخاص به.
+
+en: Not signed in
+ar: لم يتم تسجيل الدخول
+
+en: Not used on this PC yet
+ar: لم يُستخدم على هذا الجهاز بعد
+
+en: Notes
+ar: ملاحظات
+
+en: Notes for {0}, kept only in this app.
+ar: ملاحظات لـ {0}، تُحفظ في هذا التطبيق فقط.
+
+en: Notes…
+ar: ملاحظات…
+
+en: Nothing of these items.
+ar: لا شيء من هذه العناصر.
+
+en: Nothing of value: Claude makes these again or no longer needs them.
+ar: لا شيء ذو قيمة: ينشئها Claude مجددًا أو لم يعد يحتاج إليها.
+
+en: Nothing: Claude makes them again (it may start a little slower once).
+ar: لا شيء: ينشئها Claude مجددًا (قد يبدأ أبطأ قليلًا مرة واحدة).
+
+en: Nov
+ar: نوفمبر
+
+en: OK
+ar: موافق
+
+en: ONLY SHOWN
+ar: للعرض فقط
+
+en: Oct
+ar: أكتوبر
+
+en: Official export
+ar: التصدير الرسمي
+
+en: Old Claude Code versions
+ar: إصدارات Claude Code القديمة
+
+en: Old automatic backups
+ar: النسخ الاحتياطية التلقائية القديمة
+
+en: Old launcher: found
+ar: مُشغِّل قديم: موجود
+
+en: Old launchers
+ar: المُشغِّلات القديمة
+
+en: Old launchers replaced by shortcuts
+ar: المُشغِّلات القديمة التي حلّت الاختصارات محلها
+
+en: Old logs
+ar: السجلات القديمة
+
+en: Old session: {0}
+ar: جلسة قديمة: {0}
+
+en: Old sessions
+ar: الجلسات القديمة
+
+en: Old sessions from Claude's lists. They are backed up first and kept 7 days for undo.
+ar: الجلسات القديمة من قوائم Claude. تُنسخ احتياطيًا أولًا وتُحفظ 7 أيام للتراجع.
+
+en: Old undo history
+ar: سجل التراجع القديم
+
+en: Older than
+ar: أقدم من
+
+en: Older than how many days, for {0}
+ar: أقدم من كم يومًا، لـ {0}
+
+en: Older versions. Claude downloads a version again if it needs one.
+ar: الإصدارات الأقدم. ينزّل Claude الإصدار مجددًا إذا احتاج إليه.
+
+en: On the new PC
+ar: على الجهاز الجديد
+
+en: On this PC
+ar: على هذا الجهاز
+
+en: On this PC:
+ar: على هذا الجهاز:
+
+en: Only shown
+ar: للعرض فقط
+
+en: Only {0} GB free on {1}. Claude's updates and the Cowork VM need room: the Clean up tab shows what can go.
+ar: المساحة الفارغة على {1} هي {0} GB فقط. تحتاج تحديثات Claude وجهاز Cowork الافتراضي إلى مساحة: يعرض تبويب «تنظيف» ما يمكن إزالته.
+
+en: Only {0} MB of memory is free. The backup may be slow, and other programs may slow down too. Press Back up again to start anyway.
+ar: الذاكرة الفارغة {0} MB فقط. قد يكون النسخ الاحتياطي بطيئًا، وقد تتباطأ برامج أخرى أيضًا. يمكن الضغط على «نسخ احتياطي» مرة أخرى للبدء على أي حال.
+
+en: Only {0} MB of memory is free. The check may be slow. Press Check again once more to start anyway.
+ar: الذاكرة الفارغة {0} MB فقط. قد يكون الفحص بطيئًا. يمكن الضغط على «فحص مجددًا» مرة أخرى للبدء على أي حال.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too.
+ar: الذاكرة الفارغة {0} MB فقط. قد تكون المهمة بطيئة، وقد تتباطأ برامج أخرى أيضًا.
+
+en: Only {0} MB of memory is free. The task may be slow, and other programs may slow down too. Start anyway?
+ar: الذاكرة الفارغة {0} MB فقط. قد تكون المهمة بطيئة، وقد تتباطأ برامج أخرى أيضًا. البدء على أي حال؟
+
+en: Open
+ar: فتح
+
+en: Open Claude
+ar: فتح Claude
+
+en: Open Claude as {0}
+ar: فتح Claude بالملف الشخصي {0}
+
+en: Open Claude once, then close it, so it can create its own folder.
+ar: يجب فتح Claude مرة واحدة ثم إغلاقه، لكي ينشئ مجلده الخاص.
+
+en: Open Claude once, then look again.
+ar: يجب فتح Claude مرة واحدة، ثم البحث مجددًا.
+
+en: Open Claude {0} and sign in
+ar: فتح Claude {0} وتسجيل الدخول
+
+en: Open Claude {0} and sign in as {1} to see your sessions.
+ar: يجب فتح Claude {0} وتسجيل الدخول باسم {1} لرؤية الجلسات.
+
+en: Open Claude {0} and sign in to see your sessions.
+ar: يجب فتح Claude {0} وتسجيل الدخول لرؤية الجلسات.
+
+en: Open Claude {0} to see the restored sessions.
+ar: يجب فتح Claude {0} لرؤية الجلسات المستعادة.
+
+en: Open Claude {0} to see the restored sessions. If it is not signed in yet, sign in as {1}.
+ar: يجب فتح Claude {0} لرؤية الجلسات المستعادة. إذا لم يتم تسجيل الدخول بعد، يجب تسجيل الدخول باسم {1}.
+
+en: Open a terminal
+ar: فتح طرفية
+
+en: Open a terminal as this profile
+ar: فتح طرفية بهذا الملف الشخصي
+
+en: Open and sign in
+ar: فتح وتسجيل الدخول
+
+
+en: Open in Claude
+ar: فتح في Claude
+
+en: Open location
+ar: فتح الموقع
+
+en: Open terminal
+ar: فتح الطرفية
+
+en: Open the backup folder
+ar: فتح مجلد النسخ الاحتياطية
+
+en: Open the file with this app (Unpack).
+ar: يجب فتح الملف بهذا التطبيق («فك الحزم»).
+
+en: Open the official Claude export page
+ar: فتح صفحة التصدير الرسمية في Claude
+
+en: Open {0}
+ar: فتح {0}
+
+en: Open {0} of {1}
+ar: فتح {0} لـ {1}
+
+en: Opened a terminal as {0}. Press F5 after signing in to check the account.
+ar: تم فتح طرفية بالملف الشخصي {0}. يمكن الضغط على F5 بعد تسجيل الدخول للتحقق من الحساب.
+
+en: Opened inside Claude
+ar: الفتح داخل Claude
+
+en: Opened {0}.
+ar: تم فتح {0}.
+
+en: Other
+ar: أخرى
+
+en: Other programs' data inside Claude
+ar: بيانات برامج أخرى داخل Claude
+
+en: PROBLEM
+ar: مشكلة
+
+en: PROFILES
+ar: الملفات الشخصية
+
+en: Pack
+ar: حزم
+
+en: Pack the profiles into a backup file. Use a password: the file travels.
+ar: يجب حزم الملفات الشخصية في ملف نسخة احتياطية، واستخدام كلمة مرور: فالملف سيُنقل إلى مكان آخر.
+
+en: Pack the profiles into a file
+ar: حزم الملفات الشخصية في ملف
+
+en: Pack your profiles into one file here, then unpack it on the other PC.
+ar: يجب حزم الملفات الشخصية في ملف واحد هنا، ثم فك حزمه على الجهاز الآخر.
+
+en: Part
+ar: الجزء
+
+en: Part {0} of the backup is damaged or was changed, so the files in it cannot be trusted.
+ar: الجزء {0} من النسخة الاحتياطية تالف أو تم تغييره، لذا لا يمكن الوثوق بالملفات التي فيه.
+
+en: Password
+ar: كلمة المرور
+
+en: Password hint
+ar: تلميح كلمة المرور
+
+en: Password of the backup
+ar: كلمة مرور النسخة الاحتياطية
+
+en: Path
+ar: المسار
+
+en: Press Measure sizes to see what Claude uses and what can be freed. Nothing is cleaned until you choose and confirm.
+ar: يمكن الضغط على «قياس الأحجام» لمعرفة ما يستخدمه Claude وما يمكن تحريره. لا يُنظَّف أي شيء قبل الاختيار والتأكيد.
+
+en: Profile
+ar: الملف الشخصي
+
+en: Profile Manager for Claude
+ar: مدير الملفات الشخصية لـ Claude
+
+en: Profile name
+ar: اسم الملف الشخصي
+
+en: Profile shortcuts
+ar: اختصارات الملفات الشخصية
+
+en: Profile to restore {0} into
+ar: الملف الشخصي المطلوب استعادة {0} إليه
+
+en: Profiles
+ar: الملفات الشخصية
+
+en: Profiles inside Claude's package folder
+ar: ملفات شخصية داخل مجلد حزمة Claude
+
+en: Profiles made with the old scripts
+ar: ملفات شخصية أُنشئت بالبرامج النصية القديمة
+
+en: Programs
+ar: البرامج
+
+en: Progress
+ar: التقدم
+
+en: Project
+ar: المشروع
+
+en: Protected with a password
+ar: محمية بكلمة مرور
+
+en: Raise how long Claude keeps sessions for these profiles? Claude and Claude Code of each must be closed.
+ar: زيادة مدة احتفاظ Claude بالجلسات لهذه الملفات الشخصية؟ يجب إغلاق Claude وClaude Code في كل منها.
+
+en: Rename profile
+ar: إعادة تسمية الملف الشخصي
+
+en: Renamed {0} to {1}.
+ar: تمت إعادة تسمية {0} إلى {1}.
+
+en: Rename…
+ar: إعادة تسمية…
+
+en: Reopen correctly
+ar: إعادة الفتح بشكل صحيح
+
+en: Replace a profile on this PC
+ar: استبدال ملف شخصي على هذا الجهاز
+
+en: Replace a profile on this PC (an automatic backup of it is kept for 7 days)
+ar: استبدال ملف شخصي على هذا الجهاز (تُحفظ نسخة احتياطية تلقائية منه لمدة 7 أيام)
+
+en: Replace the old launchers with the new shortcuts
+ar: استبدال المُشغِّلات القديمة بالاختصارات الجديدة
+
+en: Replace the old launchers with the new shortcuts (they keep working when Windows removes VBScript)
+ar: استبدال المُشغِّلات القديمة بالاختصارات الجديدة (تظل تعمل عندما يزيل Windows ميزة VBScript)
+
+en: Replaced {0} with a backup
+ar: تم استبدال {0} بنسخة احتياطية
+
+en: Restore
+ar: استعادة
+
+en: Restore as
+ar: طريقة الاستعادة
+
+en: Restore from file
+ar: استعادة من ملف
+
+en: Restore {0}
+ar: استعادة {0}
+
+en: Restored as the new profile {0}
+ar: تمت الاستعادة كملف شخصي جديد باسم {0}
+
+en: Restored into {0}
+ar: تمت الاستعادة إلى {0}
+
+en: Restored profile
+ar: ملف شخصي مستعاد
+
+en: Restores you can undo
+ar: عمليات استعادة يمكن التراجع عنها
+
+en: Restoring
+ar: جارٍ الاستعادة
+
+en: Restoring files
+ar: جارٍ استعادة الملفات
+
+en: Resume in terminal
+ar: استئناف في الطرفية
+
+en: Resumed "{0}" in a terminal.
+ar: تم استئناف «{0}» في طرفية.
+
+en: Review
+ar: مراجعة
+
+en: Review in Clean up
+ar: مراجعة في «تنظيف»
+
+en: Rewinding (undoing edits) in sessions older than the days you choose.
+ar: إمكانية الإرجاع (التراجع عن التعديلات) في الجلسات الأقدم من عدد الأيام المختار.
+
+en: Running
+ar: قيد التشغيل
+
+en: SAFE
+ar: آمن
+
+en: Safe to clean
+ar: آمن للتنظيف
+
+en: Save
+ar: حفظ
+
+en: Save as Markdown
+ar: حفظ بتنسيق Markdown
+
+en: Saved the notes of {0}.
+ar: تم حفظ ملاحظات {0}.
+
+en: Saved {0}
+ar: تم حفظ {0}
+
+en: Search titles and folders
+ar: البحث في العناوين والمجلدات
+
+en: Select a session to see its details.
+ar: يمكن اختيار جلسة لعرض تفاصيلها.
+
+en: Sep
+ar: سبتمبر
+
+en: Sessions
+ar: الجلسات
+
+en: Sessions Claude will delete soon
+ar: جلسات سيحذفها Claude قريبًا
+
+en: Sessions and settings (recommended)
+ar: الجلسات والإعدادات (موصى به)
+
+en: Sessions in the wrong Claude Code folder
+ar: جلسات في مجلد Claude Code غير الصحيح
+
+en: Sessions open in their project folder. Choose where each folder is on this PC; a folder that is not found blocks the restore.
+ar: تُفتح الجلسات في مجلد مشروعها. يجب اختيار مكان كل مجلد على هذا الجهاز؛ فالمجلد غير الموجود يمنع الاستعادة.
+
+en: Sessions that already exist
+ar: جلسات موجودة بالفعل
+
+en: Sessions used in the last days, and a backup of the old ones.
+ar: الجلسات المستخدمة في الأيام الأخيرة، ونسخة احتياطية من الجلسات القديمة.
+
+en: Settings that run programs
+ar: إعدادات تشغّل برامج
+
+en: Shell snapshots, telemetry waiting to be sent, caches and records of sessions that ended.
+ar: لقطات الصدفة، وبيانات القياس عن بُعد التي تنتظر الإرسال، وذاكرة التخزين المؤقت، وقيود الجلسات المنتهية.
+
+en: Shortcuts
+ar: الاختصارات
+
+en: Shortcuts and launchers
+ar: الاختصارات والمُشغِّلات
+
+en: Show folder
+ar: إظهار المجلد
+
+en: Show in folder
+ar: إظهار في المجلد
+
+en: Show in folder: {0}
+ar: إظهار في المجلد: {0}
+
+en: Show or hide {0}
+ar: إظهار {0} أو إخفاؤه
+
+en: Show the password
+ar: إظهار كلمة المرور
+
+en: Sign in to each profile with the account it used.
+ar: يجب تسجيل الدخول إلى كل ملف شخصي بالحساب الذي كان يستخدمه.
+
+en: Signed in as {0}
+ar: تم تسجيل الدخول باسم {0}
+
+en: Size
+ar: الحجم
+
+en: Skipped {0}
+ar: تم تخطي {0}
+
+en: Some of this session's files could not be read, so they are not in the backup. Try again in a moment.
+ar: تعذّرت قراءة بعض ملفات هذه الجلسة، لذا ليست موجودة في النسخة الاحتياطية. يجب المحاولة مجددًا بعد لحظات.
+
+en: Sort by
+ar: الترتيب حسب
+
+en: Space needed: {0}
+ar: المساحة المطلوبة: {0}
+
+en: Standalone
+ar: مستقل
+
+en: Start anyway
+ar: البدء على أي حال
+
+en: Started
+ar: تاريخ البدء
+
+en: Status unknown
+ar: الحالة غير معروفة
+
+en: Step 1 of 4: Name and colour
+ar: الخطوة 1 من 4: الاسم واللون
+
+en: Step 1 of 6: What to back up
+ar: الخطوة 1 من 6: ما يُنسخ احتياطيًا
+
+en: Step 2 of 4: Options
+ar: الخطوة 2 من 4: الخيارات
+
+en: Step 2 of 6: Where to keep it
+ar: الخطوة 2 من 6: مكان الحفظ
+
+en: Step 3 of 4: Creating the profile
+ar: الخطوة 3 من 4: إنشاء الملف الشخصي
+
+en: Step 3 of 6: Protect it
+ar: الخطوة 3 من 6: الحماية
+
+en: Step 4 of 4: Sign in
+ar: الخطوة 4 من 4: تسجيل الدخول
+
+en: Step 4 of 6: Check
+ar: الخطوة 4 من 6: الفحص
+
+en: Step 5 of 6: Backing up
+ar: الخطوة 5 من 6: النسخ الاحتياطي
+
+en: Step 6 of 6: Done
+ar: الخطوة 6 من 6: تم
+
+en: Step {0} of {1}
+ar: الخطوة {0} من {1}
+
+en: Stop
+ar: إيقاف
+
+en: Stop the backup
+ar: إيقاف النسخ الاحتياطي
+
+en: Stopped. Nothing was deleted.
+ar: تم الإيقاف. لم يُحذف أي شيء.
+
+en: Strength: fair
+ar: القوة: متوسطة
+
+en: Strength: good
+ar: القوة: جيدة
+
+en: Strength: strong
+ar: القوة: قوية
+
+en: Strength: weak
+ar: القوة: ضعيفة
+
+en: Suggested folders:
+ar: مجلدات مقترحة:
+
+en: Temporary files older than the days you choose.
+ar: الملفات المؤقتة الأقدم من عدد الأيام المختار.
+
+en: Terminal (CLI)
+ar: الطرفية (CLI)
+
+en: The Claude Code version in use
+ar: إصدار Claude Code المستخدم حاليًا
+
+en: The Cowork files folder ({0}) also holds Claude's own data or the backup folder, so it cannot go in a backup. Leave Cowork files out, or give Cowork a folder of its own in Claude's settings.
+ar: يحتوي مجلد ملفات Cowork ({0}) أيضًا على بيانات Claude نفسه أو على مجلد النسخ الاحتياطية، لذا لا يمكن تضمينه في نسخة احتياطية. يجب استبعاد ملفات Cowork، أو تخصيص مجلد مستقل لـ Cowork في إعدادات Claude.
+
+en: The app asks again at the next start.
+ar: سيسأل التطبيق مجددًا عند التشغيل التالي.
+
+en: The app can't tell whether Claude is running. Try again in a moment.
+ar: يتعذّر على التطبيق معرفة ما إذا كان Claude قيد التشغيل. يجب المحاولة مجددًا بعد لحظات.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out of this backup. Its Claude Code sessions and settings are in it.
+ar: بيانات التطبيق الخاصة بـ {0} (جلسات تبويب Code وCowork، وإعدادات Claude Desktop) مستبعدة من هذه النسخة الاحتياطية. أما جلسات Claude Code وإعداداته فموجودة فيها.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because its Claude is open. Its Claude Code sessions and settings are in the backup.
+ar: بيانات التطبيق الخاصة بـ {0} (جلسات تبويب Code وCowork، وإعدادات Claude Desktop) مستبعدة لأن Claude الخاص به مفتوح. أما جلسات Claude Code وإعداداته فموجودة في النسخة الاحتياطية.
+
+en: The app data of {0} (Code tab and Cowork sessions, desktop settings) is left out, because their Claude is open. Their Claude Code sessions and settings are in the backup.
+ar: بيانات التطبيق الخاصة بـ {0} (جلسات تبويب Code وCowork، وإعدادات Claude Desktop) مستبعدة لأن Claude الخاص بها مفتوح. أما جلسات Claude Code الخاصة بها وإعداداتها فموجودة في النسخة الاحتياطية.
+
+en: The app's record of the profile
+ar: قيد الملف الشخصي لدى التطبيق
+
+en: The automatic backup of {0} is gone, so this restore can no longer be undone. Nothing was changed.
+ar: لم تعد النسخة الاحتياطية التلقائية لـ {0} موجودة، لذا لم يعد من الممكن التراجع عن هذه الاستعادة. لم يتغير أي شيء.
+
+en: The automatic backup of {0} is missing, so its folder cannot be put back. Nothing more was changed.
+ar: النسخة الاحتياطية التلقائية لـ {0} مفقودة، لذا تتعذر إعادة مجلده. لم يتغير أي شيء آخر.
+
+en: The backup cannot be read: {0}
+ar: تتعذر قراءة النسخة الاحتياطية: {0}
+
+en: The backup could not be made, so nothing was deleted.
+ar: تعذّر إنشاء النسخة الاحتياطية، لذا لم يُحذف أي شيء.
+
+en: The backup could not be made.
+ar: تعذّر إنشاء النسخة الاحتياطية.
+
+en: The backup has no manifest.json. It is damaged or not made by this app.
+ar: لا تحتوي النسخة الاحتياطية على الملف <ltr>manifest.json</ltr>. إنها تالفة أو لم يُنشئها هذا التطبيق.
+
+en: The backup holds an unsafe file name ({0}). It is damaged or was made to cause harm, so it is not opened.
+ar: تحتوي النسخة الاحتياطية على اسم ملف غير آمن ({0}). إنها تالفة أو أُنشئت بقصد الإضرار، لذا لن تُفتح.
+
+en: The backup holds no profile named {0}.
+ar: لا تحتوي النسخة الاحتياطية على ملف شخصي باسم {0}.
+
+en: The backup is cut short. It is damaged.
+ar: النسخة الاحتياطية مقطوعة قبل نهايتها. إنها تالفة.
+
+en: The backup is damaged at {0}.
+ar: النسخة الاحتياطية تالفة عند {0}.
+
+en: The backup is missing {0}.
+ar: لا تحتوي النسخة الاحتياطية على {0}.
+
+en: The backup made first is not complete: some files could not be read, or Claude was opened meanwhile. Nothing was deleted; the backup was kept.
+ar: النسخة الاحتياطية التي أُنشئت أولًا غير مكتملة: تعذّرت قراءة بعض الملفات، أو فُتح Claude في أثناء ذلك. لم يُحذف أي شيء؛ وتم الاحتفاظ بالنسخة الاحتياطية.
+
+en: The backup was restored.
+ar: تمت استعادة النسخة الاحتياطية.
+
+en: The backup was stopped. Nothing was kept.
+ar: تم إيقاف النسخ الاحتياطي. لم يُحتفظ بأي شيء.
+
+en: The backup's format version cannot be read. The backup is damaged.
+ar: تتعذر قراءة إصدار تنسيق النسخة الاحتياطية. النسخة الاحتياطية تالفة.
+
+en: The backup's header is damaged.
+ar: ترويسة النسخة الاحتياطية تالفة.
+
+en: The backup's manifest.json cannot be read. The backup is damaged.
+ar: تتعذر قراءة الملف <ltr>manifest.json</ltr> في النسخة الاحتياطية. النسخة الاحتياطية تالفة.
+
+en: The backup's manifest.json is incomplete. The backup is damaged.
+ar: الملف <ltr>manifest.json</ltr> في النسخة الاحتياطية غير مكتمل. النسخة الاحتياطية تالفة.
+
+en: The check could not be done.
+ar: تعذّر إجراء الفحص.
+
+en: The check was stopped.
+ar: تم إيقاف الفحص.
+
+en: The checks could not run: {0}
+ar: تعذّر تشغيل الفحوصات: {0}
+
+en: The chosen session was not found any more. Press F5 to see the sessions as they are now.
+ar: لم تعد الجلسة المختارة موجودة. يمكن الضغط على F5 لرؤية الجلسات كما هي الآن.
+
+en: The clean could not be done.
+ar: تعذّر إجراء التنظيف.
+
+en: The clean was stopped.
+ar: تم إيقاف التنظيف.
+
+en: The copies of profiles a restore replaced, older than 7 days.
+ar: نسخ الملفات الشخصية التي استبدلتها عملية استعادة، الأقدم من 7 أيام.
+
+en: The free space of {0} cannot be read. Make sure it has room for about {1}.
+ar: تتعذر قراءة المساحة الفارغة على {0}. يجب التأكد من وجود مساحة تكفي لحوالي {1}.
+
+en: The hint is stored without protection in the backup file. Don't put the password in it.
+ar: يُحفظ التلميح دون حماية في ملف النسخة الاحتياطية. يجب عدم وضع كلمة المرور فيه.
+
+en: The icon or the shortcuts of {0} could not be made: {1}
+ar: تعذّر إنشاء الأيقونة أو الاختصارات لـ {0}: {1}
+
+en: The largest sessions
+ar: أكبر الجلسات
+
+en: The logs of the last days.
+ar: سجلات الأيام الأخيرة.
+
+en: The main profile can't be deleted here. To start it over, use Claude's Help > Troubleshooting > Reset App Data.
+ar: لا يمكن حذف الملف الشخصي الرئيسي من هنا. للبدء به من جديد، يمكن استخدام <ltr>Help > Troubleshooting > Reset App Data</ltr> في Claude.
+
+en: The main profile cannot be replaced, because Claude's main folder must never be moved. Choose "Add to" instead.
+ar: لا يمكن استبدال الملف الشخصي الرئيسي، لأن المجلد الرئيسي لـ Claude يجب ألا يُنقل أبدًا. يجب اختيار «إضافة إلى» بدلًا من ذلك.
+
+en: The main profile is never deleted.
+ar: لا يُحذف الملف الشخصي الرئيسي أبدًا.
+
+en: The new backup did not pass its check ({0}). It was not kept.
+ar: لم تجتز النسخة الاحتياطية الجديدة الفحص ({0}). لم يُحتفظ بها.
+
+en: The new name shows on the card and the shortcuts. The folders keep their names.
+ar: يظهر الاسم الجديد على البطاقة وعلى الاختصارات. تحتفظ المجلدات بأسمائها.
+
+en: The old launcher script of {0} opens nothing. Clean up removes it (Leftovers of deleted profiles); Make the shortcuts again on the profile's card gives it a working shortcut.
+ar: البرنامج النصي للمُشغِّل القديم لـ {0} لا يفتح شيئًا. يزيله «تنظيف» (بقايا الملفات الشخصية المحذوفة)؛ ويمنحه «إعادة إنشاء الاختصارات» على بطاقة الملف الشخصي اختصارًا يعمل.
+
+en: The old scripts that opened the same profiles.
+ar: البرامج النصية القديمة التي كانت تفتح الملفات الشخصية نفسها.
+
+en: The old sessions of {0} were backed up to {1}, but not moved: {2}
+ar: تم النسخ الاحتياطي للجلسات القديمة لـ {0} إلى {1}، لكنها لم تُنقل: {2}
+
+en: The old sessions of {0} were not backed up, so nothing was removed: {1}
+ar: لم يتم النسخ الاحتياطي للجلسات القديمة لـ {0}، لذا لم يُزل أي شيء: {1}
+
+en: The password has a character that cannot be used. Type it again.
+ar: تحتوي كلمة المرور على حرف لا يمكن استخدامه. يجب كتابتها مجددًا.
+
+en: The password is not right for this backup. If you are sure it is right, the backup file may be damaged.
+ar: كلمة المرور غير صحيحة لهذه النسخة الاحتياطية. إذا كان من المؤكد أنها صحيحة، فقد يكون ملف النسخة الاحتياطية تالفًا.
+
+en: The password starts or ends with a space. That space is part of the password.
+ar: تبدأ كلمة المرور أو تنتهي بمسافة. هذه المسافة جزء من كلمة المرور.
+
+en: The passwords don't match.
+ar: كلمتا المرور غير متطابقتين.
+
+en: The profile is ready. Open it and sign in with the account you want it to use.
+ar: الملف الشخصي جاهز. يجب فتحه وتسجيل الدخول بالحساب المطلوب استخدامه فيه.
+
+en: The profile {0} was not found on this PC.
+ar: لم يُعثر على الملف الشخصي {0} على هذا الجهاز.
+
+en: The profile {0} was not found. Press F5 and try again.
+ar: لم يُعثر على الملف الشخصي {0}. يجب الضغط على F5 والمحاولة مجددًا.
+
+en: The profile's settings.json cannot be read, so it was not changed.
+ar: تتعذر قراءة الملف <ltr>settings.json</ltr> الخاص بالملف الشخصي، لذا لم يُغيَّر.
+
+en: The profiles changed since the sizes were measured. They were measured again: check the selection, then clean.
+ar: تغيرت الملفات الشخصية منذ قياس الأحجام. أُعيد قياسها: يجب مراجعة التحديد، ثم التنظيف.
+
+en: The profiles could not be found. Press F5 and try again.
+ar: تعذّر العثور على الملفات الشخصية. يجب الضغط على F5 والمحاولة مجددًا.
+
+en: The profiles have not been found yet. Try again in a moment.
+ar: لم يُعثر على الملفات الشخصية بعد. يجب المحاولة مجددًا بعد لحظات.
+
+en: The report could not be copied: {0}
+ar: تعذّر نسخ التقرير: {0}
+
+en: The report is on the clipboard. Your home folder, e-mail addresses and user name are left out where they appear.
+ar: التقرير موجود في الحافظة. استُبعد مجلد المستخدم الرئيسي وعناوين البريد الإلكتروني واسم المستخدم أينما ظهرت.
+
+en: The restore cannot start:
+ar: لا يمكن بدء الاستعادة:
+
+en: The restore could not be done. Everything was put back as it was.
+ar: تعذّر إجراء الاستعادة. أُعيد كل شيء كما كان.
+
+en: The restore into {0} is undone: what it brought goes to the quarantine (kept 7 days) and what it replaced comes back.
+ar: سيتم التراجع عن الاستعادة إلى {0}: يُنقل ما جلبته إلى الحجر (يُحفظ 7 أيام)، ويعود ما استبدلته.
+
+en: The restore stopped, but {0} could not be put back: {1} Undo it on the Backup tab once that is fixed.
+ar: توقفت الاستعادة، لكن تعذّرت إعادة {0}: {1} يجب التراجع عنها في تبويب النسخ الاحتياطي بعد إصلاح ذلك.
+
+en: The restore that made this backup can no longer be undone. It is deleted after 7 days.
+ar: لم يعد من الممكن التراجع عن الاستعادة التي أنشأت هذه النسخة الاحتياطية. تُحذف بعد 7 أيام.
+
+en: The restore was cancelled. Nothing was changed.
+ar: تم إلغاء الاستعادة. لم يتغير أي شيء.
+
+en: The restore was stopped. Everything was put back as it was.
+ar: تم إيقاف الاستعادة. أُعيد كل شيء كما كان.
+
+en: The restore's journal cannot be read.
+ar: تتعذر قراءة سجل تتبع الاستعادة.
+
+en: The restore's unpacked files are missing, so it cannot go on. Undo it and restore again.
+ar: ملفات الاستعادة التي فُكّت حزمها مفقودة، لذا لا يمكن متابعتها. يجب التراجع عنها والاستعادة مجددًا.
+
+en: The saved copy of {0} is damaged, so it was not put back. Nothing more was changed.
+ar: النسخة المحفوظة من {0} تالفة، لذا لم تتم الإعادة. لم يتغير أي شيء آخر.
+
+en: The saved copy of {0} is damaged, so the restore stopped. Undo it to put everything back.
+ar: النسخة المحفوظة من {0} تالفة، لذا توقفت الاستعادة. يجب التراجع عنها لإعادة كل شيء.
+
+en: The session {0} is open in Claude Code, so it was left as it is.
+ar: الجلسة {0} مفتوحة في Claude Code، لذا تُركت كما هي.
+
+en: The settings file and its newest 3 copies.
+ar: ملف الإعدادات وأحدث 3 نسخ منه.
+
+en: The shortcuts of {0} open nothing (this app was moved). Fix makes them again.
+ar: اختصارات {0} لا تفتح شيئًا (نُقل هذا التطبيق). يعيد «إصلاح» إنشاءها.
+
+en: The shortcuts this app made.
+ar: الاختصارات التي أنشأها هذا التطبيق.
+
+en: The shortcuts will open this copy of the app. Install the app on this PC (About) so they keep working if this file moves.
+ar: ستفتح الاختصارات هذه النسخة من التطبيق. يجب تثبيت التطبيق على هذا الجهاز («حول التطبيق») لكي تظل تعمل إذا نُقل هذا الملف.
+
+en: The sizes could not be measured.
+ar: تعذّر قياس الأحجام.
+
+en: The start-up clean-up could not finish: {0}
+ar: تعذّر إكمال التنظيف عند بدء التشغيل: {0}
+
+en: The task was not started: little memory is free.
+ar: لم تبدأ المهمة: الذاكرة الفارغة قليلة.
+
+en: The ticked parts move to the quarantine. You can undo this for 7 days in About.
+ar: تُنقل الأجزاء المحددة إلى الحجر. يمكن التراجع عن ذلك لمدة 7 أيام من «حول التطبيق».
+
+en: The undo of deleted profiles, sessions and cleaned items: they are deleted for good now.
+ar: إمكانية التراجع عن حذف الملفات الشخصية والجلسات والعناصر المنظَّفة: تُحذف نهائيًا الآن.
+
+en: The undo was not started.
+ar: لم يبدأ التراجع.
+
+en: The undo was stopped.
+ar: تم إيقاف التراجع.
+
+en: The unfinished restore into {0} waits. The app asks again at the next start.
+ar: الاستعادة غير المكتملة إلى {0} معلّقة. سيسأل التطبيق مجددًا عند التشغيل التالي.
+
+en: The unfinished restore into {0} was finished.
+ar: تم إكمال الاستعادة غير المكتملة إلى {0}.
+
+en: The unfinished restore into {0} was not changed.
+ar: لم تتغير الاستعادة غير المكتملة إلى {0}.
+
+en: The unfinished restore into {0} was undone.
+ar: تم التراجع عن الاستعادة غير المكتملة إلى {0}.
+
+en: The version Claude uses now, and any version a session is pinned to.
+ar: الإصدار الذي يستخدمه Claude حاليًا، وأي إصدار ترتبط به جلسة ما.
+
+en: There are no profiles to bring in.
+ar: لا توجد ملفات شخصية لاستيرادها.
+
+en: There is no Claude profile called "{0}". Open Profile Manager for Claude to see your profiles.
+ar: لا يوجد ملف شخصي لـ Claude باسم «{0}». يجب فتح مدير الملفات الشخصية لـ Claude لرؤية الملفات الشخصية.
+
+en: There is not enough free space on {0}. The backup needs {1} and {2} is free.
+ar: لا توجد مساحة فارغة كافية على {0}. تحتاج النسخة الاحتياطية إلى {1} والمساحة الفارغة {2}.
+
+en: These profiles were made with the old scripts. Bring them in to see them here and open them with new shortcuts. Nothing is moved or deleted.
+ar: أُنشئت هذه الملفات الشخصية بالبرامج النصية القديمة. يمكن استيرادها لرؤيتها هنا وفتحها باختصارات جديدة. لا يُنقل أي شيء ولا يُحذف.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores and deleting are turned off to keep your data safe.
+ar: يحفظ إصدار Claude هذا البيانات بطريقة لا يعرفها هذا التطبيق بعد. أُوقف النسخ الاحتياطي والاستعادة والحذف للحفاظ على أمان البيانات.
+
+en: This Claude version stores data in a way this app doesn't know yet. Backups, restores, cleaning and deleting are turned off to keep your data safe. Look for an update of this app.
+ar: يحفظ إصدار Claude هذا البيانات بطريقة لا يعرفها هذا التطبيق بعد. أُوقف النسخ الاحتياطي والاستعادة والتنظيف والحذف للحفاظ على أمان البيانات. يجب البحث عن تحديث لهذا التطبيق.
+
+en: This app does not know how Claude keeps its files on this PC, so it changes nothing.
+ar: لا يعرف هذا التطبيق طريقة حفظ Claude لملفاته على هذا الجهاز، لذا لا يغيّر أي شيء.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files.
+ar: فُتح هذا التطبيق من داخل Claude، لذا يعرض له Windows صورة مختلفة عن الملفات.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it correctly.
+ar: فُتح هذا التطبيق من داخل Claude، لذا يعرض له Windows صورة مختلفة عن الملفات. يجب إعادة فتحه بشكل صحيح.
+
+en: This app was opened from inside Claude, so Windows shows it a different view of your files. Reopen it from the Start menu or its shortcut, then add the profile again.
+ar: فُتح هذا التطبيق من داخل Claude، لذا يعرض له Windows صورة مختلفة عن الملفات. يجب إعادة فتحه من قائمة ابدأ أو من اختصاره، ثم إضافة الملف الشخصي مجددًا.
+
+en: This backup is protected with a password.
+ar: هذه النسخة الاحتياطية محمية بكلمة مرور.
+
+en: This backup is protected with a password. Enter its password to open it.
+ar: هذه النسخة الاحتياطية محمية بكلمة مرور. يجب إدخال كلمة مرورها لفتحها.
+
+en: This backup uses a kind of password protection this version does not know. Update the app to open it.
+ar: تستخدم هذه النسخة الاحتياطية نوعًا من الحماية بكلمة مرور لا يعرفه هذا الإصدار. يجب تحديث التطبيق لفتحها.
+
+en: This backup was made by a newer version of the app. Update the app to open this backup.
+ar: أُنشئت هذه النسخة الاحتياطية بإصدار أحدث من التطبيق. يجب تحديث التطبيق لفتح هذه النسخة الاحتياطية.
+
+en: This backup was not made by this app on this PC. These settings start programs on your PC, so none of them is restored unless you tick it.
+ar: لم يُنشئ هذا التطبيق هذه النسخة الاحتياطية على هذا الجهاز. هذه الإعدادات تشغّل برامج على الجهاز، لذا لا يُستعاد أي منها ما لم يُحدَّد.
+
+en: This check could not run: {0}
+ar: تعذّر تشغيل هذا الفحص: {0}
+
+en: This deletes {0} for good. It cannot be undone.
+ar: يؤدي هذا إلى حذف {0} نهائيًا. لا يمكن التراجع عن ذلك.
+
+en: This drive has little free space left.
+ar: المساحة الفارغة المتبقية على محرك الأقراص هذا قليلة.
+
+en: This drive uses FAT32, which cannot hold a file over 4 GB.
+ar: يستخدم محرك الأقراص هذا نظام FAT32، الذي لا يمكنه حفظ ملف يزيد حجمه على 4 GB.
+
+en: This file is not a backup made by this app, or it is damaged.
+ar: هذا الملف ليس نسخة احتياطية أنشأها هذا التطبيق، أو أنه تالف.
+
+en: This file is not a backup made by this app.
+ar: هذا الملف ليس نسخة احتياطية أنشأها هذا التطبيق.
+
+en: This file is not a password-protected backup, or its start is damaged.
+ar: هذا الملف ليس نسخة احتياطية محمية بكلمة مرور، أو أن بدايته تالفة.
+
+en: This folder is on the same drive as Claude's data. If that drive fails, the backup is lost with it.
+ar: هذا المجلد على محرك الأقراص نفسه الذي تُحفظ عليه بيانات Claude. إذا تعطّل محرك الأقراص هذا، فستُفقد النسخة الاحتياطية معه.
+
+en: This folder is synced to the cloud (OneDrive, Dropbox or Google Drive). The backup will be uploaded there too; use a password if that matters.
+ar: هذا المجلد متزامن مع السحابة (OneDrive أو Dropbox أو Google Drive). ستُرفع النسخة الاحتياطية إلى هناك أيضًا؛ يجب استخدام كلمة مرور إذا كان ذلك مهمًا.
+
+en: This password doesn't open the backup.
+ar: كلمة المرور هذه لا تفتح النسخة الاحتياطية.
+
+en: This profile has no Claude Code folder.
+ar: لا يوجد مجلد Claude Code لهذا الملف الشخصي.
+
+en: This profile name cannot be used. Choose another one.
+ar: لا يمكن استخدام اسم الملف الشخصي هذا. يجب اختيار اسم آخر.
+
+en: This profile signed in as {0}, which another profile already uses, so both would show the same chats. Sign out in Claude, then sign in with the other account.
+ar: تم تسجيل الدخول في هذا الملف الشخصي باسم {0}، وهو حساب يستخدمه ملف شخصي آخر بالفعل، لذا سيعرض كلاهما المحادثات نفسها. يجب تسجيل الخروج في Claude، ثم تسجيل الدخول بالحساب الآخر.
+
+en: This restore has finished. Undo it from the list of finished restores.
+ar: اكتملت هذه الاستعادة. يمكن التراجع عنها من قائمة عمليات الاستعادة المكتملة.
+
+en: This restore has not finished. Finish or undo it first.
+ar: لم تكتمل هذه الاستعادة. يجب إكمالها أو التراجع عنها أولًا.
+
+en: This session is open in Claude Code right now. Close it there first.
+ar: هذه الجلسة مفتوحة في Claude Code الآن. يجب إغلاقها هناك أولًا.
+
+en: Tick at least one part to delete.
+ar: يجب تحديد جزء واحد على الأقل لحذفه.
+
+en: Title
+ar: العنوان
+
+en: To add the shortcuts of {0}, use Make the shortcuts again on its card.
+ar: لإضافة اختصارات {0}، يمكن استخدام «إعادة إنشاء الاختصارات» على بطاقة الملف الشخصي.
+
+en: Transcript
+ar: سجل الجلسة
+
+en: Transcript missing
+ar: سجل الجلسة مفقود
+
+en: Two profiles of the backup would go into {0}. Choose another target for one of them.
+ar: سيُستعاد ملفان شخصيان من النسخة الاحتياطية إلى {0}. يجب اختيار وجهة أخرى لأحدهما.
+
+en: Type
+ar: النوع
+
+en: Type a full folder path, for example D:\Claude Backups.
+ar: يجب كتابة مسار مجلد كامل، مثل <ltr>D:\Claude Backups</ltr>.
+
+en: Type a name for the new profile.
+ar: يجب كتابة اسم للملف الشخصي الجديد.
+
+en: Type a number of days from 1 to 3650.
+ar: يجب كتابة عدد أيام من 1 إلى 3650.
+
+en: Type the password again
+ar: إعادة كتابة كلمة المرور
+
+en: Type {0} to confirm:
+ar: يجب كتابة {0} للتأكيد:
+
+en: Type {0} to delete them for good.
+ar: يجب كتابة {0} لحذفها نهائيًا.
+
+en: Undid the restore into {0}.
+ar: تم التراجع عن الاستعادة إلى {0}.
+
+en: Undo
+ar: تراجع
+
+en: Undo completes it, so everything is as it was before the restore.
+ar: يُكمل «تراجع» العملية، فيعود كل شيء كما كان قبل الاستعادة.
+
+en: Undo history
+ar: سجل التراجع
+
+en: Undo history (Claude Code's file history)
+ar: سجل التراجع (سجل ملفات Claude Code)
+
+en: Undo history (Claude Code's file history) · {0}
+ar: سجل التراجع (سجل ملفات Claude Code) · {0}
+
+en: Undo history of the last days.
+ar: سجل التراجع للأيام الأخيرة.
+
+en: Undo restore
+ar: التراجع عن الاستعادة
+
+en: Undo the restore
+ar: التراجع عن الاستعادة
+
+en: Undo the restore that made {0}
+ar: التراجع عن الاستعادة التي أنشأت {0}
+
+en: Undo: {0}
+ar: تراجع: {0}
+
+en: Undoing
+ar: جارٍ التراجع
+
+en: Undoing the restore
+ar: جارٍ التراجع عن الاستعادة
+
+en: Undoing the restore into {0}
+ar: جارٍ التراجع عن الاستعادة إلى {0}
+
+en: Undone restore into {0}
+ar: استعادة تم التراجع عنها إلى {0}
+
+en: Unknown profiles
+ar: ملفات شخصية غير معروفة
+
+en: Unpack
+ar: فك الحزم
+
+en: Unpack a file from another PC
+ar: فك حزم ملف من جهاز آخر
+
+en: Unpack the file, choose where your project folders are, then sign in.
+ar: يجب فك حزم الملف، واختيار مكان مجلدات المشاريع، ثم تسجيل الدخول.
+
+en: Unpacking the backup
+ar: جارٍ فك حزم النسخة الاحتياطية
+
+en: Unsent messages and running Code or Cowork tasks in this profile will stop.
+ar: ستتوقف الرسائل غير المُرسَلة ومهام Code أو Cowork الجارية في هذا الملف الشخصي.
+
+en: Use a password for backups (recommended)
+ar: استخدام كلمة مرور للنسخ الاحتياطية (موصى به)
+
+en: Use at most 40 characters.
+ar: يجب ألا يزيد الطول على 40 حرفًا.
+
+en: Use letters, digits, spaces, - and _ only, and start with a letter or a digit.
+ar: يجب استخدام الحروف والأرقام والمسافات و«-» و«_» فقط، والبدء بحرف أو رقم.
+
+en: Use several Claude accounts side by side, and back up and move your sessions.
+ar: استخدام عدة حسابات Claude جنبًا إلى جنب، والنسخ الاحتياطي للجلسات ونقلها.
+
+en: Use the one in the backup
+ar: استخدام ما في النسخة الاحتياطية
+
+en: Wait until the running task finishes, then change the language.
+ar: يجب الانتظار حتى تنتهي المهمة الجارية، ثم تغيير اللغة.
+
+en: Waiting for sign-in…
+ar: في انتظار تسجيل الدخول…
+
+en: Was:
+ar: سابقًا:
+
+en: Welcome
+ar: مرحبًا
+
+en: Welcome to Profile Manager for Claude
+ar: مرحبًا في مدير الملفات الشخصية لـ Claude
+
+en: What Claude uses on this PC
+ar: ما يستخدمه Claude على هذا الجهاز
+
+en: What doesn't move
+ar: ما لا يُنقل
+
+en: What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.
+ar: ما يُضمَّن في النسخة الاحتياطية، مع الأحجام. لا تُضمَّن ذاكرة التخزين المؤقت والبرامج والجهاز الافتراضي لـ Cowork أبدًا: ينزّلها Claude مجددًا.
+
+en: What moves
+ar: ما يُنقل
+
+en: What to keep
+ar: ما يُحتفظ به
+
+en: What's inside
+ar: المحتويات
+
+en: Where Claude keeps each profile
+ar: مكان حفظ Claude لكل ملف شخصي
+
+en: Where is {0} on this PC?
+ar: أين يوجد {0} على هذا الجهاز؟
+
+en: Where it goes
+ar: إلى أين يذهب
+
+en: Where it is
+ar: مكانه
+
+en: Windows keeps a profile with this name inside Claude's own package folder. Choose another name.
+ar: يحتفظ Windows بملف شخصي بهذا الاسم داخل مجلد حزمة Claude نفسه. يجب اختيار اسم آخر.
+
+en: Windows keeps {0} inside Claude's package folder: uninstalling Claude deletes it. Back it up now; moving it out comes in a later version.
+ar: يحتفظ Windows بـ {0} داخل مجلد حزمة Claude: يحذفه إلغاء تثبيت Claude. يجب النسخ الاحتياطي له الآن؛ أما نقله إلى خارج هذا المجلد فسيأتي في إصدار لاحق.
+
+en: YOUR CALL
+ar: حسب الاختيار
+
+en: You decide: each says what you keep and what you lose.
+ar: القرار للمستخدم: يوضح كل عنصر ما سيبقى وما سيُفقد.
+
+en: You have one profile. Add another to use a second Claude account side by side.
+ar: يوجد ملف شخصي واحد. يمكن إضافة ملف آخر لاستخدام حساب Claude ثانٍ جنبًا إلى جنب.
+
+en: You keep
+ar: ما يبقى
+
+en: You lose
+ar: ما يُفقد
+
+en: Your Code sessions and their history
+ar: جلسات Code وسجلها
+
+en: Your call
+ar: حسب الاختيار
+
+en: Your chats, sessions, settings and sign-in.
+ar: المحادثات والجلسات والإعدادات وبيانات تسجيل الدخول.
+
+en: Your organisation sets how long Claude Code keeps sessions ({0} days). This app cannot change it.
+ar: تحدد المؤسسة مدة احتفاظ Claude Code بالجلسات (عدد الأيام: {0}). لا يمكن لهذا التطبيق تغييرها.
+
+en: Your organisation sets how long Claude Code keeps sessions. This app cannot change it.
+ar: تحدد المؤسسة مدة احتفاظ Claude Code بالجلسات. لا يمكن لهذا التطبيق تغييرها.
+
+en: Your profiles are ready.
+ar: الملفات الشخصية جاهزة.
+
+en: Your profiles as they are now.
+ar: الملفات الشخصية كما هي الآن.
+
+en: Your project folders: copy them yourself
+ar: مجلدات المشاريع: يجب نسخها يدويًا
+
+en: Your sessions, settings, skills and sign-in.
+ar: الجلسات والإعدادات والمهارات وبيانات تسجيل الدخول.
+
+en: Your sign-in: you sign in again on the new PC
+ar: بيانات تسجيل الدخول: يجب تسجيل الدخول مجددًا على الجهاز الجديد
+
+en: a name Windows cannot use
+ar: اسم لا يستطيع Windows استخدامه
+
+en: app data skipped
+ar: بيانات التطبيق المتخطاة
+
+en: cache
+ar: ذاكرة التخزين المؤقت
+
+en: days
+ar: يوم
+
+en: hook
+ar: خطاف
+
+en: installer
+ar: برنامج التثبيت
+
+en: just now
+ar: الآن
+
+en: measuring…
+ar: جارٍ القياس…
+
+en: missing
+ar: مفقود
+
+en: no backup yet
+ar: لا توجد نسخة احتياطية بعد
+
+en: none running
+ar: لا شيء قيد التشغيل
+
+en: not in the allow-list
+ar: ليس في قائمة السماح
+
+en: not one of the chosen sessions
+ar: ليس من الجلسات المختارة
+
+en: on this PC
+ar: على هذا الجهاز
+
+en: permission mode
+ar: وضع الأذونات
+
+en: permission rule
+ar: قاعدة أذونات
+
+en: plugin
+ar: إضافة
+
+en: sign-in
+ar: بيانات تسجيل الدخول
+
+en: the Cowork folder has no place on this PC
+ar: لا مكان لمجلد Cowork على هذا الجهاز
+
+en: the session "{0}"
+ar: الجلسة «{0}»
+
+en: too big to read its projects map
+ar: أكبر من أن تُقرأ خريطة مشاريعه
+
+en: two files of the backup go to the same place
+ar: ملفان في النسخة الاحتياطية يذهبان إلى المكان نفسه
+
+en: undo history (not ticked)
+ar: سجل التراجع (غير محدد)
+
+en: up to {0}
+ar: حتى {0}
+
+en: use this folder
+ar: استخدام هذا المجلد
+
+en: version unknown
+ar: الإصدار غير معروف
+
+en: yesterday
+ar: أمس
+
+en: {0} GB
+ar: =
+
+en: {0} GB free on {1}
+ar: المساحة الفارغة على {1}: {0} GB
+
+en: {0} KB
+ar: =
+
+en: {0} MB
+ar: =
+
+en: {0} already exists and is not the restored file, so the restore stopped there.
+ar: {0} موجود بالفعل وليس هو الملف المستعاد، لذا توقفت الاستعادة عنده.
+
+en: {0} cannot be read. Connect the drive, or choose another folder.
+ar: تتعذر قراءة {0}. يجب توصيل محرك الأقراص، أو اختيار مجلد آخر.
+
+en: {0} cannot be read. Is the drive connected?
+ar: تتعذر قراءة {0}. هل محرك الأقراص موصول؟
+
+en: {0} cannot be used as a project folder. Choose a folder on a drive of this PC.
+ar: لا يمكن استخدام {0} كمجلد مشروع. يجب اختيار مجلد على محرك أقراص في هذا الجهاز.
+
+en: {0} could not be removed: {1}
+ar: تعذّرت إزالة {0}: {1}
+
+en: {0} deleted items are kept for undo. They will be deleted for good and cannot be brought back. Type {0} to go on.
+ar: {0} من العناصر المحذوفة محفوظة للتراجع. ستُحذف نهائيًا ولا يمكن إرجاعها. يجب كتابة {0} للمتابعة.
+
+en: {0} file(s) in the backup are damaged, so nothing was restored.
+ar: عدد الملفات التالفة في النسخة الاحتياطية: {0}، لذا لم يُستعد أي شيء.
+
+en: {0} free on {1}
+ar: المساحة الفارغة على {1}: {0}
+
+en: {0} is being restored. Wait until the restore finishes, then open it again.
+ar: تجري استعادة {0}. يجب الانتظار حتى تنتهي الاستعادة، ثم فتحه مجددًا.
+
+en: {0} is damaged: {1}
+ar: {0} تالف: {1}
+
+en: {0} is missing, so the restore cannot go on.
+ar: {0} مفقود، لذا لا يمكن متابعة الاستعادة.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing more was changed.
+ar: {0} على محرك أقراص غير الذي يوجد عليه مجلد بيانات التطبيق، لذا لا يمكن نقله إلى الحجر. لم يتغير أي شيء آخر.
+
+en: {0} is on another drive than the app's data folder, so it cannot go to quarantine. Nothing was changed.
+ar: {0} على محرك أقراص غير الذي يوجد عليه مجلد بيانات التطبيق، لذا لا يمكن نقله إلى الحجر. لم يتغير أي شيء.
+
+en: {0} is on another drive than the app's data, so it cannot be kept for undo. That session was left as it is.
+ar: {0} على محرك أقراص غير الذي توجد عليه بيانات التطبيق، لذا لا يمكن حفظه للتراجع. تُركت تلك الجلسة كما هي.
+
+en: {0} is open. Close it to include its Cowork sessions and settings.
+ar: {0} مفتوح. يجب إغلاقه لتضمين جلسات Cowork الخاصة به وإعداداته.
+
+en: {0} restored
+ar: {0} مستعاد
+
+en: {0} running
+ar: {0} قيد التشغيل
+
+en: {0} sessions are older than Claude keeps sessions, so Claude would delete them soon after the restore.
+ar: {0} من الجلسات أقدم من مدة احتفاظ Claude بالجلسات، لذا سيحذفها Claude بعد الاستعادة بوقت قصير.
+
+en: {0} sessions of {1} were saved in the main Claude Code folder (a Claude update can do that), so the profile cannot open them. Fix copies them into the profile's own folder and keeps the originals.
+ar: حُفظ {0} من جلسات {1} في مجلد Claude Code الرئيسي (قد يفعل تحديث Claude ذلك)، لذا لا يستطيع الملف الشخصي فتحها. ينسخها «إصلاح» إلى مجلد الملف الشخصي الخاص به ويحتفظ بالملفات الأصلية.
+
+en: {0} sessions of {1} will be deleted by Claude within 7 days. Keep longer raises how long Claude keeps sessions for those profiles.
+ar: سيحذف Claude {0} من جلسات {1} خلال 7 أيام. يزيد «الاحتفاظ لمدة أطول» مدة احتفاظ Claude بالجلسات لتلك الملفات الشخصية.
+
+en: {0} sessions or files exist on this PC and in the backup, with different content.
+ar: {0} من الجلسات أو الملفات موجودة على هذا الجهاز وفي النسخة الاحتياطية بمحتوى مختلف.
+
+en: {0} sessions will be deleted within 7 days: back them up.
+ar: ستُحذف {0} من الجلسات خلال 7 أيام: يجب نسخها احتياطيًا.
+
+en: {0} skipped.
+ar: تم تخطي {0}.
+
+en: {0} uses FAT32, which cannot hold a file over 4 GB, and this backup is one file of up to {1}. Choose a drive formatted as NTFS or exFAT.
+ar: يستخدم {0} نظام FAT32، الذي لا يمكنه حفظ ملف يزيد حجمه على 4 GB، وهذه النسخة الاحتياطية ملف واحد قد يصل حجمه إلى {1}. يجب اختيار محرك أقراص مهيأ بنظام NTFS أو exFAT.
+
+en: {0} was deleted.
+ar: تم حذف {0}.
+
+en: {0} was moved to the quarantine. You can undo this for 7 days in About.
+ar: تم نقل {0} إلى الحجر. يمكن التراجع عن ذلك لمدة 7 أيام من «حول التطبيق».
+
+en: {0} · {1}
+ar: =
+
+en: {0} · {1} · {2}
+ar: =
+
+en: {0} · {1}. Its command (the app execution alias) is turned off, so the profiles cannot open it. Turn it on in Settings > Apps > Advanced app settings > App execution aliases.
+ar: {0} · {1}. أمره (الاسم المستعار لتنفيذ التطبيق) معطّل، لذا لا تستطيع الملفات الشخصية فتحه. يجب تفعيله من <ltr>Settings > Apps > Advanced app settings > App execution aliases</ltr>.
+
+en: {0} → a new profile, {1}
+ar: {0} ← ملف شخصي جديد، {1}
+
+en: {0} → added to {1}
+ar: {0} ← يُضاف إلى {1}
+
+en: {0} → replaces {1} (an automatic backup of {1} is kept for 7 days)
+ar: {0} ← يستبدل {1} (تُحفظ نسخة احتياطية تلقائية من {1} لمدة 7 أيام)
+
+en: {0}/s
+ar: <ltr>{0}/s</ltr>
+
+en: {0}: {1}
+ar: =
+
+en: {0}: {1} sessions in {2} projects
+ar: {0}: {1} من الجلسات في {2} من المشاريع
+
+en: {0}: {1}.
+ar: =
+
+en: ✓ {0} selected
+ar: ✓ تم تحديد {0}
+
+# plural (one: About {0} minute left)
+en: About {0} minutes left
+ar: بقي أقل من دقيقة | بقيت دقيقة واحدة تقريبًا | بقيت دقيقتان تقريبًا | بقي حوالي {0} دقائق | بقي حوالي {0} دقيقة | بقي حوالي {0} دقيقة
+
+# plural (one: Claude deletes this in {0} day)
+en: Claude deletes this in {0} days
+ar: يحذفها Claude اليوم | يحذفها Claude خلال يوم واحد | يحذفها Claude خلال يومين | يحذفها Claude خلال {0} أيام | يحذفها Claude خلال {0} يومًا | يحذفها Claude خلال {0} يوم
+
+# plural (one: Found {0} profile.)
+en: Found {0} profiles.
+ar: لم يُعثر على أي ملف شخصي. | تم العثور على ملف شخصي واحد. | تم العثور على ملفين شخصيين. | تم العثور على {0} ملفات شخصية. | تم العثور على {0} ملفًا شخصيًا. | تم العثور على {0} ملف شخصي.
+
+# plural (one: {0} day ago)
+en: {0} days ago
+ar: اليوم | منذ يوم واحد | منذ يومين | منذ {0} أيام | منذ {0} يومًا | منذ {0} يوم
+
+# plural (one: {0} file)
+en: {0} files
+ar: {0} ملف | ملف واحد | ملفان | {0} ملفات | {0} ملفًا | {0} ملف
+
+# plural (one: {0} file changed since the restore goes to the quarantine too.)
+en: {0} files changed since the restore go to the quarantine too.
+ar: لم يتغير أي ملف منذ الاستعادة. | يُنقل إلى الحجر أيضًا ملف واحد تغيّر منذ الاستعادة. | يُنقل إلى الحجر أيضًا ملفان تغيّرا منذ الاستعادة. | تُنقل إلى الحجر أيضًا {0} ملفات تغيّرت منذ الاستعادة. | يُنقل إلى الحجر أيضًا {0} ملفًا تغيّرت منذ الاستعادة. | يُنقل إلى الحجر أيضًا {0} ملف تغيّرت منذ الاستعادة.
+
+# plural (one: {0} file changed since then. Undo moves it to the quarantine with the rest.)
+en: {0} files changed since then. Undo moves them to the quarantine with the rest.
+ar: لم يتغير أي ملف منذ ذلك الحين. | تغيّر ملف واحد منذ ذلك الحين. ينقله «تراجع» إلى الحجر مع الباقي. | تغيّر ملفان منذ ذلك الحين. ينقلهما «تراجع» إلى الحجر مع الباقي. | تغيّرت {0} ملفات منذ ذلك الحين. ينقلها «تراجع» إلى الحجر مع الباقي. | تغيّر {0} ملفًا منذ ذلك الحين. ينقلها «تراجع» إلى الحجر مع الباقي. | تغيّر {0} ملف منذ ذلك الحين. ينقلها «تراجع» إلى الحجر مع الباقي.
+
+# plural (one: {0} folder is left over from a deleted profile.)
+en: {0} folders are left over from deleted profiles.
+ar: لا توجد مجلدات متبقية من ملفات شخصية محذوفة. | يوجد مجلد واحد متبقٍ من ملف شخصي محذوف. | يوجد مجلدان متبقيان من ملفات شخصية محذوفة. | توجد {0} مجلدات متبقية من ملفات شخصية محذوفة. | يوجد {0} مجلدًا متبقيًا من ملفات شخصية محذوفة. | يوجد {0} مجلد متبقٍ من ملفات شخصية محذوفة.
+
+# plural (one: {0} hour ago)
+en: {0} hours ago
+ar: منذ أقل من ساعة | منذ ساعة واحدة | منذ ساعتين | منذ {0} ساعات | منذ {0} ساعة | منذ {0} ساعة
+
+# plural (one: {0} minute ago)
+en: {0} minutes ago
+ar: الآن | منذ دقيقة واحدة | منذ دقيقتين | منذ {0} دقائق | منذ {0} دقيقة | منذ {0} دقيقة
+
+# plural (one: {0} session)
+en: {0} sessions
+ar: لا توجد جلسات | جلسة واحدة | جلستان | {0} جلسات | {0} جلسة | {0} جلسة
+
+# plural (one: {0} thing needs attention.)
+en: {0} things need attention.
+ar: لا يوجد ما يحتاج إلى انتباه. | عنصر واحد يحتاج إلى انتباه. | عنصران يحتاجان إلى انتباه. | {0} عناصر تحتاج إلى انتباه. | {0} عنصرًا يحتاج إلى انتباه. | {0} عنصر يحتاج إلى انتباه.
+
+en: status line
+ar: سطر الحالة
+
+en: file suggestion
+ar: اقتراح الملفات
+
+en: credential helper
+ar: مساعد بيانات الاعتماد
+
+en: environment variables
+ar: متغيرات البيئة
+
+en: Cowork folder
+ar: مجلد Cowork
+
+en: folder trust
+ar: الثقة بالمجلد
+
+en: scheduled task
+ar: مهمة مجدولة
+
+en: scheduled tasks
+ar: المهام المجدولة
+
+en: settings file that cannot be checked
+ar: ملف إعدادات يتعذر فحصه
+
+en: hook file
+ar: ملف خطاف
+
+en: plugin file
+ar: ملف إضافة
+
+en: hidden or settings file in the Cowork folder
+ar: ملف مخفي أو ملف إعدادات في مجلد Cowork
+
+en: build or tool settings in the Cowork folder
+ar: إعدادات بناء أو أدوات في مجلد Cowork
+
+en: file of a kind that may run programs, in the Cowork folder
+ar: ملف من نوع قد يشغّل برامج، في مجلد Cowork
+
+en: Markdown too big to check
+ar: ملف Markdown أكبر من أن يُفحص
+
+en: text in an encoding that was not checked
+ar: نص بترميز لم يُفحص
+
+en: skill, agent or command with settings beyond name and description
+ar: مهارة أو وكيل أو أمر بإعدادات تتجاوز الاسم والوصف
+
+en: skill, agent or command that runs programs
+ar: مهارة أو وكيل أو أمر يشغّل برامج
+
+en: global state copies
+ar: نسخ ملف الحالة العامة
+
+en: identity
+ar: بيانات هوية الجهاز
+
+en: browser storage
+ar: تخزين المتصفح
+
+en: locks
+ar: ملفات القفل
+
+en: app temp
+ar: الملفات المؤقتة للتطبيق
+
+en: caches and logs
+ar: ذاكرة التخزين المؤقت والسجلات
+
+en: programs and VM
+ar: البرامج والجهاز الافتراضي
+
+en: Cowork skills cache
+ar: ذاكرة التخزين المؤقت لمهارات Cowork
+
+en: Windows keeps this profile inside Claude's package folder
+ar: يحتفظ Windows بهذا الملف الشخصي داخل مجلد حزمة Claude
+
+en: a shortcut that is not ours
+ar: اختصار لم ينشئه هذا التطبيق
+
+en: a top-level folder
+ar: مجلد في المستوى الأعلى
+
+en: an existing transcript is never overwritten
+ar: لا يُكتب فوق سجل جلسة موجود أبدًا
+
+en: empty path
+ar: مسار فارغ
+
+en: files in the Cowork folder are only added, never replaced
+ar: تُضاف الملفات إلى مجلد Cowork فقط ولا تُستبدل أبدًا
+
+en: invalid path
+ar: مسار غير صالح
+
+en: not a file the app may write
+ar: ليس ملفًا يُسمح للتطبيق بالكتابة فيه
+
+en: not a new profile's folder
+ar: ليس مجلد ملف شخصي جديد
+
+en: not a place a restore writes to
+ar: ليس مكانًا تكتب فيه الاستعادة
+
+en: not a registered cleanup item
+ar: ليس عنصر تنظيف مسجلًا
+
+en: not part of an extra profile
+ar: ليس جزءًا من ملف شخصي إضافي
+
+en: not the app's install folder
+ar: ليس مجلد تثبيت التطبيق
+
+en: path contains ..
+ar: يحتوي المسار على <ltr>..</ltr>
+
+en: program files of Windows apps
+ar: ملفات برامج تطبيقات Windows
+
+en: reached through a link
+ar: يُوصَل إليه عبر رابط
+
+en: sign-in data is never cleaned
+ar: لا تُنظَّف بيانات تسجيل الدخول أبدًا
+
+en: the main profile is never deleted
+ar: لا يُحذف الملف الشخصي الرئيسي أبدًا
+
+en: the main profile
+ar: الملف الشخصي الرئيسي
+
+en: the main profile's folder is never moved
+ar: لا يُنقل مجلد الملف الشخصي الرئيسي أبدًا
+
+en: unknown intent
+ar: غرض غير معروف
+
+en: a file that is never cleaned
+ar: ملف لا يُنظَّف أبدًا
+
+en: refused
+ar: مرفوض
+
+en: Refused for safety: {0} ({1})
+ar: رُفض حفاظًا على الأمان: {0} ({1})
+
+en: The backup is too large to protect with a password.
+ar: النسخة الاحتياطية أكبر من أن تُحمى بكلمة مرور.
+
+en: The file got shorter while it was copied: {0}
+ar: أصبح الملف أقصر أثناء نسخه: {0}
+
+en: Claude is not installed.
+ar: Claude غير مثبَّت.
+
+en: This profile has no Claude desktop folder.
+ar: لا يوجد لهذا الملف الشخصي مجلد بيانات لتطبيق Claude.
+
+en: Something is already at the original place: {0}
+ar: يوجد شيء آخر في المكان الأصلي: {0}
+
+en: This item is on another drive than the app's data folder: {0}
+ar: هذا العنصر على محرك أقراص غير الذي يوجد عليه مجلد بيانات التطبيق: {0}
+
+en: Could not start {0}
+ar: تعذّر تشغيل {0}
+
+en: A restore did not finish. Open the app, finish or undo it, then uninstall.
+ar: لم تكتمل عملية استعادة. يجب فتح التطبيق، وإكمالها أو التراجع عنها، ثم إلغاء التثبيت.
+
+en: A task is running. Wait until it finishes, then uninstall.
+ar: توجد مهمة قيد التشغيل. يجب الانتظار حتى تنتهي، ثم إلغاء التثبيت.
+
+en: Activity history
+ar: سجل النشاط
+
+en: Brought back: {0}
+ar: تم الإرجاع: {0}
+
+en: Chat conversations are kept in your Claude account online, not on this PC. They show in every profile signed in to that account. To keep a copy, use Claude's official export.
+ar: تُحفظ المحادثات في حساب Claude عبر الإنترنت، لا على هذا الجهاز. وتظهر في كل ملف شخصي تم تسجيل الدخول فيه بذلك الحساب. للاحتفاظ بنسخة منها، يمكن استخدام ميزة التصدير الرسمية في Claude.
+
+en: Check for updates
+ar: التحقق من وجود تحديثات
+
+en: Check for updates once a day
+ar: التحقق من وجود تحديثات مرة واحدة يوميًا
+
+en: Checking for updates…
+ar: جارٍ التحقق من وجود تحديثات…
+
+en: Claude manages the Cowork virtual machine itself and may need it again, so this app leaves it alone.
+ar: يدير Claude الجهاز الافتراضي لـ Cowork بنفسه وقد يحتاج إليه مجددًا، لذا يتركه هذا التطبيق كما هو.
+
+en: Could not check for updates: {0}
+ar: تعذّر التحقق من وجود تحديثات: {0}
+
+en: Delete them
+ar: حذفها
+
+en: Delete them for good
+ar: حذفها نهائيًا
+
+en: Deleted items and automatic backups
+ar: العناصر المحذوفة والنسخ الاحتياطية التلقائية
+
+en: Deleted profiles, sessions and some cleaned items wait here for 7 days, then they are deleted for good.
+ar: تبقى هنا الملفات الشخصية والجلسات المحذوفة وبعض العناصر المنظَّفة لمدة 7 أيام، ثم تُحذف نهائيًا.
+
+en: Downloading the update…
+ar: جارٍ تنزيل التحديث…
+
+en: Downloading the update… {0}%
+ar: جارٍ تنزيل التحديث… {0}%
+
+en: Each profile is a separate Claude with its own sign-in. Sign in once with the account that profile should use; it stays signed in after that.
+ar: كل ملف شخصي هو Claude مستقل بتسجيل دخول خاص به. يجب تسجيل الدخول مرة واحدة بالحساب الذي يُفترض أن يستخدمه ذلك الملف الشخصي؛ ويبقى تسجيل الدخول قائمًا بعد ذلك.
+
+en: Free and open source under the GNU General Public License v3 (version 3 only), with additional terms (section 7). "Claude" is a trademark of Anthropic.
+ar: برنامج حر ومفتوح المصدر بموجب رخصة GNU General Public License v3، وفق الإصدار 3 منها فقط، مع شروط إضافية (القسم 7). «Claude» علامة تجارية لشركة Anthropic.
+
+en: GitHub did not say which release is the latest.
+ar: لم يحدد GitHub أي إصدار هو الأحدث.
+
+en: Install on this PC
+ar: التثبيت على هذا الجهاز
+
+en: Installed for your user in {0}.
+ar: مثبّت للمستخدم الحالي في {0}.
+
+en: Installed in {0}.
+ar: تم التثبيت في {0}.
+
+en: Installing is for Windows only.
+ar: التثبيت متاح على Windows فقط.
+
+en: Nobody can open that backup then, not even this app. Make a new backup and keep its password somewhere safe.
+ar: عندها لن يتمكن أي أحد من فتح تلك النسخة الاحتياطية، ولا حتى هذا التطبيق. يجب إنشاء نسخة احتياطية جديدة والاحتفاظ بكلمة مرورها في مكان آمن.
+
+en: Nothing has happened yet.
+ar: لم يحدث أي شيء بعد.
+
+en: Nothing is kept for undo.
+ar: لا يوجد أي شيء محفوظ للتراجع.
+
+en: Open the log folder
+ar: فتح مجلد السجلات
+
+en: Profile Manager for Claude is still open. Close it, then uninstall again.
+ar: لا يزال Profile Manager for Claude مفتوحًا. يجب إغلاقه، ثم إلغاء التثبيت مجددًا.
+
+en: Profile Manager for Claude was removed.
+ar: تمت إزالة Profile Manager for Claude.
+
+en: Remove Profile Manager for Claude from this PC? Your profiles and Claude's data stay.
+ar: إزالة Profile Manager for Claude من هذا الجهاز؟ تبقى الملفات الشخصية وبيانات Claude في مكانها.
+
+en: Remove them
+ar: إزالتها
+
+en: Running from {0}. Install it so the shortcuts keep working when you move or delete the downloaded file.
+ar: يعمل التطبيق من {0}. يجب تثبيته لكي تظل الاختصارات تعمل عند نقل الملف الذي تم تنزيله أو حذفه.
+
+en: The app keeps {0} of deleted items (for undo) and {1} of automatic backups. Keep them, or delete them for good?
+ar: يحتفظ التطبيق بـ {0} من العناصر المحذوفة (للتراجع) و{1} من النسخ الاحتياطية التلقائية. الاحتفاظ بها أم حذفها نهائيًا؟
+
+en: The download does not match its SHA-256, so it was deleted.
+ar: لا يطابق التنزيل قيمة SHA-256 الخاصة به، لذا تم حذفه.
+
+en: The download is larger than 200 MB.
+ar: حجم التنزيل أكبر من 200 MB.
+
+en: The download is not on GitHub.
+ar: التنزيل ليس من GitHub.
+
+en: The download is smaller than 1 MB.
+ar: حجم التنزيل أصغر من 1 MB.
+
+en: The download of version {0} has an unexpected size, so it is not used.
+ar: حجم تنزيل الإصدار {0} غير متوقع، لذا لا يُستخدم.
+
+en: The download of version {0} is not on GitHub, so it is not used.
+ar: تنزيل الإصدار {0} ليس من GitHub، لذا لا يُستخدم.
+
+en: The downloaded file is not version {0}, so it was deleted.
+ar: الملف الذي تم تنزيله ليس الإصدار {0}، لذا تم حذفه.
+
+en: The profile shortcuts ("Claude <name>") open Claude through this app, so they stop working without it. Remove them too?
+ar: تفتح اختصارات الملفات الشخصية («Claude <الاسم>») برنامج Claude عبر هذا التطبيق، لذا ستتوقف عن العمل من دونه. إزالتها أيضًا؟
+
+en: The update could not be downloaded.
+ar: تعذّر تنزيل التحديث.
+
+en: The update could not be downloaded: {0}
+ar: تعذّر تنزيل التحديث: {0}
+
+en: The update could not be installed: {0}
+ar: تعذّر تثبيت التحديث: {0}
+
+en: The update feed must be an https address or a file on this PC.
+ar: يجب أن يكون مصدر التحديثات عنوان https أو ملفًا على هذا الجهاز.
+
+en: The update installs when the running task or restore has finished. Try again then.
+ar: يُثبَّت التحديث بعد انتهاء المهمة الجارية أو الاستعادة. يجب المحاولة مجددًا حينها.
+
+en: This copy was built on this PC, so it does not update itself.
+ar: بُنيت هذه النسخة على هذا الجهاز، لذا لا تحدّث نفسها.
+
+en: Type the number shown.
+ar: يجب كتابة الرقم المعروض.
+
+en: Uninstall
+ar: إلغاء التثبيت
+
+en: Uninstall Profile Manager for Claude
+ar: إلغاء تثبيت Profile Manager for Claude
+
+en: Uninstall…
+ar: إلغاء التثبيت…
+
+en: Unofficial – not made by Anthropic.
+ar: غير رسمي – ليس من صنع Anthropic.
+
+en: Update now
+ar: التحديث الآن
+
+en: Updated to version {0}.
+ar: تم التحديث إلى الإصدار {0}.
+
+en: Updates
+ar: التحديثات
+
+en: Version {0}
+ar: الإصدار {0}
+
+en: Version {0} has no SHA-256 line, so it is not used.
+ar: لا يحتوي الإصدار {0} على سطر SHA-256، لذا لا يُستخدم.
+
+en: Version {0} is available.
+ar: الإصدار {0} متاح.
+
+en: What if I forget a backup's password?
+ar: ماذا لو نُسيت كلمة مرور نسخة احتياطية؟
+
+en: Where are my Chat conversations?
+ar: أين توجد المحادثات؟
+
+en: Why can't the Cowork VM be deleted here?
+ar: لماذا لا يمكن حذف جهاز Cowork الافتراضي من هنا؟
+
+en: Why do all profiles share one taskbar icon?
+ar: لماذا تشترك كل الملفات الشخصية في أيقونة واحدة على شريط المهام؟
+
+en: Why must I sign in again in a new profile?
+ar: لماذا يجب تسجيل الدخول مجددًا في ملف شخصي جديد؟
+
+en: Windows groups windows of the same program. Every profile runs the same Claude, so they share its taskbar button.
+ar: يجمع Windows نوافذ البرنامج نفسه معًا. ويشغّل كل ملف شخصي برنامج Claude نفسه، لذا تشترك الملفات الشخصية في زره على شريط المهام.
+
+en: You have the latest version.
+ar: هذا هو أحدث إصدار.
+
+en: Your profiles and Claude's data are still there.
+ar: لا تزال الملفات الشخصية وبيانات Claude موجودة.
+
+en: {0}  ·  {1}
+ar: =
+
+# plural (one: 1 item is deleted for good and cannot be brought back. Type 1 to confirm.)
+en: {0} items are deleted for good and cannot be brought back. Type {0} to confirm.
+ar: لا يوجد أي عنصر للحذف. يجب كتابة 0 للتأكيد. | سيُحذف عنصر واحد نهائيًا ولا يمكن إرجاعه. يجب كتابة 1 للتأكيد. | سيُحذف عنصران نهائيًا ولا يمكن إرجاعهما. يجب كتابة 2 للتأكيد. | ستُحذف {0} عناصر نهائيًا ولا يمكن إرجاعها. يجب كتابة {0} للتأكيد. | سيُحذف {0} عنصرًا نهائيًا ولا يمكن إرجاعها. يجب كتابة {0} للتأكيد. | سيُحذف {0} عنصر نهائيًا ولا يمكن إرجاعها. يجب كتابة {0} للتأكيد.
+
+en: A backup that also keeps the sign-in, so a restore on this PC needs no new sign-in. It needs a password, and it works only on this PC.
+ar: نسخة احتياطية تتضمن بيانات تسجيل الدخول أيضًا، لذا لا تحتاج استعادتها على هذا الجهاز إلى تسجيل الدخول من جديد. تحتاج إلى كلمة مرور، ولا تعمل إلا على هذا الجهاز.
+
+en: A password protects the backup file. Nobody can open it without the password, not even this app.
+ar: تحمي كلمة المرور ملف النسخة الاحتياطية. لن يتمكن أي أحد من فتحه بدون كلمة المرور، ولا حتى هذا التطبيق.
+
+en: About
+ar: حول التطبيق
+
+en: BACKUP
+ar: النسخ الاحتياطي
+
+en: Back up before big changes
+ar: النسخ الاحتياطي قبل التغييرات الكبيرة
+
+en: Before you delete a profile or move to a new PC, make a backup on the Backup & move tab. Keep it on a drive other than the Windows drive.
+ar: قبل حذف ملف شخصي أو الانتقال إلى جهاز جديد، يجب إنشاء نسخة احتياطية في تبويب «النسخ الاحتياطي والنقل». ويجب حفظها على محرك أقراص غير محرك Windows.
+
+en: Can I undo a delete or a clean up?
+ar: هل يمكن التراجع عن حذف أو تنظيف؟
+
+en: Claude deletes old local sessions after a while. The Sessions tab marks the ones it will delete soon, so you can back them up first.
+ar: يحذف Claude الجلسات المحلية القديمة بعد مدة. ويضع تبويب «الجلسات» علامة على الجلسات التي سيحذفها قريبًا، لكي يمكن نسخها احتياطيًا أولًا.
+
+en: Claude keeps caches, logs and old versions. The Clean up tab measures them, and frees only what you tick.
+ar: يحتفظ Claude بذاكرة التخزين المؤقت والسجلات والإصدارات القديمة. ويقيسها تبويب «تنظيف»، ولا يحرّر إلا ما يُحدَّد.
+
+en: Click a question to see the answer.
+ar: يمكن النقر على سؤال لرؤية الإجابة.
+
+en: Close Claude before you change a profile
+ar: إغلاق Claude قبل تغيير ملف شخصي
+
+en: Could not open the user guide: {0}
+ar: تعذّر فتح دليل المستخدم: {0}
+
+en: Deleted profiles and sessions wait 7 days in "Deleted items kept for undo", so they can be brought back.
+ar: تبقى الملفات الشخصية والجلسات المحذوفة لمدة 7 أيام في «العناصر المحذوفة المحفوظة للتراجع»، لكي يمكن إرجاعها.
+
+en: Deleted profiles and sessions, and some cleaned items, wait 7 days in "Deleted items kept for undo" under About, where Undo brings them back. Caches, logs and temporary files are deleted at once.
+ar: تبقى الملفات الشخصية والجلسات المحذوفة، وبعض العناصر المنظَّفة، لمدة 7 أيام في «العناصر المحذوفة المحفوظة للتراجع» في «حول التطبيق»، حيث يُرجعها «تراجع». أما ذاكرة التخزين المؤقت والسجلات والملفات المؤقتة فتُحذف فورًا.
+
+en: Does the app read my chats or send my data anywhere?
+ar: هل يقرأ التطبيق المحادثات أو يرسل البيانات إلى أي مكان؟
+
+en: Each profile has a desktop and Start menu shortcut called "Claude <name>". Opening Claude in any other way opens the main profile.
+ar: لكل ملف شخصي اختصار على سطح المكتب وفي قائمة ابدأ باسم «Claude <الاسم>». أما فتح Claude بأي طريقة أخرى فيفتح الملف الشخصي الرئيسي.
+
+en: Free space in Clean up
+ar: تحرير المساحة في «تنظيف»
+
+en: Frequently asked questions
+ar: الأسئلة الشائعة
+
+
+en: How Profile Manager for Claude keeps you safe
+ar: كيف يحافظ Profile Manager for Claude على أمانك
+
+en: How do I add a profile?
+ar: كيف يمكن إضافة ملف شخصي؟
+
+en: How do I continue a session?
+ar: كيف يمكن متابعة جلسة؟
+
+en: How do I find a session?
+ar: كيف يمكن العثور على جلسة؟
+
+en: How do I move my profiles to a new PC?
+ar: كيف يمكن نقل الملفات الشخصية إلى جهاز جديد؟
+
+en: How do I remove the app?
+ar: كيف يمكن إزالة التطبيق؟
+
+en: If you installed it, use "Uninstall…" under About, or Windows Settings > Apps. If not, delete the downloaded file. Your profiles and Claude's data stay either way.
+ar: إذا كان التطبيق مثبّتًا، يمكن استخدام «إلغاء التثبيت…» في «حول التطبيق»، أو <ltr>Settings > Apps</ltr> في إعدادات Windows. وإذا لم يكن مثبّتًا، يجب حذف الملف الذي تم تنزيله. وفي الحالتين تبقى الملفات الشخصية وبيانات Claude في مكانها.
+
+en: In %LOCALAPPDATA%\ClaudeProfileManager: its settings, the list of profiles, the activity history and the deleted items kept for undo. Backups go to the folder you choose.
+ar: في <ltr>%LOCALAPPDATA%\ClaudeProfileManager</ltr>: إعداداته، وقائمة الملفات الشخصية، وسجل النشاط، والعناصر المحذوفة المحفوظة للتراجع. أما النسخ الاحتياطية فتُحفظ في المجلد المختار.
+
+en: It does not change a profile's data while its Claude is open.
+ar: لا يغيّر بيانات الملف الشخصي ما دام Claude الخاص به مفتوحًا.
+
+en: It never deletes or moves the main profile's folders.
+ar: لا يحذف أبدًا مجلدات الملف الشخصي الرئيسي ولا ينقلها.
+
+en: It never reads your sign-in tokens or passwords. Sign-in data is never put in a backup, except in "Full copy for this PC", which needs a password.
+ar: لا يقرأ أبدًا رموز تسجيل الدخول أو كلمات المرور. لا تُضمَّن بيانات تسجيل الدخول في أي نسخة احتياطية أبدًا، إلا في «نسخة كاملة لهذا الجهاز»، التي تحتاج إلى كلمة مرور.
+
+en: It reads the session files on this PC to show their titles and sizes, and it never reads sign-in tokens. It sends nothing anywhere: it only asks whether a new version exists, and you can turn that off.
+ar: يقرأ ملفات الجلسات الموجودة على هذا الجهاز ليعرض عناوينها وأحجامها، ولا يقرأ أبدًا رموز تسجيل الدخول. ولا يرسل أي شيء إلى أي مكان: يكتفي بالسؤال عن وجود إصدار جديد، ويمكن إيقاف ذلك.
+
+en: It sends nothing about you or your PC. It only asks GitHub whether a new version exists, and you can turn that off in About.
+ar: لا يرسل أي شيء عن المستخدم أو عن جهازه. يكتفي بسؤال GitHub عن وجود إصدار جديد، ويمكن إيقاف ذلك في «حول التطبيق».
+
+en: Its Claude has no account yet. Open it from its shortcut and sign in.
+ar: لا يوجد أي حساب في Claude الخاص به بعد. يجب فتحه من اختصاره وتسجيل الدخول.
+
+en: Keep backup passwords safe
+ar: الاحتفاظ بكلمات مرور النسخ الاحتياطية في مكان آمن
+
+en: Most changes to a profile wait until its Claude is closed. The app offers a Close button.
+ar: تُؤجَّل معظم التغييرات على الملف الشخصي حتى يُغلَق Claude الخاص به. ويعرض التطبيق زر «إغلاق».
+
+en: No questions match your search.
+ar: لا توجد أسئلة تطابق البحث.
+
+en: Nothing changes until you confirm.
+ar: لن يتغير أي شيء حتى التأكيد.
+
+en: On the Backup & move tab, click "Move to another PC", then "Pack". Copy the file to the new PC, install Claude and this app there, and click "Unpack". Then sign in to each profile again.
+ar: في تبويب «النسخ الاحتياطي والنقل»، يجب الضغط على «النقل إلى جهاز آخر»، ثم على «حزم». ثم يجب نسخ الملف إلى الجهاز الجديد، وتثبيت Claude وهذا التطبيق عليه، والضغط على «فك الحزم». وبعد ذلك يجب تسجيل الدخول إلى كل ملف شخصي مجددًا.
+
+en: On the Profiles tab, click "Add profile", give it a name and follow the steps. Then sign in with the account that profile should use. The app makes its desktop and Start menu shortcuts.
+ar: في تبويب «الملفات الشخصية»، يجب الضغط على «إضافة ملف شخصي»، وتسميته، واتباع الخطوات. ثم يجب تسجيل الدخول بالحساب الذي يُفترض أن يستخدمه ذلك الملف الشخصي. وينشئ التطبيق اختصاراته على سطح المكتب وفي قائمة ابدأ.
+
+en: Open each profile from its shortcut
+ar: فتح كل ملف شخصي من اختصاره
+
+en: Open the Sessions tab and type part of its title or folder name in the "Search titles and folders" box. The lists next to it show only one profile, one project or one type of session.
+ar: يجب فتح تبويب «الجلسات» وكتابة جزء من عنوان الجلسة أو من اسم مجلدها في مربع «البحث في العناوين والمجلدات». وتقصر القوائم المجاورة له العرض على ملف شخصي واحد، أو مشروع واحد، أو نوع واحد من الجلسات.
+
+en: Read the user guide
+ar: قراءة دليل المستخدم
+
+en: SAFETY
+ar: الأمان
+
+en: SPACE
+ar: المساحة
+
+en: Save sessions before Claude deletes them
+ar: حفظ الجلسات قبل أن يحذفها Claude
+
+en: Search the questions
+ar: البحث في الأسئلة
+
+en: Search the questions, for example "backup"
+ar: البحث في الأسئلة، مثلًا «احتياطي»
+
+en: Select it on the Sessions tab, then click "Open in Claude" for a Code tab session, or "Resume in terminal".
+ar: يجب اختيارها في تبويب «الجلسات»، ثم الضغط على «فتح في Claude» لجلسة تبويب Code، أو على «استئناف في الطرفية».
+
+en: Simple habits that keep your profiles and sessions safe.
+ar: عادات بسيطة تحافظ على أمان الملفات الشخصية والجلسات.
+
+en: Tips
+ar: نصائح
+
+en: What does "Full copy for this PC" mean?
+ar: ما معنى «نسخة كاملة لهذا الجهاز»؟
+
+en: Where does the app keep its own files?
+ar: أين يحفظ التطبيق ملفاته الخاصة؟
+
+en: Why does a profile say "Not signed in"?
+ar: لماذا تظهر عبارة «لم يتم تسجيل الدخول» على ملف شخصي؟
+
+en: Tips & FAQ
+ar: نصائح وأسئلة شائعة
+
+en: The item goes to quarantine. You can undo this for 7 days in About.
+ar: سيُنقل العنصر إلى العزل. يمكنك التراجع خلال 7 أيام من تبويب «حول».
+
+en: Close Claude and the Claude Code sessions of {0} first.
+ar: أغلق Claude وجلسات Claude Code الخاصة بـ {0} أولًا.
+
+en: Undo removes the new profile and keeps its folders in quarantine for 7 days.
+ar: يزيل التراجع الملف الشخصي الجديد ويحفظ مجلداته في العزل لمدة 7 أيام.
+
+en: Undo moves the current profile folders to quarantine and puts the automatic backup back.
+ar: ينقل التراجع مجلدات الملف الشخصي الحالية إلى العزل ويعيد النسخة الاحتياطية التلقائية.
+
+en: Undo moves {0} remaining restored files to quarantine, puts back {1} replaced files, and reverses applicable settings changes.
+ar: ينقل التراجع الملفات المستعادة المتبقية ({0}) إلى العزل ويعيد الملفات المستبدلة ({1}) ويتراجع عن تغييرات الإعدادات التي ما زالت تنطبق.
+
+en: Last checked: {0}
+ar: آخر تحقق: {0}
+
+en: Windows updates from GitHub Releases are checked against their SHA256 and version number.
+ar: يُتحقق من قيمة SHA256 ورقم الإصدار لتحديثات Windows القادمة من GitHub Releases.
+
+en: Made by Philip Droubi
+ar: من تطوير Philip Droubi
+
+en: Portfolio
+ar: معرض الأعمال
+
+en: Philip Droubi | Software Engineer
+ar: Philip Droubi | مهندس برمجيات
+
+en: Software Engineer. Connect with Philip Droubi on LinkedIn.
+ar: مهندس برمجيات. تواصل مع Philip Droubi على LinkedIn.
+
+en: Open chat folder
+ar: فتح مجلد المحادثة

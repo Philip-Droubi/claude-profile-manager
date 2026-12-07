@@ -1,0 +1,19 @@
+# Build output and temporary files (safe to delete)
+bin/
+obj/
+builds/
+spike/
+TestResults/
+*.user
+.vs/
+# the Mac signing tool, downloaded by the owner's OK (build.ps1 uses it): not ours to commit
+tools/rcodesign/
+
+# Private: plans, AI notes, editor and agent folders, website code, signing files
+docs/plans/
+ai/
+/AGENTS.md
+.claude/
+.superpowers/
+website/
+signing.txt

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 2,
+  "untrackedDirGc": {
+    "sightings": {},
+    "roots": [
+      "C:\\Users\\Alex Smith\\Projects\\shop"
+    ],
+    "cwds": [
+      "C:\\Users\\Alex Smith\\Projects\\shop\\.claude\\worktrees\\w1"
+    ]
+  },
+  "originUrls": {
+    "C:\\Users\\Alex Smith\\Projects\\shop": {
+      "url": "https://example.com/alex/shop.git",
+      "fetchedAt": 1763100000000,
+      "remote": "origin",
+      "ok": true
+    }
+  },
+  "worktrees": {
+    "w1": {
+      "name": "w1",
+      "path": "C:\\Users\\Alex Smith\\Projects\\shop\\.claude\\worktrees\\w1",
+      "leasedBy": "local_r1",
+      "baseRepo": "C:\\Users\\Alex Smith\\Projects\\shop",
+      "branch": "claude/w1",
+      "sourceBranch": "main",
+      "createdAt": 1763100000000,
+      "originTopLevel": "C:\\Users\\Alex Smith\\Projects\\shop",
+      "anchors": [
+        "C:\\Users\\Alex Smith\\Projects\\shop\\src"
+      ]
+    }
+  }
+}

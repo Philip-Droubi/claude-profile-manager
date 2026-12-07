@@ -1,0 +1,207 @@
+<!--
+  Profile Manager for Claude - Copyright (C) 2026 Philip Droubi - https://github.com/Philip-Droubi
+  Free software under the GNU GPL v3 with additional terms (section 7): see LICENSE and NOTICE.
+
+  Back up: what → where → protect → check → progress → done.
+-->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Cpm.App.ViewModels"
+        xmlns:views="using:Cpm.App.Views"
+        xmlns:l="using:Cpm.App.Localization"
+        x:Class="Cpm.App.Views.BackupWizard"
+        x:DataType="vm:BackupWizardViewModel"
+        Title="{l:T 'Back up'}"
+        Width="660" Height="640" MinWidth="560" MinHeight="520"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
+        Icon="avares://ClaudeProfileManager/Assets/app.ico">
+  <Grid RowDefinitions="Auto,*,Auto">
+
+    <Border Grid.Row="0" Background="{DynamicResource HeaderBg}" Padding="22,14">
+      <StackPanel Spacing="2">
+        <TextBlock Text="{l:T 'Back up'}" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource HeaderText}"/>
+        <TextBlock Text="{Binding StepTitle}" Foreground="{DynamicResource HeaderLabel}" TextWrapping="Wrap"/>
+      </StackPanel>
+    </Border>
+
+    <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled" Padding="22,16">
+      <Panel>
+
+        <!-- 1. What -->
+        <StackPanel Spacing="10" IsVisible="{Binding IsStep0}">
+          <TextBlock Text="{l:T 'Profiles'}" FontWeight="SemiBold"/>
+          <ItemsControl ItemsSource="{Binding Profiles}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:BackupProfileRowViewModel">
+                <CheckBox IsChecked="{Binding IsChecked}" AutomationProperties.Name="{Binding CheckName}" Margin="0,1">
+                  <TextBlock Text="{Binding Name}" TextWrapping="Wrap"/>
+                </CheckBox>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+
+          <TextBlock Text="{l:T 'What to keep'}" FontWeight="SemiBold" Margin="0,6,0,0"/>
+          <RadioButton GroupName="preset" IsChecked="{Binding IsSessionsPreset}" AutomationProperties.Name="{l:T 'Sessions and settings (recommended)'}">
+            <TextBlock Text="{l:T 'Sessions and settings (recommended)'}" TextWrapping="Wrap"/>
+          </RadioButton>
+          <RadioButton GroupName="preset" IsChecked="{Binding IsMovePreset}" AutomationProperties.Name="{l:T 'Everything to move to another PC'}">
+            <TextBlock Text="{l:T 'Everything to move to another PC'}" TextWrapping="Wrap"/>
+          </RadioButton>
+          <RadioButton GroupName="preset" IsChecked="{Binding IsFullPreset}" AutomationProperties.Name="{l:T 'Full copy for this PC only (includes sign-in)'}">
+            <TextBlock Text="{l:T 'Full copy for this PC only (includes sign-in)'}" TextWrapping="Wrap"/>
+          </RadioButton>
+
+          <CheckBox IsChecked="{Binding IncludeFileHistory}" AutomationProperties.Name="{Binding FileHistoryText}" Margin="0,6,0,0">
+            <TextBlock Text="{Binding FileHistoryText}" TextWrapping="Wrap"/>
+          </CheckBox>
+          <CheckBox IsChecked="{Binding IncludeCoworkFiles}" AutomationProperties.Name="{Binding CoworkText}">
+            <TextBlock Text="{Binding CoworkText}" TextWrapping="Wrap"/>
+          </CheckBox>
+          <TextBlock Classes="muted" Text="{Binding TotalText}" TextWrapping="Wrap"/>
+
+          <ToggleButton IsChecked="{Binding ShowCustomize}" Content="{l:T 'Customize'}" HorizontalAlignment="Left"
+                        AutomationProperties.Name="{l:T 'Customize: show what goes in, with sizes'}"/>
+          <Border Classes="card" IsVisible="{Binding ShowCustomize}" Padding="12,10">
+            <StackPanel Spacing="6">
+              <TextBlock Classes="muted" TextWrapping="Wrap"
+                         Text="{l:T 'What goes into the backup, with sizes. Caches, programs and the Cowork virtual machine never go in: Claude downloads them again.'}"/>
+              <ItemsControl ItemsSource="{Binding CustomizeRows}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="vm:SizeRowViewModel">
+                    <Grid ColumnDefinitions="*,Auto" Margin="{Binding Indent}">
+                      <TextBlock Text="{Binding Name}" TextWrapping="Wrap" Margin="0,1"/>
+                      <TextBlock Grid.Column="1" Classes="muted" Text="{Binding SizeText}" Margin="12,1,0,1"/>
+                    </Grid>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+          </Border>
+        </StackPanel>
+
+        <!-- 2. Where -->
+        <StackPanel Spacing="10" IsVisible="{Binding IsStep1}">
+          <TextBlock Text="{l:T 'Backup folder'}" FontWeight="SemiBold"/>
+          <TextBox x:Name="FolderBox" Text="{Binding Folder}" FlowDirection="LeftToRight" AutomationProperties.Name="{l:T 'Backup folder'}"/>
+          <TextBlock Classes="muted" Text="{Binding FolderFreeText}" TextWrapping="Wrap"/>
+          <StackPanel Spacing="6" IsVisible="{Binding HasSuggestions}">
+            <TextBlock Classes="body2" Text="{l:T 'Suggested folders:'}" TextWrapping="Wrap"/>
+            <ItemsControl ItemsSource="{Binding FolderSuggestions}">
+              <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate><WrapPanel Orientation="Horizontal"/></ItemsPanelTemplate>
+              </ItemsControl.ItemsPanel>
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:FolderChoiceViewModel">
+                  <Button Content="{Binding Path}" Command="{Binding UseCommand}" Margin="0,0,8,6" Padding="10,4"
+                          AutomationProperties.Name="{Binding UseName}"/>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+          <Border Classes="note" IsVisible="{Binding HasFolderNotes}">
+            <ItemsControl ItemsSource="{Binding FolderNotes}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <TextBlock Classes="body2" Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </Border>
+        </StackPanel>
+
+        <!-- 3. Protect -->
+        <Panel IsVisible="{Binding IsStep2}">
+          <views:PasswordFields x:Name="ProtectFields" DataContext="{Binding Protect}"/>
+        </Panel>
+
+        <!-- 4. Check -->
+        <StackPanel Spacing="10" IsVisible="{Binding IsStep3}">
+          <ProgressBar IsIndeterminate="True" Height="4" IsVisible="{Binding IsChecking}" AutomationProperties.Name="{l:T 'Checking'}"/>
+          <TextBlock Classes="body2" Text="{Binding EstimateText}" TextWrapping="Wrap"/>
+          <TextBlock Classes="body2" Text="{Binding SkipNote}" TextWrapping="Wrap" IsVisible="{Binding ShowSkipNote}"/>
+          <TextBlock Classes="body2" Text="{Binding FreeText}" TextWrapping="Wrap"/>
+          <Border Classes="note" IsVisible="{Binding HasRunning}">
+            <StackPanel Spacing="8">
+              <ItemsControl ItemsSource="{Binding RunningProfiles}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate x:DataType="vm:OpenProfileRowViewModel">
+                    <Grid ColumnDefinitions="*,Auto" Margin="0,2">
+                      <TextBlock Classes="body2" Text="{Binding Text}" VerticalAlignment="Center" TextWrapping="Wrap"/>
+                      <Button Grid.Column="1" Content="{Binding CloseText}" Command="{Binding CloseCommand}" Padding="12,4" Margin="12,0,0,0"
+                              IsVisible="{Binding ShowClose}" AutomationProperties.Name="{Binding CloseText}"/>
+                    </Grid>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+              <Button Content="{l:T 'Back up without them'}" Command="{Binding BackUpWithoutThemCommand}" HorizontalAlignment="Left"
+                      AutomationProperties.Name="{l:T 'Back up without them'}"/>
+            </StackPanel>
+          </Border>
+          <ItemsControl ItemsSource="{Binding Blockers}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="x:String">
+                <TextBlock Classes="error" Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+          <ItemsControl ItemsSource="{Binding Warnings}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="x:String">
+                <TextBlock Classes="muted" Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+          <TextBlock Classes="error" Text="{Binding Error}" TextWrapping="Wrap"
+                     IsVisible="{Binding Error, Converter={x:Static ObjectConverters.IsNotNull}}"/>
+          <Button x:Name="RecheckButton" Content="{l:T 'Check again'}" Command="{Binding RecheckCommand}" HorizontalAlignment="Left"
+                  AutomationProperties.Name="{l:T 'Check again'}"/>
+        </StackPanel>
+
+        <!-- 5. Progress -->
+        <Panel IsVisible="{Binding IsStep4}">
+          <views:JobPanel x:Name="JobPanelView" DataContext="{Binding Job}"/>
+        </Panel>
+
+        <!-- 6. Done -->
+        <StackPanel Spacing="10" IsVisible="{Binding IsStep5}">
+          <TextBlock Classes="h2" Text="{Binding DoneText}" TextWrapping="Wrap"/>
+          <TextBlock Classes="body2" Text="{Binding ArchivePathText}" TextWrapping="Wrap"/>
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <Button Content="{l:T 'Show in folder'}" Command="{Binding ShowInFolderCommand}" AutomationProperties.Name="{l:T 'Show in folder'}"/>
+            <Button Content="{l:T 'Check again'}" Command="{Binding CheckAgainCommand}" AutomationProperties.Name="{l:T 'Check again'}"/>
+          </StackPanel>
+          <TextBlock Classes="body2" Text="{Binding CheckText}" TextWrapping="Wrap"
+                     IsVisible="{Binding CheckText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
+          <ItemsControl ItemsSource="{Binding DoneWarnings}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="x:String">
+                <TextBlock Classes="body2" Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+          <StackPanel Spacing="4" IsVisible="{Binding HasSkipped}">
+            <TextBlock Text="{l:T 'Left out because they could not be read:'}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+            <ItemsControl ItemsSource="{Binding Skipped}">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                  <TextBlock Classes="muted" Text="{Binding}" TextWrapping="Wrap" Margin="0,2"/>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+          </StackPanel>
+        </StackPanel>
+      </Panel>
+    </ScrollViewer>
+
+    <Border Grid.Row="2" Background="{DynamicResource T_F8FAFC}" BorderBrush="{DynamicResource T_E2E8F0}" BorderThickness="0,1,0,0" Padding="22,12">
+      <Grid ColumnDefinitions="Auto,*,Auto,Auto">
+        <Button Content="{l:T 'Back'}" Command="{Binding BackCommand}" IsVisible="{Binding ShowBack}"
+                AutomationProperties.Name="{l:T 'Back'}"/>
+        <Button x:Name="CancelButton" Grid.Column="2" Content="{l:T 'Cancel'}" IsCancel="True" Margin="0,0,8,0" IsVisible="{Binding ShowCancel}"
+                AutomationProperties.Name="{l:T 'Cancel'}"/>
+        <Button x:Name="NextButton" Grid.Column="3" Classes="primary" Content="{Binding NextText}" Command="{Binding NextCommand}" IsDefault="True"
+                IsVisible="{Binding ShowNext}" AutomationProperties.Name="{Binding NextText}"/>
+      </Grid>
+    </Border>
+  </Grid>
+</Window>

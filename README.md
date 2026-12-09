@@ -1,8 +1,18 @@
-# Profile Manager for Claude
+<p align="center"><img src="https://philip-droubi.github.io/claude-profile-manager/media/icon.png" width="72" height="72" alt=""></p>
+<h1 align="center">Profile Manager for Claude</h1>
 
-Keep personal, work, and client Claude accounts on the same computer. Each desktop profile has its own sign-in and settings. Profile Manager also finds your local Claude Code sessions, backs them up, and helps you move them to a new PC.
+<p align="center">Keep personal, work, and client Claude accounts on one computer, each with its own sign-in and settings.<br>Find local Claude Code sessions, back them up, and move them to a new PC.</p>
 
-[Website and screenshots](https://philip-droubi.github.io/claude-profile-manager/) · [Latest release](https://github.com/Philip-Droubi/claude-profile-manager/releases/latest)
+<p align="center">
+  <a href="#download-v10">Download v1.0</a> ·
+  <a href="https://philip-droubi.github.io/claude-profile-manager/">Website and screenshots</a> ·
+  <a href="https://github.com/Philip-Droubi/claude-profile-manager/releases/latest">Release notes</a>
+</p>
+<p align="center">
+  <a href="https://github.com/Philip-Droubi/claude-profile-manager/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Philip-Droubi/claude-profile-manager" alt="License"></a>
+  <a href="https://github.com/Philip-Droubi/claude-profile-manager/releases/latest"><img src="https://img.shields.io/github/v/release/Philip-Droubi/claude-profile-manager" alt="Latest release"></a>
+  <a href="https://github.com/Philip-Droubi/claude-profile-manager/releases"><img src="https://img.shields.io/github/downloads/Philip-Droubi/claude-profile-manager/total" alt="Total release asset downloads"></a>
+</p>
 
 ## Download v1.0
 
@@ -35,5 +45,7 @@ The Mac build is a preview. Windows shortcuts are specific to Windows, and the M
 ## Help and license
 
 Open **Help & About** for the guide in your language. The ZIP downloads also include it in `Docs/`. [Report an issue](https://github.com/Philip-Droubi/claude-profile-manager/issues). Please leave account details and chat contents out of issue reports.
+
+To suggest a feature, improve a translation, or send a code change, see [Contributing](https://github.com/Philip-Droubi/claude-profile-manager/blob/main/CONTRIBUTING.md).
 
 Made by Philip Droubi. Distributed under [GNU GPL v3](https://github.com/Philip-Droubi/claude-profile-manager/blob/main/LICENSE) with [additional terms and third-party notices](https://github.com/Philip-Droubi/claude-profile-manager/blob/main/NOTICE). Profile Manager for Claude is an independent project and is not affiliated with Anthropic.
